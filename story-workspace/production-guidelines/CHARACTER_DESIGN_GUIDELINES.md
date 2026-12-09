@@ -15,7 +15,7 @@ A Fablefold story may use any of the following cast structures:
 
 - **Independent lives and agency:** Every recurring character needs goals, routines, worries, and blind spots that exist even when the plot is not focused on them. Characters must never exist solely to react to a single central figure or external operator.
 - **Contradictions create depth:** Strong characters carry internal tension (for example, competence paired with hidden insecurity, warmth paired with firm boundaries, cynicism paired with quiet care).
-- **Allow emotional development:** Canon traits establish who a character is at the start, not a cage preventing growth. Let shared events leave lasting marks across chapters while preserving recognizable core temperament.
+- **Allow emotional range and development:** Canon traits establish who a character is at the start, not a cage preventing growth or emotional variety. Characters should experience believable fear, anger, curiosity, embarrassment, sadness, frustration, warmth, doubt, exhaustion, confidence, and quiet courage as story events leave lasting marks. Avoid repeating one dominant trait (constant shouting, constant stammering, constant lecturing, constant laziness, constant jokes, or unbreakable composure) in every scene.
 - **No personality blending:** In ensemble scenes, keep each character's instincts, vocabulary, emotional threshold, and problem-solving approach distinct.
 - **Respect canon gaps:** When using a canon pack, never silently overwrite established traits. Where a canon profile marks a detail as `Unspecified`, either leave it unspecified or document a story-local decision in the universe's `CONTINUITY_LOG.md`.
 
