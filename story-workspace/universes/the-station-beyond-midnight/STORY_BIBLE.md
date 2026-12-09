@@ -7,7 +7,8 @@
 - **Genre:** Supernatural Horror, Mystery, Psychological Thriller, Drama
 - **Format:** Standalone 8-chapter novel (~12,000–16,000 words)
 - **POV & Tense:** Close third-person limited (rotating focal character per scene), past tense
-- **Dialogue Style:** Speaker-labeled dialogue (`**Name:** "Line."`) blended with full atmospheric narration paragraphs and sparing italicized standalone action beats (`*Action.*`). Use `**LANGLEY:**` for L.A.N.G.L.E.Y.'s speaker labels to ensure clean parsing in Fablefold's reader (`isPlausibleSpeakerName` disallows periods).
+- **Style Standard:** Accessible Cinematic Novel Style (`production-guidelines/WRITING_STANDARDS.md`) — clear natural English, shorter visually comfortable paragraphs, selective atmospheric description, ~55–65% narration / ~35–45% spoken dialogue, clean speaker-labeled lines.
+- **Dialogue Style:** Speaker-labeled dialogue (`**Name:** "Line."`) kept crisp and focused on speech, paired with short narration paragraphs and sparing italicized standalone action beats (`*Action.*`). Use `**LANGLEY:**` for L.A.N.G.L.E.Y.'s speaker labels so Fablefold's reader parses them as dialogue blocks.
 
 ## 2. Universe-Local Canon Decisions
 

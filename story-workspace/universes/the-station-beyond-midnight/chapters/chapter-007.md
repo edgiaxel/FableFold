@@ -2,133 +2,159 @@
 
 ### Friday, 11:45 PM — Kasumigahama Station, Platform 1
 
-Up on the concrete retaining wall above the bamboo thicket, a single warm amber camp lantern glowed steady through the mist—the ridge anchor held by Yuusei, Yuuko, Yuunagi, Yuumi, and Yuura. From forty meters uphill, the night was cold, dry November fog.
+Up on the concrete flood wall above the bamboo, a single warm camp lantern glowed steady through the mist—the ridge anchor held by Yuusei, Yuuko, Yuunagi, Yuumi, and Yuura. Up there, the night was cold, dry November fog.
 
-The instant Yuuna pushed through the rusted chain-link fence into Kasumigahama's sunken cutting, rain struck her face.
+The second Yuuna stepped through the bent chain-link fence into Kasumigahama's sunken cutting, rain hit her face.
 
-It fell hard, straight, and ice-cold out of a low black sky that did not exist beyond the concrete embankment walls—a localized November storm pouring exclusively over the two buried platforms, smelling sharply of wet coal soot, rust, and flooded clay. Beneath the corrugated canopy, rainwater hammered tin and streamed down flaking green I-beams onto the track bed.
+It fell hard, straight, and freezing out of a low black sky that existed only inside the cutting. Water hammered the corrugated tin canopy and poured off rusted green steel beams onto the tracks, smelling sharply of wet soot, iron, and flooded clay.
 
-**Yuuna:** "Stay tight to Platform One," Yuuna called over the drum of rain, sweeping her flashlight toward the dark wooden stationmaster's booth. "Sasha-chan, with me on the shutter. Everyone else keep back from the track edge."
+**Yuuna:** "Stick close to Platform One! Sasha-chan, with me on the shutter. Everybody else stay back from the tracks."
 
-Behind her, Yuuka, Yuuri, Yuume, Yuurei, Yuuki, and L.A.N.G.L.E.Y. moved under the rusted overhang out of the worst of the downpour. Above the closed ticket barrier, the split-flap departure board was already clicking relentlessly without pause—hundreds of plastic slats rippling in restless waves, flashing fragments of half-formed dates, street names, and whispered regrets too fast to read.
+Yuuka, Yuuri, Yuume, Yuurei, Yuuki, and L.A.N.G.L.E.Y. hurried under the rusted overhang out of the worst of the rain. Overhead, the split-flap departure board was already clicking nonstop—plastic slats rippling in restless waves, flashing dates, street names, and whispered regrets too fast to follow.
 
-Sober Yuusha stepped calmly up to the corroded corrugated roll-shutter guarding the stationmaster's window. She did not hesitate or joke. Sliding Haruo Deguchi's rusted steel key into the floor padlock, she turned it firmly until the rusted tumbler cracked loose with a dull snap.
+Sober Yuusha stepped calmly up to the rusted metal roll-shutter guarding the stationmaster's window. She slid Haruo Deguchi's old steel key into the padlock and twisted hard until the corroded bolt cracked open.
 
-**Yuusha:** "Grab the bottom lip on three," Yuusha told Yuuna, her voice steady and clear beneath the rain. "Salt ate the side tracks—it's going to fight us."
+**Yuusha:** "Grab the bottom lip on three. Rust ate the side tracks—it's going to stick."
 
-Both tall sisters planted their boots wide on the slick concrete, hooked gloved fingers beneath the rusted steel handle, and heaved upward together. Metal shrieked against metal, flakes of orange rust showering their sleeves—and then the heavy roll-shutter rattled upward and jammed cleanly open at chest height.
+**Yuuna:** "One. Two. Three—*pull!*"
 
-Cold, dry air rolled out of the dark booth, smelling of old cedar desks and dried fountain-pen ink.
+Both sisters planted their boots on the slick concrete, hooked gloved fingers under the steel handle, and heaved upward together. Metal screeched against metal, orange rust flaking onto their sleeves—then the heavy shutter rattled up and jammed open at chest height.
 
-Yuurei ducked smoothly under the shutter first, followed by Yuuka and Yuuri. Inside the narrow wooden room sat a scarred stationmaster's desk, a round bakelite desk microphone wired into a corroded wall junction box, and—lying open beneath thirty-seven years of undisturbed dust—a heavy cloth-bound dispatch book.
+Dry, cold air rolled out of the dark booth, smelling of old cedar and stale ink.
 
-Yuuri aimed her flashlight flat across the yellowed paper. The heading at the top of the right-hand page read `NOVEMBER 14, 1989 — SERVICE 0007`.
+Yuurei ducked under the shutter first, followed by Yuuka and Yuuri. Inside the narrow wooden room sat a scarred desk, an old black desk microphone wired into a corroded wall box, and—lying open under thirty-seven years of dust—a thick clothbound dispatch book.
 
-Every line in the left departure column was filled in neat, hurried black ink. The wide right-hand column marked *ARRIVAL CONFIRMED* stood completely blank.
+Yuuri aimed her flashlight flat across the yellowed pages. Across the top of the right-hand sheet ran neat black print: `NOVEMBER 14, 1989 — SERVICE 0007`.
 
-Yuurei reached smoothly into her dry leather handbag and set a fresh vermilion-red inkpad beside the ledger. Yuuka drew Tetsuo Mizuno's heavy brass arrival stamp from her coat pocket and set it down next to the pad.
+Every line in the departure column was filled in hurried ink. The wide column marked *ARRIVAL CONFIRMED* stood completely blank.
 
-**Yuuka:** "Wait for the 00:07 window," Yuuka said quietly, glancing at the cracked wall clock frozen overhead. "The station has to open the run before we can close it."
+**Yuuri:** "It's really still open. All nine departure lines—nobody ever signed them off."
+
+Yuurei opened her handbag and set a fresh vermilion inkpad beside the book. Yuuka pulled Tetsuo Mizuno's heavy brass arrival stamp from her coat pocket and laid it next to the pad.
+
+**Yuurei:** "Don't stamp yet, Kaa-chan. Wait for 00:07. The run has to be active before we can close it."
+
+**Yuuka:** "Understood. Keep the light steady on the ledger, Riri-chan."
 
 ---
 
 ### 12:03 AM — Kasumigahama Station, Ticket Office & Platform
 
-The moment brass touched wood, the station reacted.
+The instant brass touched wood, the station pushed back.
 
-Every dead fluorescent tube under the canopy flared blinding, violent white—hissing like cracked glass—while the rusted horn speakers mounted on the steel pillars erupted into overlapping static. Out of the noise bled layered, intimate voices: sharp self-reproach, weary sighs, half-remembered apologies echoing off the wet concrete from every angle at once.
+Every dead fluorescent tube under the tin roof flared blinding white with a sharp electrical hiss. Overhead, the rusted horn speakers burst into overlapping static, spilling tangled whispers—old doubts, tired apologies, sharp regrets bouncing off the wet concrete from every side at once.
 
-Thick white fog surged abruptly up from the track ballast, swallowing Platform 2 until the opposite overhang vanished behind swirling frost.
+Thick white fog rolled abruptly up off the track bed, swallowing Platform 2 until the far canopy vanished behind swirling mist.
 
-Beside the booth doorway, L.A.N.G.L.E.Y. lurched sharply sideways in midair, dropping half a meter toward the slick stone. Her display glass fractured into jagged bands of white snow and flickering diagnostic lines.
+Beside the booth doorway, L.A.N.G.L.E.Y. jerked sideways in midair and dropped half a meter toward the wet stone. Her dark display fractured into jagged bands of white snow and flashing red alerts.
 
-**LANGLEY:** "Electromagnetic—pulse—across—local bus," she clipped out, her voice warping into metallic stutter as red error text scrolled rapidly across her dark screen: `VOLATILE INDEX DEGRADING — ROSTER RECORD 09... RECORD 03...`
+**LANGLEY:** "Power—surge—across—my local bus. It is—wiping—volatile memory..."
 
-Her digital eyes flickered violently, straining to hold shape.
+Red text scrolled wildly across her screen: `ROSTER RECORD 09... RECORD 03... DEGRADING.`
 
-**LANGLEY:** "It is trying to—wipe my—memory table—Yuuna, Yuuri, Yuuka, Yuuki, Yuura, Yuumi, Yuusei, Yuuko, Yuume—"
+**Yuume:** "Ley-chan! You're falling!"
 
-She dipped lower, thrusters whining under sudden brownout load as the station hammered her circuits to erase the names she was holding.
+**LANGLEY:** "I am—not—losing them. Yuuna, Yuuri, Yuuka, Yuuki, Yuura, Yuumi, Yuusei, Yuuko, Yuume—"
 
-**Yuuki:** "Move," she said flatly.
+Her thrusters whined hard as she dipped lower, fighting to keep broadcasting all thirteen names while the station hammered her circuits.
 
-Without a trace of her usual slouch, without a single groan about wet pants or freezing wind, Yuuki dropped straight onto both knees in an inch of ice-cold puddle water right in front of the wavering droid. Her canvas gear pouch was already unzipped across her thigh. With steady, blazingly fast fingers, she popped the waterproof latch on L.A.N.G.L.E.Y.'s side maintenance port and drove the braided jumper plug from her shielded lithium pack and quartz timing beacon straight home.
+**Yuuki:** "Move."
 
-A crisp blue spark snapped in the dark rain.
+Without a trace of her usual slouch, without a single word about freezing mud or wet jeans, Yuuki dropped onto both knees in an inch of ice-cold puddle water directly in front of the wavering droid. Her canvas gear bag was already open across her lap.
 
-**Yuuki:** "Don't you dare reboot on me, Ley-chan. You're running off my battery now—bypass the wireless bus and lock straight to the quartz clock."
+With blazing, steady speed, she popped the waterproof flap on L.A.N.G.L.E.Y.'s side maintenance port and jammed the braided cable from her shielded lithium pack and quartz clock straight home.
 
-**LANGLEY:** "...Crude bypass," L.A.N.G.L.E.Y. hissed through clearing static, her altitude stabilizing instantly as solid, bright cyan eyes snapped back across her glass. A crisp line of text burned steady along the bottom of her display: `OFFLINE ROSTER LOCKED: 13 / 13 — SYNC NOMINAL`. "Thank you, Kii-chan."
+A bright blue spark popped in the rain.
 
-From the compact transceiver clipped to Yuuki's hoodie collar, a clean digital pulse chirped once—and Yuuko's clear voice broke briefly through the ridge relay from uphill:
+**Yuuki:** "Don't you dare reboot on me, Ley-chan. You're pulling clean power off my battery now—drop wireless and lock straight to the quartz clock!"
 
-**Yuuko:** *"Clock lock received! Four minutes to 00:07—we've got all thirteen names anchored from the wall! Hold steady!"*
+**LANGLEY:** "...Sloppy field bypass."
 
-Yuuki exhaled once, staying right there on her knees in the freezing puddle with one hand steadying the power cable so the connection would never slip.
+L.A.N.G.L.E.Y.'s hover steadied instantly. Solid, bright cyan eyes snapped back across her glass, and a crisp banner locked across the bottom of her display: `OFFLINE ROSTER LOCKED: 13 / 13 — SYNC NOMINAL`.
+
+**LANGLEY:** "Thank you, Kii-chan."
+
+**Yuuki:** "Just stay awake for ten more minutes. I'm holding the cable."
+
+A clean chirp sounded from the small radio clipped to Yuuki's hoodie, and Yuuko's clear voice broke through from the flood wall uphill.
+
+**Yuuko:** *"Clock lock received! Four minutes to 00:07—we've got all thirteen names anchored from the ridge! Hold steady!"*
+
+Yuuki stayed right where she was on her knees in the freezing puddle, keeping one hand firm on the plug so the line wouldn't slip.
 
 ---
 
 ### 12:07 AM — Kasumigahama Station, Platform 1 & 2
 
-At seven minutes past midnight, the ground beneath both platforms trembled softly, and two warm amber headlights pierced straight through the earth-sealed north embankment.
+At seven minutes past midnight, the concrete trembled gently beneath their boots, and two warm amber headlights slid cleanly through the earth-sealed north wall.
 
-The cream-and-vermilion diesel railbus glided cleanly out of solid mud and rolled to a halt alongside Platform 2, rainwater streaming down its curved steel roof. The doors slid open with a slow hydraulic sigh, spilling gentle sodium-amber light across the frosted yellow line.
+The cream-and-vermilion diesel railbus glided out of solid clay and slowed along Platform 2, rainwater streaming off its curved roof. Its doors slid open with a slow metal sigh, spilling gentle yellow light over the frosted yellow line.
 
-This time, the haze inside the carriage windows cleared.
+This time, the fog inside the windows cleared.
 
-There were no distorted ghosts or grasping shadows aboard—only ordinary, rain-drenched people sitting quietly on faded blue vinyl benches, clutching wet parcels and wool coats as if waiting out a storm that had stretched for thirty-seven years. Near the center window sat the pale nineteen-year-old woman in the horn-buttoned navy coat, her waxed-paper pharmacy box resting carefully on her lap. Across from her sat an elderly woman with folded hands, a broad-shouldered foundry worker in damp coveralls, a teenage boy gripping a soggy postcard, a travel-worn man cradling a cloth-wrapped stack of books, and a young couple holding hands tightly together.
+There were no monsters or hollow shadows aboard—only ordinary, soaked people sitting quietly on blue vinyl benches in damp wool coats and work jackets, waiting out a storm that had stretched for thirty-seven years.
 
-And directly outside the stationmaster's open booth window on Platform 1 stood Tetsuo Mizuno.
+Near the center pane sat the pale nineteen-year-old woman in the horn-buttoned navy coat, clutching her waxed-paper pharmacy box on her lap. Across from her sat an older midwife with folded hands, a broad-shouldered foundry worker, a teenage boy gripping a soggy postcard, a man cradling cloth-wrapped books, and a young couple holding hands tightly.
 
-His navy uniform dripped with 1989 rain; his brass signal lantern cast a dim circle of warm oil light across the concrete sill. He did not lift a hand to warn them away this time. He looked straight through the open shutter at the heavy brass stamp resting beside his dispatch book, his tired eyes widening in quiet, stunned recognition.
+Directly outside the stationmaster's open booth window on Platform 1 stood Tetsuo Mizuno.
 
-Then the station made its final bid to keep what it had already marked.
+His navy uniform dripped with 1989 rain, and his brass lantern threw a dim pool of oil light across the concrete sill. He didn't lift a hand to warn them away this time. He looked straight through the shutter at the heavy brass stamp resting beside his dispatch book, his tired eyes widening in quiet recognition.
 
-Inside the booth, the rusted brass ticket tray rattled violently, spitting two fresh gold-edged cardboard tickets straight across the wooden desk. Outside, the horn speaker dropped from static into a devastatingly gentle hush—whispering directly into the bone-deep fatigue behind Yuuka's and Yuume's eyes.
+Then the station made its last push to keep what it had already claimed.
 
-*Why carry it anymore?* the warmth inside the bright carriage seemed to breathe across the rain. *Step aboard. Nobody will miss you. Nobody will ask anything of you again.*
+Inside the booth, the rusted ticket tray rattled sharply and slid two crisp, gold-edged cardboard tickets out across the desk. Overhead, the horn speaker dropped from static into a devastatingly soft hush, whispering straight into the tired ache behind Yuuka's and Yuume's eyes.
 
-Yuume gasped as the concrete beneath her boots felt suddenly tilted toward the open glowing doors. Her fingers curled instinctively toward the crescent-punched ticket inside her coat pocket, her throat tightening with that old, choking fear of being small and useless.
+*Why keep carrying it?* the warmth inside the bright carriage seemed to ask across the rain. *Step aboard. Nobody will miss you. Nobody will need anything from you again.*
 
-Beside her, Yuuna didn't grab her collar this time—she simply stood rock-solid at Yuume's shoulder, anchoring her with plain, quiet presence, while Yuusha braced the doorway against the cold wind.
+Yuume gasped as the concrete under her boots felt like it was tilting gently toward the open glowing doors. Her fingers curled instinctively toward the punched ticket in her pocket.
 
-**Yuume:** "No," Yuume whispered—and then lifted her chin and shouted straight into the rain, her voice cracking yet fiercely clear. "I am *not* getting on that train!"
+Beside her, Yuuna didn't grab her collar—she simply stood rock-solid at Yuume's shoulder while sober Yuusha braced the booth doorway against the wind.
 
-She yanked her crescent-punched cardboard ticket out of her pocket, gripped the stiff stock in both trembling hands, and tore it straight down the middle across the date.
+**Yuuna:** "You're right here with us, Me-chan. Say it out loud. Don't let it talk for you."
 
-**Yuume:** "You want the truth?! Fine—hear it! I didn't just hide an overdue water bill because I'm cheap! I'm terrified every single night I walk those stairs that I'm too weak to protect my sisters if something actually breaks in! I act tough because I'm scared—and I'm *still* staying in that house!"
+**Yuume:** "No. I am *not* getting on that train!"
 
-*A sharp crack snapped through the air. The torn halves of Yuume's ticket blackened along the rip and dissolved into damp gray ash on the wet concrete.*
+Yuume yanked her crescent-punched ticket out of her pocket, pinched the stiff cardboard in both shaking hands, and tore it clean down the middle across the date.
 
-Instantly, the invisible pull tugging at Yuume's chest vanished.
+**Yuume:** "You want the truth?! Fine—hear it! I didn't just hide an overdue water bill because I'm cheap! Every single night I walk those stairs, I'm terrified I'm too weak to protect my sisters if something actually breaks in! I act tough because I'm scared—and I'm *still* staying in that house!"
 
-Beside the desk, Yuuka's knees buckled half an inch as the station turned all its weight onto the one remaining active ticket. Her fingers shook violently around the wooden handle of Mizuno's brass stamp; the edges of her vision dimmed gray, echoing the lonely three-AM dark of the kitchen stairs.
+*A sharp snap cracked the damp air. The torn halves blackened along the rip and crumbled into wet ash on the concrete.*
 
-She started to force her spine straight—to swallow the tremor and act composed—and stopped herself.
+The heavy pull tugging at Yuume's chest vanished instantly.
 
-Instead, Yuuka turned her head and reached out openly for Yuuri's hand. Yuuri stepped straight in without a single stutter, locking her warm arm firmly beneath Yuuka's elbow and holding the flashlight steady over the ledger.
+Inside the booth, Yuuka's knees buckled half an inch as the station shifted all its weight onto the last active ticket. Her fingers shook around the wooden handle of Mizuno's brass stamp. The corners of her sight dimmed gray, pulling her back to the lonely three-AM dark of the kitchen stairs.
 
-**Yuuka:** "I am exhausted," she said aloud, tears spilling cleanly down her cheeks as she looked straight into Yuuri's eyes and tore her own cardboard ticket cleanly in half with her free hand. "I cannot carry this whole house by myself, and I am tired of pretending I don't need anyone to hold me up. I'm staying anyway—because they are my family, not my job!"
+She started to force her spine straight—to hide the tremor and act strong—and stopped herself.
 
-Her torn ticket crumbled into harmless wet dust across the desk. The pressure crushing the room broke like glass.
+Instead, Yuuka turned and reached openly for Yuuri's hand. Yuuri stepped right in without a stutter, locking her warm arm firmly under Yuuka's elbow while keeping the flashlight trained on the ledger.
+
+**Yuuri:** "I've got you, Kaa-chan. You don't have to hold it alone."
+
+**Yuuka:** "I am exhausted!"
+
+Tears spilled freely down Yuuka's cheeks as she tore her own cardboard ticket cleanly in two with her free hand.
+
+**Yuuka:** "I cannot carry this whole house by myself, and I'm tired of pretending I don't need anyone to hold me up! I'm staying anyway—because they are my family, not my job!"
+
+Her torn ticket dissolved into harmless wet dust across the desk. The crushing pressure in the booth broke like thin glass.
 
 **Yuuka:** "Rei-chan—now!"
 
-Yuurei stepped cleanly up to the scarred wooden desk and flipped the tarnished brass switch on the base of the bakelite microphone. Despite the snapped feeder wire outside the booth, a tiny warm amber pilot lamp flickered steadily to life on the casing.
+Yuurei stepped up to the scarred wooden desk and flipped the tarnished brass switch on the old microphone. Even with the severed cable dangling outside, a small amber pilot light glowed steady on the base.
 
-Yuurei lifted Yuuri's neat handwritten page into the beam of the flashlight. She did not rush. Her clear, refined voice carried out through the wet horn speakers across both platforms, steady as a bell tolling in clean air:
+She lifted Yuuri's neat handwritten page into the flashlight beam. Her clear, calm voice rang cleanly out of the wet horn speakers across both platforms:
 
 **Yuurei:** "Service zero-zero-zero-seven, departed Kasumigahama November fourteenth, 1989. Confirming arrival of all nine passengers and crew."
 
-She read the first name aloud.
+She read the first name clearly into the rain.
 
 **Yuurei:** "Tetsuo Mizuno."
 
-Yuuka pressed the heavy brass stamp onto Yuurei's vermilion inkpad and brought it down firmly onto line one of the *ARRIVAL CONFIRMED* column.
+Yuuka pressed the heavy brass stamp onto Yuurei's fresh vermilion inkpad and brought it down firmly onto line one of the *ARRIVAL CONFIRMED* column.
 
 *Thump.*
 
-Bright crimson kanji bit cleanly into the yellowed 1989 paper: *ARRIVED — KIRIOKA CENTRAL*.
+Bright red kanji bit cleanly into the yellowed paper: *ARRIVED — KIRIOKA CENTRAL*.
 
 **Yuurei:** "Kenji Sakata."
 
@@ -142,7 +168,7 @@ Bright crimson kanji bit cleanly into the yellowed 1989 paper: *ARRIVED — KIRI
 
 *Thump. Thump. Thump.*
 
-With every crimson impression, the harsh white glare of the canopy fluorescents softened toward ordinary warm amber. The howling wind inside the cutting eased. Outside the open window, Tetsuo Mizuno stood completely still, watching each vermilion seal appear across his book with quiet tears mingling with the rain on his weathered cheeks.
+With every crimson seal, the blinding glare of the ceiling tubes softened toward gentle amber. The wind inside the cutting eased. Outside the open window, Tetsuo Mizuno stood completely still, watching each red mark land across his ledger as quiet tears mixed with the rain on his face.
 
 **Yuurei:** "Kazue Noguchi. Daichi Noguchi."
 
@@ -150,7 +176,7 @@ With every crimson impression, the harsh white glare of the canopy fluorescents 
 
 **Yuurei:** "And Jiro Nishimura. All nine accounted for. Arrival complete."
 
-Yuuka brought the brass stamp down one final time on line nine.
+Yuuka brought the brass stamp down one last time on line nine.
 
 *Thump.*
 
@@ -158,30 +184,30 @@ Yuuka brought the brass stamp down one final time on line nine.
 
 ### 12:11 AM — Kasumigahama Station
 
-The instant the ninth crimson seal lifted off the paper, every trace of static over the horn speakers vanished.
+The second the ninth red stamp lifted off the paper, all the static over the horn speakers cleared.
 
-In its place floated a single, unhurried four-note railway melody—bright, gentle, and whole—drifting softly across the wet concrete without a trace of distortion.
+A single, unhurried four-note railway chime floated gently over the wet concrete—bright, clear, and finally whole.
 
-Overhead, the mechanical split-flap board cycled smoothly once, every date, regret, and private omission flipping cleanly out of sight until a single crisp white line locked steadily behind the yellowed acrylic:
+Overhead, the mechanical departure board flipped smoothly once. Every date, secret, and regret disappeared behind the yellowed glass, leaving one crisp white line in place:
 
 `SERVICE 0007 — ARRIVED — TERMINUS`
 
-Yuuri lowered the flashlight slightly and looked out through the open booth shutter toward the bright windows of the railbus.
+Yuuri lowered her flashlight slightly and looked out through the open booth window toward the lit train across the tracks.
 
-Inside the center pane, the young woman in the soaked wool coat—Aoi Shimada, her waxed-paper pharmacy box resting peacefully in her lap—turned her face directly toward Yuuri across the rain-slicked tracks. The exhausted tightness around her eyes had eased entirely. She inclined her head once in quiet, unmistakable gratitude.
+Inside the center pane, Aoi Shimada—her waxed-paper pharmacy box resting peacefully on her lap—met Yuuri's eyes straight across the platform. The tired strain around her face was gone. She dipped her head once in quiet, clear gratitude.
 
-Outside the booth sill, Tetsuo Mizuno looked down one last time at the nine bright vermilion seals gleaming across his completed shift ledger. Slowly, he lifted two fingers to the brim of his navy stationmaster's cap in a crisp, dignified salute toward Yuuka and Yuurei.
+Outside the booth sill, Tetsuo Mizuno looked down one last time at the nine bright red stamps gleaming across his finished shift book. Slowly, he lifted two fingers to the brim of his wet railway cap in a quiet salute toward Yuuka and Yuurei.
 
-Then he turned calmly, crossed the timber planking to Platform 2, and stepped up through the open carriage doors.
+Then he turned calmly, crossed the wooden planks to Platform 2, and stepped through the open train doors.
 
-With a soft pneumatic hush, the railbus doors slid closed.
+With a soft hiss, the doors slid shut.
 
-It did not reverse backward into the dark clay embankment. Instead, its forward headlights brightened warm gold against the south cutting, its diesel engine murmured smoothly beneath the steel floor, and Service 0007 glided **forward** down the overgrown valley track—rolling gently out toward Kirioka Central as its warm amber windows grew thinner, lighter, and finally dissolved cleanly into the open night air.
+This time the railbus did not back into the buried mud. Its headlights brightened warm gold toward the south cutting, its diesel engine hummed steady under the floor, and Service 0007 glided **forward** down the overgrown track—rolling smoothly toward Kirioka Central as its amber windows grew lighter, thinner, and finally faded clean into the night air.
 
 Mid-drop, the 1989 rain stopped.
 
-No thunder rolled; no sudden chill swept the concrete. The heavy bank of valley fog simply uncurled upward and thinned away, revealing a vast, crisp ceiling of ordinary November stars glittering above the cedar ridges.
+No thunder cracked; no sudden chill swept past. The thick valley fog simply thinned and drifted upward, opening a wide, crisp sky full of ordinary November stars above the cedar hills.
 
-Up on the dark hillside wall forty meters away, Yuusei's bright camp lantern blinked twice—steady, clear, and unbroken.
+Up on the dark flood wall forty meters away, Yuusei's camp lantern blinked twice—steady and bright.
 
-High beneath the rusted eave of Platform 1, the cracked glass station clock gave one final, heavy mechanical *tick*. Its black minute hand jerked once—advancing cleanly from **00:07** to **00:08**—and fell silent forever.
+High under the rusted roof of Platform 1, the cracked station clock gave one final, heavy *tick*. Its black minute hand moved once—from **00:07** to **00:08**—and stopped forever.

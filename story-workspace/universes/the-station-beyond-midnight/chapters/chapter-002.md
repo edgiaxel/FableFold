@@ -2,194 +2,216 @@
 
 ### Monday, 02:10 PM — Yuu Household, Second-Floor Study
 
-Afternoon light slanted pale and cool through the tall windows of the second-floor study, catching fine motes of dust above Yuuko's dual monitors and the tidy stack of bound ledgers along Yuurei's corner shelving. On the center desk, resting inside a clear plastic specimen sleeve so nobody's fingertips would smudge the ink, lay the gray-buff cardboard ticket from Yuuri's shopping basket.
+Cool afternoon light slanted through the study windows, falling across Yuuko's dual monitors and Yuurei's neat shelves of bound records. On the desk between them, sealed inside a clear plastic sleeve so nobody would smudge the ink, lay the gray-buff railway ticket from Yuuri's basket.
 
-Yuuko sat forward in her swivel chair with three browser tabs tiled side by side: the prefectural GIS cadastral map, the Ministry of Land historical railway index, and a scanned 1994 municipal zoning ledger. Her right hand hovered near the mouse while her left rose unconsciously to push an imaginary pair of glasses back up the bridge of her nose.
+Yuuko leaned forward in her chair with three tabs open side by side: the town property map, the national railway archive, and a scanned 1994 zoning ledger. Her left hand rose out of habit to nudge a pair of imaginary glasses up her nose.
 
-**Yuuko:** "Okay, listen—this is genuinely bizarre. Not spooky-bizarre, *administratively* bizarre, which is honestly worse because paperwork doesn't hallucinate."
+**Yuuko:** "Okay, listen—this isn't just weird. It's *paperwork* weird, which is honestly creepier because town maps don't hallucinate."
 
-Behind her, Yuumi stood with immaculate posture beside the brass desk lamp, peering down at the plastic-sleeved ticket through a small folding brass loupe she normally reserved for checking silk weaves and antique porcelain glazes. She had already moved Yuuko's tangled USB-C charging cable two inches to the left out of pure reflex before touching anything else.
+Behind her stood Yuumi, posture straight as a ruler, peering at the sleeved ticket through a small folding brass magnifier she usually saved for checking silk threads. She had already nudged Yuuko's messy charging cable two inches to the left before touching anything else.
 
-**Yuumi:** "Your cable management remains a crime against civil society, Ko-chan. Do get to the point."
+**Yuumi:** "Your desk cables remain an insult to human eyes, Ko-chan. Get to the point."
 
-**Yuuko:** "Look at the parcel boundary east of Higashi-Kirioka," Yuuko said, tapping the monitor with the eraser end of a mechanical pencil. "There *was* a private spur line here once—the Kirioka Valley Line, built in 1953 to serve the inland timber and textile mills. Three stops: Kirioka Central on the coast, Kasumigahama midway up the hollow, and Sugi-no-Me Mill past the north ridge."
+**Yuuko:** "Look east of our hill. There really was a small private rail spur here once—the Kirioka Valley Line, built in 1953 for the old timber and textile mills. Three stops: Kirioka Central by the coast, Kasumigahama down in the hollow, and Sugi-no-Me Mill past the north ridge."
 
-She clicked to the second tab. A crisp digital map filled the screen, pale green hills sloping toward blue estuary water—and directly east of the Yuu Household, a smooth, featureless gray polygon.
+She clicked to the second screen. Green hills sloped toward the blue bay—and right beside Higashi-Kirioka sat a smooth, blank gray shape.
 
-**Yuuko:** "The line officially closed on November fourteenth, 1989. That matches the ticket date. Except look at the 1994 municipal merger survey. Every other decommissioned branch line in the prefecture stays tagged as *former railway right-of-way* for decades because of land-title law. Not this one. In 1994, the entire two-kilometer stretch around Kasumigahama was reclassified as *Municipal Flood-Retention Buffer Number Four*. No station footprint. No platform easement. No tunnel mouth. On every modern transit database, Kasumigahama doesn't even exist as a closed stop."
+**Yuuko:** "The line closed on November fourteenth, 1989. Same date as the ticket. Normally, closed rail land stays labeled as old track right-of-way for decades. Not this one. During the 1994 town merger, the whole two-kilometer spur was relabeled as *Municipal Flood-Retention Buffer Number Four*. No station footprint. No tunnel. On every modern map, Kasumigahama never existed."
 
-At the window table, Yuurei lowered a cloth-bound hardcover volume with gilt-stamped kanji on its spine—*Kirioka Centennial Commemorative Record, 1995*—and turned cleanly to plate forty-two. She wore a pleated charcoal skirt and an ivory blouse buttoned neatly to the throat, looking entirely composed despite the faint furrow between her brows.
+Over by the window, Yuurei opened a clothbound book with gold lettering on the cover—*Kirioka Centennial Record, 1995*—and turned cleanly to plate forty-two. She wore a neat pleated skirt and ivory blouse, calm except for the slight crease between her brows.
 
-**Yuurei:** "Municipal committees do not accidentally misclassify two kilometers of steel easement," Yuurei observed smoothly. "Not in a town where people argue for six years over a bus shelter."
+**Yuurei:** "Town councils do not mislabel two kilometers of railway by accident. Not in Kirioka, where people argue for five years over repainting a crosswalk."
 
-**Yuuko:** "Right! And look at the official closure appendix in that book—it lists the final night's 00:07 service as canceled at eleven-forty PM due to heavy rain, rolling stock dismantled at the coastal yard, and platform demolition completed by spring 1990."
+**Yuuko:** "Exactly. And check the closure note in that book. It says the final 00:07 train was canceled at eleven-forty PM because of heavy rain, the train car was scrapped at the harbor yard, and the platform was torn down by spring 1990."
 
-*Yuumi stepped smoothly across the rug, set her brass loupe down beside Yuurei's open commemorative book, and leaned over plate forty-two.*
+*Yuumi walked over to the window table, set her brass magnifier beside the open book, and leaned down over plate forty-two.*
 
-For five silent seconds, nobody interrupted her. Yuumi's eyes narrowed—not the theatrical exasperation she showed when Yuura folded towels crookedly, but the cold, razor-sharp focus of someone who noticed proportions and material honesty before most people finished reading a caption.
+For five seconds, nobody interrupted her. Her teasing mood vanished completely, replaced by the sharp focus of someone who spotted crooked seams and fake finishes from across a room.
 
-**Yuumi:** "This photograph is a lie."
+**Yuumi:** "This photo is fake."
 
-Yuuko blinked, swiveling around in her chair.
+Yuuko spun her chair around.
 
 **Yuuko:** "Wait—what? The caption says *Cleared Kasumigahama Spur, April 1990*."
 
-**Yuumi:** "Look at the roadside guardrail along the upper left embankment," Yuumi said crisply, pointing with the tip of a manicured finger without touching the glossy paper. "Reflective beveled steel with galvanized bolt brackets. The prefecture did not adopt that highway-guardrail profile until autumn 1992. More importantly, look at the shadow angle beneath the cedar branches and the color of the undergrowth. Those are late-November shadows, not April—and the bamboo behind the gravel bed has been cut flat by a fresh rotary blade no more than a week before the shutter clicked."
+**Yuumi:** "Look at the steel guardrail on the upper left road. Beveled edge, galvanized bolt brackets. The prefecture didn't start using that guardrail style until late 1992."
 
-Yuurei tilted her head slowly, a quiet spark of genuine admiration warming her dark eyes.
+She pointed lightly above the glossy page without touching it.
 
-**Yuurei:** "A staged clearing photograph filed two years late to justify a map erasure. How remarkably careless of whoever approved the printing plates."
+**Yuumi:** "And look at the shadows under the cedars and the dead grass. That's late November light, not April. The bamboo behind the gravel was cut flat with a fresh trimmer maybe a week before the photo was taken."
 
-**Yuumi:** "Not careless," Yuumi murmured, lifting the sleeved cardboard ticket again and studying its pressed indigo ink under the lamp. "Arrogant. They assumed nobody in a quiet town would ever bother looking closely. And for the record, Ko-chan—this ticket is not a modern novelty print. The fiber density is late-eighties Japanese Edmondson stock, pressed on an actual cast-metal dating die. Even the dampness along the bottom right corner smells faintly of iron-rich tunnel water, not tap water."
+Yuurei tilted her head, a rare flash of genuine admiration softening her gaze.
 
-Yuuko stared at the screen, then back at Yuumi's calm face, letting out a slow breath.
+**Yuurei:** "A staged demolition photo filed two years late to back up a map erasure. Someone assumed nobody in a quiet town would ever check the print plates."
 
-**Yuuko:** "Okay. Credit where it's due—my metadata check didn't catch the guardrail at all. That means the official archive record itself is compromised."
+**Yuumi:** "And Ko-chan—that ticket isn't a souvenir replica either. It's genuine late-eighties cardboard stock stamped with a real metal die. Even the damp corner smells faintly of iron-rich groundwater, not tap water."
 
-From the doorway came the soft creak of floorboards. Yuuka stood just inside the study holding her folded wool coat over one arm, having listened quietly from the hall. Her voice stayed steady, though her gaze lingered a fraction too long on the gray blank space on Yuuko's monitor.
+Yuuko stared from her monitor back to Yuumi and let out a slow breath.
 
-**Yuuka:** "If the municipal books were edited after 1989, we won't find the truth by staring at newer websites. Rei-chan, didn't you say the old map dealer down in the shopping arcade kept pre-merger prefectural surveys?"
+**Yuuko:** "Fair play. My file check missed the guardrail completely. If the official town records were doctored after 1989, searching newer websites won't tell us anything."
 
-**Yuurei:** "Fumiko Mizuno," Yuurei answered immediately, already closing the centennial volume with careful hands. "She rarely opens past five in November. If we leave now, Kaa-chan, we will catch her before she draws the shutters."
+Floorboards creaked by the doorway. Yuuka stood there with her wool coat folded over one arm, having listened quietly from the hall. Her voice stayed steady, though her eyes lingered on the blank gray patch on Yuuko's screen.
+
+**Yuuka:** "Rei-chan, didn't you say the old map shop down in the arcade keeps pre-merger county surveys?"
+
+**Yuurei:** "Fumiko Mizuno. She closes at five in winter. If we leave now, Kaa-chan, we'll make it before she pulls the shutters."
 
 ---
 
 ### 04:30 PM — Mizuno Secondhand Books & Maps, Old Shopping Arcade
 
-The old *shōtengai* near Kirioka Central smelled of roasted chestnuts, wet concrete, and faint sea salt drifting off the estuary. Half the ground-floor storefronts had rolled their corrugated shutters down years ago, their faded acrylic signs bleached soft by three decades of coastal sun.
+The old shopping arcade near Kirioka Central smelled of roasted chestnuts, damp concrete, and faint sea salt. Half the storefronts had been shuttered for years, their faded plastic signs bleached pale by coastal sun.
 
-Tucked between a closed watchmaker and a bright vending-machine alcove sat *Mizuno Secondhand Books & Maps*. Inside, narrow cedar shelves climbed nearly to the ceiling, packed tight with yellowed prefectural almanacs, folding mountain contour maps, and paperbound local histories. A small kerosene stove ticked quietly beside a glass counter, filling the shop with dry, comforting warmth and the scent of old camphor.
+Tucked between a closed watch shop and a row of vending machines sat *Mizuno Secondhand Books & Maps*. Inside, tall cedar shelves stood packed with yellowed almanacs, folding trail maps, and local histories. A small kerosene stove ticked softly beside the glass counter, warming the narrow room with the dry scent of camphor and old paper.
 
-Behind the counter sat a slender woman in her early seventies wearing a neat plum wool vest over a collared shirt, her silver hair pinned back in a tight, practical twist. She looked up over tortoiseshell reading glasses as the brass door chime rang, her sharp gaze taking in Yuurei's vintage coat and Yuuka's poised bearing in a single sweep.
+Behind the counter sat a slender woman in her early seventies with silver hair pinned in a neat twist and a plum wool vest over a collared shirt. She looked up over tortoiseshell glasses when the door chime rang.
 
-**Fumiko Mizuno:** "We close at five," she said dryly, setting down a brass paper knife. "If you are looking for school textbooks or manga, try the station plaza."
+**Fumiko Mizuno:** "We close at five. If you want school guides or manga, try the station plaza."
 
-**Yuurei:** "Good afternoon, Mizuno-san," Yuurei said, inclining her head with unhurried grace rather than retreating a millimeter. "We are actually looking for pre-1994 prefectural transit surveys—specifically the coastal and valley branch lines around Higashi-Kirioka. Your shop is the only place in town that preserves proper print editions."
+**Yuurei:** "Good afternoon, Mizuno-san. We are actually looking for pre-1994 transit maps—specifically the valley branch lines east of Higashi-Kirioka. Your shop is the only place left in town that keeps proper print editions."
 
-Fumiko's mouth twitched—not quite a smile, yet the defensive stiffness in her shoulders eased a fraction.
+Fumiko's mouth twitched slightly, the stiff guard in her shoulders easing a fraction.
 
-**Fumiko Mizuno:** "Proper print editions cost money and take shelf space nobody wants anymore. Which line? The old lumber tramway?"
+**Fumiko Mizuno:** "Proper print takes shelf space nobody pays for anymore. Which line? The old lumber tram?"
 
-**Yuuka:** "The Kirioka Valley Line," Yuuka replied gently, stepping beside Yuurei at the counter. "Specifically Kasumigahama Station, and its final timetable in November 1989."
+Yuuka stepped up gently beside Yuurei.
 
-The warmth in the small shop seemed to drop several degrees at once.
+**Yuuka:** "The Kirioka Valley Line. Kasumigahama Station, and its last schedule in November 1989."
 
-Fumiko did not gasp or drop her glasses. Instead, she went completely still—the practiced, heavy stillness of someone who had spent half a lifetime bracing against a single set of syllables. Slowly, she removed her reading glasses and laid them neatly beside the paper knife.
+The warmth in the small shop seemed to vanish at once.
 
-**Fumiko Mizuno:** "Who sent you? The heritage committee? Tell Tanabe-san that I answered all his clerks' questions thirty years ago and I have nothing left to donate to his glossy anniversary display."
+Fumiko didn't gasp or fumble her glasses. She just went completely still, the way someone does when they have braced against a name for half a lifetime. Slowly, she took off her reading glasses and laid them down beside a brass letter opener.
 
-**Yuuka:** "Nobody from the council sent us," Yuuka said softly, resting both ungloved hands flat on the glass counter in plain sight. "We live up on the terrace above the cedar hollow. Last night, at twelve-oh-seven, two of our sisters heard a railway departure chime coming out of the ravine. And this morning, another sister found an unpunched Kasumigahama ticket dated November fourteenth, 1989."
+**Fumiko Mizuno:** "Who sent you? The heritage committee? Tell Tanabe-san I answered his clerks thirty years ago and I have nothing left to donate to his anniversary showcase."
 
-Fumiko stared at Yuuka's face for a long, measuring silence—testing for mockery, sensationalism, or idle curiosity. Finding none, her gaze shifted to Yuurei's quiet, unblinking steadiness.
+**Yuuka:** "Nobody from the town council sent us."
 
-*After a moment, Fumiko reached beneath the counter and slid out a thin, dog-eared booklet bound in faded navy paper.*
+Yuuka rested both bare hands flat on the glass counter where the older woman could see them.
 
-She did not push it across the glass immediately. Her weathered fingers lingered along the worn spine.
+**Yuuka:** "We live up on the terrace above the cedar hollow. Last night at twelve-oh-seven, two of our sisters heard a station chime coming from the ravine. And this morning, another sister found an unpunched Kasumigahama ticket dated November fourteenth, 1989."
 
-**Fumiko Mizuno:** "Autumn 1987 pocket timetable," she said quietly. "The last printing before the company stopped spending ink on schedules. Look at the bottom column."
+Fumiko studied Yuuka's face in silence, testing for a joke or cheap curiosity. Finding none, she looked over at Yuurei's quiet, steady expression.
 
-Yuuka leaned closer. Under *Kirioka Valley Line — Late Down-Valley Services*, the very last entry read: *Service 0007 — Depart Kasumigahama 00:07 — Arrive Kirioka Central 00:19.*
+*After a long beat, Fumiko reached under the counter and slid out a thin, worn booklet bound in faded navy paper.*
 
-**Fumiko Mizuno:** "The official report claimed Service 0007 was canceled at eleven-forty PM on November fourteenth because of the storm. Zero passengers. Zero incident." Her voice stayed level, stripped bare of melodrama, which somehow made it cut deeper. "My older brother, Tetsuo, was the stationmaster at Kasumigahama. He worked every closing shift on that spur for fourteen years. He never missed a last train, and he never came home after midnight on the fourteenth."
+She rested her fingers along its spine before pushing it forward.
 
-Yuurei's fingers tightened slightly around the clasp of her handbag.
+**Fumiko Mizuno:** "Autumn 1987 pocket timetable. The last batch they printed before cutting costs. Bottom column."
 
-**Yuurei:** "The prefectural records list no fatalities on the Valley Line."
+Yuuka leaned in. Under *Kirioka Valley Line — Late Services*, the last line read: *Service 0007 — Depart Kasumigahama 00:07 — Arrive Kirioka Central 00:19.*
 
-**Fumiko Mizuno:** "Of course they don't," Fumiko replied with quiet, bitter precision. "They told me he must have walked off into the storm flood, or skipped town on his debts—even though my brother did not owe a single yen to anyone. Three years later they knocked down a fence for photographs, and two years after that the town erased the platform from the map like a smudge on a ledger."
+**Fumiko Mizuno:** "The official report claimed Service 0007 was canceled at eleven-forty PM on November fourteenth because of the storm. Zero passengers. Zero casualties."
 
-She slid the pocket timetable back into the drawer beneath the counter and turned the brass key with a crisp click.
+Her voice stayed flat and quiet, stripped of drama, which somehow made it hit harder.
 
-**Fumiko Mizuno:** "I do not know what you heard in the fog, young ladies. Maybe the wind catches old iron down in that hollow when November turns wet. Whatever it is, leave it alone. People in Kirioka get very polite right before they decide a question is bad for the neighborhood."
+**Fumiko Mizuno:** "My older brother, Tetsuo, was the stationmaster at Kasumigahama. He worked closing shift on that spur for fourteen years. He never missed a last train, and he never came home after midnight on the fourteenth."
+
+**Yuurei:** "The county records list no deaths on the Valley Line."
+
+**Fumiko Mizuno:** "Of course they don't. They told me he must have wandered into the flood, or skipped town over debts—when my brother didn't owe a yen to anyone. Three years later they knocked down a fence for a photo, and two years after that they erased the platform from the map like a typo."
+
+She slipped the navy booklet back into the drawer and turned the key with a crisp click.
+
+**Fumiko Mizuno:** "I don't know what you heard in the fog. Maybe wind catches old iron down in that ditch when November turns damp. Whatever it is, leave it alone. People in Kirioka get very polite right before they decide a question is bad for town business."
 
 **Yuuka:** "Mizuno-san, if your brother didn't cancel that train—"
 
-**Fumiko Mizuno:** "It is nearly five o'clock," Fumiko interrupted firmly, rising to flip the wooden storefront sign to *Closed*. "Go home before the mist settles on the steps. Take the lit road, not the service lane."
+**Fumiko Mizuno:** "It's nearly five o'clock. Go home before the mist comes down. Take the lit street, not the service lane."
+
+She stood up and turned the wooden sign on the glass door to *Closed*.
 
 ---
 
 ### 10:50 PM — Old Cedar Cutting
 
-Yuusei hated waiting for daylight, hated waiting for clerks, and hated waiting for other people to finish three-hour committee meetings before checking whether a physical building was still standing ten minutes down the hill.
+Yuusei hated waiting for daylight, hated waiting on clerks, and hated listening to two-hour debates before checking whether a building was actually still standing ten minutes down the hill.
 
-By ten-fifty that night, two double espressos past her usual evening cutoff, she stood at the base of the concrete storm-retention wall below Higashi-Kirioka, breath smoking faintly in the cold mist as she beamed a compact LED headlamp through a ragged gap in the rusted chain-link fence.
+By ten-fifty that night, two double espressos past her usual cutoff, she stood at the bottom of the concrete flood wall below Higashi-Kirioka. Her breath smoked in the cold mist as she aimed a small LED headlamp through a bent gap in the rusted chain-link fence.
 
-**Yuusei:** "Look, I'm not waiting till Tuesday afternoon to debate zoning maps," she murmured, voice raspy with fatigue yet sharp with impatient focus. "If the platform got demolished in ninety, we walk ten minutes, see dirt, and go home. Short version."
+**Yuusei:** "Look, I'm not waiting till Tuesday afternoon to argue over maps. If the station got torn down in ninety, we walk ten minutes, see dirt, and go home. Short version."
 
-Behind her, Yuuna ducked cleanly through the bent chain-link wire, carrying her heavy aluminum flashlight in one hand and a coiled length of nylon utility cord clipped to her belt. Beside her came Yuuko—clutching a ruggedized tablet streaming RF spectrum graphs—and Yuunagi, wrapped in a dark forest-green quilted coat with a thermos of warm chamomile tucked into her satchel.
+Yuuna ducked through the bent wire behind her with her heavy flashlight in one hand and a coil of nylon cord on her belt. Yuuko followed, juggling a tablet covered in signal graphs, with Yuunagi right behind in a dark green quilted coat.
 
-**Yuuko:** "Statistically speaking, trespassing into a municipal drainage ravine at eleven PM with zero cellular reception is an exceptionally poor risk-to-reward ratio," Yuuko noted briskly, though her eyes were bright as she stepped carefully over wet bamboo stalks. "Wait—my signal bars just dropped from three to zero. Not weak—completely clipped. Like an abrupt Faraday contour."
+**Yuuko:** "For the record, sneaking into a drainage ravine at eleven PM with zero cell service is a terrible risk-to-reward ratio. Wait—my bars didn't even fade out. They just dropped from three to zero in one step."
 
-**Yuunagi:** "Watch the roots near the culvert lip," Yuunagi said softly, holding a thick bamboo cane aside so Yuuko wouldn't catch her jacket. Her voice was calm and unhurried, grounding the damp dark around them. "The ground drops sharply past this ridge."
+**Yuunagi:** "Watch the bamboo roots by the culvert edge. The slope drops fast here."
 
-They pushed thirty meters through tangled *mōsō* bamboo and ankle-deep wild mugwort. The fog lay heavier down here than up on the terrace, tasting faintly of damp clay and cold wet stone. No traffic hummed from the coastal highway. Even the waterworks pumps fifty meters behind them had faded to a dull vibration beneath their soles.
+Yuunagi held a thick wet stalk aside so Yuuko wouldn't snag her sleeve. Her calm tone kept the dark hollow from feeling completely suffocating.
 
-Then Yuusei's headlamp struck straight concrete.
+They pushed thirty meters through thick bamboo and damp weeds. Down here the fog tasted of cold clay and wet stone. Even the hum of the waterworks pumps fifty meters behind them faded away.
 
-She stopped dead. The beam climbed from cracked platform edging up a flaking green steel I-beam to a sagging corrugated iron canopy coated in pale rust.
+Then Yuusei's headlamp hit straight gray concrete.
 
-**Yuusei:** "Well," Yuusei said quietly, letting out a tired puff of breath. "Guess whoever got paid to demolish it kept the money."
+She stopped dead. Her light traveled up a cracked platform edge, climbed a flaking green steel post, and caught a sagging tin roof coated in rust.
 
-**Kasumigahama Station** lay sunken inside the cedar cutting like a ship hull abandoned in tall grass.
+**Yuusei:** "Well. Guess whoever got paid to demolish it pocketed the cash."
 
-Two narrow concrete platforms flanked a single overgrown track bed where rusted iron rails still glinted dully beneath dead fern fronds. On Platform 1 to their left sat a weathered wooden stationmaster's office, its ticket window sealed behind a heavy corrugated roll-shutter mottled with orange oxidation. Overhead, bolted beneath the rusted eave, hung a round white station clock with a diagonal crack across its glass face.
+Kasumigahama Station sat hidden inside the sunken cutting like a forgotten ship hull.
 
-Yuuna raised her flashlight toward the dial.
+Two low concrete platforms faced a single overgrown track bed where rusted iron rails still showed under dead ferns. On Platform 1 to their left sat a shuttered wooden stationmaster's office behind a rusted metal roll-down door. Mounted under the rusted roof hung a round white station clock with a diagonal crack across its glass.
+
+Yuuna shone her flashlight straight at the dial.
 
 **Yuuna:** "Twelve-oh-seven."
 
-**Yuuko:** "Stopped clock," Yuuko said quickly—too quickly, her eyes darting across her tablet screen where the compass needle had begun drifting lazily counterclockwise. "Probably power cut when they severed the feeder line in eighty-nine. Wait—hold on, where do the tracks go north?"
+**Yuuko:** "Stopped clock. Power probably died when they cut the line in eighty-nine. Wait—where do the rails go north?"
 
-Yuuna swung her light past the far end of the platform. Thirty meters north, the rusted rails ran straight into a sheer, vine-choked wall of poured concrete and compacted brown clay sealing the hillside flat across the cutting.
+Yuuna swung her beam past the far end of the platform. Thirty meters north, the rusted track ran straight into a steep, vine-covered wall of poured concrete and packed brown clay blocking the hillside flat across the cutting.
 
-**Yuuna:** "That's not a natural landslide," Yuuna muttered, narrowing her eyes as she studied the faint horizontal board-marks left in the old poured concrete. "Somebody formed and backfilled that tunnel portal on purpose."
+**Yuuna:** "That's no landslide. Look at the horizontal board marks in the concrete. Somebody formed and buried that tunnel mouth on purpose."
 
-Across the rusted timber foot-crossing on Platform 2, Yuunagi crouched slowly beside the faded yellow tactile paving strip. She did not shine a bright light; she simply held her bare palm two inches above the wild mugwort pressing through the cracked concrete seams.
+Across the old wooden foot-crossing on Platform 2, Yuunagi crouched beside the faded yellow warning strip. She held her bare palm just above the weeds growing through the cracked concrete.
 
-**Yuunagi:** "Girls," Yuunagi called gently, though something in her lowered tone drew all three heads instantly. "Come look at the plants."
+**Yuunagi:** "Girls. Come look at the plants."
 
-Yuusei stepped across the rails first, crouching beside her. Along the center of the track bed and up the bamboo bank, the late-autumn weeds were damp and dark green—normal for a seven-degree night. Yet along a razor-sharp two-meter ribbon hugging Platform 2's yellow line, every blade of mugwort and tuft of moss lay stiff, brittle, and glazed white with hard rime frost.
+Yuusei stepped across the rails and knelt beside her. Along the center tracks and up the bamboo bank, the weeds were damp and dark green—normal for a cool autumn night. Yet along a neat two-meter band hugging Platform 2's yellow strip, every stem of mugwort and patch of moss lay stiff and glazed white with frost.
 
-**Yuunagi:** "Air is leaking through the drainage weep-holes in that sealed concrete wall," Yuunagi murmured, touching a frozen leaf gently before pulling her fingers back. "Cold, stale air from somewhere deep underground. It smells like wet plaster and old rain."
+**Yuunagi:** "Air is leaking through the drain holes in that sealed concrete wall. Cold, stale air from somewhere deep underground. It smells like wet plaster and old rain."
 
-**Yuuko:** "Subterranean thermal draft," Yuuko said, frowning as she raised her handheld thermometer toward Platform 2. "Except the air at the north wall reads six-point-eight degrees, and right here along the yellow strip it's... minus one-point-two. That doesn't make thermodynamic sense. Cold air doesn't skip thirty meters of open cutting just to pool on one platform edge."
+**Yuuko:** "Wait a second."
 
-From behind their backs, across the tracks on Platform 1, came a sharp mechanical sound.
+Yuuko frowned at the small digital thermometer in her hand.
+
+**Yuuko:** "By the north wall it's six-point-eight degrees. Right here on the yellow strip, it's minus one-point-two. Cold air doesn't skip thirty meters of open ditch just to freeze one platform edge."
+
+From behind their backs, across the tracks on Platform 1, came a sharp plastic snap.
 
 *Clack.*
 
 All four of them froze.
 
-It wasn't wind rattling tin. It was the crisp, unmistakable slap of a split-flap plastic slat flipping inside a mechanical departure board—the *patapata* display mounted high above the closed ticket gate behind cracked, yellowed acrylic.
+It wasn't wind rattling loose metal. It was the crisp flip of plastic slats inside the old mechanical departure board hung above the closed ticket gate behind yellowed acrylic.
 
 *Clack-clack-clack-clack.*
 
-Yuuna spun around, raising her heavy flashlight straight onto the display housing.
+Yuuna spun around and aimed her flashlight straight up at the board.
 
-Moments earlier, when they had first stepped out of the bamboo, the slats had hung dark, dirt-streaked, and blank. Now, illuminated starkly inside the circle of white LED light, clean white block characters stood freshly flipped across the center row, free of a single speck of dust:
+Minutes earlier, the slats had been dark, dust-covered, and blank. Now, stark white block letters stood freshly flipped across the center row, without a single speck of dust on them:
 
 `10/24 — 03:18 AM — KITCHEN STAIRS — UNREPORTED`
 
-Silence pressed down over the sunken cutting so heavily that Yuusei could hear the blood pulsing behind her ears.
+Silence pressed down over the sunken tracks so tightly Yuusei could hear her own heartbeat.
 
 **Yuusei:** "...What the hell is ten-twenty-four?"
 
-Yuuna's jaw locked tight. Her grip on the aluminum flashlight turned white at the knuckles.
+Yuuna's jaw locked tight. Her knuckles turned white around the flashlight.
 
 **Yuuna:** "October twenty-fourth. That's Kaa-chan's birthday."
 
-**Yuuko:** "No—no way," Yuuko whispered, stepping backward a half-pace until her heel tapped the platform concrete. "There is no power conduit connected to that housing. The feeder cable on the post is snapped in half! How could a mechanical solenoid flip without current, let alone know a date from our house?!"
+**Yuuko:** "No way. There's no power cable left on that post—the conduit is snapped clean in half! How does a mechanical board flip without power, let alone know a date from our house?!"
 
-*Yuuna pulled her phone from her jacket pocket with steady, angry hands, aimed it squarely at the split-flap board, and tapped the shutter twice.*
+*Yuuna pulled out her phone, aimed it squarely at the glowing white letters, and tapped the shutter twice.*
 
-The screen flashed white—and froze for half a second. When the thumbnail popped into the corner, Yuuna tapped it open and stared.
+The screen flashed white and froze for half a second. When the thumbnail appeared in the corner, Yuuna tapped it open and stared.
 
-There was no platform in the image. No green iron beam. No white lettering. Only a flat rectangle of grainy black static, stamped with a corrupted timestamp reading `00:07:00`.
+There was no platform in the picture. No green iron beam. No white letters. Just a flat rectangle of grainy black static, stamped with a glitching timestamp: `00:07:00`.
 
 *Clack.*
 
-Behind the yellowed acrylic, the entire center row snapped blank again in a single simultaneous drop, leaving only grime-coated dark plastic staring back at them.
+Behind the yellowed acrylic, the entire row dropped blank again all at once, leaving only dusty dark plastic staring down at them.
 
-**Yuunagi:** "We are leaving now," Yuunagi said softly, rising to her feet and resting a steady hand on Yuusei's shoulder. "Before midnight."
+**Yuunagi:** "We are leaving now. Before midnight."
 
-Nobody argued—not even Yuusei. As they climbed back through the rusted chain-link fence into the wet bamboo, Yuuna glanced once over her shoulder at the dark hollow behind them. Far down on Platform 1, the cracked glass of the frozen station clock caught a stray gleam of fog-filtered moonlight, still waiting at seven minutes past twelve.
+Yuunagi stood up and rested a steady hand on Yuusei's shoulder. Nobody argued—not even Yuusei.
+
+Climbing back through the rusted fence into the wet bamboo, Yuuna glanced over her shoulder once. Down on Platform 1, the cracked glass of the frozen station clock caught a stray gleam of moonlight through the fog, still waiting at seven minutes past twelve.

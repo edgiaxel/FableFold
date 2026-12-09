@@ -65,3 +65,17 @@ Updated after each completed chapter to track character knowledge, physical arti
 - **Physical Blocking:** Platform 1 vs. Platform 2 crossing clarified in Ch. 4; booth roll-shutter, key, stamp, and inkpad ownership tracked continuously.
 - **Household Counts:** Verified consistent throughout (11 sleeping sisters in Ch. 1 while Yuume watches; 12/13 smart-lock keys in Ch. 4; 11 vs. 12 breakfast bowls in Ch. 5 & Ch. 8; 13 total household members).
 - **Canon & Safety:** All 13 members represented with distinct voices and growth; Yuusei and L.A.N.G.L.E.Y. strictly `she/her`; zero banned personal/corporate lore; zero raw HTML; 100% clean parse through `src/lib/reader/blocks.ts`.
+
+---
+
+## Accessible Cinematic Novel Style Revision Audit (Revision 2)
+
+- **Original Revision Preserved:** Git commit `3bd9e4a` preserves the complete first-edition manuscript in repository history.
+- **Scope of Revision:** All 8 chapters (`chapter-001.md` through `chapter-008.md`) rewritten to conform to the updated `production-guidelines/WRITING_STANDARDS.md` (Accessible Cinematic Novel Style).
+- **Narrative Integrity Verified:** All plot events, historical backstory, mystery clues, all nine manifest names, character identities/relationships, six-day chronology, supernatural rules, and final resolution preserved intact.
+- **Style & Readability Metrics:**
+  - Verified reader body word count: **16,663 words** across 8 chapters (avg. ~2,083 words/chapter).
+  - Average narration paragraph length reduced to **23–28 words** for comfortable mobile and desktop reading.
+  - Dialogue blocks cleaned of inline narration tags (`**Name:** "Spoken line."`) with surrounding physical actions placed in short narration or italicized action beats.
+  - Natural sister-to-sister exchanges expanded across all chapters; all 13 Yuu Household members speak with distinct voices and emotional range.
+  - Zero banned terms, zero raw HTML, strict `she/her` pronouns for Yuusei and L.A.N.G.L.E.Y., and 100% clean parse through `src/lib/reader/blocks.ts`.
