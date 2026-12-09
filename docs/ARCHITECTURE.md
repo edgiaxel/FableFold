@@ -1,0 +1,90 @@
+# Fablefold Technical Architecture
+
+## 1. Overview
+
+Fablefold is a Next.js App Router (TypeScript) web application backed by Supabase Authentication and Supabase PostgreSQL.
+
+Key architectural boundaries:
+- **No AI generation or agent orchestration:** Fablefold reads already-published fiction stored in Supabase. Content ingestion happens externally via server-side publishing scripts without requiring redeployment.
+- **Server-first reads, focused client islands:** Server Components fetch stories, chapters, reading progress, bookmarks, and preferences using `@supabase/ssr`. Interactive client components handle login, library filtering, live reader typography/theme controls, debounced progress sync, and bookmark editing.
+- **No hardcoded cast or story data:** Every story, chapter, genre, tag, and dialogue speaker is rendered dynamically from Supabase records.
+
+---
+
+## 2. Authentication & Route Protection
+
+1. **Request Proxy (`src/proxy.ts` -> `src/lib/supabase/proxy.ts`):**
+   - Next.js 16 `proxy.ts` runs on matched routes before page rendering.
+   - Instantiates `@supabase/ssr` `createServerClient` using `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.
+   - Calls `supabase.auth.getClaims()` to validate JWT claims and refresh expiring session cookies on the response.
+   - Redirects unauthenticated page requests to `/login?next=<safePath>` and returns HTTP `401` JSON for unauthenticated `/api/*` requests.
+2. **Defense-in-Depth Validation (`src/lib/auth/session.ts` & API routes):**
+   - Protected Server Components call `requireAuthenticatedUser()`, which verifies the user with `supabase.auth.getUser()` before executing data queries.
+   - API Route Handlers (`/api/progress`, `/api/bookmarks`, `/api/bookmarks/[id]`, `/api/preferences`) also validate `supabase.auth.getUser()` and rely on PostgreSQL RLS policies for strict per-user isolation.
+   - No `service_role` or `sb_secret_` key is ever referenced or shipped in the web application.
+
+---
+
+## 3. Application Directory Structure
+
+```text
+src/
+  proxy.ts                             # Next.js 16 session refresh & route guard
+  app/
+    layout.tsx                         # Fonts, theme FOUC guard, skip link
+    globals.css                        # Light/Sepia/Dark tokens, base a11y, prose CSS
+    login/page.tsx                     # Private library sign-in
+    (library)/                         # Authenticated library shell + mobile bottom nav
+      layout.tsx
+      page.tsx                         # Home / Personal Library
+      stories/[slug]/page.tsx          # Story details & chapter listing
+      bookmarks/page.tsx               # Saved bookmarks & notes
+      settings/page.tsx                # Live typography preview, settings, sign out
+    stories/[slug]/chapters/[chapterNumber]/
+      page.tsx                         # Standalone distraction-free reader route
+    api/
+      progress/route.ts                # POST reading progress upsert
+      bookmarks/route.ts               # POST create bookmark
+      bookmarks/[id]/route.ts          # PATCH update note / DELETE bookmark
+      preferences/route.ts             # PUT upsert reader preferences
+  components/
+    auth/                              # Login form
+    icons/                             # Cohesive editorial SVG icons
+    layout/                            # LibraryShell header & mobile bottom nav
+    library/                           # StoryCover, ContinueReadingHero, LibraryBrowser
+    reader/                            # ChapterContent, ReaderView, Chapter/Controls/Bookmark drawers
+    bookmarks/                         # BookmarkList with jump, inline edit, delete
+    settings/                          # Shared PreferencesControls & SettingsPanel
+    story/                             # ChapterList
+    ui/                                # Button, Drawer (with focus trap), EmptyState
+  hooks/
+    use-reader-preferences.tsx         # Context syncing live CSS variables, localStorage, and API
+  lib/
+    auth/session.ts                    # Server auth guard & safe redirect path helper
+    data/                              # Modular Supabase queries separated from UI
+    reader/                            # Safe Markdown MDAST parser, position math, prefs validator
+    supabase/                          # Browser, server, proxy clients & env validation
+    types/database.ts                  # Generated Supabase PostgreSQL schema types
+```
+
+---
+
+## 4. Safe Markdown Rendering Pipeline
+
+Chapter Markdown is parsed with `unified`, `remark-parse`, and `remark-gfm` in `src/lib/reader/blocks.ts` into a typed `ReaderBlock[]` array and rendered exclusively via React JSX (`src/components/reader/chapter-content.tsx`).
+
+- **Security:** `dangerouslySetInnerHTML` is never used for story prose. Raw `html` MDAST nodes (such as `<script>`, `<iframe>`, or inline HTML tags) are dropped during AST conversion. Links and images are sanitized (`https:`/`http:` for links, `https:` or safe relative `/` for images).
+- **Narrative block classification:**
+  - Headings (`h3`/`h4`) are classified as editorial scene headings.
+  - Paragraphs beginning with bold speaker notation (`**Name:** ...` or `**Name**: ...`) are parsed dynamically into `dialogue` blocks without any hardcoded character list.
+  - Paragraphs consisting solely of italic emphasis (`*...*`) are classified as `action` beats.
+  - Remaining paragraphs render as `narration`, alongside `blockquote`, `list`, `code`, and `thematicBreak` blocks.
+
+---
+
+## 5. Reading Progress & Position Stability
+
+- Every block element renders with a deterministic `data-block-index` attribute.
+- During reading, `src/components/reader/reader-view.tsx` tracks the block intersecting a comfortable top sightline (`min(180px, 25vh)`) and computes a normalized `positionOffset` (`0..1`) within that block (`src/lib/reader/position.ts`).
+- Updates flush via `POST /api/progress` using an `1800ms` scroll debounce, `15s` periodic checks, and `keepalive` flushes on `visibilitychange`, `pagehide`, chapter navigation, and unmount.
+- When font size, line height, or reading width changes, `useLayoutEffect` recalculates the scroll offset for the saved `(blockIndex, positionOffset)` anchor so the reader stays on the exact passage after reflow.
