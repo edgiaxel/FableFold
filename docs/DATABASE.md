@@ -101,7 +101,7 @@ Additional constraint:
 | `line_height` | `text` | `NOT NULL DEFAULT 'comfortable' CHECK (in ('compact','comfortable','relaxed'))` | Line height preset |
 | `letter_spacing` | `numeric(4,3)` | `NOT NULL DEFAULT 0 CHECK (between -0.02 and 0.12)` | Letter spacing in em |
 | `text_align` | `text` | `NOT NULL DEFAULT 'left' CHECK (in ('left','justify'))` | Text alignment |
-| `reading_width` | `text` | `NOT NULL DEFAULT 'normal' CHECK (in ('narrow','normal','wide'))` | Reading column width |
+| `reading_width` | `text` | `NOT NULL DEFAULT 'normal' CHECK (in ('narrow','normal','wide','full'))` | Reading column width |
 | `updated_at` | `timestamptz` | `NOT NULL DEFAULT now()` | Maintained by `set_updated_at()` trigger |
 
 ---

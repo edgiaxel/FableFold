@@ -158,3 +158,13 @@ export function SignOutIcon(props: IconProps) {
     </svg>
   );
 }
+
+export function ExpandWidthIcon(props: IconProps) {
+  return (
+    <svg {...baseProps(props)}>
+      <path d="M7 8l-4 4 4 4" />
+      <path d="M17 8l4 4-4 4" />
+      <line x1="3" y1="12" x2="21" y2="12" />
+    </svg>
+  );
+}

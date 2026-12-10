@@ -13,7 +13,7 @@ export type FontFamilyChoice = "serif" | "sans" | "dyslexic";
 export type FontWeightChoice = "regular" | "medium";
 export type LineHeightChoice = "compact" | "comfortable" | "relaxed";
 export type TextAlignChoice = "left" | "justify";
-export type ReadingWidthChoice = "narrow" | "normal" | "wide";
+export type ReadingWidthChoice = "narrow" | "normal" | "wide" | "full";
 
 export type Database = {
   __InternalSupabase: {

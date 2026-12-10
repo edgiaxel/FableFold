@@ -93,7 +93,7 @@ Every foreground/background pairing passes WCAG AA contrast (`>= 4.5:1` for norm
 
 ## 4. Reader Prose Treatments
 
-- **Narration:** Full-width reading column (`58ch`, `68ch`, or `78ch`) with generous line height (`1.55`, `1.75`, or `1.95`) and `1.35em` vertical spacing between blocks.
+- **Narration:** Full-width reading column (`58ch`, `68ch`, `96ch`, or `100%` desktop full width) with generous line height (`1.55`, `1.75`, or `1.95`) and `1.35em` vertical spacing between blocks.
 - **Character Dialogue:** Distinct `.reader-dialogue` inset (`--dialogue-bg` background, `2px` `--dialogue-border` left rule) and weighted `--dialogue-speaker` speaker name, supporting arbitrary dynamic character names.
 - **Action Descriptions:** Italicized `.reader-action` beat slightly indented (`0.85em`) in secondary ink (`--text-secondary`).
 - **Scene Headings:** Uppercase editorial `.reader-scene-heading` in sans-serif with subtle bottom hairline rule and extra top spacing.

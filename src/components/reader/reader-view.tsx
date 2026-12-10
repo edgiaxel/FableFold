@@ -13,6 +13,7 @@ import {
   BookmarkIcon,
   ChevronLeftIcon,
   ChevronRightIcon,
+  ExpandWidthIcon,
   FocusFrameIcon,
   ListIcon,
   SlidersIcon,
@@ -43,7 +44,16 @@ import {
 import {
   preferencesToCssVars,
   READING_WIDTH_MAP,
+  READING_WIDTH_ORDER,
 } from "@/lib/reader/preferences";
+import type { ReadingWidthChoice } from "@/lib/types/database";
+
+const WIDTH_LABELS: Record<ReadingWidthChoice, string> = {
+  narrow: "Narrow",
+  normal: "Normal",
+  wide: "Wide",
+  full: "Full",
+};
 
 interface ReaderViewProps {
   story: {
@@ -86,7 +96,7 @@ export function ReaderView({
   initialTargetBlock,
   initialTargetOffset,
 }: ReaderViewProps) {
-  const { preferences } = useReaderPreferences();
+  const { preferences, updatePreferences } = useReaderPreferences();
 
   const contentRef = useRef<HTMLDivElement>(null);
   const currentAnchorRef = useRef<ReadingPosition>(
@@ -410,6 +420,20 @@ export function ReaderView({
 
   const readingMinutes = estimateReadingMinutes(chapter.word_count);
   const columnWidth = READING_WIDTH_MAP[preferences.readingWidth];
+  const headerWidthClass =
+    preferences.readingWidth === "full"
+      ? "max-w-none lg:px-14"
+      : preferences.readingWidth === "wide"
+        ? "max-w-6xl"
+        : "max-w-5xl";
+
+  function cycleReadingWidth() {
+    const currentIndex = READING_WIDTH_ORDER.indexOf(preferences.readingWidth);
+    const nextWidth =
+      READING_WIDTH_ORDER[(currentIndex + 1) % READING_WIDTH_ORDER.length];
+    updatePreferences({ readingWidth: nextWidth });
+    setAnnouncement(`Reading width set to ${WIDTH_LABELS[nextWidth]}.`);
+  }
   const prevHref = previousChapterNumber
     ? `/stories/${story.slug}/chapters/${previousChapterNumber}`
     : null;
@@ -440,7 +464,7 @@ export function ReaderView({
 
       {!distractionFree ? (
         <header className="sticky top-0 z-30 border-b border-[var(--border-subtle)] bg-[var(--bg-page)]/95 backdrop-blur-sm">
-          <div className="mx-auto flex max-w-5xl items-center justify-between gap-2 px-3 py-2 sm:px-6">
+          <div className={`mx-auto flex items-center justify-between gap-2 px-3 py-2 sm:px-6 ${headerWidthClass}`}>
             <Link
               href={`/stories/${story.slug}`}
               className="inline-flex min-h-[44px] min-w-0 items-center gap-1.5 rounded-md px-2 text-sm font-medium text-[var(--text-secondary)] hover:bg-[var(--bg-surface)] hover:text-[var(--text-primary)]"
@@ -475,6 +499,17 @@ export function ReaderView({
                   filled={chapterBookmarks.length > 0}
                 />
                 <span>Bookmark</span>
+              </Button>
+
+              <Button
+                variant="ghost"
+                size="compact"
+                className="hidden lg:inline-flex"
+                aria-label={`Reading width: ${WIDTH_LABELS[preferences.readingWidth]}. Switch width.`}
+                onClick={cycleReadingWidth}
+              >
+                <ExpandWidthIcon className="h-4 w-4" />
+                <span>{WIDTH_LABELS[preferences.readingWidth]}</span>
               </Button>
 
               <Button
@@ -535,9 +570,9 @@ export function ReaderView({
       <main
         id="main-content"
         tabIndex={-1}
-        className="px-5 pb-28 pt-8 outline-none sm:px-8 md:pb-20 md:pt-12"
+        className="px-5 pb-28 pt-8 outline-none sm:px-8 md:pb-20 md:pt-12 lg:px-14"
       >
-        <article className="mx-auto w-full" style={{ maxWidth: columnWidth }}>
+        <article className="mx-auto w-full transition-[max-width] duration-200" style={{ maxWidth: columnWidth }}>
           <header className="border-b border-[var(--border-subtle)] pb-6">
             <p className="text-xs font-semibold uppercase tracking-widest text-[var(--accent-text)]">
               Chapter {chapter.chapter_number} · {readingMinutes} min read
@@ -549,7 +584,7 @@ export function ReaderView({
 
           <div
             ref={contentRef}
-            className="reader-prose mt-8"
+            className="reader-prose mt-8 w-full"
             style={preferencesToCssVars(preferences)}
           >
             {blocks.length === 0 ? (

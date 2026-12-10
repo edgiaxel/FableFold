@@ -54,4 +54,16 @@ describe("reader preferences validation and CSS vars", () => {
     expect(vars["--reader-max-width"]).toBe("58ch");
     expect(vars["--reader-font-family"]).toContain("--font-literary-sans");
   });
+
+  it("supports wide and full desktop reading widths", () => {
+    const wide = parseReaderPreferences({ reading_width: "wide" });
+    const full = parseReaderPreferences({ reading_width: "full" });
+    expect(wide.readingWidth).toBe("wide");
+    expect(full.readingWidth).toBe("full");
+
+    const wideVars = preferencesToCssVars(wide) as Record<string, string>;
+    const fullVars = preferencesToCssVars(full) as Record<string, string>;
+    expect(wideVars["--reader-max-width"]).toBe("96ch");
+    expect(fullVars["--reader-max-width"]).toBe("100%");
+  });
 });

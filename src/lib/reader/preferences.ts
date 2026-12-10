@@ -57,15 +57,23 @@ export const LINE_HEIGHT_MAP: Record<LineHeightChoice, number> = {
 export const READING_WIDTH_MAP: Record<ReadingWidthChoice, string> = {
   narrow: "58ch",
   normal: "68ch",
-  wide: "78ch",
+  wide: "96ch",
+  full: "100%",
 };
+
+export const READING_WIDTH_ORDER: ReadingWidthChoice[] = [
+  "narrow",
+  "normal",
+  "wide",
+  "full",
+];
 
 const VALID_THEMES = new Set<ThemeMode>(["light", "dark", "sepia"]);
 const VALID_FONTS = new Set<FontFamilyChoice>(["serif", "sans", "dyslexic"]);
 const VALID_WEIGHTS = new Set<FontWeightChoice>(["regular", "medium"]);
 const VALID_LINE_HEIGHTS = new Set<LineHeightChoice>(["compact", "comfortable", "relaxed"]);
 const VALID_ALIGN = new Set<TextAlignChoice>(["left", "justify"]);
-const VALID_WIDTHS = new Set<ReadingWidthChoice>(["narrow", "normal", "wide"]);
+const VALID_WIDTHS = new Set<ReadingWidthChoice>(READING_WIDTH_ORDER);
 
 function clampNumber(value: unknown, min: number, max: number, fallback: number): number {
   const n = typeof value === "number" ? value : Number(value);

@@ -52,6 +52,7 @@ const WIDTH_OPTIONS: { value: ReadingWidthChoice; label: string }[] = [
   { value: "narrow", label: "Narrow" },
   { value: "normal", label: "Normal" },
   { value: "wide", label: "Wide" },
+  { value: "full", label: "Full" },
 ];
 
 export function PreferencesControls() {
@@ -317,10 +318,13 @@ export function PreferencesControls() {
       </section>
 
       <section aria-label="Reading width">
-        <h3 className="text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">
-          Reading width
-        </h3>
-        <div className="mt-2.5 grid grid-cols-3 gap-2">
+        <div className="flex items-baseline justify-between gap-2">
+          <h3 className="text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">
+            Reading width
+          </h3>
+          <span className="text-xs text-[var(--text-muted)]">Desktop layout</span>
+        </div>
+        <div className="mt-2.5 grid grid-cols-2 gap-2 sm:grid-cols-4">
           {WIDTH_OPTIONS.map((option) => {
             const active = preferences.readingWidth === option.value;
             return (

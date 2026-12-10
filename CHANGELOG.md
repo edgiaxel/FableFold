@@ -2,6 +2,11 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [0.1.1] - 2026-12-10
+
+### Added
+- Expanded desktop reader width customization with wider `Wide` (`96ch`) and new `Full` (`100%`) presets, Supabase migration (`supabase/migrations/20261210000001_expand_reading_width_full.sql`), synced header width alignment, and a one-click desktop width cycle control in the reader top bar.
+
 ## [0.1.0] - 2026-12-09
 
 ### Added
