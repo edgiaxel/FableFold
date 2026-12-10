@@ -2,306 +2,366 @@
 
 ### Morning, Grand Senate Chamber, Veloria
 
-Cold rain beat against the leaded windows of the Grand Senate on December twenty-seventh, throwing gray light over a hundred and twenty walnut benches.
+Cold rain beat against the tall glass windows of the Grand Senate on December twenty-seventh, throwing gray light over a hundred and twenty dark walnut benches.
 
-Along the banking tiers, merchants huddled in heavy wool, passing wet broadsheets bearing the casualty tally from the southern convoy ambush.
+Up in the banking rows, wealthy merchants huddled in thick wool coats. They passed damp printed news sheets down the aisles, staring at the death toll from the southern convoy ambush.
 
-*Twelve drowned aboard the escort sloop Pearl Finch. Two grain hulls seized by Rear Admiral Holt.*
+*Twelve drowned aboard the escort sloop Pearl Finch. Two grain ships seized by Rear Admiral Holt.*
 
-First Consul Yuumi sat behind her lectern, white coat buttoned high and teal cuffs neat. She had not slept since three. Worse than the cold sat Yuuko's finding from ten days ago: Holt's cruisers had waited on the exact watermarked schedule Yuumi initialed at Whitecliff, leaked from Veyr's copy.
+First Consul Yuumi sat straight behind her center desk, her white coat buttoned high and her teal cuffs neat. She hadn't slept since three in the morning.
 
-Port Master Matteo Corvi leaned beside the bronze rail, smelling of wet timber and bitter dockside coffee.
+Worse than the cold was what Yuuko had proven ten days ago. Rear Admiral Holt's warships hadn't found that convoy by luck. They had waited on the exact watermarked schedule Yuumi initialed at Whitecliff, leaked straight from Veyr's copy.
 
-**Corvi:** "He passed seventy before the bell, Yuumi. Four northern grain deputies folded at breakfast after *Pearl Finch*'s dead went up at the Bourse."
+Port Master Matteo Corvi leaned beside the bronze rail, smelling of wet wood and bitter dockside coffee.
 
-**Yuumi:** "How many?"
+**Corvi:** "He passed seventy before the morning bell, Yuumi. Four northern grain deputies gave in at breakfast once *Pearl Finch*'s dead went up at the trade market."
 
-**Corvi:** "Seventy-four. And three unarmed Amaharan rice-and-grain barques anchored outside Port Brass's outer lagoon bar at dawn. Their masters heard talk of seizures and will not cross without a pilot."
+**Yuumi:** "How many does he have?"
 
-A cold weight dropped behind Yuumi's collar. Those hulls carried enough winter grain to feed Veloria's lower canals through January.
+**Corvi:** "Seventy-four. And three unarmed Amaharan rice-and-grain ships anchored outside Port Brass's outer sandbar at dawn. Their captains heard rumors of seizures and won't cross without a harbor pilot."
 
-**Yuumi:** "Hold the pilot boat on my word. Watch the front tier."
+A cold weight settled behind Yuumi's collar. Those three hulls held enough winter grain to feed Veloria's lower canals through January.
 
-Three strikes of the bronze mace silenced the chamber. Magistrate Pietro Valen rose in dark plum wool, his twin-anchor gold signet catching the brazier glare, and laid a crimson-tied scroll on the Speaker's desk.
+**Yuumi:** "Hold the pilot boat on my word, Matteo. Nobody boards them without my seal. Now watch the front rows."
 
-**Valen:** "Honored Senators. Nineteen sailors died off Sable Shoals while *Bronze Ledger* limped home dismasted. Ten days ago, twelve drowned aboard *Pearl Finch* and two cargo hulls fell to Solvaran guns. The Consular Palace promised foreign treaties would guard our bread. Instead, foreign courts leaked our routes while Velorian families queue outside empty bakeries."
+Three heavy strikes of the bronze mace silenced the room.
 
-Frightened murmurs crossed the benches. Valen tapped his silver-headed cane.
+Magistrate Pietro Valen rose in dark plum wool, his twin-anchor gold ring catching the glow of the floor fire bowls. He laid a red-tied scroll onto the Speaker's desk.
 
-**Valen:** "I move the Emergency Admiralty Act. Command over Republican squadrons passes from the First Consul to a three-man War Board: Senator Niccolo Loredan, Senator Alvise Brera, and myself. The Foreign Office and Ledger Hall open all records to War Board review by four, and the three Amaharan grain freighters off our outer bar shall be impounded as strategic wartime collateral until Hoshizora accounts for our seized convoys."
+**Valen:** "Honored Senators. Nineteen sailors died off Sable Shoals while *Bronze Ledger* limped home without her masts. Ten days ago, twelve more drowned aboard *Pearl Finch*, and two grain ships fell to Solvaran guns."
 
-Shouts erupted across the floor. Captains' Guild deputies hammered their rails while patrician underwriters cheered.
+He scanned the tense rows before speaking again.
 
-Yuumi rose and stepped to the brass rail, her voice cutting straight through the uproar.
+**Valen:** "The Consular Palace promised foreign treaties would protect our bread. Instead, foreign courts leaked our routes while Velorian families wait outside empty bakeries."
 
-**Yuumi:** "Stop dressing theft in Latin, Pietro. Under Article Nine of the Charter of Year Three Hundred Twelve, fleet command leaves the First Consul only upon a declaration of war. Stripping executive authority by commercial majority breaks the law that built Veloria."
+Frightened murmurs ran across the benches. Valen tapped his silver-headed cane once on the marble floor.
 
-**Valen:** "Article Fourteen grants this Senate emergency custody when foreign plots bleed our lanes. Twelve drowned sailors off *Pearl Finch* do not care about your footnotes."
+**Valen:** "I move the Emergency Admiralty Act. Command of our warships passes from the First Consul to a three-man War Board: Senator Niccolo Loredan, Senator Alvise Brera, and myself. The Foreign Office and Ledger Hall open all records to War Board review by four o'clock, and those three Amaharan grain ships off our sandbar will be seized as wartime security until Hoshizora answers for our captured convoys."
 
-**Yuumi:** "Do not hide behind their widows while starving their children. Amahara lost hulls in that ambush too, and those unarmed barques crossed winter gales to bring Veloria cheap rice. Seizing them locks free flour outside our chain so House Valen's warehouses can sell hoarded grain at triple price while your desks hold premiums at thirty percent."
+Shouts exploded across the floor. Captains' Guild deputies hammered their wooden rails while wealthy shipping insurers cheered.
 
-**Loredan:** "Order! The First Consul slanders the banking houses keeping us solvent!"
+Yuumi stood and stepped to the brass rail, her voice cutting straight through the noise.
 
-**Yuumi:** "Your clerks tripled rates before a single cannon fired at Sable Shoals, Loredan! Now three underwriting houses want command of our Navy and keys to the Foreign Office before dusk. Ask yourselves what ledgers Pietro Valen is desperate to bury by four."
+**Yuumi:** "Stop dressing up theft in fancy legal words, Pietro. Under Article Nine of the Charter of Year Three Hundred Twelve, fleet command leaves the First Consul only when we declare war. Taking it with a business vote breaks the law that built Veloria."
 
-Several canal merchants shifted uneasily. Valen stepped half a pace forward, gray eyes flat.
+**Valen:** "Article Fourteen gives this Senate emergency control when foreign plots bleed our trade lanes. Twelve drowned sailors off *Pearl Finch* don't care about your footnotes."
 
-**Valen:** "Her Whitecliff truce ended in nineteen dead. Her secret convoy schedule ended in twelve drowned. Leave our frigates with the woman whose treaties failed twice in a month, or place them under Senate custody before Solvara seals our lagoon. Call the roll."
+**Yuumi:** "Don't hide behind their widows while starving their kids. Amahara lost ships in that ambush too, and those unarmed ships crossed winter storms to bring Veloria cheap rice."
+
+**Valen:** "They fly a foreign flag while our own ships sit in Solvaran hands."
+
+**Yuumi:** "Seizing them locks cheap flour outside our harbor chain! That way House Valen's warehouses can sell hoarded grain at triple price while your banking offices keep shipping insurance locked at thirty percent."
+
+Senator Niccolo Loredan jumped up from the front row, his face red.
+
+**Loredan:** "Order! The First Consul is spreading lies about the banking houses keeping this city from going broke!"
+
+**Yuumi:** "Your clerks tripled insurance prices before a single cannon fired at Sable Shoals, Loredan! Now three insurance houses want command of our Navy and keys to the Foreign Office before dusk. Ask yourselves what account books Pietro Valen is desperate to bury by four."
+
+Several canal merchants shifted uneasily. Valen held up a hand to quiet Loredan and took half a step forward, his gray eyes flat.
+
+**Valen:** "Her Whitecliff truce ended with nineteen dead. Her secret convoy schedule ended with twelve drowned. Leave our warships with the woman whose deals failed twice in one month, or put them under Senate control before Solvara seals our lagoon. Call the roll."
 
 The Speaker's bell clanged sharp and final.
 
-Yuumi stood rigid while the Head Clerk opened the ivory roll. Seventy Ayes out of one hundred twenty seats overrode a Consular veto.
+Yuumi stood still while the Head Clerk opened the ivory voting list. Seventy Ayes out of a hundred and twenty seats would override her veto.
 
-Forty-four patrician and banking votes rang Aye down the front tier. Then the clerk crossed to the working guilds.
+Down the front rows, forty-four wealthy banking and noble votes rang out Aye. Then the clerk crossed to the working guilds.
 
-**Clerk:** "Senator Tomaso Ferri, Grain Factors."
+**Clerk:** "Senator Tomaso Ferri, Grain Merchants' Guild."
 
-Ferri gripped his desk, staring down at his knuckles. Three winters ago he had stood beside Yuumi to break harbor cartels; now House Valen held the mortgages on his six mills.
+Ferri gripped his desk, staring down at his white knuckles. Three winters ago he had stood beside Yuumi to break harbor trade rings. Now House Valen held the unpaid loans on all six of his mills.
 
 **Ferri:** "Aye."
 
 **Clerk:** "Senator Giacomo Rossi, Sail and Timber Guild."
 
+Rossi stared straight ahead at the rain-streaked glass, his jaw tight.
+
 **Rossi:** "Aye."
 
-One after another, foreclosed yards and frightened northern deputies fell into column. Captains' Guild deputies shouted Nay loud enough to rattle the windows, yet the count broke past seventy.
+One by one, debt-trapped shipyards and scared northern deputies fell into line. Captains' Guild deputies shouted Nay loud enough to rattle the windows, yet the tally broke past seventy.
 
-**Clerk:** "Seventy-four Ayes, forty-one Nays, five abstentions. The Emergency Admiralty Act passes with veto override and takes immediate effect."
+**Clerk:** "Seventy-four Ayes, forty-one Nays, five did not vote. The Emergency Admiralty Act passes with veto override and takes immediate effect."
 
 *Seventy-four.*
 
-Applause rolled across the patrician tier while guild deputies surged up shouting protests. Valen stayed calm. He crossed to the Speaker's table, signed two pre-drafted writs, pressed his twin-anchor ring into fresh crimson wax, and handed the first to a waiting courier. Then he paused beside Yuumi's lectern.
+Applause rolled across the wealthy front rows while guild deputies surged up shouting protests. Valen stayed completely calm.
 
-**Valen:** "My commissioners are riding for Port Brass to secure those Amaharan barques before dark, Consul. My clerks inspect the Foreign Office and Ledger Hall at four. Tell Chancellor Yuuko to leave every book open on her tables."
+He crossed to the Speaker's table, signed two already-written orders, pressed his twin-anchor ring into fresh red wax, and handed the first to a waiting courier. Then he paused beside Yuumi's desk.
 
-**Yuumi:** "You bought seventy-four seats with foreclosed notes and dead sailors, Pietro. You cannot buy Veloria."
+**Valen:** "My commissioners are riding for Port Brass to grab those Amaharan ships before dark, Consul. My clerks inspect the Foreign Office and Ledger Hall at four. Tell Chancellor Yuuko to leave every book open on her tables."
 
-**Valen:** "I did not need Veloria, Yuumi. I only needed the floor."
+**Yuumi:** "You bought seventy-four seats with unpaid loans and dead sailors, Pietro. You can't buy Veloria."
 
-He bowed smoothly and stepped into a press of bankers.
+**Valen:** "I didn't need Veloria, Yuumi. I only needed the floor."
 
-Yuumi walked swiftly out into the stone colonnade behind the hall before anyone saw her guard slip. Corvi shut the heavy oak door against the noise inside.
+He gave a smooth little nod and stepped into a press of bankers.
 
-Alone beside the rain-swept courtyard, Yuumi gripped the wet balustrade with both hands. For one sharp second, her proud poise cracked, a quiet tremor running through her gloved fingers. For five years she had trusted audited law and Senate order to keep greedy houses inside their bounds. Now the Republic's own statute book had turned into a knife in Pietro Valen's fist.
+Yuumi walked quickly out into the covered stone walkway behind the hall before anyone could see her guard slip. Corvi shut the heavy oak door against the noise inside.
 
-**Yuumi:** "Seventy-four, Matteo. He signed Port Brass orders before the bell stopped ringing."
+Alone beside the rain-swept courtyard, Yuumi gripped the wet stone railing with both hands. For one sharp second, her poise cracked, and a quiet tremor ran through her gloved fingers.
 
-**Corvi:** "He means to strip Yuuko's archives at four and hand those grain ships to his privateers by sunset."
+For five years she had trusted honest audits and Senate rules to keep greedy houses in check. Now the Republic's own law book had turned into a knife in Pietro Valen's fist.
 
-Yuumi took one steady breath and uncurled her fingers from the wet stone. Legal appeals would rot in committee while Valen burned every Vault Four receipt before supper.
+**Yuumi:** "Seventy-four, Matteo. He signed the Port Brass orders before the bell stopped ringing."
 
-**Yuumi:** "Take the back alleys to the Ledger Hall before his guards watch the bridge. Tell Yuuko the chamber is lost and his bailiffs come at four. Remind her that Mara's brass cylinder stays locked inside my private cedar chest at the palace where his clerks cannot reach it."
+**Corvi:** "He plans to empty Yuuko's files at four and hand those grain ships to his privateers by sunset."
+
+Yuumi drew one steady breath and loosened her grip on the wet stone.
+
+**Yuumi:** "Legal appeals will rot in committee while Valen burns every Vault Four receipt before dinner."
+
+**Corvi:** "Then tell me where to run."
+
+**Yuumi:** "Take the back alleys to the Ledger Hall before his guards watch the bridge. Tell Yuuko the chamber is lost and his guards are coming at four. Remind her that Mara's brass cylinder stays locked inside my private cedar chest at the palace where his clerks can't reach it."
 
 **Corvi:** "And Bell's strongbox copies?"
 
 Yuumi looked out across the rain-dimmed roofs toward the working canals.
 
-**Yuumi:** "Tell her the law inside this hall is broken. Whatever she chooses to do with Lorenzo Bell's ledgers today, I will not stand in her way."
+**Yuumi:** "Tell her the law inside this hall is broken. Whatever she chooses to do with Lorenzo Bell's account books today, I won't stand in her way."
+
+**Corvi:** "She's been waiting to hear that. Stay behind your palace guards, Yuumi."
+
+Corvi pulled his coat collar up and ran down the wet stone steps.
 
 ---
 
-### Afternoon, Bourse Canal Square and Printers' Alley, Veloria
+### Afternoon, Trade Market Square and Printers' Alley, Veloria
 
-Cold drizzle hung over Bourse Canal Square while dockworkers pressed against the barred gate of a shuttered flour depot.
+Cold drizzle hung over Trade Market Square while fifty wet dockworkers pressed against the locked gate of a closed flour warehouse.
 
-Inside the Maritime Ledger Hall above the canal, Chancellor Yuuko stood by the narrow window, gall ink smudged on her thumb. Heavy boots hammered up the stair. Port Master Matteo Corvi burst inside dripping wet and threw the iron bolt.
+Upstairs inside the Maritime Ledger Hall, Chancellor Yuuko stood by the narrow window, dark ink smudged on her thumb. Heavy boots hammered up the stairs outside.
 
-**Corvi:** "Emergency Admiralty Act passed seventy-four to forty-one. Valen chairs a War Board. His bailiffs seal this hall and the Foreign Office at four, and commissioners are riding to Port Brass to seize three Amaharan grain barques."
+Port Master Matteo Corvi burst through the doorway dripping wet and threw the iron bolt.
 
-Master Auditor Lorenzo Bell set his quill down, steady behind his wire spectacles.
+**Yuuko:** "Don't tell me he hit seventy."
 
-**Bell:** "Seventy-four votes closes the Marine High Court, Chancellor. Wait on appeals, and Valen takes these tables by dusk, cries forgery, and burns our Gullsrest originals."
+**Corvi:** "Seventy-four to forty-one. Valen chairs a War Board now. His guards seal this hall and the Foreign Office at four, and commissioners are riding to Port Brass to seize three Amaharan grain ships."
 
-Yuuko looked down at the oak table where she had trusted balanced columns and lawful filings for years. Then she remembered the Veyr watermark from ten days ago, when Yuurei broke a sworn seal and twelve sailors drowned on *Pearl Finch*. Clean numbers locked in a drawer had saved nobody at Sable Shoals, and waiting on appeals would let Valen seize both the grain ships and her archives by nightfall.
+Across the worktable, Master Auditor Lorenzo Bell set his pen down, steady behind his wire glasses.
 
-**Yuuko:** "Yuumi?"
+**Bell:** "Seventy-four votes closes the Marine High Court, Chancellor. If we wait on appeals, Valen takes these tables by dusk, calls our records fakes, and burns our Gullsrest originals."
 
-**Corvi:** "Holding the palace gate and Mara's cylinder. She sent word the floor is lost and she will not block your hand."
+Yuuko looked down at the oak table where she had trusted neat columns and lawful filings for years.
 
-Yuuko untied her ink-stained apron and threw her wool cloak over her shoulders. Her pulse ran fast, past caution and past tidy forecasts.
+Then she remembered the Veyr watermark from ten days ago, when Yuurei broke a sworn seal and twelve sailors drowned on *Pearl Finch*. Clean numbers locked in a drawer had saved nobody at Sable Shoals, and waiting on appeals would hand Valen both the grain ships and her proof by nightfall.
 
-**Yuuko:** "We are done writing petitions for bought senators, Lorenzo. Bring your auditor's stamp. We are opening your brother's parish strongbox."
+**Yuuko:** "What about Yuumi?"
 
-**Corvi:** "Move now. Six plum-coated bailiffs just stepped onto the quay two hours early."
+**Corvi:** "Holding the palace gate and Mara's brass cylinder. She sent word the floor is lost and she won't block your hand."
 
-Staves hammered twice on the front oak doors. Yuuko snuffed the lamp, caught her satchel, and guided Corvi and Bell down the service stair into the coal-barge alley, crossing the misty Salt Steps bridge ahead of Valen's guards.
+Yuuko untied her ink-stained apron and swung her wool cloak over her shoulders. Her pulse ran fast, far past caution and tidy forecasts.
 
-In the vestry of St. Jude of the Oars, Bell's brother unlocked the ironbound parish strongbox. Bell lifted out the oiled calfskin packet copied in November, verified his notary seal by tallow candle, and handed the dry gall-ink sheets to Yuuko.
+**Yuuko:** "We're done writing polite complaints for bought senators, Lorenzo. Bring your auditor's stamp. We're opening your brother's church strongbox."
 
-**Bell:** "Print these under my stamp, Chancellor, and the War Board hangs a sedition warrant on us before dark."
+Corvi glanced down through the narrow window and swore softly.
 
-**Yuuko:** "Let them serve it through three thousand angry dockhands. Captains' Guild Hall first."
+**Corvi:** "Move right now! Six plum-coated guards just stepped onto the canal dock two hours early."
 
-Across Bourse Canal Square, sixty grounded skippers packed the smoky timber hall beneath chalk rate boards. Corvi shoved the doors wide; Guild Master Piero Rinaldi folded thick arms over his oiled coat.
+Heavy staffs hammered twice on the front oak doors downstairs.
 
-**Rinaldi:** "Wrong day for Consular speeches, Chancellor. Valen's clerks just nailed his War Board act to our pierhead while our hulls rot under liens."
+**Guard:** "Open up! By order of the Senate War Board!"
 
-**Yuuko:** "No speech, Piero. House Valen's Vault Four payment ledgers."
+Yuuko blew out the lamp, grabbed her leather bag, and led Corvi and Bell down the back stairs into the coal-barge alley. Moving fast, they crossed the misty Salt Steps bridge ahead of Valen's men.
 
-She swept two mugs aside and laid Bell's notarized copies beside the *Pearl Finch* casualty roll. Briskly, she traced the silver from Gullsrest Harbor into House Valen's Vault Four: Remittance four-zero-eight-nine through *Meridien Marine* and *Salt Quay Credit* for powder, pitch, and filed bronze shot aboard *Black Cormorant* and *Salt Ghost*; Voucher seven-seventeen through *Red Gull Recovery* and *San Marco Factoring* for false-bunting dye and timber refits; the August fourth salvage lighter lifting Old Guild shot off the northern shoals.
+In the back room of St. Jude of the Oars, Bell's brother unlocked the iron-bound church strongbox. Bell lifted out the oiled leather packet he had copied in November, checked his seal by candle, and handed the dry ink sheets to Yuuko.
 
-Every counterfoil bore the same notary guarantee: *Backed by Vault Four bullion under blind trust forty-two. Factor Ugo Marini.* Penciled by the binding sat four letters: *THA-B*.
+**Bell:** "Print these under my stamp, Chancellor, and the War Board hangs a treason warrant on us before dark."
 
-Bell pressed his thumb beside his wax seal.
+**Yuuko:** "Let them try serving it through three thousand angry dockworkers. Captains' Guild Hall first."
 
-**Bell:** "Thirty-four years I have audited Veloria's shipping books, Piero. Every crown and signature here is genuine. Valen paid the raiders that lit this war, then tripled your premiums while your crews drowned."
+Across Trade Market Square, sixty grounded captains packed the smoky wooden hall beneath chalk shipping-rate boards. Corvi shoved the doors wide. Behind the oak bar, Guild Master Piero Rinaldi folded his thick arms over his oiled coat.
 
-Three seconds of dead quiet broke when a ketch master slammed his fist onto the table.
+**Rinaldi:** "Wrong day for palace speeches, Chancellor. Valen's clerks just nailed his War Board act to our pier post while our ships rot under bank debt."
 
-**Skipper:** "My nephew lost his leg aboard *Bronze Ledger* while Valen's clerks foreclosed my yard!"
+**Yuuko:** "No speech, Piero. House Valen's Vault Four payment books."
 
-A roar shook the rafters. Rinaldi glared at Ugo Marini's signature, then looked up at Yuuko.
+She swept two mugs aside and laid Bell's certified copies right beside the *Pearl Finch* casualty list. Captains crowded in close from every bench.
 
-**Rinaldi:** "And Valen ordered Yuura to seize three Amaharan grain barques outside Port Brass tonight?"
+**Rinaldi:** "What's this supposed to prove?"
 
-**Yuuko:** "Straight to his privateers. Nail this certified copy behind your bar and send runners to Port Brass."
+**Yuuko:** "The exact silver trail from Gullsrest Harbor into House Valen's Vault Four. Payment order four-zero-eight-nine through *Meridien Marine* and *Salt Quay Credit* bought gunpowder, pitch, and filed-down bronze shot for *Black Cormorant* and *Salt Ghost*."
 
-**Rinaldi:** "Not one sack of winter rice goes to Valen's vaults. Men! Grab lantern poles and rouse the chain-house wharves!"
+A sudden hush fell across the smoky hall. Yuuko tapped the second sheet.
 
-Yuuko, Bell, and Corvi hurried into Printers' Alley, where three independent broadsheet shops stood behind damp arches smelling of linseed oil and lampblack. Yuuko dropped a heavy purse of her own silver onto Master Printer Dario Vanni's composing stone.
+**Yuuko:** "Payment slip seven-seventeen through *Red Gull Recovery* and *San Marco Factoring* paid for fake-flag dye and ship repairs. Right below it sits the August fourth salvage barge lifting Old Guild shot off the northern shallows."
 
-**Vanni:** "Chancellor? If the War Board catches me setting unlicensed copy..."
+Every receipt stub carried the same signed guarantee: *Backed by Vault Four gold under blind trust forty-two. Factor Ugo Marini.* Penciled neatly by the binding sat four letters: *THA-B*.
+
+Bell stepped up and pressed his thumb beside his red wax seal.
+
+**Bell:** "Thirty-four years I've audited Veloria's shipping books, Piero. Every crown and signature here is real. Valen paid the raiders who lit this war, then tripled your insurance prices while your crews drowned."
+
+Three seconds of dead quiet broke when a cargo boat captain slammed his fist onto the table.
+
+**Captain:** "My nephew lost his leg aboard *Bronze Ledger* while Valen's clerks took my boatyard!"
+
+A roar shook the wooden rafters. Rinaldi glared down at Ugo Marini's signature, then looked up at Yuuko.
+
+**Rinaldi:** "And Valen ordered Yuura to seize three Amaharan grain ships outside Port Brass tonight?"
+
+**Yuuko:** "Straight to his privateers. Nail this certified copy behind your bar and send fast runners to Port Brass."
+
+**Rinaldi:** "Not one sack of winter rice goes into Valen's vaults. Men! Grab your lantern poles and wake up the chain-house docks!"
+
+Shouting captains surged toward the street while Yuuko, Bell, and Corvi hurried into Printers' Alley.
+
+Three independent print shops sat behind damp stone arches smelling of printing oil and black ink. Yuuko dropped a heavy purse of her own silver onto Master Printer Dario Vanni's stone printing table.
+
+**Vanni:** "Chancellor? If the War Board catches me printing unlicensed sheets, they'll wreck my shop."
 
 **Yuuko:** "Read the first four lines before you quote the fine, Dario."
 
-Vanni checked Bell's notarized Vault Four slips under a loupe and whistled low.
+Vanni checked Bell's certified Vault Four slips under a magnifying glass and whistled low.
 
-**Yuuko:** "Three hundred sheets in ninety minutes, with your two neighbors down the lane setting the same lines. Plain dates, exact crowns, *Red Gull Recovery*, *Meridien Marine*, Factor Ugo Marini, *THA-B*, and Bell's auditor seal. Cut this headline in your biggest oak block type."
+**Vanni:** "Vault Four. Ugo Marini. Is this really Master Bell's seal?"
 
-She chalked across his slate:
+**Bell:** "Mine, Dario. And I'm standing here to swear to every number."
+
+**Yuuko:** "Three hundred sheets in ninety minutes, with your two neighbors down the lane setting the exact same lines. Plain dates, exact crowns, *Red Gull Recovery*, *Meridien Marine*, Factor Ugo Marini, *THA-B*, and Bell's auditor seal. Cut this headline in your biggest wooden letters."
+
+She chalked cleanly across his slate board:
 
 *HOUSE VALEN PAID THE RAIDERS. VAULT FOUR BOUGHT THE SHOT. THIRTY PERCENT INSURANCE ON THALASSIAN BLOOD.*
 
-Vanni glanced at Bell's stern nod and shouted into his shop.
+Vanni looked at Bell's firm nod, grinned fiercely, and shouted into his shop.
 
-**Vanni:** "Boys! Ink the rollers and fetch rag paper! Tell old Tonio and the Rossi sisters next door to clear their stones now!"
+**Vanni:** "Boys! Ink the rollers and grab heavy paper! Tell old Tonio and the Rossi sisters next door to clear their printing tables right now!"
 
-Within twenty minutes, all three presses thumped with heavy oak screws and the slap of damp black-ink sheets. Yuuko folded broadsheets until ink blackened her cuffs while Bell checked every lead numeral.
+Within twenty minutes, all three shops thumped with heavy oak press screws and the wet slap of fresh black-ink sheets. Yuuko folded papers until ink blackened her cuffs while Bell checked every lead number.
 
-Within two hours, boys poured out of Printers' Alley hauling overflowing baskets, and damp broadsheets flooded the Grand Canal bridges. A coal heaver caught one off a parapet and read the Vault Four figures aloud beneath a street lantern. Dockworkers, caulkers, and women carrying empty flour baskets swarmed Bourse Canal Square, snatching wet sheets as they flew.
+Within two hours, boys poured out of Printers' Alley hauling overflowing baskets, and damp news sheets flooded the Grand Canal bridges. A coal carrier caught one off a bridge wall and read the Vault Four numbers aloud beneath a street lamp. Dockworkers, ship repairmen, and women holding empty flour baskets swarmed Trade Market Square, grabbing wet sheets out of the air.
 
 **Dockworker:** "Ugo Marini! Valen's own chief clerk! Vault Four bought the shot that killed our sailors!"
 
-**Woman:** "Thirty percent grain premiums while *Pearl Finch*'s boys drowned!"
+**Woman:** "Thirty percent grain insurance while *Pearl Finch*'s boys drowned!"
 
-Fury rolled down both embankments. Bourse clerks slammed iron shutters while angry sailors and stevedores filled the square, waving damp black-ink sheets in the mist.
+Fury rolled down both canal banks. Nervous trade market clerks slammed heavy iron shutters while angry sailors and cargo loaders packed the square, waving damp black-ink sheets in the mist.
 
-A guild runner shoved a torn parchment notice into Corvi's hand, crimson wax fresh on its edge. Corvi turned it to Yuuko.
+A breathless guild runner shoved a torn notice into Corvi's hand, fresh red wax gleaming along its edge. Corvi turned it toward Yuuko.
 
-*BY ORDER OF THE SENATE WAR BOARD. WARRANT OF IMMEDIATE ARREST FOR SEDITION: CHANCELLOR YUUKO AND MASTER AUDITOR LORENZO BELL.*
+*BY ORDER OF THE SENATE WAR BOARD. WARRANT OF IMMEDIATE ARREST FOR TREASON: CHANCELLOR YUUKO AND MASTER AUDITOR LORENZO BELL.*
 
-Across the square, thirty armed house guards in plum-and-brass tabards pushed onto the cobbles with halberds lowered, stalling under wet coal thrown from the bridge rails.
+Across the square, thirty armed house guards in plum-and-brass coats pushed onto the cobblestones with long pole-axes lowered, stalling under wet coal thrown from the bridge rails.
 
-**Bell:** "Sedition before four o'clock. Prompt work from Pietro Valen."
+**Bell:** "Treason before four o'clock. Fast work from Pietro Valen."
 
-Yuuko watched the roaring square and the damp sheets pasted across every bollard, feeling a steady nerve no ledger column could measure.
+Yuuko watched the roaring square and the damp sheets pasted across every dock post, feeling a steady nerve no account book could measure.
 
-**Yuuko:** "Get Lorenzo to the Captains' Guild safe room, Matteo, then carry word to Yuumi at the palace. Let her know the canals are awake."
+**Yuuko:** "Get Lorenzo to the Captains' Guild safe room, Matteo, then carry word to Yuumi at the palace. Tell her the canals are awake."
 
 ---
 
-### Evening, Outer Lagoon Bar, Port Brass
+### Evening, Outer Lagoon Sandbar, Port Brass
 
-Winter dusk settled dark and cold over Port Brass's outer lagoon bar.
+Winter dusk settled dark and cold over Port Brass's outer lagoon sandbar.
 
-Inside the basin, lanterns glowed around Port Brass Arsenal's stone graving dock, where TRV *Bronze Ledger* lay laid up under repair behind timber scaffolding, her starboard waist open and her mainmast step bare.
+Inside the basin, lanterns glowed around Port Brass Arsenal's stone dry repair dock, where TRV *Bronze Ledger* sat laid up behind wooden scaffolding, her right side open and the base of her main mast bare.
 
-Out on the rolling bar, Grand Commodore Yuura stood quiet by the taffrail of newly patched TRV *Silver Tern*. The thirty-eight-gun frigate smelled of fresh tar and pale pine planking where carpenters had sealed the splinter tear from Sable Shoals.
+Out on the rolling waves past the sandbar, Grand Commodore Yuura stood quiet by the back railing of newly patched TRV *Silver Tern*. The thirty-eight-gun warship smelled of fresh tar and pale pine boards where carpenters had sealed the splinter tear from Sable Shoals.
 
-Yuura rested both scarred hands on the wet rail, none of September's carefree spark left in her face. Three weeks ago nineteen-year-old Beppo had bled into her teal coat on these planks, and last week she had climbed a Port Brass stair to hand his rigging knife to his sister. Nineteen sailors from her squadron lay under winter clay, and twelve more had drowned on *Pearl Finch*.
+Yuura rested both scarred hands on the wet rail, none of September's carefree spark left in her face. Three weeks ago nineteen-year-old Beppo had bled into her teal coat on these planks, and last week she had climbed a Port Brass stair to hand his sailor's knife to his sister. Nineteen sailors from her squadron lay under winter dirt, and twelve more had drowned on *Pearl Finch*.
 
-First Lieutenant Clara Bellini lowered her glass beside the binnacle, clean white linen still bound around her left forearm from Sable Shoals.
+First Lieutenant Clara Bellini lowered her telescope beside the compass box, clean white linen still bound around her left forearm from Sable Shoals.
 
-**Clara:** "Three unarmed Amaharan rice-and-grain barques three cables outside the bar, Commodore: *Autumn Reed*, *Koto Breeze*, and *Crane's Wing*. Five cables upwind, two Valen privateer brigantines, *Gilded Pike* and *Salt Hawk*, decks packed with boarders."
+**Clara:** "Three unarmed Amaharan rice-and-grain ships six hundred yards outside the sandbar, Commodore: *Autumn Reed*, *Koto Breeze*, and *Crane's Wing*. Half a mile upwind sit two Valen privateer ships, *Gilded Pike* and *Salt Hawk*, decks packed with boarders."
 
-Bosun Vico peered toward the breakwater.
+**Yuura:** "Circling like sharks."
 
-**Vico:** "Harbor launch coming out, ma'am. Crimson bow lantern, four plum-coated guards."
+Bosun Vico squinted toward the breakwater.
 
-**Yuura:** "Pipe them aboard quiet, Vico."
+**Vico:** "Small harbor boat coming out, ma'am. Red front lantern, four plum-coated guards."
 
-Commissioner Carlo Foscari climbed onto the quarterdeck with four guards holding short flintlocks. Without saluting her colors, he extended a parchment bound in broad crimson ribbon and red wax.
+**Yuura:** "Bring them aboard quietly, Vico."
 
-**Foscari:** "Under the Emergency Admiralty Act passed by seventy-four votes, First Consul Yuumi has been stripped of fleet command. By order of Chairman Pietro Valen's War Board, *Silver Tern* shall board and impound those three Amaharan grain barques as strategic wartime collateral and hand them to prize crews from our brigantines upwind."
+Commissioner Carlo Foscari climbed onto the raised back deck with four guards holding short pistols. Without saluting *Silver Tern*'s flag, he held out a parchment bound in wide red ribbon and red wax.
 
-He glanced toward the pale pine patches on the fore-bulwark.
+**Foscari:** "Under the Emergency Admiralty Act passed by seventy-four votes, First Consul Yuumi has been stripped of fleet command. By order of Chairman Pietro Valen's War Board, *Silver Tern* will board and seize those three Amaharan grain ships as wartime security and hand them to prize crews from our ships upwind."
 
-**Foscari:** "Comply before moonrise, and the War Board expedites cedar spars for *Bronze Ledger* tomorrow."
+He glanced down at the pale pine patches on the front side wall.
 
-Yuura took the parchment slowly, read every line beneath the lamp, and looked once back at *Bronze Ledger*'s dark drydock, down at Clara's bound forearm, and out at three unarmed ships carrying winter grain.
+**Foscari:** "Obey before moonrise, and the War Board rushes new cedar masts for *Bronze Ledger* tomorrow."
 
-**Yuura:** "Bosun Vico. Pipe all hands aft."
+Yuura took the parchment slowly, read every line beneath the lamp, and looked once back at *Bronze Ledger*'s dark repair dock, down at Clara's bandaged arm, and out at three unarmed ships carrying winter grain.
 
-**Foscari:** "What delay is this? Your orders are immediate."
+**Yuura:** "Bosun Vico. Call the whole crew to the back deck."
 
-**Yuura:** "My crew buried nineteen dead bringing grain past Sable Shoals, Commissioner. If Valen wants us robbing three food ships tonight, every hand gets to hear it."
+**Foscari:** "What delay is this? Your orders are immediate!"
 
-Vico's pipe trilled. A hundred and eighty silent sailors crowded bareheaded beneath the quarterdeck lanterns, gun captains resting calloused hands on their eighteen-pounder breechings.
+**Yuura:** "My crew buried nineteen dead bringing grain past Sable Shoals, Commissioner. If Valen wants us robbing three food ships tonight, every sailor gets to hear it."
 
-Yuura stepped to the break of the deck and read the War Board order aloud. An ugly murmur rolled across the waist.
+Vico's whistle trilled sharp across the water. A hundred and eighty silent sailors crowded bareheaded beneath the back-deck lanterns, gun captains resting rough hands on the heavy ropes of their eighteen-pound cannons.
 
-Slowly, in dead silence, she hooked her thumb beneath the crimson War Board ribbon and tore it cleanly off the wax. The red seal clattered onto the planks between her boots and Foscari's.
+Yuura stepped to the edge of the raised deck and read the War Board order out loud. An ugly rumble rolled across the middle deck.
 
-**Foscari:** "That is a binding Senate writ! Defy it and you lose your commission, your crew forfeits every copper, and you hang for mutiny!"
+Slowly, in dead silence, she hooked her thumb under the red War Board ribbon and tore it cleanly off the wax. The red seal clattered onto the planks between her boots and Foscari's.
 
-His guards twitched their flintlocks, freezing as Vico and six topmen stepped behind them gripping oak belaying pins.
+**Foscari:** "That's a binding Senate order! Defy it and you lose your rank, your crew loses every copper of pay, and you hang for mutiny!"
 
-**Yuura:** "I swore my commission to the Thalassian Republic and its lawful First Consul, rather than three underwriters who left nineteen of my sailors dead while tripling premiums."
+His guards twitched their pistols, freezing stiff as Vico and six sailors stepped quietly behind them gripping heavy wooden pins.
 
-She dropped the torn parchment against Foscari's chest.
+**Yuura:** "I swore my oath to the Thalassian Republic and its lawful First Consul, not three insurance bankers who left nineteen of my sailors dead while tripling prices."
 
-**Yuura:** "Climb back into your launch while my crew stays polite. Tell Pietro Valen *Silver Tern* does not steal winter bread."
+She dropped the torn parchment straight against Foscari's chest.
 
-Foscari backed stiffly to the ladder.
+**Yuura:** "Climb back into your boat while my crew stays polite. Tell Pietro Valen *Silver Tern* doesn't steal winter bread."
+
+Foscari backed stiffly toward the ladder, pale with rage.
 
 **Foscari:** "You just split Port Brass in half! Every fort on the lagoon will know before midnight!"
 
 **Yuura:** "Then row fast."
 
-The launch pulled away, Foscari flashing a red lantern toward the circling privateers. Yuura turned back to her deck.
+The harbor boat pulled away, Foscari flashing a red lantern toward the circling privateers. Yuura turned back to her deck.
 
-**Yuura:** "Nino, strike the harbor burgee and hoist my Grand Commodore pennant. Light every fighting lantern. Clara, slip the cable, loose topsails, and beat to quarters. Run out the larboard eighteen-pounders, double-shotted, slow-matches lit."
+**Yuura:** "Nino, pull down the harbor flag and raise my Grand Commodore command flag. Light every battle lantern. Clara, cut loose the anchor rope, drop the upper sails, and beat the battle drums. Roll out the left-side eighteen-pound cannons, loaded with two iron balls each, firing cords lit."
 
-A fierce, quiet smile touched Clara's mouth as she shifted her bandaged arm clear of the binnacle.
+A fierce, quiet smile touched Clara's mouth as she shifted her bandaged arm clear of the compass box.
 
-**Clara:** "Muzzles at *Gilded Pike* and *Salt Hawk*, Commodore?"
+**Clara:** "Aiming straight at *Gilded Pike* and *Salt Hawk*, Commodore?"
 
-**Yuura:** "Straight at Valen's sharks. Take the weather gage between them and the barques. Nino, flash white-over-green to the Amaharan skippers: *Make sail in my wake. I am bringing you inside the chain.*"
+**Yuura:** "Straight at Valen's sharks. Put the wind on our side between them and the grain ships. Nino, flash white-over-green to the Amaharan captains: *Set sail right behind me. I'm bringing you inside the chain.*"
 
-Drums rolled crisp across the planks. Teal-and-white swallowtail bunting snapped to the peak as nineteen larboard gunports thumped open and veteran crews heaved iron carriages into the dark wind.
+Drums rolled crisp across the planks. Yuura's teal-and-white split-tail command flag snapped to the top of the mast as nineteen left-side cannon doors thumped open and veteran crews heaved iron carriages into the cold wind.
 
-*Silver Tern* surged across the chop, gliding between the deep-laden Amaharan barques and Valen's approaching privateers. Off her larboard bow, *Gilded Pike* bore down under staysails, her master roaring through a trumpet.
+*Silver Tern* surged across the rough waves, gliding cleanly between the heavy Amaharan grain ships and Valen's approaching privateers. Off her front left side, *Gilded Pike* bore down under front sails, her captain roaring through a speaking horn.
 
-**Privateer Master:** "Stand clear, *Silver Tern*! We carry a War Board prize writ from Chairman Valen!"
+**Privateer Captain:** "Stand clear, *Silver Tern*! We hold a War Board seizure order from Chairman Valen!"
 
-Yuura raised her brass trumpet beside nineteen run-out eighteen-pounders glowing orange with slow-matches.
+Yuura raised her brass speaking horn beside nineteen rolled-out eighteen-pound cannons glowing orange with burning firing cords.
 
-**Yuura:** "This is Grand Commodore Yuura! Those barques carry winter grain under Republican protection! Drop one grappling iron onto their rails, and my larboard battery puts your brigantine on the mudflats in two minutes! Sheer off!"
+**Yuura:** "This is Grand Commodore Yuura! Those ships carry winter grain under Republican protection! Drop one iron boarding hook onto their rails, and my left-side cannons put your ship on the mudflats in two minutes! Turn away!"
 
-Across forty yards of black chop, hired boarders stared into nineteen iron muzzles manned by Sable Shoals veterans who did not blink. Astern, *Salt Hawk* backed her fore-topsail. With a curse lost in the surf, *Gilded Pike* spun hard to leeward and both privateers sheered wide into the dark outer swell.
+Across forty yards of black waves, hired boarders stared into nineteen iron cannon mouths manned by Sable Shoals veterans who didn't blink. Behind them, *Salt Hawk* turned her front sail to slow down. With an angry curse lost in the waves, *Gilded Pike* swung hard away from the wind, and both privateers pulled wide into the dark outer water.
 
-Behind *Silver Tern*, three white-over-green lanterns blinked acknowledgment. *Autumn Reed*, *Koto Breeze*, and *Crane's Wing* hoisted jibs and fell into the frigate's wake.
+Behind *Silver Tern*, three white-over-green lamps blinked back. *Autumn Reed*, *Koto Breeze*, and *Crane's Wing* hoisted their front sails and fell cleanly into line behind the warship.
 
-**Clara:** "Privateers falling off to leeward, Commodore! Twin entrance towers ahead, and the customs chain is still taut!"
+**Clara:** "Privateers falling back to the far side, Commodore! Twin stone entrance towers dead ahead, and the harbor chain is still pulled tight!"
 
-Torches flared along the granite bastions guarding Port Brass's mouth, the heavy iron chain tight beneath the chop. Yuura held her bow straight for the gap.
+Torches flared along the stone towers guarding Port Brass's mouth, the heavy iron chain stretched tight across the dark waves. Yuura held her ship straight for the gap.
 
-Inside the basin, an amber-over-teal lamp flashed three rapid strokes from the Captains' Guild wharf. Roaring cheers rolled over the breakwater as dockworkers and guild boatmen swarmed the lower chain-house gate, waving damp black-ink broadsheets. Gears clanked inside the north tower, and with a deep splash, the heavy customs chain sank slack into the dark channel.
+**Vico:** "Two hundred yards to the chain, ma'am! If the fort holds it up, we'll have to swing right!"
 
-**Vico:** "Chain is down, Commodore! Guild wharf showing green lamps on Piers One through Three!"
+**Yuura:** "Hold course, Vico. Watch the guild docks."
 
-**Yuura:** "Keep the larboard guns run out until the last Amaharan stern clears the towers, Clara!"
+Inside the basin, an amber-over-teal lamp flashed three sharp strokes from the Captains' Guild pier. Roaring cheers rolled over the breakwater as dockworkers and guild boatmen swarmed the lower chain-house gate, waving damp black-ink news sheets. Gears clanked inside the north tower, and with a deep splash, the heavy harbor chain sank slack into the dark channel.
 
-*Silver Tern* glided between the torchlit bastions, escorting all three unarmed Amaharan grain barques past the lowered customs chain into the Captains' Guild's protected inner anchorage. Cheering stevedores caught the hawsers while *Silver Tern* rounded into the wind and dropped anchor broadside across the mouth, sealing the quay behind thirty-eight guns.
+**Vico:** "Chain is down, Commodore! Guild docks showing green lamps on Piers One through Three!"
 
-Yuura lowered her trumpet into the freezing dusk. Beside her, Clara rested her right hand on the taffrail, looking north toward Veloria.
+**Yuura:** "Keep the left-side cannons rolled out until the last Amaharan ship clears the towers, Clara!"
+
+*Silver Tern* glided smoothly between the torchlit towers, guiding all three unarmed Amaharan grain ships past the lowered chain into the Captains' Guild's protected inner harbor. Cheering dockworkers caught the thick docking ropes while *Silver Tern* turned into the wind and dropped anchor sideways across the mouth, sealing the dock behind thirty-eight cannons.
+
+Yuura lowered her speaking horn into the freezing dusk. Beside her, Clara rested her right hand on the back railing, looking north toward Veloria.
 
 **Clara:** "Listen, Commodore."
 
 Over the black lagoon rolled the distant clang of Veloria's brass alarm bells. Beneath low clouds above the Grand Bridge, an orange glow of hundreds of torches widened over the marble roofs.
 
-**Clara:** "Looks like Chancellor Yuuko's broadsheets beat Foscari back to the city."
+**Clara:** "Looks like Chancellor Yuuko's news sheets beat Foscari back to the city."
 
-**Yuura:** "Double the anchor watch, keep matches lit in their tubs, and send a fast gig to First Consul Yuumi. Tell her the grain is safe behind our guns."
+**Yuura:** "Double the anchor watch, keep burning firing cords ready in their tubs, and send a fast rowboat to First Consul Yuumi. Tell her the grain is safe behind our guns."
 
-Yuura stood motionless beside her patched pine rail, watching the orange glow brighten above Veloria's bridges. The Republic had split down its spine before midnight, and open street and harbor conflict waited on both sides of the lagoon.
+Yuura stood motionless beside her patched pine railing, watching the orange glow brighten above Veloria's bridges. The Republic had split straight down the middle before midnight, and open fighting in the streets and harbor waited on both sides of the lagoon.

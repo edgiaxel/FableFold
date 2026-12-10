@@ -2,288 +2,330 @@
 
 ### Night, February 25, Deck of VDN Stormhound
 
-Cold mist clung to VDN *Stormhound*'s rigging as the frigate slid south under reefed topsails, waist lanterns dark. Three cables to starboard, VDN *Ironbreaker* rode through black swell like a drifting cliff.
+Cold mist clung to VDN *Stormhound*'s ropes as the warship glided south under shortened upper sails, her middle-deck lamps turned off. A few hundred yards to the right, VDN *Ironbreaker* moved through the dark rolling waves like a floating cliff.
 
-Marshal Yuusha sat on a spare spar by the leeward gangway, turning an oak climbing toggle in her palms. Beneath her salt-stained Marine jacket, a tight linen brace bound her left shoulder snug against her ribs. She had traded the heavy white sling for the brace days ago, though winter damp still ached deep along the musket-chipped bone from Ironhaven Citadel. Stiff overhead, yet steady enough for a cutlass or cliff rope.
+Marshal Yuusha sat on a spare mast pole beside the sheltered walkway, turning an oak climbing peg in her hands. Under her salt-stained Marine jacket, a tight linen brace held her left shoulder snug against her ribs.
 
-Forward by the foremast, Sergeant Bram Halvorsen and Corporal Tove tallowed oarlocks and muffled grapnels with a dozen Marines. Halvorsen walked aft and laid a waxed pouch beside Yuusha's knee.
+She had traded her heavy white sling for the brace days ago, though winter damp still ached deep in the bone chipped by a musket ball at Ironhaven Citadel. Her arm felt stiff overhead, yet it stayed steady enough for a curved sword or a cliff rope.
 
-**Halvorsen:** "Four cutters muffled, Marshal. Fresh hemp, forty-foot grapnels, dry flints. Shifted Mads to stern oar off wet rock."
+Up near the front mast, Sergeant Bram Halvorsen and Corporal Tove worked with a dozen Marines under a shaded lamp. They greased wooden oar locks and wrapped dark cloth around iron climbing hooks so nothing would clink against rock. Halvorsen walked back and laid a waxed pouch beside Yuusha's knee.
 
-**Yuusha:** "Good. Put Tove on boat two."
+**Halvorsen:** "All four landing cutters are muffled, Marshal. Fresh hemp rope, forty-foot climbing hooks, and dry flints packed tight."
 
-**Halvorsen:** "Aye, ma'am. *Ironbreaker*'s cutter just hailed our chains."
+**Yuusha:** "Good. How's the boat crew set up?"
 
-Commander Yuuki swung over the bulwark in a dark cloak, two tin mugs hooked in one hand and a chart tube beneath her arm. Halvorsen touched his cap and moved forward as Yuuki sat beside Yuusha, passing her bitter hot birch tea.
+**Halvorsen:** "I moved Mads to the back steering oar since he's steady off wet rock."
 
-**Yuuki:** "Your surgeon deserves a flogging if he signed you fit for cliff ropes, Marshal."
+**Yuusha:** "Put Tove on boat two, and check for loose tin canteens."
 
-**Yuusha:** "Never asked him. Left him plum brandy and took my jacket back. Rowing midnight chop yourself instead of sending Lind?"
+**Halvorsen:** "Yes, ma'am. Already checked. *Ironbreaker*'s boat just hailed our side ropes."
 
-**Yuuki:** "Wanted Halvorsen's tidal bearings checked by my own eye. Beacon Ridge rises forty feet higher than old charts print. Spring flood peaks past midday on the twenty-seventh, and midnight's ebb drops four feet before dawn on the twenty-eighth; once *Ironbreaker* and *Sea Pine* anchor across Sunken Crown's ledges, *Kestrel Crown* loses all sea room to swing her broadside."
+Commander Yuuki swung over the side railing in a dark wool cloak, two tin mugs hooked in one hand and a map tube under her arm. Halvorsen touched his cap and moved forward as Yuuki sat beside Yuusha, handing her bitter hot birch tea.
 
-**Yuusha:** "Assuming my Marines spike the ridge guns before Durn's watch hears our oars."
+**Yuuki:** "Your doctor deserves a whipping if he cleared you for cliff ropes, Marshal."
 
-Yuuki sipped slowly, watching mist swallow *Ironbreaker*'s faint stern slit. Behind them lay Ironhaven: King Henrik free, Durn's guard broken, Yuurei laying down her seal.
+**Yuusha:** "Never asked him. Left him plum brandy and took my jacket back while he slept."
 
-**Yuusha:** "Watching you warp four ships inside West Battery's dead zone without raising your voice threw me off more than Durn's muskets, Yuuki. Ten years I swore you hated Veyr's admirals enough to let the Dominion sink to finish your nap."
+Yuusha took a slow sip and squinted through the steam.
 
-Yuuki stared down into her mug. In the dim binnacle glow, her deadpan mask looked worn thin.
+**Yuusha:** "Rowing midnight waves yourself instead of sending Lind?"
 
-**Yuuki:** "I told myself that for years. Loud men loved parades and shouting over grain tables. Sitting in Frostgate Sound with Soren, fixing reef buoys nobody noticed, felt clean. Like keeping my boots out of court mud."
+**Yuuki:** "Wanted to check Halvorsen's tide notes with my own eyes. Beacon Ridge rises forty feet higher than old maps show."
+
+**Yuusha:** "Forty feet of extra wet rock. Always love good news."
+
+**Yuuki:** "Spring high tide peaks past midday on the twenty-seventh, and midnight's falling tide drops four feet before dawn on the twenty-eighth. Once *Ironbreaker* and *Sea Pine* anchor across Sunken Crown's rock ledges, *Kestrel Crown* loses all open water to swing her side cannons."
+
+**Yuusha:** "Assuming my Marines disable the ridge cannons before Durn's watch hears our oars."
+
+Yuuki sipped slowly, watching mist swallow *Ironbreaker*'s faint back light. Behind them lay Ironhaven: King Henrik free, Rurik Durn's guard broken, and Chancellor Yuurei laying down her seal.
+
+**Yuusha:** "Watching you tow four ships inside West Battery's blind spot without raising your voice shook me more than Durn's muskets, Yuuki. Ten years I swore you hated Veyr's admirals enough to let the Dominion sink just to finish your nap."
+
+Yuuki stared down into her mug. In the dim glow from the compass box, her blank mask looked worn thin.
+
+**Yuuki:** "I told myself that for years. Loud men loved parades and shouting over grain tables. Sitting in Frostgate Sound with Soren, fixing reef markers nobody noticed, felt clean. Like keeping my boots out of court mud."
 
 She turned the tin handle between gloved fingers.
 
-**Yuuki:** "Then Durn marched bayonets onto Ironhaven's grain docks and demanded your Marines' home-parish rolls. Reading his decree that night, I realized I was not staying clean. I was hiding from authority. When officers who know better stay aloof, men like Rurik Durn walk onto the quarterdeck and steer everyone onto the rocks."
+**Yuuki:** "Then Durn marched bayonets onto Ironhaven's grain docks and demanded your Marines' hometown lists. Reading his order that night, it hit me. I wasn't staying clean. I was hiding from responsibility."
 
-Yuusha glanced sideways, struck quiet. Yuuki rarely gave away three unguarded sentences in a month.
+**Yuusha:** "Yuuki..."
 
-**Yuusha:** "You stopped hiding in time to save Ironhaven's wharves."
+**Yuuki:** "When officers who know better stay out of it, men like Rurik Durn walk onto the command deck and steer everyone straight into the rocks."
 
-**Yuuki:** "Only because you refused to clear starving dockers with bayonets and scaled a wet wall for a Chancellor who had just sold out twelve allied sailors."
+Yuusha glanced sideways, struck quiet. Yuuki rarely gave away three honest sentences in a month.
+
+**Yuusha:** "You stopped hiding in time to save Ironhaven's docks."
+
+**Yuuki:** "Only because you refused to clear starving dock workers with bayonets, and climbed a wet wall for a Chancellor who had just sold out twelve allied sailors."
 
 **Yuusha:** "Durn had no lawful warrant, and Yuurei knew where Mara's third cylinder sat. Somebody also had to keep you awake."
 
-Yuuki's mouth twitched once before her eyes dropped to Yuusha's left hand on her thigh, fingers rigid in the cold.
+Yuuki's mouth twitched once before her gaze dropped to Yuusha's left hand on her thigh. Even pressed flat, Yuusha's fingers were trembling in the cold.
 
 **Yuuki:** "Your hand is shaking, Yuusha. Not from the mist."
 
-Yuusha went still. Around her Marines, she cracked jokes and climbed the boarding net first so nobody saw doubt. Beside the one officer who had carried Ironhaven with her, the weight under her ribs refused to laugh away. She rested her head back against the wet rail.
+Yuusha went still. Around her Marines, she cracked jokes and climbed the boarding net first so nobody saw doubt. Beside the officer who had carried Ironhaven with her, the weight under her ribs refused to laugh away. She rested her head back against the wet rail.
 
-**Yuusha:** "I am scared, Yuuki."
+**Yuusha:** "I'm scared, Yuuki."
 
-She kept her voice low inside the main shrouds.
+She kept her voice low inside the main ropes.
 
-**Yuusha:** "Not of the cliff, or this shoulder tearing open. I can take a ball. What turns my gut cold is Halvorsen's squad forward by that lamp. Half those boys traded ropewalks for slate coats because I swore Marines guard working towns."
+**Yuusha:** "Not of the cliff, or this shoulder tearing open. I can take a musket ball. What turns my stomach cold is Halvorsen's squad up front by that lamp. Half those boys left rope yards for slate coats because I promised Marines guard working towns."
 
-She looked at the muffled climbing ropes coiled beside the gunports.
+She looked at the muffled climbing ropes coiled beside the gun doors.
 
-**Yuusha:** "Three veterans took cuts on the Citadel stairs. In two nights we haul forty picked Marines up wet basalt against cannon manned by men from our own barracks. One bad wind shift or loose ledge, and I ship twenty coffins home to mothers who stood in sleet for bread."
+**Yuusha:** "Three veterans took sword cuts on the Citadel stairs. In two nights I haul forty picked Marines up wet black cliff rock against cannons manned by boys from our own barracks. One bad wind shift or loose ledge, and I ship twenty coffins home to mothers who stood in freezing sleet for bread."
 
-Yuuki offered no hollow comfort; both knew black powder too well. She set her mug down and laid one gloved hand firmly over Yuusha's right forearm.
+Yuuki offered no cheap comfort. Both knew black powder too well for lies. She set her mug down and laid one gloved hand firmly over Yuusha's right forearm.
 
-**Yuuki:** "Let Halvorsen drive the lead pitons so you save that shoulder for the crest. You are not climbing alone. Yuunagi and I bottle *Kestrel Crown* and *Red Bastion* in the strait, Yuuna holds the windward line, and Yuumi voids Valen's credit under the hired skippers. Spike those guns and hold ten minutes of fog."
+**Yuuki:** "Let Halvorsen drive the first iron cliff spikes so you save your shoulder for the top. You're not climbing alone."
+
+**Yuusha:** "Feels pretty lonely on a rope in the dark."
+
+**Yuuki:** "Yuunagi and I trap *Kestrel Crown* and *Red Bastion* in the strait. Yuuna holds the wind side, and Yuumi cancels Valen's credit notes right under his hired captains. Disable those guns and hold ten minutes of fog."
 
 The knot under Yuusha's ribs loosened enough for a full breath. She lifted her mug slightly.
 
 **Yuusha:** "Keep those big hulls off my back, Commander, and I owe you fresh birch tea once Beacon Isle goes quiet."
 
-**Yuuki:** "Bring my mug back intact. *Ironbreaker*'s steward counts every tin."
+**Yuuki:** "Bring my mug back in one piece. *Ironbreaker*'s supply clerk counts every tin."
 
-Yuuki swung over the leeward chains, glancing back once through the silver mist.
+Yuuki swung over the side ropes, glancing back once through the silver mist.
 
 **Yuuki:** "Good hunting on that ridge, Yuusha."
 
 **Yuusha:** "Fair wind, Yuuki."
 
-Muffled oars dipped silently into black chop. Yuusha drained her tea, buckled her cutlass snug, and walked forward beside Bram Halvorsen.
+Muffled oars dipped silently into the dark waves. Yuusha finished her tea, buckled her sword tight, and walked forward beside Bram Halvorsen.
 
 ---
 
 ### Pre-Dawn, February 26, Alongside TRV Silver Tern
 
-Three hours before dawn, flat black swell rolled beneath low silver fog south of Lantern Strait. Two cables astern, HIS *Sovereign Sun* glided under shortened topsails, gunports latched shut and stern lamps dark.
+Three hours before sunrise, flat dark waves rolled beneath a low sheet of silver fog south of Lantern Strait. A short distance behind, HIS *Sovereign Sun* glided silently under shortened upper sails, her cannon doors shut tight and her back lamps completely dark.
 
-High Admiral Yuuna pulled evenly on muffled oars across dark water, leaving Flag Captain Owen Thorne holding *Sovereign Sun*'s deck with orders to keep course. Stripped of crimson coat and gold lace, she wore a plain dark pea-coat buttoned to her chin.
+High Admiral Yuuna pulled evenly on muffled oars across the black water. She had left Flag Captain Owen Thorne in command of *Sovereign Sun*'s deck with strict orders to hold course until she returned. Without her red uniform coat or gold trim, she wore only a plain dark wool sailor coat buttoned all the way to her chin.
 
-Out of the haze rose TRV *Silver Tern*, thirty-eight guns secured behind closed ports. Yuuna tapped the Salt Arch hail three times against her skiff's gunwale.
+Out of the thick haze rose the sleek shape of TRV *Silver Tern*, all thirty-eight of her cannons tucked behind closed wooden doors. Yuuna let her oars drift and tapped the three-beat Salt Arch knock against the wooden side of her small rowboat.
 
-**Lookout:** "Boat ahoy. Name your ship."
+**Lookout:** "Boat ahoy! Name your ship!"
 
-**Yuuna:** "Yuuna. Off *Sovereign Sun*. Asking two minutes with Commodore Yuura."
+**Yuuna:** "Yuuna. Off *Sovereign Sun*. I'm asking for two minutes with Commodore Yuura."
 
-A hooded waist lantern rose half an inch, and a steady voice called from the quarterdeck steps.
+High above, a hooded middle-deck lantern lifted half an inch, spilling a narrow strip of yellow light onto the mist. A steady, sharp voice called down from the raised back deck steps.
 
-**Clara:** "Drop the ladder, Marco. Clear the waist forward."
+**Clara:** "Drop the rope ladder, Marco. Clear the middle deck forward."
 
-Yuuna tied her painter and climbed over the bulwark. Aft by the binnacle stood First Lieutenant Clara Bellini, hair tucked under a wool cap, a pale healing scar showing along her left forearm where Solvaran splinters had torn deep at Sable Shoals. Bellini met Yuuna's gaze with cool steadiness, nodded once, and moved aft so the watch stayed out of earshot.
+Yuuna tied her boat's rope and climbed over the side wall. Back beside the compass box stood First Lieutenant Clara Bellini, dark hair tucked under a wool cap.
 
-By the main shrouds stood Grand Commodore Yuura in her dark teal watch coat, hands buried in her pockets. In the dim lantern haze, her September brightness looked pared down into older, sharper stillness.
+A pale healing scar showed along Clara's left forearm where Solvaran wood splinters had torn deep at Sable Shoals. She met Yuuna's eyes with cool steadiness, nodded once, and stepped back so the watch stayed out of earshot.
 
-Yuuna stopped six feet away, hands open at her sides. Standing on the planks where a nineteen-year-old topman had bled out beneath a fouled truce halyard, twenty years of pride had nowhere left to stand.
+Near the main mast ropes stood Grand Commodore Yuura in her dark teal watch coat, both hands buried deep in her pockets. In the dim amber haze, the bright, easy grin she had worn back in September looked pared down into an older, sharper stillness.
 
-**Yuura:** "Thorne holds *Sovereign Sun*?"
+Yuuna stopped six feet away and kept her hands open at her sides. Standing on the exact wooden boards where a nineteen-year-old mast sailor had bled out beneath a tangled truce flag rope, twenty years of imperial pride had nowhere left to stand.
 
-**Yuuna:** "He has the deck. Our lines are set."
+**Yuura:** "Thorne has *Sovereign Sun*?"
 
-**Yuura:** "Say what brought you across dark water in a skiff, Yuuna. Watch pipes in forty minutes."
+**Yuuna:** "He has the deck. All our lines are set."
 
-Yuuna drew a folded square of plain waxed paper from inside her pea-coat, stepped closer, and held it out. After a beat, Yuura took the sheet and unfolded it beside the hooded waist lantern.
+**Yuura:** "Then say what brought you rowing across black water in a tiny boat, Yuuna. The watch changes in forty minutes."
 
-Nineteen lines stood penned in blunt iron-gall ink, copied in Yuuna's own angular hand straight from *Sovereign Sun*'s cabin flyleaf. First on the page: *Beppo, topman, TRV Silver Tern, age nineteen.* Second: *Rocco, Bosun's Mate, TRV Bronze Ledger.* Seventeen more names of gunners, carpenters' mates, and young deckhands from Port Brass and Veloria filled the waxed sheet.
+Yuuna reached inside her dark wool coat, drew out a folded square of plain waxed paper, and stepped close enough to hold it out. After a quiet beat, Yuura took the sheet and unfolded it beside the hooded middle-deck lantern.
 
-Yuura's fingers stiffened on the corners. Her breath caught once as her eyes tracked slowly down every line.
+Nineteen lines stood written in blunt dark ink, copied in Yuuna's own sharp, upright handwriting straight from the front page of *Sovereign Sun*'s cabin logbook. First on the page: *Beppo, mast sailor, TRV Silver Tern, age nineteen.* Second: *Rocco, Bosun's Mate, TRV Bronze Ledger.* Seventeen more names of gunners, carpenters' helpers, and young deckhands from Port Brass and Veloria filled the waxed page down to the bottom margin.
 
-**Yuuna:** "I did not row across here to blame *Black Cormorant* firing from the squall, Yuura, or hide behind Lord Vane's orders."
+Yuura's fingers went stiff on the corners of the paper. Her breath caught once as her eyes tracked slowly down every single line.
 
-Yuuna kept her voice low, rough, and utterly steady.
+**Yuuna:** "I didn't row across here to blame *Black Cormorant* for firing out of the storm squall, Yuura. And I'm not here to hide behind Lord Vane's orders."
 
-**Yuuna:** "At Sable Shoals, I held the weather gage and ordered a double-shotted broadside into thick haze before my lookouts made your colors. Nineteen sailors died under my whistle. I copied every name myself so I would never reduce them to an Admiralty number."
+Yuuna kept her voice low, rough, and completely steady.
 
-*Yuura kept her eyes locked on the waxed paper. Her jaw set hard while moisture shone bright along her lower lashes in the lantern haze.*
+**Yuuna:** "At Sable Shoals, I had the wind on my side. I ordered a double-loaded cannon blast straight into thick fog before my lookouts could confirm your flags. Nineteen sailors died under my whistle. I copied every single name myself so I'd never shrink them down into an Admiralty number."
 
-**Yuuna:** "Ink on paper does not bring Beppo home to Port Brass. I am not asking you to forgive me, Yuura, or take my hand tonight. Before we enter Lantern Strait, I wanted you to hear it plain: I will carry those nineteen names for the rest of my life."
+*Yuura kept her eyes locked on the waxed paper. Her jaw clamped tight while tears shone bright along her lower lashes in the amber glow.*
 
-Black swell slapped gently against *Silver Tern*'s cutwater. Slowly, Yuura raised her eyes, cheeks wet in the amber glow.
+**Yuuna:** "Ink on paper doesn't bring Beppo home to Port Brass. I'm not asking you to forgive me, Yuura, or shake my hand tonight. Before we sail into Lantern Strait, I just wanted you to hear it plain: I'm going to carry those nineteen names for the rest of my life."
 
-**Yuura:** "Do you know what wakes me on foggy watches, Yuuna? *Bronze Ledger*'s mainmast snapping like winter ice, and Beppo laughing the morning before when he bet Rocco two coppers he could reef the fore-topsail faster than the watch. Then I look at my cuffs and remember how warm his blood felt on my wrists while we held a pine splinter still."
+Dark waves slapped softly against *Silver Tern*'s front hull. Slowly, Yuura raised her eyes, her cheeks wet in the faint lantern light.
 
-Yuuna did not flinch or look away.
+**Yuura:** "Do you know what wakes me up on foggy night watches, Yuuna?"
+
+**Yuuna:** "Tell me."
+
+**Yuura:** "*Bronze Ledger*'s main mast cracking like winter ice. And Beppo laughing his head off the morning before, when he bet Rocco two copper coins he could tie up the front upper sail faster than the rest of the watch. Then I look down at my coat cuffs, and I remember how warm his blood felt on my wrists while we tried to hold a pine splinter still."
+
+Yuuna didn't flinch, and she didn't look away.
 
 **Yuuna:** "I know, Yuura."
 
-**Yuura:** "Good. Because I cannot forgive you tonight. Maybe not in spring either. Part of me still wants to run my guns out whenever *Sovereign Sun*'s crimson pennant lifts out of mist."
+**Yuura:** "Good. Because I can't forgive you tonight. Maybe not in spring, either. Part of me still wants to roll my cannons out every single time *Sovereign Sun*'s red war flag lifts out of the mist."
 
-Yuura folded the waxed sheet carefully along its creases, smoothed the seam with her scarred thumb, and tucked it inside her teal coat pocket over her chest.
+Yuura folded the waxed sheet carefully back along its creases. She smoothed the folded edge with her scarred thumb, then tucked it deep inside her teal coat pocket, right over her chest.
 
-**Yuura:** "Even so, *Silver Tern* sails beside *Sovereign Sun* at dawn. My flank cutters are posted to catch Holt's fire ships before they drift across your bow."
+**Yuura:** "Even so, *Silver Tern* sails right beside *Sovereign Sun* at dawn. My side boats are already posted to catch Holt's fire ships before they can drift across your front."
 
-Quiet, sober relief touched Yuuna's eyes.
+Quiet, sober relief flickered in Yuuna's dark eyes.
 
-**Yuuna:** "Why, if you still hate my pennant?"
+**Yuuna:** "Why do that, if you still hate my flag?"
 
-**Yuura:** "Because Holt, Durn, and Valen are waiting inside that strait to burn another hundred boys like Beppo just to bury a fifteen-year-old secret. I can hold grief and hold our line together. No more nineteen-year-old topmen die for old men's lies."
+**Yuura:** "Because Holt, Durn, and Valen are sitting inside that strait waiting to burn another hundred boys like Beppo just to bury a fifteen-year-old secret. I can hold my grief and hold our line at the same time. No more nineteen-year-old sailors die for old men's lies."
 
-Yuuna inclined her head once, accepting the boundary without pushing past it.
+Yuuna bowed her head once, accepting the boundary without pushing past it.
 
-**Yuuna:** "I will hold the windward line clean, Commodore. Flash two green shutters off the eastern shoal, and *Sovereign Sun* draws *Red Bastion* off your stern."
+**Yuuna:** "I'll hold the wind side clean, Commodore. Flash two green shutters off the eastern rocks, and *Sovereign Sun* will pull *Red Bastion* straight off your back."
 
-**Yuura:** "Two green flashes, Admiral. Watch the cross-tide."
+**Yuura:** "Two green flashes, Admiral. Watch the cross-tide near the mouth."
 
-No handshake passed between them, and no forced smile tried to cover nineteen graves. Yet as Yuuna climbed down to her skiff and pulled silently back toward *Sovereign Sun*'s dark shadow, the frozen wall since November had finally opened into honest ground. Above on the waist, Yuura stood by the shrouds with one hand flat over the folded sheet inside her coat.
+No handshake passed between them, and no fake smile tried to paint over nineteen fresh graves. Yet as Yuuna climbed back down into her small boat and pulled silently toward *Sovereign Sun*'s dark shadow, the frozen wall standing between them since November had finally opened into honest ground. High above on the middle deck, Yuura stayed by the main ropes with one hand pressed flat over the folded paper inside her coat.
 
 ---
 
 ### Night, February 26, Cabin of KMS Blue Heron
 
-By midnight, the four squadrons held silent crescent berths along Lantern Strait's misty outer lip. Behind the warships glided KMS *Blue Heron*, trailed by neutral island smacks carrying oilskin bundles of printed broadsheets.
+By midnight, all four fleets held a silent half-circle along the misty outer mouth of Lantern Strait. Behind the dark warships glided KMS *Blue Heron*, trailed by neutral island fishing boats stacked high with waxed-cloth bundles of freshly printed news sheets.
 
-Inside the yacht's lamplit cedar cabin, pale moonlight thinned the mist outside the stern panes over Beacon Isle's dark volcanic silhouette rising ahead.
+Inside the yacht's warm, lamplit cedar cabin, pale moonlight thinned the mist outside the back windows. Straight ahead through the glass rose the dark volcanic shadow of Beacon Isle.
 
-Royal Physician Yuuri leaned over the folding table with indigo sleeves rolled up, clean fine linen, warmed whale oil, a horsehair brush, and silver forceps before her. Across the table sat Queen Yuuka beside the lacquered box holding Mara Veylen's verified Pact scrolls, Emperor Aldric's warrant dismissing Lord Vane, and the draft Charter of the Open Current.
+Royal Physician Yuuri leaned over the folding table with her dark blue sleeves rolled up. Clean fine linen, warmed whale oil, a horsehair brush, and silver tweezers lay before her.
 
-On the linen lay L.A.N.G.L.E.Y.'s left arm. Winter spray had pitted a hairline crack along the brass wrist-plate above her blackened-steel hand, crusting green salt corrosion into two ratchet teeth. Yuuri dipped the brush into whale oil and swept the crust away with gentle, patient strokes so she did not jar the tiny escapement beneath.
+Across the table sat Queen Yuuka beside the lacquered box holding Mara Veylen's verified Pact scrolls, Emperor Aldric's written warrant firing Lord Vane, and the draft Charter of the Open Current.
+
+Resting on the white linen lay L.A.N.G.L.E.Y.'s left arm. Weeks of cold winter spray had worn a hairline crack along the brass wrist plate just above her blackened-steel hand, packing crusty green salt rust into two small gear teeth. Yuuri dipped the horsehair brush into warmed whale oil and swept the crust away with slow, patient strokes so she wouldn't bump the delicate clockwork wheel turning underneath.
 
 *Tick. Tock. Tick. Tock.*
 
-L.A.N.G.L.E.Y. sat still, porcelain chin angled down as shuttered amber lenses tracked Yuuri's fingers and twin cat-like brass ear-vanes tilted toward the soft scrape of bristles.
+L.A.N.G.L.E.Y. sat quietly on her stool, her porcelain chin angled down. Her shuttered amber glass eyes tracked Yuuri's fingers, while her twin cat-like brass ear pieces tilted toward the soft scrape of the bristles.
 
-**LANGLEY:** "Fussing over a quarter-millimeter seam, Yuuri. I crossed six hundred miles of chop with salt in that joint and still out-computed every Velorian clerk aboard."
+**LANGLEY:** "You're fussing over a quarter-millimeter seam, Yuuri. I crossed six hundred miles of rough sea with salt in that joint and still out-calculated every single Velorian clerk on board."
 
-**Yuuri:** "Salt eats brass faster than pride admits, Langley. Hold still a moment. You used to wiggle less than Yuusha when I bandaged scraped knees."
+**Yuuri:** "Salt eats brass a lot faster than your pride wants to admit, Langley. Now hold still for one second. Honestly, you used to wiggle less than Yuusha when I bandaged her scraped knees."
 
-L.A.N.G.L.E.Y.'s ear-vanes twitched slightly back, though no bite stayed in her tone.
+L.A.N.G.L.E.Y.'s brass ear pieces twitched slightly back, though there was no real sting in her voice.
 
-**LANGLEY:** "Refrain from comparing a phosphor-bronze ratchet to Yuusha tumbling off a gull ledge."
+**LANGLEY:** "Please stop comparing a finely cut bronze ratchet to Yuusha tumbling off a seabird cliff."
 
-**Yuuka:** "She still climbs cliffs, Langley. Only now she brings forty picked Marines."
+**Yuuka:** "She still climbs cliffs, Langley. Only now she brings forty picked Marines along for the ride."
 
-Yuuri pressed the cracked wrist-plate back into its bevel and clicked the retaining catch shut with her thumbnail.
+Yuuri smiled faintly, eased the cracked brass wrist plate back into its slot, and pressed the tiny locking catch shut with her thumbnail.
 
 *Click.*
 
-L.A.N.G.L.E.Y. lifted her left hand off the linen, turning the wrist smoothly and curling all five steel fingers without a catch. As salt drag cleared from her forearm rod, a deeper crisp *whir-click* answered inside her blackened-steel chest: her repaired fourth bronze memory drum settling cleanly into place on its meridian index.
+L.A.N.G.L.E.Y. lifted her left hand off the linen. She rotated her wrist smoothly and curled all five blackened-steel fingers without a single hitch. The instant the salt drag cleared from her forearm rod, a deeper, crisp *whir-click* answered from inside her blackened-steel chest. Her repaired fourth bronze memory drum slid cleanly into place on its center track.
 
-Both brass ear-vanes lowered slowly. Her amber shutters widened half a turn, her cynical armor dropping gently away.
+Both brass ear pieces lowered slowly. Her amber glass shutters widened half a turn, and her usual dry, sarcastic armor quietly slipped away.
 
-**Yuuri:** "Your chest escapement shifted. Did the fourth drum catch?"
+**Yuuri:** "Wait, I heard your chest clockwork shift. Did the fourth drum just catch?"
 
-**LANGLEY:** "It seated true. Salt in the wrist-return rod had pulled half a hair of drag across my auxiliary shaft since Salt Arch."
+**LANGLEY:** "It locked completely true. Salt inside the wrist return rod had been pulling half a hair of drag across my side shaft ever since we left Salt Arch."
 
-She set her oiled hand gently beside Yuuri's fingers, porcelain face angled toward the warm lamp.
+She set her freshly oiled steel hand gently beside Yuuri's fingers, her porcelain face angled toward the warm oil lamp.
 
-**LANGLEY:** "Fifteen winters, Yuuri. Fire warped three of my seven drums in Autumn of Year Three Ninety-Seven, and seawater pitted the rest while my skiff drifted east to Whitecliff. For fifteen years, Lantern Haven's last hour sat in my registers like torn chart sheets: bell iron, wet stairs, sparks, cold salt."
+**LANGLEY:** "Fifteen winters, Yuuri. Fire warped three of my seven memory drums in the autumn of Year Three Ninety-Seven, and seawater pitted the rest while my tiny boat drifted east to Whitecliff. For fifteen years, Lantern Haven's last hour sat inside my memory drums like torn map pages: iron bell, wet stairs, sparks, cold salt."
 
-She lifted her amber lenses to Queen Yuuka.
+Slowly, she raised her amber eyes to Queen Yuuka.
 
-**LANGLEY:** "With all four cylinder keys run through the fourth drum and the linkage clear, the final sixty seconds are whole."
+**LANGLEY:** "Now that all four cylinder keys have run through the fourth drum and my gears run clean, the final sixty seconds are whole."
 
-Queen Yuuka rested her fingertips beside the lamp.
+Queen Yuuka set her fingertips lightly on the table beside the lamp.
 
-**Yuuka:** "At dawn we sail back to Beacon Isle, Langley. Yuuri and I remember dormitory smoke, wet stairs, and dark surf before Lord Takeda's cutter reached us. None of us saw clearly what happened on the pier after the gale took our boats."
+**Yuuka:** "At dawn, we sail right back to Beacon Isle, Langley. Yuuri and I remember dormitory smoke, slick stairs, and black waves before Lord Takeda's rescue ship found us. None of us ever saw clearly what happened back on the pier after the storm swept our boats away."
 
-**Yuuri:** "Tell us before sunrise, Langley. I do not want to step back onto that rock carrying half a memory."
+**Yuuri:** "Please tell us before sunrise, Langley. I don't want to step back onto that island carrying half a memory."
 
-L.A.N.G.L.E.Y.'s mainspring kept slow, even time while *Blue Heron* rolled gently across dark swell.
+L.A.N.G.L.E.Y.'s mainspring kept slow, steady time while *Blue Heron* rocked gently across the dark water.
 
-**LANGLEY:** "Look away from the lamps, both of you. I will read the register clean, from the first stroke of the bell."
+**LANGLEY:** "Look away from the lamps, both of you. I'll read the memory straight through, from the first stroke of the bell."
 
 ---
 
 ### Autumn, Year 397, Lantern Haven, Beacon Isle
 
-Driving gale rain hammered Lantern Haven's dormitory shutters while heavy surf boomed below the cliffs. Twelve-year-old Yuuri woke choking as smoke roared through the timber rafters and the bronze harbor bell clanged wild alarm.
+Driving storm rain hammered Lantern Haven's wooden dormitory shutters while heavy surf boomed against the cliffs below. Twelve-year-old Yuuri woke up choking as thick wood smoke poured through the roof beams and the bronze harbor bell clanged a wild alarm outside.
 
 *CLANG! CLANG! CLANG!*
 
-Sixteen-year-old Yuuka grabbed Yuuri's cold wrist barefoot on the planks. Fifteen-year-old Yuuna kicked the back shutter wide while sixteen-year-old Yuurei threw waxed oilskins over twelve-year-old Yuura and fourteen-year-old Yuumi.
+Sixteen-year-old Yuuka grabbed Yuuri's cold wrist, pulling her barefoot across the wooden floorboards. Fifteen-year-old Yuuna kicked the back shutter wide open while sixteen-year-old Yuurei threw heavy waxed raincoats over twelve-year-old Yuura and fourteen-year-old Yuumi.
 
-**Yuuka:** "Grab coats, leave the rest! Hold my sleeve, Yuuri! Yuunagi, open the porch!"
+**Yuuka:** "Grab coats, leave everything else! Hold my sleeve, Yuuri! Yuunagi, get the porch door open!"
 
-Harsh shouts climbed from the cove where two unmarked brigantines lay inside the rocks and masked hired raiders swarmed up the wet ramp waving pitch torches and cutlasses. Bakehouse rafters cracked loud overhead, showering sparks across the yard.
+**Yuuri:** "Yuuka, where's Mara? Why is the bell ringing like that?"
 
-Yuuri stumbled to the stairhead arch behind Yuuka and Yuunagi. There stood fifty-six-year-old Mara Veylen in a soaked linen shirt, iron-gray hair loose, scarred hands rock-steady beside L.A.N.G.L.E.Y.'s rain-beaded porcelain face.
+**Yuuka:** "Just stay right behind me and don't let go!"
 
-Mara pressed the catch beneath L.A.N.G.L.E.Y.'s sternum, calmly sealed soot-darkened Cylinder One inside her brass chest vault, and snapped the steel plate shut.
+Harsh men's voices shouted up from the cove below. Inside the rocky mouth lay two dark, unmarked two-masted ships, and masked hired raiders were swarming up the wet stone ramp waving pitch torches and curved swords. Overhead, the burning bakehouse roof beams cracked loud and showered red sparks across the courtyard.
 
-**Mara:** "Guard Cylinder One with your springs, Langley. They will never burn the truth twice."
+Yuuri stumbled to the stone arch at the top of the cliff stairs right behind Yuuka and Yuunagi. Standing beneath the arch waited fifty-six-year-old Mara Veylen in a rain-soaked linen shirt. Her iron-gray hair hung loose in the wind, yet her scarred hands looked rock-steady beside L.A.N.G.L.E.Y.'s rain-streaked porcelain face.
 
-**LANGLEY:** "Mara, thirty raiders are clearing the cove wall! Come to the boats!"
+Mara pressed the hidden catch beneath L.A.N.G.L.E.Y.'s chest bone, calmly sealed soot-darkened Cylinder One inside the brass vault behind her ribs, and snapped the steel plate shut.
 
-**Mara:** "Not until all twelve clear the reef."
+**Mara:** "Guard Cylinder One with your springs, Langley. They won't ever burn the truth twice."
 
-Mara turned to all twelve terrified girls, ages twelve to sixteen, coughing smoke at the top of the wet basalt stairs. Moving swiftly down the line, she pressed their brass four-pointed star tokens hard into every freezing palm and curled Yuuri's small fingers tight over hers.
+**LANGLEY:** "Mara, thirty raiders are clearing the cove wall right now! Come down to the boats with us!"
 
-**Mara:** "Hold your star tight, little bird! Down the stairs now! Three to each evacuation longboat, oars out the second you float!"
+**Mara:** "Not until all twelve of you clear the reef."
 
-**Yuuna:** "Mara, let me grab a boat-hook! Yuusha and I can hold the arch!"
+Mara turned to all twelve terrified girls, ages twelve to sixteen, coughing smoke at the top of the wet black stone stairs. Moving fast down the line, she pressed their brass four-pointed star tokens hard into every freezing palm, then curled Yuuri's small fingers tight around hers.
 
-**Mara:** "Obey me tonight, Yuuna! Get Yuusei and Yuume into the first boat!"
+**Mara:** "Hold your star tight, little bird! Down the stairs now! Three girls to each escape boat, and put your oars in the water the second you float!"
 
-Shoved down slick basalt by Mara and L.A.N.G.L.E.Y.'s steady steel hands, all twelve girls scrambled onto the narrow stone pier where four small evacuation longboats pitched wildly beside Mara's tiny smuggling skiff.
+**Yuuna:** "Mara, let me grab a boat hook! Yuusha and I can help you hold the arch!"
 
-Mara hurled the remaining three oilskin-wrapped cylinders into three stern lockers while older girls dragged younger sisters across wet thwarts beneath falling sparks: Yuuna with Yuusei and Yuume; Yuumi with Yuuko and crying Yuura; Yuurei with Yuuki and shouting Yuusha; Yuuka lifting Yuuri beside fifteen-year-old Yuunagi already braced at the oars.
+**Mara:** "Listen to me tonight, Yuuna! Get Yuusei and Yuume into the first boat right now!"
 
-Mara shoved L.A.N.G.L.E.Y. bodily into the tiny skiff and slashed its painter clean.
+Guided down the slick black stone steps by Mara and L.A.N.G.L.E.Y.'s steady steel hands, all twelve girls scrambled onto the narrow stone pier. Below them, four small escape rowboats pitched wildly on the dark surf beside Mara's tiny smuggling boat.
 
-**LANGLEY:** "Mara! Get off the stone!"
+Mara threw the remaining three oilskin-wrapped cylinders into three back lockers while the older girls pulled the younger ones across wet wooden seats under falling sparks.
+
+Yuuna hauled Yuusei and Yuume into the first boat, while Yuumi dragged Yuuko and crying Yuura into the second. Yuurei gripped Yuuki and shouting Yuusha in the third, and Yuuka lifted Yuuri beside fifteen-year-old Yuunagi already braced at the oars.
+
+Mara shoved L.A.N.G.L.E.Y. straight into the tiny smuggling boat and sliced its tie rope clean with her belt knife.
+
+**LANGLEY:** "Mara! Get off the pier!"
 
 **Mara:** "Keep the light for them, Langley!"
 
-Four masked raiders burst through the burning pier gate, cutlasses bright in torchlight. Yuuri screamed Mara's name as Yuunagi heaved on the oars, driving their boat off the quay.
+Four masked raiders burst through the burning pier gate, steel swords bright in the orange torchlight. Yuuri screamed Mara's name at the top of her lungs as Yuunagi heaved on the oars, driving their boat out away from the stone pier.
 
-Alone on the burning stone pier, Mara Veylen planted her boots wide across the basalt neck and swung her heavy brass lantern staff with both scarred hands.
+Alone on the burning stone pier, Mara Veylen planted her boots wide across the narrow rock neck and raised her heavy brass lantern staff with both scarred hands.
 
 *CRACK!*
 
-The brass ferrule dropped the lead raider onto wet rock while a second blade rang sparks off the shaft. Pivoting through blinding smoke, Mara swept the heavy staff wide for ten seconds, thirty, sixty precious seconds while four longboats and one tiny skiff cleared the inner reef. A flintlock flashed white; Mara staggered against a burning bollard and swung once more as porch timber roared down in sparks and black ash.
+The heavy brass tip dropped the lead raider onto the wet stone while a second sword struck bright sparks off the shaft. Spinning through blinding smoke, Mara swept the staff wide for ten seconds, then thirty, then sixty precious seconds until all four escape boats and one tiny boat cleared the inner rocks.
 
-Past Beacon Isle's lee, the gale wrenched the small boats apart in seconds. Yuuri clung to Yuuka's drenched shoulder as Yuuna's boat vanished southwest, Yuumi's drove southeast, Yuurei's disappeared north, and L.A.N.G.L.E.Y.'s skiff spun east, tearing them toward four different corners of the Nacrean Ocean.
+A pistol flashed white through the haze. Mara staggered against a burning mooring post and swung one last time as the porch roof crashed down in sparks and black ash.
 
-Two endless hours later, half-swamped beyond the reef with Yuuka holding Yuuri's chin above freezing chop and Yuunagi bailing with a boot, Lord Regent Haruki Takeda's indigo-sailed Amaharan rescue cutter broke through smoke and sleet, arriving two hours too late to save Mara Veylen yet just in time to haul three shivering girls and a salt-crusted brass cylinder out of the surf.
+Past the sheltered side of Beacon Isle, the gale wrenched the little boats apart in seconds. Yuuri clung desperately to Yuuka's drenched shoulder as Yuuna's boat vanished southwest, Yuumi's drove southeast, Yuurei's disappeared north, and L.A.N.G.L.E.Y.'s tiny boat spun east. The storm tore them apart toward four different corners of the Nacrean Ocean.
+
+Two endless hours later, their boat drifted half-filled with seawater past the outer rocks. Yuuka held Yuuri's chin up out of the freezing waves while Yuunagi scooped water furiously with a leather boot. Through the smoke and driving sleet broke Lord Regent Haruki Takeda's indigo-sailed Amaharan rescue ship. She arrived two hours too late to save Mara Veylen, yet just in time to haul three shivering girls and one salt-crusted brass cylinder out of the dark sea.
 
 ---
 
 ### First Light, February 27, Deck of KMS Blue Heron
 
-Pale pewter light crept across *Blue Heron*'s stern panes, dimming the oil lamps while steady ticking held inside L.A.N.G.L.E.Y.'s chest. Yuuri wiped one tear from her cheek and blew out the nearer flame as Queen Yuuka rose with the lacquered dispatch box beneath her arm.
+Pale gray morning light crept across *Blue Heron*'s back windows, making the oil lamps look dim while the steady ticking held inside L.A.N.G.L.E.Y.'s chest. Nobody spoke for several heartbeats. Yuuri wiped one warm tear from her cheek and leaned forward to blow out the nearer flame as Queen Yuuka stood up with the lacquered box tucked firmly under her arm.
 
-**Yuuka:** "First light. Come up on deck."
+**Yuuka:** "It's first light. Come up on deck."
 
-Yuuka, Yuuri, and L.A.N.G.L.E.Y. climbed onto *Blue Heron*'s dew-slicked cedar planks. Cold February air met them as silver mist parted off flat gray swells.
+**Yuuri:** "Give me one second. Thank you for telling us, Langley."
 
-Straight ahead across the strait rose Beacon Isle. Against the pale sky waited the charred stone stump of Mara Veylen's lighthouse, black basalt stairs winding down toward the pier where tar-black hulls of the Black Tide lay anchored. High on Beacon Ridge, faint cook-smoke marked Durn's coastal battery.
+**LANGLEY:** "She earned the full minute, Yuuri. Now let's go finish what she started."
 
-Through thinning haze along both outer horns, tall wooden masts eased into sight: *Sovereign Sun* holding the windward line, *Silver Tern* gliding cleanly beside her, *Ironbreaker* and *Stormhound* closing from the north, and *Sea Pine* slipping along Sunken Crown's reefs with island fishing smacks astern.
+Yuuka, Yuuri, and L.A.N.G.L.E.Y. climbed the wooden steps out onto *Blue Heron*'s dew-wet cedar planks. Crisp February air brushed their faces as silver fog began to part over the flat gray water.
+
+Straight ahead across the strait rose Beacon Isle. Against the pale morning sky waited the charred stone stump of Mara Veylen's lighthouse, black rock stairs winding down toward the narrow pier where the tar-black ships of the Black Tide lay anchored. High up on Beacon Ridge, faint ribbons of cooking smoke marked Rurik Durn's cliff cannons.
+
+Through the thinning mist along both outer edges of the strait, tall wooden masts eased steadily into view. *Sovereign Sun* held the wind side clean, with *Silver Tern* gliding neatly beside her. *Ironbreaker* and *Stormhound* closed in from the north, while *Sea Pine* slipped along Sunken Crown's hidden rock ledges with the neutral island fishing boats trailing right behind her.
 
 *Tick. Tock. Tick. Tock.*
 
-L.A.N.G.L.E.Y. rested her freshly oiled left hand on damp cedar beside Yuuri, twin brass ear-vanes turning toward surf breaking against the island rocks.
+L.A.N.G.L.E.Y. rested her freshly oiled left hand on the damp cedar railing beside Yuuri. Her twin brass ear pieces turned smoothly toward the distant roar of waves breaking against the island rocks.
 
 **LANGLEY:** "Fifteen years, four months, and eleven days since we cleared that reef, Yuuri. All twelve of you made it back to the rock."
 
-Yuuri closed her fingers inside her indigo pocket over the tarnished brass four-pointed compass star Mara had pressed into her palm on those wet stairs. Beside her, Queen Yuuka lifted her chin as the first shuttered signal lantern blinked bright green far off the northern shoals.
+Yuuri slid her hand into her dark blue coat pocket, closing her fingers tightly around the tarnished brass four-pointed compass star Mara had pressed into her palm on those wet stairs. Beside her, Queen Yuuka lifted her chin as the first shuttered signal lantern blinked bright green far off the northern shoals.
 
 **Yuuri:** "We did, Langley. And this time, nobody gets left behind in the smoke."
 
-Cold morning wind filled *Blue Heron*'s indigo mainsail as daylight broke over Beacon Isle.
+Cold morning wind filled *Blue Heron*'s indigo main sail as daylight broke over Beacon Isle.

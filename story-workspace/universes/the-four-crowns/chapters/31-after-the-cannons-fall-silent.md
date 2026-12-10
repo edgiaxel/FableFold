@@ -2,89 +2,115 @@
 
 ### March 6, Port Aurelia Drydocks, Solvara
 
-Pine resin and charred oak drifted across Graving Dock Two as shipwrights swung adzes inside the stripped hull of HIS *Gilded Stag*. Three weeks after Lantern Strait's fire ships, the sixty-four-gun ship sat on greased blocks with her blackened mizzen timbers stacked along the stone steps, while thirty-eight burned crewmen still waited inside the sail-loft burn ward.
+The sharp smell of fresh pine sap and burned oak hung over Graving Dock Two. Inside the drained stone basin, shipbuilders swung heavy hand axes against the stripped hull of HIS *Gilded Stag*.
 
-Logistics Minister Yuusei stood on the catwalk with a ledger under her left arm and a chipped tin mug of roasted barley-and-chicory in her right, chalk smudging her navy sleeve.
+Three weeks after the fire ships of Lantern Strait, the sixty-four-gun warship sat propped on greased wooden blocks. Her blackened back-mast timbers lay stacked along the stone steps, while thirty-eight burned crewmen still recovered inside the sail-loft burn ward across the yard.
 
-Yard Foreman Gareth Cole climbed the ramp wiping sawdust from his brow.
+Logistics Minister Yuusei stood on the raised wooden walkway above the dock. She held a thick supply book under her left arm and a chipped tin mug of roasted barley-and-chicory in her right hand, white chalk smudging her navy sleeve.
 
-**Gareth:** "Six weeks on the mizzen frame, Minister, if the river mills send dry oak. If contractors try slipping green plank past my gate again, I am dumping their carts in the basin."
+Yard Foreman Gareth Cole climbed the ramp, wiping sawdust off his brow.
 
-**Yuusei:** "Strike their names off the Admiralty tender roll before you drown the horses, Gareth."
+**Gareth:** "Six weeks to rebuild the back mast frame, Minister. That's if the river mills send dry oak."
 
-Along Pier Four, cranes groaned as stevedores slung sacks of winter wheat, salted peas, and lamp oil into *Golden Sheaf*, *Red Plough*, *Solmere Harvest*, and six chartered barques.
+**Yuusei:** "And if they don't?"
 
-**Yuusei:** "Leave Pier Six's powder hoists idle. Put both gangs on the grain lighters before the ebb. Ironhaven's bins are scraping planks, and Sora Bay still has forty roofs open."
+**Gareth:** "If those suppliers try slipping wet green wood past my gate again, I'm dumping their carts into the basin."
 
-Two crimson-coated clerks walking past the ropewalk muttered loud enough for the breeze to carry up, complaining that Solvara was feeding yesterday's enemies while its own ships sat half-masted.
+**Yuusei:** "Strike their names off the navy supply list before you drown the horses, Gareth."
 
-**Yuusei:** "Let them talk, Gareth. Hungry harbors breed privateers; fed harbors pay honest dues. Lady Vance and I walked the reformed Admiralty Council through that math yesterday, and half the admirals looked as though I had served them tarred hemp."
+Gareth snorted. Along Pier Four, tall wooden cranes groaned as dockworkers swung sacks of winter wheat, salted peas, and lamp oil into *Golden Sheaf*, *Red Plough*, *Solmere Harvest*, and six hired cargo ships.
 
-Gareth laughed once and trotted down to the cranes.
+**Yuusei:** "Leave the gunpowder lifts on Pier Six idle today. Put both work crews on the grain boats before low tide."
 
-Sharp heels clicked along the granite wall behind the ropery. Imperial Intelligence Director Yuume stepped onto the catwalk in plain black wool with a waxed satchel under her arm. She glanced down at *Gilded Stag*'s scorched ribs, jaw tightening briefly before she faced Yuusei.
+**Gareth:** "Both crews? The yard clerks will complain about the empty powder sheds."
+
+**Yuusei:** "Let them. Ironhaven's grain bins are scraping bare boards, and Sora Bay still has forty houses with open roofs."
+
+Down along the rope shed, two red-coated clerks walked past muttering loud enough for the breeze to carry their words up. They complained that Solvara was feeding yesterday's enemies while its own warships sat half-masted.
+
+Gareth frowned down at them.
+
+**Gareth:** "You hear that every morning, Minister. Doesn't it get under your skin?"
+
+**Yuusei:** "Let them talk. Hungry ports breed sea raiders, Gareth. Fed ports pay honest trade fees."
+
+**Gareth:** "Try explaining that to the old admirals."
+
+**Yuusei:** "Lady Vance and I walked the reformed Admiralty Council through that exact math yesterday. Half of them looked like I'd served them tarred rope."
+
+Gareth laughed once and jogged back down toward the cranes.
+
+Sharp heels clicked along the stone wall behind the rope shed. Imperial Intelligence Director Yuume stepped onto the walkway in plain black wool with a waxed leather bag under her arm. She glanced down at *Gilded Stag*'s burned ribs, her jaw tightening briefly before she faced Yuusei.
 
 **Yuume:** "You look half-dead."
 
-**Yuusei:** "Good morning to you too."
+**Yuusei:** "Good morning to you too. Hold out your cup."
 
-Yuusei poured half her barley-chicory into a spare tin cup. Yuume swallowed once and winced.
+Yuusei poured half her roasted barley drink into a spare tin mug. Yuume took one swallow and winced.
 
-**Yuume:** "Still tastes like boiled rigging."
+**Yuume:** "Still tastes like boiled ship rope."
 
-**Yuusei:** "What came down from Solmere?"
+**Yuusei:** "It's hot and it keeps me awake. What came down from Solmere?"
 
-Yuume leaned against the rail, facing Pier Four's grain barques.
+Yuume leaned on the railing, looking out at Pier Four's grain ships.
 
 **Yuume:** "Lord Cassian Vane died two nights ago."
 
-Adzes knocked hollow beats below. Yuusei lowered her mug, watching gulls wheel past the sheerlegs.
+Below them, shipbuilders' axes knocked steady hollow beats against the oak. Yuusei lowered her mug and watched gulls circle past the tall cranes.
 
-**Yuume:** "In his west-wing chambers under guard, lungs giving out near three in the morning. He left a sealed sheet for the Privy Council clerks."
+**Yuusei:** "March fourth. How?"
 
-A thin line pinched between Yuume's brows. Eight years earlier, Vane had pulled her from a damp customs desk; she had helped strip his seal anyway.
+**Yuume:** "In his west-wing rooms under guard. His lungs gave out near three in the morning. He left a sealed letter for the Privy Council clerks."
 
-**Yuume:** "Wrote that four equal crowns will hold ten years before a bad harvest or an ambitious admiral breaks the table. Regretted *Vanguard Spire* only because Holt botched the timing. Never recanted a word."
+A thin crease pinched between Yuume's brows. Eight years earlier, Vane had pulled her out of a damp customs office; last month, she had helped strip his seal away anyway.
 
-**Yuusei:** "At least he died consistent. And Holt?"
+**Yuusei:** "Did he ask for anything at the end?"
 
-**Yuume:** "In the Citadel stockade under guard. *Red Bastion*'s officers already signed depositions on the quarry powder and tarred hulls. Court-martial opens on the nineteenth, and even Crimson Bench lords refuse to defend him."
+**Yuume:** "No. He wrote that four equal crowns will hold ten years before a bad harvest or an ambitious admiral breaks the table. He only regretted *Vanguard Spire* because Holt messed up the timing. Never took back a word."
 
-Across the lane, a surgeon's mate stepped from the burn ward carrying stained linen.
+**Yuusei:** "At least he died true to who he was. What about Holt?"
 
-**Yuusei:** "Two hundred seventy-seven dead on *Vanguard Spire* and thirty-eight burned on *Gilded Stag*. Did Aldric sign the constitutional checks?"
+**Yuume:** "Locked in the Citadel prison under guard. *Red Bastion*'s officers already signed sworn statements about the quarry gunpowder and the tarred hulls."
 
-Yuume drew a stiff parchment stamped with crimson wax and two bronze counter-seals.
+**Yuusei:** "Anyone trying to save him?"
 
-**Yuume:** "Last night while Lady Vance waited outside. No Privy Council war order or blockade writ holds force without counter-signatures from both the reformed Admiralty Council and the Treasury Bench."
+**Yuume:** "His military trial opens on the nineteenth. Even the Crimson Bench lords refuse to defend him."
 
-Yuusei checked the supply-audit lines.
+Across the lane, a doctor's helper stepped out of the burn ward carrying stained linen bandages.
 
-**Yuusei:** "He kept my inspection clause intact."
+**Yuusei:** "Two hundred seventy-seven dead on *Vanguard Spire* and thirty-eight burned on *Gilded Stag*. Did Aldric sign the new legal limits?"
 
-**Yuume:** "Elara threatened to walk out with the Harbor Lords if court lawyers cut a comma. Congratulations, Councilor. Four-hour hemp-tariff debates await you."
+Yuume pulled a stiff parchment stamped with crimson wax and two bronze counter-seals from her bag.
 
-**Yuusei:** "Beats counting shrouds for farmboys."
+**Yuume:** "Last night while Lady Vance waited outside. No Privy Council war order or blockade order holds legal weight without second signatures from both the reformed Admiralty Council and the Treasury Bench."
 
-She returned the sheet and squinted past the breakwater, where HIS *Sovereign Sun* rode with caulking stages along her hull.
+Yuusei checked the supply-check lines near the bottom.
 
-**Yuusei:** "Owen Thorne asked for canvas this morning, so Yuuna is not aboard."
+**Yuusei:** "He kept my inspection rule intact."
 
-**Yuume:** "She handed her patrol rolls to Thorne yesterday, took a plain cutter with no admiral's flag, and sailed south for Port Brass."
+**Yuume:** "Elara threatened to walk out with the Harbor Lords if palace lawyers cut a single comma. Congratulations, Councilor. Four-hour hemp-tax debates are waiting for you."
 
-Yuusei's hand stilled on the rail.
+**Yuusei:** "Beats counting burial cloths for farmboys."
+
+She handed the parchment back and squinted past the harbor wall, where HIS *Sovereign Sun* rode at anchor with wooden repair platforms hanging along her hull.
+
+**Yuusei:** "Owen Thorne asked for sailcloth this morning, so Yuuna isn't on board."
+
+**Yuume:** "She handed her patrol lists to Thorne yesterday, took a plain small sailboat with no admiral's flag, and sailed south for Port Brass."
+
+Yuusei's hand stilled on the railing.
 
 **Yuusei:** "She went to see Yuura."
 
 **Yuume:** "She went to stand beside nineteen graves from Sable Shoals. Nobody else could run that errand for her."
 
-*Yuume finished the bitter brew and set the tin cup on the rail.*
+*Yuume finished the bitter drink and set the tin mug on the railing.*
 
-**Yuume:** "And I have no idea whether Yuura will even speak to her."
+**Yuume:** "And I have no idea if Yuura will even speak to her."
 
-Below, shipwrights lifted a pale oak beam against *Gilded Stag*'s stern. Yuusei tucked her ledger under her arm.
+Below, shipbuilders lifted a pale oak beam against the back of *Gilded Stag*. Yuusei tucked her supply book under her arm.
 
-**Yuusei:** "Then we let them take as long as they need. Come help me audit *Golden Sheaf*'s wheat before the millers short Ironhaven."
+**Yuusei:** "Then we let them take as long as they need. Come help me check *Golden Sheaf*'s wheat before the millers shortchange Ironhaven."
 
 ---
 
@@ -92,192 +118,226 @@ Below, shipwrights lifted a pale oak beam against *Gilded Stag*'s stern. Yuusei 
 
 Cold morning light slanted across the black marble floor of Veloria's Maritime High Tribunal.
 
-From the Consular bench, First Consul Yuumi watched bailiffs lift the crimson velvet Senate collar from Magistrate Pietro Valen's shoulders. Valen kept his chin high and his mouth bloodless. Beside him stood his chief clerk, Factor Ugo Marini, staring at the tiles as the Chief Magistrate closed his ledger.
+From the Consular bench, First Consul Yuumi watched court guards lift the red velvet Senate collar off Magistrate Pietro Valen's shoulders. Valen kept his chin high and his mouth pale and tight. Beside him stood his chief clerk, Factor Ugo Marini, staring at the floor tiles as the Chief Magistrate closed his record book.
 
-**Chief Magistrate:** "For funding unmarked vessels out of Gullsrest Harbor, rigging war-risk rates through Vault Four blind trusts, and conspiring against the Consular seal, Pietro Valen and Ugo Marini are stripped permanently of Senate seat, civic vote, and port brokerage."
+**Chief Magistrate:** "For funding unmarked ships out of Gullsrest Harbor, rigging shipping insurance prices through Vault Four secret accounts, and plotting against the Consular seal, Pietro Valen and Ugo Marini are stripped permanently of their Senate seat, voting rights, and port trading license."
 
-A low rumble moved through the rear gallery, where Captains' Guild skippers and dockworkers leaned over the rail. Beside Yuumi, Chancellor Yuuko kept Master Auditor Lorenzo Bell's bound ledger open on her lap, checking every clause.
+A low rumble moved through the back gallery, where Captains' Guild captains and dockworkers leaned over the rail. Beside Yuumi, Chancellor Yuuko kept Master Auditor Lorenzo Bell's bound account book open on her lap, checking every line.
 
-**Chief Magistrate:** "Pietro Valen shall serve ten years on Salt Keep Isle, and Ugo Marini seven. House Valen's Vault Four liquid bullion and six seized hulls pass to the Treasury to fund Thalassia's share of the Charter of the Open Current relief pool."
+**Chief Magistrate:** "Pietro Valen will serve ten years on Salt Keep Isle, and Ugo Marini seven years. House Valen's Vault Four gold and silver and six seized ships pass to the Treasury to fund Thalassia's share of the Charter of the Open Current relief pool."
 
-As guards took his elbows, Valen glanced once toward the Consular bench with cold patrician disdain.
+As guards took his arms, Valen looked once toward the Consular bench with cold noble contempt.
 
-**Valen:** "Enjoy the guild applause while grain is cheap, Consul. By autumn, Veloria's merchants will remember who kept foreign clerks out of our books."
+**Valen:** "Enjoy the guild applause while grain is cheap, Consul. By autumn, Veloria's merchants will remember who kept foreign inspectors out of our books."
 
-Iron doors closed behind him. In the east patrician gallery, twelve gray-haired heads of old banking houses sat motionless with folded arms.
+**Yuumi:** "They'll remember who paid raiders to sink their grain ships, too."
 
-Twenty minutes later, Yuumi and Yuuko walked down the marble arcade toward Port Master Matteo Corvi's harbor barge bound for Port Brass. Near the bronze arch, Senator Giacomo Rossi stepped smoothly from a column, cloak spotless.
+Iron doors closed behind him. In the east noble gallery, twelve gray-haired heads of old banking families sat motionless with folded arms.
 
-**Rossi:** "Valen earned Salt Keep, First Consul. Still, I wonder whether your auditors measured how fast merchant bullion flees a lagoon when senators watch private vaults opened by decree."
+Twenty minutes later, Yuumi and Yuuko walked down the covered marble walkway toward Port Master Matteo Corvi's harbor boat bound for Port Brass. Near the bronze arch, Senator Giacomo Rossi stepped out from behind a pillar in a spotless cloak.
 
-**Yuumi:** "That bullion came from insuring grain ships with one hand and hiring raiders to burn them with the other, Senator."
+**Rossi:** "Valen earned Salt Keep, First Consul. No argument there."
 
-**Rossi:** "Honest houses resent a nine-percent war-risk cap and foreign solstice audits. Enjoy spring, Yuumi. Autumn elections come fast, and our benches will remember every line you signed."
+**Yuumi:** "Then you're waiting in a drafty hall for nothing, Senator."
 
-He inclined his head and strolled back into the gallery. Yuuko frowned as she stepped into the rocking barge behind Corvi.
+**Rossi:** "Not quite. I wonder if your auditors measured how fast merchant gold leaves a lagoon when senators watch private vaults opened by government order."
 
-**Yuuko:** "He still holds thirty-two votes in the lower chambers, Yuumi. Thirty-eight if freight margins tighten."
+**Yuumi:** "That gold came from insuring grain ships with one hand and hiring raiders to burn them with the other, Senator."
 
-**Yuumi:** "I know the tally. We did not sign the Charter to buy myself a quiet autumn. Let them run on thirty-percent premiums and unmarked brigantines."
+**Rossi:** "Honest houses resent a nine-percent insurance cap and foreign solstice checks. Enjoy spring, Yuumi. Autumn elections come fast, and our benches will remember every line you signed."
 
-Two hours later, sharp winter wind off the Southern Pearl Current carried spray across Port Brass's gray harbor wall.
+He nodded once and strolled back into the gallery. Yuuko frowned as she stepped into the rocking harbor boat behind Corvi.
 
-Thirty yards from the surf stood a fresh pale-stone marker at the cemetery edge, listing nineteen names under *November 28, Year 412*: *Bosun's Mate Rocco*, *Topman Beppo*, and seventeen others from TRV *Bronze Ledger* and TRV *Silver Tern*. Dried orange peel and a brass button rested along the plinth.
+**Yuuko:** "He still holds thirty-two votes in the lower chambers, Yuumi. Thirty-eight if shipping profits get tight."
 
-Yuumi halted inside the iron gate and caught Yuuko's sleeve so both kept respectful distance. Near a bent cypress waited First Lieutenant Clara Bellini, keeping her scarred left forearm tucked inside her coat. Ahead by the stone stood two women, three paces apart.
+**Yuumi:** "I know the count. We didn't sign the Charter to buy me an easy autumn."
 
-Yuuna wore a plain unbraided dark pea-coat, bareheaded in the salt gusts, stripped of crimson sash or lace. Three paces right stood Grand Commodore Yuura in her patched teal coat, hands buried deep in her pockets. Neither smiled, and neither reached across the gap.
+**Yuuko:** "Thirty-eight votes can still slow down the relief payments."
 
-Yuuna knelt stiffly on wet gravel, laid a sprig of coastal rosemary beside the carved names, and stood. After several wind-filled breaths, Yuura knelt in turn and placed her own sprig three inches from Yuuna's, her fingers lingering briefly over Beppo's name before she rose to face the gray swells.
+**Yuumi:** "Then let them campaign on thirty-percent insurance fees and unmarked raider ships. Let's see how the docks vote."
 
-Yuuna spoke a few low words the wind tore away. Yuura answered in one brief sentence without shifting her eyes from the outer buoy. Yuuna dipped her head once to the stone, turned without waiting for absolution, and walked down the steps toward a plain Solvaran cutter at the jetty.
+Two hours later, sharp winter wind off the Southern Pearl Current carried sea spray over Port Brass's gray harbor wall.
+
+Thirty yards back from the surf stood a fresh pale-stone marker at the cemetery edge. Under *November 28, Year 412*, nineteen names were carved into the stone: *Bosun's Mate Rocco*, *Topman Beppo*, and seventeen others from TRV *Bronze Ledger* and TRV *Silver Tern*. Dried orange peel and a single brass button rested along the stone base.
+
+Yuumi stopped inside the iron gate and caught Yuuko's sleeve so both kept a respectful distance. Near a bent cypress tree waited First Lieutenant Clara Bellini, keeping her scarred left forearm tucked inside her coat.
+
+Ahead by the stone stood two women, three paces apart.
+
+Yuuna wore a plain dark wool sailor coat with no gold braid, bareheaded in the salt gusts, stripped of red sash or lace. Three paces right stood Grand Commodore Yuura in her patched teal coat, hands buried deep in her pockets. Neither smiled, and neither reached across the gap.
+
+Yuuna knelt stiffly on the wet gravel, laid a sprig of coastal rosemary beside the carved names, and stood up. After several wind-filled breaths, Yuura knelt in turn and set her own sprig three inches from Yuuna's. Her fingers lingered briefly over Beppo's name before she rose to face the gray waves.
+
+Yuuna spoke a few quiet words the wind tore away. Yuura answered in one short sentence without looking away from the outer harbor marker. Yuuna bowed her head once to the stone, turned without waiting for forgiveness, and walked down the steps toward a plain Solvaran sailboat at the dock.
 
 **Yuuko:** "They barely spoke."
 
-**Yuumi:** "Nineteen sailors still lie under that hill, Yuuko. If Yuura embraced her today, it would ring false to both of them."
+**Yuumi:** "Nineteen sailors still lie under that hill, Yuuko. If Yuura hugged her today, it would feel fake to both of them."
 
-As the cutter's sail cleared the mole, Yuura walked up the path with Clara Bellini behind her, cheeks reddened by wind and eyes older than twenty-seven.
+As the sailboat cleared the stone seawall, Yuura walked up the path with Clara Bellini behind her. Her cheeks were red from the wind, and her eyes looked older than twenty-seven.
 
 **Yuura:** "First Consul. Yuuko. Did Valen lose his collar?"
 
-**Yuumi:** "Ten years on Salt Keep, and his Vault Four bullion opens the widows' relief chest Monday."
+**Yuumi:** "Ten years on Salt Keep, and his Vault Four gold opens the widows' relief fund Monday."
 
-**Yuura:** "Beppo's mother lives three alleys behind the sailmakers' dock. Keep her stipend clear of Senate clerks."
+**Yuura:** "Beppo's mother lives three alleys behind the sailmakers' dock. Keep her support payment clear of Senate clerks."
 
-**Yuuko:** "Line one, Yuura. First payout leaves at nine."
+**Yuuko:** "Line one on my list, Yuura. First payout leaves at nine sharp."
 
-Yuura glanced once back at the two green sprigs trembling beside the stone, then walked toward Port Brass's wharves where *Silver Tern*'s new topmast stood pale against gray cloud.
+Yuura looked back once at the two green sprigs trembling beside the stone, then walked toward Port Brass's docks, where *Silver Tern*'s pale new upper mast rose against the gray clouds.
 
 ---
 
 ### March 15, Ironhaven Archive Wing, Veyr
 
-Thawing snow dripped past the stone lancets of Ironhaven's eastern archive wing, ticking against the granite sill.
+Melting snow dripped past the tall narrow stone windows of Ironhaven's eastern archive wing, ticking against the granite sill.
 
-Down in Frostgate Sound, harbor ice had cracked around three foreign relief barques riding deep at the timber wharves: one under Solvara's crimson pennant, two under Amahara's indigo heron. Stevedores stacked rye sacks onto carts without a single garrison bayonet on the pier, and the morning broadsheet beside Yuurei's inkstand reported bread down two copper bits since Tuesday.
+Down in Frostgate Sound, harbor ice had cracked around three foreign relief ships sitting low at the timber docks: one flying Solvara's red flag, two flying Amahara's dark blue heron. Dockworkers stacked rye sacks onto carts without a single armed garrison soldier on the pier.
 
-Yuurei sat at a plain pine desk in slate-gray wool bare of Chancellery braid, trimming a goose quill calmly.
+Beside Yuurei's inkstand lay the morning news sheet, reporting bread down two copper coins since Tuesday. Yuurei sat at a plain pine desk in slate-gray wool bare of Chancellery braid, trimming a goose-feather pen.
 
-Two days earlier, Veyr's military court had sentenced High General Rurik Durn to lifetime fortress detention inside Kestrel Rock. Retired garrison officers still pasted bitter pamphlets along West Battery claiming Durn had only guarded the strait.
+Two days earlier, Veyr's military court had sentenced High General Rurik Durn to lifetime detention inside the fortress on Kestrel Rock. Retired garrison officers still pasted bitter pamphlets along West Battery claiming Durn had only guarded the strait.
 
-Clerk Anders knocked softly and placed a parchment tied with blue-and-iron Assembly ribbons beside Yuurei's inkstand.
+Clerk Anders knocked softly and placed a rolled parchment tied with blue-and-iron Assembly ribbons beside Yuurei's inkstand.
 
-**Anders:** "The parliamentary verdict, Lady Yuurei. King Henrik asked me to bring it directly."
+**Anders:** "The parliamentary verdict, Lady Yuurei. King Henrik asked me to bring it myself."
 
-She slit the gray wax and read calmly. The Assembly recorded both halves of her winter on the permanent roll: her December fourteenth disclosure of Crossing Seven, fourteen degrees twenty-two minutes east, and the twelve sailors drowned aboard TRV *Pearl Finch*; beside it, her open surrender of the Iron Seal, Korvath's Year 397 Pact minutes, and King Henrik III's intervention.
+**Yuurei:** "Thank you, Anders. Did the chamber finish late?"
 
-She was spared prison, yet permanently barred from holding the Chancellery seal, any Crown ministry, or an Assembly seat, permitted instead to reside in Ironhaven's quiet eastern archive wing as a private historical advisor.
+**Anders:** "Past eleven, my lady. It got loud near the end."
 
-Yuurei weighted the folded roll beneath a basalt stone.
+Yuurei slit the gray wax and read through the sheet. The Assembly had placed both halves of her winter on the permanent record: her December fourteenth leak of Crossing Seven, fourteen degrees twenty-two minutes east, and the twelve sailors drowned aboard TRV *Pearl Finch*; beside it, her open surrender of the Iron Seal, Korvath's Year 397 Pact minutes, and King Henrik III's intervention.
 
-**Yuurei:** "Cleanly drafted. Henrik leaves no muddy clauses behind."
+She was spared prison, yet permanently barred from holding the Chancellery seal, any Crown ministry, or an Assembly seat. Instead, she was permitted to stay in Ironhaven's quiet eastern archive wing as a private historical advisor.
 
-**Anders:** "Old Halvor shouted Deputy Arvid hoarse over the lifetime ban, my lady."
+Yuurei weighted the folded roll under a dark basalt stone.
 
-**Yuurei:** "Halvor remembers the bread, and Arvid remembers the broken oath. Ironhaven needs both men. Send my harbor guests up when they arrive, Anders."
+**Yuurei:** "Well written. Henrik leaves no muddy loopholes behind."
 
-After Anders left, Yuurei walked to the tall window overlooking the thawing bay. Off the breakwater sat VDN *Ironbreaker*, yards squared crisp against the mist; Commander Yuuki now led Veyr's reformed Northern Fleet under parliamentary charter, with Flag Lieutenant Soren Lind grumbling over joint-patrol codebooks.
+**Anders:** "Old Halvor shouted himself hoarse at Deputy Arvid over the lifetime ban, my lady."
 
-Closer in across the muddy barracks yard, Marshal Yuusha paced forty recruits beside Sergeant Bram Halvorsen and Corporal Tove, sling gone, rolling her healing left shoulder smoothly before tossing a practice pike into a recruit's hands.
+**Yuurei:** "Halvor remembers the winter bread, and Arvid remembers the broken oath. Ironhaven needs both men. Send my harbor guests up when they arrive, Anders."
 
-Footsteps sounded along the stone hall. Queen Yuuka entered in a dark indigo cloak flecked with wet sleet, hair pinned without a diadem, followed by Chancellor Yuuko carrying a wrapped parcel.
+After Anders left, Yuurei walked to the tall window overlooking the thawing bay. Off the breakwater sat VDN *Ironbreaker*, her sail beams lined up straight against the mist. Commander Yuuki now led Veyr's reformed Northern Fleet under a parliamentary charter, with Flag Lieutenant Soren Lind grumbling over joint-patrol signal books.
 
-Yuurei inclined her head toward the scarred oak table, where an iron pot of dark winter tea steamed beside three stoneware cups.
+Closer in across the muddy barracks yard, Marshal Yuusha drilled forty recruits beside Sergeant Bram Halvorsen and Corporal Tove. Her arm sling was gone; she rolled her healing left shoulder before tossing a practice spear into a recruit's hands.
 
-**Yuurei:** "Your Majesty. Chancellor. Thank you for climbing the east stair."
+Footsteps sounded down the stone hall. Queen Yuuka entered in a dark indigo cloak flecked with wet sleet, her hair pinned with no crown, followed by Chancellor Yuuko carrying a wrapped parcel.
 
-Yuuka laid her cloak over a chair and sat. Yuuko seated herself opposite Yuurei without leaning back. Neither offered pleasantries. Yuurei poured three cups cleanly and folded her hands beside her saucer.
+Yuurei nodded toward the scarred oak table, where an iron pot of dark winter tea steamed beside three stoneware cups.
 
-**Yuuka:** "King Henrik showed us the Assembly's verdict before our ship loaded water. He asked whether Amahara wished to object to the clemency."
+**Yuurei:** "Your Majesty. Chancellor. Thank you for climbing the east stairs."
+
+Yuuka laid her cloak over a chair and sat. Yuuko sat opposite Yuurei without leaning back. Neither offered small talk. Yuurei poured three cups and folded her hands beside her saucer.
+
+**Yuuka:** "King Henrik showed us the Assembly's verdict before our ship loaded water. He asked if Amahara wanted to object to the mercy."
 
 **Yuurei:** "And your answer?"
 
-**Yuuka:** "A stone cell would not bring Kenzo and Renji home to Sora Bay, or lift *Pearl Finch* off the shoals. I also told him I burned our Whitecliff routing schedule the night Yuuko proved the leak, and I have not forgotten a single line."
+**Yuuka:** "A stone cell won't bring Kenzo and Renji home to Sora Bay, or lift *Pearl Finch* off the rocks."
 
-**Yuurei:** "Nor should you, Yuuka. I traded a sworn trust for winter rye. Ironhaven ate, and twelve sailors died in cold water."
+**Yuurei:** "That's more than I expected, Yuuka."
 
-Yuuko untied her hemp cord and laid a thick, blank black-leather ledger squarely beside Yuurei's cup.
+**Yuuka:** "Don't mistake it for forgiveness. I also told him I burned our Whitecliff route schedule the night Yuuko proved the leak, and I haven't forgotten a single line."
 
-**Yuuko:** "I spent two weeks trying to balance four hundred fed families against twelve drowned sailors, adjusted for Durn's coup. Trust refuses to behave like a shipping manifest."
+**Yuurei:** "You shouldn't, Yuuka. I traded a sworn trust for winter rye. Ironhaven ate, and twelve sailors died in freezing water."
+
+Yuuko untied the hemp string around her parcel and set a thick, blank black-leather book beside Yuurei's cup.
+
+**Yuuko:** "I spent two weeks trying to weigh four hundred fed families against twelve drowned sailors, with Durn's coup stacked on top. Trust doesn't balance out like a cargo list."
 
 **Yuurei:** "No. It never did."
 
-**Yuuko:** "That book is blank because neither of us can write you a clean balance today. It will take years to earn back what broke in December, if it ever mends completely."
+**Yuuko:** "That book is blank because neither of us can write you a clean balance today. It'll take years to earn back what broke in December, if it ever mends all the way."
 
-Melting snow ticked along the sill. No hidden drawer waited beneath Yuurei's desk now, and no courteous half-truth stood between her and the women she had once known by lantern light.
+Melting snow ticked along the sill. No hidden drawer waited under Yuurei's desk now, and no polite half-truth stood between her and the women she had once known by lantern light.
 
-*She bowed her head slightly, touching the blank binding once before withdrawing her hand.*
+*She bowed her head slightly, touched the blank leather cover once, and drew her hand back.*
 
-**Yuurei:** "Then let the years measure it honestly. Sitting across from your distance in daylight is lighter than carrying another clean lie for a crown."
+**Yuurei:** "Then let the years measure it honestly. Sitting across from your distance in daylight is lighter than carrying another polished lie for a crown."
 
-Yuuka studied her for three quiet seconds, then took a slow sip of dark tea. Yuuko followed, mouth firm yet free of fury.
+Yuuka studied her for three quiet seconds, then took a slow sip of dark tea. Yuuko followed, her mouth firm yet free of anger.
 
 **Yuuka:** "We sail on the evening tide for Hoshizora. When the central archive opens next spring, send your catalog notes under your own name."
 
 **Yuurei:** "I will, Your Majesty. Fair winds south."
 
-When the oak door latched quietly behind them, Yuurei sat beside her cooling cup and the blank ledger, feeling a quiet, honest relief settle across her shoulders.
+When the oak door latched behind them, Yuurei sat beside her cooling cup and the blank book, feeling a quiet, honest relief settle over her shoulders.
 
 ---
 
 ### March 20, Cedar Palace, Hoshizora, Amahara
 
-Spring rain washed Hoshizora's cedar eaves before dawn, leaving the hillside sharp with pine resin and salt.
+Spring rain washed Hoshizora's cedar eaves before dawn, leaving the hillside sharp with pine sap and sea salt.
 
-Inside the Council of Houses, seventeen clan banners hung straight along pale plaster. Queen Yuuka sat on the cypress dais in indigo silk as Lord Katsuro Mori knelt and laid his carved cedar baton cleanly on the floor between them.
+Inside the Council of Houses, seventeen clan banners hung straight along pale plaster walls. Queen Yuuka sat on the low cypress platform in dark indigo silk as Lord Katsuro Mori knelt and laid his carved cedar baton on the floor between them.
 
-**Mori:** "Your Majesty, I resign my seat on the Council of Houses before the noon bell."
+**Mori:** "Your Majesty, I'm resigning my seat on the Council of Houses before the noon bell."
 
-Reformist lords stirred along the mats, and Kenji Sato shifted beside the screen. Yuuka raised two fingers for quiet.
+Reformist lords stirred along the mats, and Kenji Sato shifted beside the screen. Yuuka lifted two fingers for quiet.
 
 **Yuuka:** "Speak plainly on the floor, Lord Mori."
 
-**Mori:** "Article Four admits foreign patrol sloops inside our outer currents on rotation. I fought beside Lord Takeda when foreign frigates probed our coves thirty years ago. Opening our tide lines leaves our grandchildren exposed the first winter an emperor forgets his seal."
+**Mori:** "Article Four lets foreign patrol ships into our outer sea lanes on rotation. I fought beside Lord Takeda when foreign warships tested our coves thirty years ago. Opening our sea lanes leaves our grandchildren unprotected the first winter an emperor forgets his seal."
 
-**Yuuka:** "Without those sub-thirty-two-gun rotations, Sora Bay and the outer chains stay prey to whichever hidden syndicate buys a seal next."
+**Yuuka:** "Without those shared patrols by smaller warships under thirty-two guns, Sora Bay and the outer chains stay prey to whichever hidden group buys a seal next."
 
-**Mori:** "I understand your bargain, Majesty. I simply cannot put my clan's seal beneath it in good conscience. Better I resign openly than poison every vote from behind a fan."
+**Mori:** "I understand your bargain, Your Majesty. I simply can't put my clan's seal under it in good conscience. Better that I resign openly than poison every vote from behind a fan."
 
-He bowed low, rose cleanly, and walked out through the cedar doors. No one cheered. Yuuka stared at the solitary cedar baton, reminded sharply that open rule carried honest dissent beside every hard choice.
+He bowed low, rose, and walked out through the cedar doors. Nobody cheered. Yuuka stared at the lone cedar baton on the floor, reminded sharply that open rule brought honest disagreement beside every hard choice.
 
-Half an hour later, pale sun broke over the gravel outside the Sealed Scroll Vaults, where temple historians, Kenji Sato, and old Mei waited quietly. Before the iron-bound doors stood Archivist Yuuri holding Takeda's tarnished bronze key, beside Maritime Warden Yuunagi with a brass compass clasp pinned to her collar as Amahara's delegate to the Joint Strait Watch.
+Half an hour later, pale sun broke over the gravel outside the Sealed Scroll Vaults, where temple historians, Kenji Sato, and old Mei waited. In front of the iron-bound doors stood Archivist Yuuri holding Takeda's tarnished bronze key, beside Maritime Warden Yuunagi with a brass compass clasp pinned to her collar as Amahara's delegate to the Joint Strait Watch.
 
-**Yuuri:** "Lord Takeda's Year 406 confession lies open beside the Year 397 harbor rolls, nothing trimmed. Amahara deserves both truths: the regent who dragged children off a burning pier, and the frightened statesman who hid the raid to spare our islands war."
+**Yuuri:** "Lord Takeda's Year 406 confession lies open beside the Year 397 harbor rolls, nothing cut out."
+
+**Yuuka:** "Are the elders ready?"
+
+**Yuuri:** "Amahara deserves both truths: the regent who dragged children off a burning pier, and the frightened leader who hid the raid to spare our islands war."
 
 Yuuka touched Yuuri's fingers on the key.
 
 **Yuuka:** "Open the vaults."
 
-Yuuri turned the key. The bolt clacked back and two clerks swung the doors wide, spilling spring sunlight across shelves sealed since Year 397. Old Mei stepped inside behind the historians, dabbing her eyes, while Yuunagi walked uphill beside Yuuka and Yuuri toward the Sun Hall.
+Yuuri turned the key. The bolt clacked back, and two clerks swung the doors wide, spilling spring sunlight across shelves sealed shut since Year 397. Old Mei stepped inside behind the historians, dabbing her eyes, while Yuunagi walked uphill beside Yuuka and Yuuri toward the Sun Hall.
 
-**Yuunagi:** "Daichi rigged *Sea Pine* with four-flag lanterns this morning. First joint patrol sweeps past Sora Bay on April second. Half my crews grumble about sharing charts with Veyr skippers, and the other half are betting rice wine on who outsails whom."
+**Yuunagi:** "Daichi rigged *Sea Pine* with four-flag signal lanterns this morning. Our first joint patrol sweeps past Sora Bay on April second."
 
-**Yuuka:** "Warn Daichi not to lose my frigate before May."
+**Yuuri:** "How are your crews taking it?"
 
-Inside the airy Sun Hall, cedar shutters stood wide to Hoshizora Bay. Across a linen-draped table lay the engrossed Whitecliff vellum of the Charter of the Open Current, escorted under Alderman Gregor Falk's seal. Three wax impressions already weighted its foot: Solvara's crimson sun countersigned by Emperor Aldric V, Lady Elara Vance, and Logistics Minister Yuusei; Thalassia's teal galley stamped by First Consul Yuumi and Chancellor Yuuko; and Veyr's slate-gray anchor beneath King Henrik III's hand.
+**Yuunagi:** "Half grumble about sharing sea charts with Veyr captains, and the other half are betting rice wine on who outsails who."
 
-Beside the seal-brazier stood L.A.N.G.L.E.Y., blackened steel upright and porcelain faceplate angled toward the parchment. Her twin brass ear-vanes pivoted forward at Yuuka's step, ticking softly under the clerks' murmur.
+**Yuuka:** "Warn Daichi not to lose my warship before May."
 
-**LANGLEY:** "Four minutes past the half-hour, Queen Yuuka. I verified every clause against Mara Veylen's Free Current Compact twice. Thalassian scribes misspelled 'meridian' on page six."
+Inside the airy Sun Hall, cedar shutters stood wide open to Hoshizora Bay. Across a linen-draped table lay the formal Whitecliff parchment of the Charter of the Open Current, escorted under Alderman Gregor Falk's seal.
+
+Three wax seals already weighted its bottom edge: Solvara's crimson sun signed by Emperor Aldric V, Lady Elara Vance, and Logistics Minister Yuusei; Thalassia's teal ship stamped by First Consul Yuumi and Chancellor Yuuko; and Veyr's slate-gray anchor beneath King Henrik III's hand.
+
+Beside the brass wax warmer stood L.A.N.G.L.E.Y., blackened steel upright and porcelain face angled toward the parchment. Her twin brass ear-vanes pivoted forward at Yuuka's step, ticking softly under the clerks' murmur.
+
+**LANGLEY:** "Four minutes past the half-hour, Queen Yuuka. I checked every clause against Mara Veylen's Free Current Compact twice. Thalassian scribes misspelled 'meridian' on page six."
 
 **Yuuri:** "Did you mark it in red ink again?"
 
-**LANGLEY:** "Neat graphite. Crowns resent red ink, even when their spelling warrants confiscation."
+**LANGLEY:** "Neat pencil. Crowns resent red ink, even when their spelling deserves a fine."
 
-Her shuttered amber eyes narrowed as she gestured with a brass hand toward Mina of Sora Bay, wearing her cleanest indigo tunic with salt-chapped hands flat on the linen. Five months earlier she had stitched counterfeit flags inside a Gullsrest sail loft; today she stood square before four royal seals.
+L.A.N.G.L.E.Y.'s shuttered amber eyes narrowed as she gestured with a brass hand toward Mina of Sora Bay, wearing her cleanest indigo tunic with salt-chapped hands flat on the linen. Five months earlier she had stitched counterfeit flags inside a Gullsrest sail loft; today she stood before four royal seals.
 
 **Yuuka:** "Do the island councils stand behind Article One, Mina?"
 
-**Mina:** "Every elder from Sora Bay to Salt Arch read the broadsheets twice, Majesty. One equal seat at rebuilt Beacon Isle, open solstice tariff ledgers, and no warship over thirty-two guns in our channels without a fifth-seat vote. It gives us a voice nobody can lock away."
+**Mina:** "Every elder from Sora Bay to Salt Arch read the printed sheets twice, Your Majesty. One equal seat at rebuilt Beacon Isle, open solstice tax books, and no warship over thirty-two guns in our channels without a fifth-seat vote."
 
-Beside Yuuri and Yuunagi, Yuuka signed Amahara's name above the fourth line, melted deep indigo wax, and pressed the heron signet firm.
+**Yuuka:** "And you think it's enough?"
 
-*She held the brass stylus across the linen toward Mina.*
+**Mina:** "It gives us a voice nobody can lock away. That's more than we've had in a hundred years."
+
+Beside Yuuri and Yuunagi, Yuuka signed Amahara's name above the fourth line, melted deep indigo wax, and pressed the heron stamp down firm.
+
+*She held the brass pen across the linen toward Mina.*
 
 **Yuuka:** "Your turn, Councilor."
 
 Mina took the pen between scarred fingers, met L.A.N.G.L.E.Y.'s crisp nod, and wrote across the fifth line: *Mina of Sora Bay, for the Central Island Council*.
 
-L.A.N.G.L.E.Y. set Mara Veylen's bronze four-pointed star die beside warm amber wax. Mina pressed it straight down, lifting it to leave the four-pointed star gleaming beside Solvara's crimson, Thalassia's teal, Veyr's slate-gray, and Amahara's indigo in one open row.
+L.A.N.G.L.E.Y. set Mara Veylen's bronze four-pointed star stamp beside warm amber wax. Mina pressed it straight down and lifted it, leaving the four-pointed star gleaming beside Solvara's crimson, Thalassia's teal, Veyr's slate-gray, and Amahara's indigo in one open row.
 
-Outside the shutters, Hoshizora's harbor bell struck twelve iron notes across the bay. Below on sunlit water, a merchant barque dropped her foresail to catch the spring tide and stood cleanly out toward the open sea.
+Outside the shutters, Hoshizora's harbor bell struck twelve iron notes across the bay. Below on sunlit water, a trade ship dropped her front sail to catch the spring tide and glided out toward the open sea.

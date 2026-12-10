@@ -2,357 +2,405 @@
 
 ### Evening, Port Aurelia Admiralty Quarters
 
-Cold October fog pressed against the leaded windows of Port Aurelia's Admiralty quarters, carrying the brine of Red Spire Gulf and the sour reek of dockyard coal. Inside, two sea-chests stood open on the scrubbed pine floorboards beside a stack of brass-bound dispatch tubes.
+Cold October fog pressed tight against the tall glass windows of Port Aurelia's Admiralty quarters. Through the damp cracks came the sharp salt smell of Red Spire Gulf and the sour coal smoke of the royal shipyards.
 
-High Admiral Yuuna knelt by the larger chest, folding a spare crimson dress coat with rough, impatient strokes. At thirty, she packed like an officer who had spent half her life living out of canvas ditty-bags. Heavy wool stockings went into the corners, then her mahogany sextant case, a spare pair of oiled calfskin boots, and a bundle of plain white neckcloths.
+Inside, two heavy sea-chests stood open on the clean pine floorboards beside a neat stack of brass-trimmed message tubes.
 
-Across the scarred oak table, Imperial Intelligence Director Yuume sat perched on the edge of a straight-backed chair, one heeled leather boot swinging an inch above the floor. She flipped through a thick sheaf of parchment bound in crimson silk ribbon, her mouth pinched as if she had bitten into a sour quince.
+High Admiral Yuuna knelt by the bigger chest, folding a spare crimson dress coat with rough, impatient strokes. At thirty, she still packed like an officer who had spent half her life living out of canvas sailor bags. She stuffed thick wool socks into the corners, tucked in her wooden sun-measuring tool case, added a spare pair of oiled leather boots, and wedged in a bundle of plain white neck cloths.
 
-**Yuume:** "Fourteen pages of instructions, and not one word acknowledging that *Vanguard Spire* blew from the inside out."
+Across the scarred oak table, Imperial Intelligence Director Yuume perched on the edge of a straight-backed chair. One heeled leather boot swung an inch above the floor while she flipped through a thick stack of papers tied with crimson silk ribbon. Her mouth was pinched tight, as if she had just bitten into a sour lemon.
 
-**Yuuna:** "Vane wrote them after His Majesty overruled him. Did you expect an apology in gold leaf?"
+**Yuume:** "Fourteen full pages of orders, Yuuna. And not a single word admitting that *Vanguard Spire* blew up from the inside out."
 
-Yuuna dropped her boot-trees into the chest and stood, rolling tight shoulders beneath her plain wool waistcoat. Two days earlier, frail Emperor Aldric V had broken a month of quiet convalescence to read Queen Yuuka's open summit summons himself. With Port Aurelia's moderate shipping houses grumbling behind Lady Elara Vance and Amahara holding four living Solvaran witnesses, the Emperor had signed Solvara's acceptance over Lord Cassian Vane's sharp objection.
+**Yuuna:** "Lord Vane wrote them right after the Emperor overruled him. What did you expect, a gold-trimmed apology?"
 
-Vane had swallowed the defeat with his usual dry cough, then promptly dictated every clause the Solvaran delegation was permitted to utter at Whitecliff.
+Yuuna dropped her wooden boot shapers into the chest and stood up, rolling her stiff shoulders beneath her plain wool vest.
 
-**Yuume:** "Listen to Article Six. We demand immediate surrender of all nineteen survivors from Veloria, full financial indemnity for Captain Mercer's frigate, and permanent Solvaran inspection rights over neutral merchant hulls entering the Pearl Current."
+**Yuume:** "I expected at least half a line of honesty. Two days ago, Emperor Aldric V dragged himself out of a full month of bed rest just to read Queen Yuuka's open summit letter with his own eyes. You should have seen Vane's face when the old man picked up the royal pen."
 
-**Yuuna:** "Inspection rights over neutral hulls. Even Amahara's cedar barques would laugh us off the pier."
+**Yuuna:** "I heard about it from Lady Elara Vance's courier. Half the moderate shipping houses in Port Aurelia were already grumbling behind her back, and Amahara is sitting on four living Solvaran witnesses. His Majesty didn't have much choice."
 
-**Yuume:** "Vane knows Veloria will refuse. He wants the summit to break apart before November so Rear Admiral Holt can sail out of Cinder Point looking like the aggrieved party."
+**Yuume:** "Vane still fought him for an hour before His Majesty signed Solvara's acceptance. Then Vane swallowed his defeat with that dry little cough of his, walked straight back to his office, and wrote out every single rule we're allowed to say out loud at Whitecliff."
 
-Yuume closed the crimson-bound brief with a flat slap and reached for the tin kettle warming by the coal grate. She poured two mugs of dark roasted barley-chicory, handing one across without meeting Yuuna's eyes.
+Yuume flipped back three pages and tapped the paper with a gloved finger.
 
-**Yuuna:** "Where is Yuusei? She was supposed to bring her yard tallies an hour ago."
+**Yuume:** "Listen to Article Six. We have to demand the immediate return of all nineteen survivors from Veloria, full cash payment for Captain Mercer's warship, and permanent Solvaran inspection rights over neutral trade ships entering the Pearl Current."
 
-**Yuume:** "Still down at Graving Dock Three arguing with a timber factor over seasoned elm. She sent Clerk Finch ahead with her manifest trunk and swore she would board *Sovereign Sun* before dawn tide even if she has to sleep on a coil of hawser."
+**Yuuna:** "Inspection rights over neutral ships? That's insane. Even Amahara's cedar trade ships would laugh us right off the dock."
 
-**Yuuna:** "Good. If Yuusei stays behind in Port Aurelia alone, Vane's clerks will bury her under forged supply writs within a week. Better all three of us sail where I can see the deck."
+**Yuume:** "Of course they will, and Veloria will flat-out refuse. That's the whole point. Vane wants the peace talks to crash and burn before November so Rear Admiral Holt can sail out of Cinder Point looking like the innocent victim."
 
-*Yuuna took a swallow of the bitter brew, then turned back to lift her folded linen shirts from the chair.*
+Yuume slapped the crimson-bound papers shut and reached for the tin kettle warming beside the coal fire. She poured two mugs of dark roasted barley tea and slid one across the scarred wood without meeting Yuuna's eyes.
 
-Out in the fog-choked harbor channel, the swell rolled beneath an iron anchor chain. A bronze buoy bell tolled once, slow and hollow through the mist. It swung again on the backwash, then struck a third heavy note that hung against the glass.
+**Yuuna:** "Where's Yuusei? She was supposed to bring her shipyard lists an hour ago."
 
-Yuuna stopped with a linen shirt half-folded in her hands.
+**Yuume:** "Still down at Dry Dock Three, arguing with a wood supplier over seasoned elm planks. You know how she gets when someone tries to sell her green lumber."
 
-The dockyard smell vanished. Cold iron fog gave way to the sharp salt sting of a cliffside gale and a bigger bronze bell clanging above wet basalt stairs. Narrow timber bunks stacked three tiers high along whitewashed stone walls.
+**Yuuna:** "Did she at least get her gear ready? We sail on the morning tide."
 
-Twelve girls packed shoulder to shoulder around a gouged pine table, arguing fiercely over a pair of brass chart dividers while rainwater drummed on the shutters. Someone small dropped soot across the star map; someone louder grabbed the wooden ruler to swat her wrist; and a calm, dry woman's voice cut cleanly across the noise, telling them to put the brass down before somebody lost a thumb.
+**Yuume:** "She sent Clerk Finch ahead with her supply trunk twenty minutes ago. She swore she'll be aboard *Sovereign Sun* before sunrise, even if she has to sleep curled up on a pile of thick dock rope."
 
-Then gray acrid smoke curled beneath the lintel, stinging Yuuna's throat, and the bell stopped ringing steadily and began to clang without rhythm.
+**Yuuna:** "Good. If Yuusei stays behind in Port Aurelia alone, Vane's clerks will bury her under fake supply orders before the week is out. Better all three of us sail together where I can keep an eye on the deck."
+
+*Yuuna took a swallow of the hot, bitter drink, then turned back to pick up her folded linen shirts from the wooden chair.*
+
+Outside in the fog-choked harbor channel, dark waves rolled beneath an iron anchor chain. A bronze warning bell on a floating buoy rang once, slow and hollow through the mist. The water pushed it back, and it struck a second note, then a third heavy toll that hung right against the window glass.
+
+Yuuna froze with a linen shirt half-folded in her hands.
+
+The dockyard coal smell vanished completely. Cold harbor fog gave way to the sharp salt sting of a cliffside storm wind and a much larger bronze bell clanging above wet black stone stairs.
+
+Narrow wooden bunks stacked three rows high flashed along whitewashed stone walls. Twelve girls packed shoulder to shoulder around a scratched pine table, arguing loudly over a pair of brass map dividers while heavy rain drummed on the wooden shutters.
+
+Someone small accidentally knocked soot right across the star map. Someone louder lunged for a wooden ruler to swat her wrist. Then a calm, dry woman's voice cut cleanly through the noise, telling all of them to put the brass down before somebody lost a thumb.
+
+A second later, bitter gray smoke curled under the doorway, stinging Yuuna's throat. Outside, the bronze bell stopped its steady ringing and began to clang wildly without any rhythm at all.
 
 **Yuume:** "Yuuna."
 
-The sharp voice snapped the fog back into place. Yuuna blinked down at her white knuckles bunched in the linen collar. Her mug sat steaming three feet away, untouched.
+The sharp voice snapped the foggy Admiralty room right back into focus. Yuuna blinked down at her own white knuckles bunched tightly around the collar of the linen shirt. Her mug of barley tea sat steaming three feet away, untouched.
 
-**Yuume:** "Are you planning to strangle that shirt, or should I call the ship's surgeon?"
+**Yuume:** "Are you planning to strangle that shirt to death, or should I send for the ship's doctor?"
 
-**Yuuna:** "Draft by the window."
+**Yuuna:** "Cold draft by the window. Caught my shoulder."
 
-Yuuna forced her fingers loose, laid the shirt flat inside the chest, and shut the heavy oak lid with her heel. She reached for her barley mug, annoyed at the faint sweat cooling along her collarbones.
+Yuuna forced her fingers open, laid the shirt flat inside the sea-chest, and kicked the heavy oak lid shut with her heel. She picked up her mug, annoyed by the faint layer of cold sweat along her collarbone.
 
-**Yuuna:** "Anything else from the packet brig before *Sovereign Sun* weighs anchor?"
+**Yuuna:** "Did anything else come off the fast mail ship before *Sovereign Sun* lifts anchor?"
 
-Yuume studied her for two quiet seconds. Those dark, sharp eyes missed very little in a lit room, yet she chose not to press. Instead, she slipped a single cream sheet from her black leather dispatch case and smoothed it across the table beside Vane's brief.
+Yuume studied her for two quiet seconds. Her sharp dark eyes rarely missed anything in a lit room, yet she chose not to push. Instead, she slipped a single sheet of cream paper from her black leather document case and smoothed it flat beside Vane's brief.
 
-**Yuume:** "The neutral port alderman at Whitecliff sent out the finalized delegation rolls by fast cutter this afternoon. Every crown confirmed its seats and escort hulls."
+**Yuume:** "The neutral port leader at Whitecliff sent out the final envoy lists by fast boat this afternoon. Every crown confirmed its seats and its escort warships."
 
-Yuuna walked over and leaned one palm against the oak table, tilting the oil lamp closer.
+Yuuna walked over, braced one palm on the oak table, and tilted the oil lamp closer so she could read.
 
-At the top stood Solvara's own column in crisp chancery ink: High Admiral Yuuna, Imperial Intelligence Director Yuume, and Naval Logistics Minister Yuusei, traveling aboard HIS *Sovereign Sun*. Beside it ran three neat columns for Amahara, Thalassia, and the Veyr Dominion.
+At the top stood Solvara's own column in crisp black ink: High Admiral Yuuna, Imperial Intelligence Director Yuume, and Naval Logistics Minister Yuusei, traveling aboard HIS *Sovereign Sun*. Beside it ran three neat columns for Amahara, Thalassia, and the Veyr Dominion.
 
-Yuuna's eyes moved across the Amaharan column first.
+Yuuna read the Amaharan column first.
 
 *Queen Yuuka of Amahara. Lady Yuuri, Keeper of the Palace Archives. Royal Maritime Warden Yuunagi, commanding KMS Sea Pine.*
 
-Her gaze slid right, onto Thalassia's slate.
+Her eyes moved right, across Thalassia's list.
 
 *First Consul Yuumi. Foreign Chancellor Yuuko. Grand Commodore Yuura, commanding TRV Silver Tern.*
 
-And finally, beneath Veyr's iron seal.
+Finally, she read the three names printed beneath Veyr's iron seal.
 
 *Grand Chancellor Yuurei. Marshal of Naval Marines Yuusha, commanding VDN Stormhound. Commander Yuuki, Northern Fleet liaison, outer anchorage.*
 
-Neither woman spoke. The coal fire settled with a soft hiss inside the iron grate.
+Neither woman made a sound. In the iron fireplace, the glowing coals settled with a soft hiss.
 
-Yuuna stared at the ink until the letters blurred slightly against the cream paper. She had read Queen Yuuka's name and First Consul Yuumi's name separately in foreign gazettes for years, filed away behind titles and national flags like distant weather reports. Seeing all twelve stacked side by side on a single sheet struck like cold seawater poured down her spine.
+Yuuna stared at the ink until the letters seemed to blur against the cream paper. She had seen Queen Yuuka's name and First Consul Yuumi's name separately in foreign newspapers for years, always tucked behind royal titles and national flags like distant weather reports. Seeing all twelve stacked side by side on a single sheet hit like a bucket of cold seawater poured straight down her spine.
 
-Across the table, Yuume's gloved thumb rested motionless beside the Thalassian column. The usual tart sarcasm had gone completely from her mouth.
+Across the table, Yuume's gloved thumb rested completely still beside the Thalassian column. Every trace of her usual sharp teasing had disappeared from her mouth.
 
 **Yuuna:** "Twelve."
 
 **Yuume:** "I can count, Admiral."
 
-Yuume's voice came out clipped, careful, stripped of heat. She drew the sheet half an inch back toward herself, her eyes flicking once to Yuuna's jaw.
+Yuume's voice came out tight, careful, and drained of all warmth. She pulled the cream sheet half an inch closer to herself, her eyes flicking once to the tense set of Yuuna's jaw.
 
-**Yuume:** "Thalassia sends its top three officers. Amahara brings its Queen, its archivist, and its coastal warden. Veyr sends its Chancellor, its Marine Marshal, and even pulls its Northern Fleet commander south for outer picket coordination."
+**Yuume:** "Thalassia is sending its top three leaders. Amahara brings its Queen, its head archivist, and its coastal warden. Veyr sends its Chancellor, its Marine Marshal, and even pulls its Northern Fleet commander south to handle outer patrol watch."
 
-**Yuuna:** "Odd set of names to put around one table."
+**Yuuna:** "That's a mighty strange set of names to put around one treaty table."
 
-**Yuume:** "Coincidences happen along shipping lanes. Port families reuse coastal prefixes all across the Nacrean Ocean."
+**Yuume:** "Coincidences happen all the time along busy shipping lanes. Coastal families reuse old name beginnings across the whole Nacrean Ocean."
 
-*Yuume picked up her brass calipers, set them neatly parallel to the margin, and met Yuuna's gaze flatly.*
+*Yuume picked up her brass measuring dividers, set them neatly straight against the paper edge, and met Yuuna's eyes without blinking.*
 
-Both of them knew that excuse would not survive five minutes in a tavern, let alone the Slate Wing. Yuuna had come up through Port Aurelia's naval cadets at fifteen with a thin foster parchment signed by a dead harbor master; Yuume had clawed her way out of a Solmere charity ward with nothing but a ruthless head for figures and a stubborn refusal to starve twice. Neither of them ever spoke about what lay before Year 397.
+**Yuuna:** "Don't feed me tavern nonsense, Yuume. You wouldn't buy that excuse from one of your own junior spies."
 
-**Yuuna:** "Did Vane read this roster?"
+**Yuume:** "I'm stating the official view, Admiral. Nothing more."
 
-**Yuume:** "He glanced at the ship tonnages and asked whether *Silver Tern* carried eighteen-pounders. Old lords read flags and gun counts, Yuuna. They rarely bother with first names."
+**Yuuna:** "I walked into Port Aurelia's naval cadet school at age fifteen with nothing but a thin foster paper signed by a dead harbor master. You clawed your way out of a Solmere charity home because you refused to starve a second time."
 
-**Yuuna:** "And you?"
+**Yuume:** "And in fifteen years under Solvara's crimson flag, neither of us ever wasted breath talking about before Year 397. Why start tonight?"
 
-Yuume held her gaze without flinching. For a fleeting heartbeat, the guarded intelligence director looked very much like a prickly, sharp-eyed girl standing in the rain refusing to cry where anyone could see.
+**Yuuna:** "Because tonight all twelve names are sitting on my desk. Did Vane read this list?"
 
-**Yuume:** "I serve the Solvaran Crown, and I keep my own counsel. If half the people at Whitecliff share ghosts with us, that makes them twice as dangerous when the wax seals break."
+**Yuume:** "He barely glanced at the ship sizes and asked whether *Silver Tern* carried heavy eighteen-pound cannons. Old lords only read flags and gun counts, Yuuna. They almost never bother looking at first names."
 
-**Yuuna:** "Agreed."
+**Yuuna:** "What about you? What do you read on that page?"
 
-Yuuna straightened, picking up her leather sword-belt from the bench and cinching the brass buckle twice before dropping it onto the closed sea-chest.
+Yuume held Yuuna's stare without looking away. For one brief heartbeat, the cold intelligence director looked just like a prickly, sharp-eyed girl standing out in the rain, refusing to let anyone see her cry.
 
-**Yuuna:** "We keep our mouths shut until we see their faces in daylight. Tell Captain Thorne to double the deck lanterns at four bells. We clear Red Spire Gulf on the morning ebb."
+**Yuume:** "I serve the Solvaran Crown, and I keep my own secrets. If half the women sitting at Whitecliff share old ghosts with us, that only makes them twice as dangerous the second those wax seals break."
 
-Yuume folded the roster into four exact squares and tucked it inside her black wool coat. Outside the window, the harbor buoy bell rang once more through the gray fog, slow and distant as an old warning.
+**Yuuna:** "Fair enough. You're right about that."
+
+Yuuna stood up straight, grabbed her leather sword-belt off the bench, and cinched the brass buckle twice before dropping it onto the closed sea-chest.
+
+**Yuuna:** "Then we keep our mouths shut until we see their faces in plain daylight. No guessing, no letting our guard down."
+
+**Yuume:** "Agreed. Should I warn Yuusei before she boards?"
+
+**Yuuna:** "Wait until we're past the harbor rocks. Too many loose ears on the docks tonight. Tell Captain Thorne to double the deck lanterns at four bells. We leave Red Spire Gulf on the morning outgoing tide."
+
+Yuume folded the cream envoy list into four exact squares and tucked it deep inside her black wool coat. Outside the tall glass window, the harbor buoy bell rang once more through the gray fog, slow and distant like an old warning.
 
 ---
 
 ### Late Night, Consular Palace, Veloria
 
-Lantern light from the Grand Canal rippled in pale gold bands across the plastered ceiling of the First Consul's bedchamber. Below the tall arched windows, midnight water lapped softly against marble steps while dockyard bells chimed the half-hour from the Arsenale.
+Lantern light from the Grand Canal rippled in pale gold waves across the smooth ceiling of the First Consul's bedroom. Down below the tall arched windows, midnight water lapped softly against marble steps while shipyard bells chimed the half-hour from the Arsenale.
 
-Two brass-cornered leather trunks sat strapped beside the door, packed with white consular robes, state treaties, and sealed transcripts of Midshipman Martin Hale's sworn statement. At first light, TRV *Velorian Swan* would drop down the lagoon under truce colors, with Yuura's freshly patched *Silver Tern* waiting beyond the outer bar to hold their weather flank.
+Two brass-cornered leather trunks sat strapped tight beside the oak door. Inside lay white consular robes, state treaties, and sealed copies of Midshipman Martin Hale's sworn statement. At sunrise, TRV *Velorian Swan* would sail down the lagoon flying white truce flags, with Grand Commodore Yuura's freshly patched *Silver Tern* waiting past the outer sandbar to guard their wind side.
 
-Alone at her walnut dressing table, First Consul Yuumi unpinned the silver filigree combs from her hair and set them down in an exact row. Her shoulders ached from twelve hours fencing with Magistrate Pietro Valen's proxies on the Senate floor. She had won the adjournment by three votes, barely enough to leave Veloria without Valen passing his privateer rider behind her back, and her nerves felt stretched fine as spun glass.
+Alone at her walnut dressing table, First Consul Yuumi pulled the delicate silver combs from her hair and laid them in a straight, careful row. Her shoulders throbbed from twelve straight hours arguing against Magistrate Pietro Valen's allies on the Senate floor.
 
-Instead of snuffing the tallow oil lamp, Yuumi reached beneath her folded silk scarves and pressed a hidden brass catch along the lining of her small cedar jewelry box.
+She had won the vote to close the session by just three ballots, barely enough to leave Veloria without Valen sneaking through his private warship bill behind her back. Tonight, her nerves felt stretched thin as glass thread.
 
-A shallow inner tray clicked open. Beside her mother-of-pearl signet and an old consular silver ducat rested an object no Velorian patrician would ever have kept: a chipped, thumb-sized piece of sea-smoothed teal glass, frosted white along one broken edge.
+Instead of blowing out the oil lamp, Yuumi reached beneath her neatly folded silk scarves and pressed a hidden brass latch inside the lining of her small cedar jewelry box.
 
-Yuumi lifted it between two fingertips and held it close to the amber flame.
+A shallow inner tray clicked quietly open. Beside her pearl seal ring and an old silver coin rested something no rich Velorian noble would ever have kept: a chipped, thumb-sized piece of sea-smoothed teal glass, frosted white along one broken edge.
 
-She had carried that scrap for fifteen years, tucked into the bottom of every trunk from the merchant boarding school in Salt Arch to the marble chambers of the Consular Palace. Most months she never touched it. Tonight, with the voyage to Whitecliff six hours away, the cool glass felt heavy in her palm.
+Yuumi lifted it between two fingertips and held it close to the warm amber flame.
 
-Light caught the pale teal core, and the marble chamber fell quiet behind her.
+She had carried that scrap for fifteen years, tucked at the bottom of every travel trunk from her merchant boarding school in Salt Arch to the grand marble halls of the Consular Palace. Most months she left it untouched. Tonight, with the voyage to Whitecliff six hours away, the smooth glass felt unusually heavy in her hand.
 
-A tall whitewashed stone lighthouse rose into an autumn sky above dark volcanic rock. Inside the ground-floor workroom, long timber tables bore black ink rings, compass pinpricks, and the clean scent of pine soap. Young Yuumi sat hunched over a careful coastal wash of Prussian blue and yellow ochre, tongue caught between her teeth as she shaded a reef line.
+Lamplight caught the pale teal center, and the quiet marble bedroom faded away behind her.
 
-Then a heavy elbow slammed the corner of the table. A loud, wind-burned older girl lunged across the bench to snatch a wooden practice sword before another sister could hide it behind the stove. The porcelain watercolor saucer spun, tipped, and sent a dark blue puddle straight across Yuumi's freshly inked shoreline.
+A tall whitewashed stone lighthouse rose into a crisp autumn sky above dark volcanic rocks. Inside the ground-floor workroom, long wooden tables bore black ink rings, compass pinholes, and the clean smell of pine soap.
 
-Yuumi remembered her own sharp shriek of outrage, the older girl freezing mid-laugh with guilty eyes, and the hurried whisper swearing she would scrub the table clean before Mara came downstairs from the lantern gallery. A pale smudge of blue stayed on Yuumi's linen cuff for three weeks, and later that same afternoon the older girl had quietly left a polished chip of sea-smoothed teal glass beside her dry brushes without saying sorry once.
+Young Yuumi sat hunched over a careful coastal painting of dark blue and warm yellow watercolors, her tongue caught between her teeth as she shaded a narrow reef line.
 
-Sharp footsteps clicked rapidly along the marble gallery outside.
+Suddenly, a heavy elbow slammed the corner of the table. A loud, wind-burned older girl lunged right across the bench to snatch a wooden practice sword before another sister could hide it behind the stove. The little paint dish spun, tipped over, and sent a dark blue puddle rushing straight across Yuumi's freshly drawn coastline.
 
-Yuumi lowered the glass into the recessed velvet tray, clicked the hidden catch flat, and closed the cedar lid with unhurried poise. Before she finished smoothing her silk sleeve, two crisp knocks tapped the oak panel.
+Yuumi still remembered her own furious yell, the older girl freezing mid-laugh with guilty eyes, and the hurried whisper swearing she would scrub the wood clean before Mara came downstairs from the lantern room.
+
+A pale blue smudge stayed on Yuumi's linen sleeve for three whole weeks. Later that very afternoon, the older girl had quietly set a polished chip of sea-smoothed teal glass right beside Yuumi's dry brushes without saying sorry once.
+
+Quick, sharp footsteps clicked rapidly along the marble hallway outside.
+
+Yuumi lowered the teal glass back into the recessed velvet tray, clicked the hidden catch flat, and closed the cedar box with calm, unhurried grace. Before she even finished smoothing her silk sleeve, two crisp knocks tapped the door.
 
 **Yuumi:** "Come in, Yuuko."
 
-Chancellor Yuuko stepped inside still wearing her ink-smudged foreign office coat, leather portfolio tucked beneath one arm and a loose ribbon trailing from her collar. She looked wide awake despite the late hour, bright analytical eyes already moving ahead of her tongue.
+Foreign Chancellor Yuuko stepped inside still wearing her ink-smudged office coat, a thick leather folder tucked under one arm and a loose ribbon trailing from her collar. Despite the late hour, she looked wide awake, her bright, sharp eyes already moving faster than her tongue.
 
-**Yuuko:** "Port Master Corvi cleared *Velorian Swan*'s water casks an hour ago, and Master Bell locked the duplicate House Valen salvage ledgers inside the Bourse vault under two separate witnesses. Even if Valen bribes a junior clerk while we are at sea, he cannot alter the originals."
+**Yuuko:** "Port Master Corvi finished checking *Velorian Swan*'s fresh water barrels an hour ago. Everything's sealed and loaded."
 
-**Yuumi:** "Good. Did Yuura send word from Port Brass?"
+**Yuumi:** "Good. What about the House Valen salvage books?"
 
-**Yuuko:** "Her cutter signaled at ten. Fore-course stitched, water topped off, and Midshipman Hale's shipmates safely aboard the neutral barque under sworn guard. Oh, and the Whitecliff Harbor packet finally reached my desk twenty minutes ago with the complete delegation roster for all four crowns."
+**Yuuko:** "Master Bell locked the copies inside the Trade Market vault in front of two separate witnesses. Even if Valen bribes a junior clerk while we're out at sea, he can't touch a single page of the originals."
 
-Yuuko crossed briskly to the dressing table, swinging her leather portfolio open to pull out a stiff sheet of neutral cream parchment.
+**Yuumi:** "That's one less knife at our backs. Did Yuura send word from Port Brass?"
 
-**Yuuko:** "Solvara is sending *Sovereign Sun* with High Admiral Yuuna, Director Yuume, and their logistics minister Yuusei. Amahara sends Queen Yuuka aboard *Blue Heron* alongside Keeper Yuuri and Warden Yuunagi. Veyr sends Chancellor Yuurei, Marshal Yuusha, and Commander Yuuki on outer liaison."
+**Yuuko:** "Her fast boat signaled at ten. Her front sail is stitched up tight, her water casks are full, and Midshipman Hale's shipmates are safe aboard the neutral trade ship under sworn guard. Oh, and the Whitecliff Harbor mail packet finally hit my desk twenty minutes ago."
+
+Yuuko crossed briskly to the dressing table, swinging her leather folder open to pull out a stiff sheet of cream paper.
+
+**Yuuko:** "It's the complete envoy list for all four crowns. Solvara is sending *Sovereign Sun* with High Admiral Yuuna, Director Yuume, and their logistics minister Yuusei. Amahara sends Queen Yuuka aboard *Blue Heron* alongside Keeper Yuuri and Warden Yuunagi. Veyr sends Chancellor Yuurei, Marshal Yuusha, and Commander Yuuki on outer watch."
 
 Yuuko stopped mid-breath.
 
-She had read those names once on her walk up the marble stairs, focused on gun counts and ship drafts. Saying all twelve aloud in a quiet room did something entirely different. Her quick hand froze over the parchment.
+She had skimmed those names once while hurrying up the marble stairs, focusing only on cannon counts and ship sizes. Saying all twelve names out loud in a quiet room did something entirely different. Her quick hand froze right above the paper.
 
-**Yuuko:** "Wait."
+**Yuuko:** "Wait a second."
 
-She pulled a narrow brass candlestick closer, drew a stub of drafting charcoal from her coat pocket, and tapped the point against the top of each column.
+She dragged a narrow brass candlestick closer, pulled a stub of drawing charcoal from her coat pocket, and tapped the dark point against the top of each column.
 
 **Yuuko:** "Yuuna. Yuume. Yuusei. Yuuka. Yuuri. Yuunagi. Yuumi. Yuuko. Yuura. Yuurei. Yuusha. Yuuki."
 
-Yuumi kept her spine straight, hands resting lightly on the edge of the closed cedar box.
+Yuumi kept her back straight, her hands resting lightly on the closed lid of the cedar jewelry box.
 
-**Yuumi:** "They are the appointed envoys of four maritime states, Yuuko. We sail in five hours."
+**Yuumi:** "Those are the appointed envoys of four sea nations, Yuuko. We sail in five hours."
 
-**Yuuko:** "Do not give me consular calm right now, Yuumi. Look at the numbers!"
+**Yuuko:** "Don't give me official calm right now, Yuumi. Look at the numbers!"
 
-Yuuko swung around, her voice dropping into the intense, rapid cadence she used whenever a shipping ledger hid a fraud.
+Yuuko spun around, her voice dropping into the fast, intense rhythm she always used when a shipping book tried to hide a fraud.
 
-**Yuuko:** "Four rival capitals separated by twelve hundred miles of open sea. Twelve senior women between the ages of twenty-seven and thirty-one, every single one bearing the exact same root syllable in her name. Do you know what the statistical likelihood of that happening by chance is? Zero. Less than zero!"
+**Yuuko:** "Four rival capitals separated by twelve hundred miles of open ocean. Twelve senior women between twenty-seven and thirty-one years old, and every single one starts her name with the exact same sound. Do you know what the odds of that happening by pure luck are? Zero. Less than zero!"
 
-She jabbed her charcoal stub onto the cream paper, circling the four clusters in quick dark rings.
+She jabbed her charcoal stub onto the cream paper, drawing quick dark rings around all four groups.
 
-**Yuuko:** "I checked my own citizenship roll once when I entered the Bourse academy at eighteen. Fostered into an old Salt Arch accounting house in late autumn, Year 397, after a coastal shipwreck left me with no parish record. Yuura came off a Port Brass salvage skiff the exact same month. And you entered Senator Alvise's household in Veloria in November, Year 397."
+**Yuuko:** "I checked my own citizenship papers once when I entered the Trade Academy at eighteen. I was placed with an old Salt Arch accounting family in late autumn, Year 397, after a coastal shipwreck left me with no birth record. Yuura came off a Port Brass rescue boat that exact same month. And you walked into Senator Alvise's house in Veloria in November, Year 397."
 
-Silence stretched between them, broken only by the splash of a night gondolier's oar along the canal below.
+Silence stretched across the room, broken only by the gentle splash of a night boatman's oar down on the canal.
 
-Yuumi looked down at the twelve circled names. Her sharp consular poise did not crack, yet a quiet weariness softened the tight set around her eyes.
+Yuumi looked down at the twelve circled names. Her calm consular composure didn't break, yet a quiet tiredness softened the tight lines around her eyes.
 
-**Yuumi:** "November seventeenth, Year 397. Wearing a wool coat two sizes too large that smelled of wet woodsmoke."
+**Yuumi:** "November seventeenth, Year 397. I was wearing a wool coat two sizes too big that still smelled of wet woodsmoke."
 
-Yuuko exhaled softly, the charcoal slipping back down against her palm.
+Yuuko let out a long breath, the charcoal stub slipping down against her palm.
 
 **Yuuko:** "You remember."
 
-**Yuumi:** "Pieces. A tall white tower over black rocks. Cold chalk dust on my fingertips. Someone teaching us how to read a noon sight off the horizon before we could reach the kitchen shelves."
+**Yuumi:** "Only pieces. A tall white tower standing over black rocks. Cold chalk dust on my fingertips. Someone teaching us how to measure the noon sun off the horizon before we were even tall enough to reach the kitchen shelves."
 
-Yuumi lifted her hand an inch off the cedar jewelry box, then let it fall cleanly into her lap.
+Yuumi lifted her hand an inch off the cedar jewelry box, then let it fall neatly into her lap.
 
-**Yuumi:** "When I was fourteen, Senator Alvise told me orphans who cling to half-burned islands never survive the Velorian Senate. So I learned maritime law, double-entry ledgers, and how to out-talk men twice my age. I did not ask who sat in the other boats."
+**Yuumi:** "When I was fourteen, Senator Alvise sat me down and told me orphans who hang onto half-burned islands never survive the Velorian Senate. So I learned sea law, accounting books, and how to out-talk men twice my age. I didn't ask who sat in the other boats."
 
 **Yuuko:** "Eleven other girls."
 
-Yuuko sank slowly onto the velvet footstool beside the dressing table, staring back at the four columns with her analytical mind working furiously behind bright, startled eyes.
+Yuuko sank slowly onto the velvet footstool beside the dressing table. Her eyes were wide and bright, her quick mind racing through the puzzle.
 
-**Yuuko:** "We were not scattered across one fishing coast, Yuumi. Three of us landed in Solvara. Three in Amahara. Three in Thalassia. Three in Veyr. Every single one grew up to hold a fleet, a treasury, an archive, or a crown."
+**Yuuko:** "We weren't just dropped along one fishing coast, Yuumi. Three of us landed in Solvara. Three in Amahara. Three in Thalassia. Three in Veyr. And every single one grew up to hold a fleet, a treasury, an archive, or a crown."
 
-**Yuumi:** "Which means either fate has a cruel sense of theater, or somebody placed us where the four crowns would never let us look back."
+**Yuumi:** "Which means either fate has a cruel love for theater, or somebody placed us where the four crowns would never let us look back."
 
-Yuuko looked up sharply.
+Yuuko's head snapped up.
 
 **Yuuko:** "Did you tell Yuura?"
 
-**Yuumi:** "No. And we do not breathe a word of this in Veloria, not even to Corvi or Master Bell. Magistrate Valen already calls our Senate seat soft for accepting Amahara's truce. Hand him a rumor that Thalassia's First Consul and Solvara's High Admiral once shared soup bowls on an uncharted rock, and he impeaches both of us before *Velorian Swan* clears the lagoon."
+**Yuumi:** "No. And we don't breathe a single word of this inside Veloria, not even to Corvi or Master Bell."
 
-**Yuuko:** "Agreed. Still, we cannot walk into Whitecliff pretending they are strangers if they recognize us across the table."
+**Yuuko:** "Not even Yuura before we leave?"
 
-Yuumi rose, walking to the tall arched window where mist drifted past the canal lanterns. Far to the east, beyond the breakwaters of Port Brass, lay the dark middle of the Nacrean Ocean.
+**Yuumi:** "Especially not here. Magistrate Valen already calls our Senate seat weak for accepting Amahara's truce. Hand him a rumor that Thalassia's First Consul and Solvara's High Admiral once shared soup bowls on an unmapped rock, and he'll throw both of us out of office before *Velorian Swan* clears the lagoon."
 
-**Yuumi:** "Then we watch their eyes before we speak, Yuuko. Fifteen years is a long time to wear different crowns. Whoever those girls were on that island, they are Solvaran admirals and Veyr chancellors now."
+**Yuuko:** "Fine, you're right about Valen. Still, we can't walk into Whitecliff acting like complete strangers if they recognize us the second we sit down."
 
-Yuuko folded the charcoal-ringed roster neatly inside her portfolio and fastened the brass strap.
+Yuumi stood up and walked to the tall arched window, where pale mist drifted past the glowing canal lanterns. Far to the east, past the stone harbor walls of Port Brass, lay the dark middle of the Nacrean Ocean.
 
-**Yuuko:** "Get four hours of sleep, Yuumi. If the loud one from Solvara knocks over our inkwell at Whitecliff, I want your aim steady."
+**Yuumi:** "Then we watch their eyes before we say a word, Yuuko. Fifteen years is a long time to wear different crowns. Whoever those girls were on that island, they're Solvaran admirals and Veyr chancellors now."
 
-A brief, genuine smile touched Yuumi's mouth before the consular mask settled back into place.
+Yuuko folded the charcoal-ringed list neatly back inside her leather folder and fastened the brass strap.
+
+**Yuuko:** "Get at least four hours of sleep, Yuumi. If the loud one from Solvara knocks over our ink bottle at Whitecliff, I want your aim steady."
+
+A brief, honest smile touched Yuumi's mouth before her calm consular mask settled quietly back into place.
 
 ---
 
 ### Night, Cabin of VDN Ironbreaker, Frostgate Sound
 
-Wind howled off the granite headlands of Frostgate Sound, rattling the heavy timber shrouds of VDN *Ironbreaker* and driving sleet against her stern transom glass.
+Cold wind howled off the rocky cliffs of Frostgate Sound, rattling the heavy mast ropes of VDN *Ironbreaker* and throwing sharp sleet against her back cabin windows.
 
-Inside the great cabin, a single brass gimbal lamp swung slowly over the oak chart table, casting steady yellow light across iron-gray bulkheads bare of gilt or portraits. Commander Yuuki stood beside her sea-chest, dropping folded items into a plain tarred-canvas sea-bag with unhurried economy: two pairs of thick knitted mittens, a heavy oilskin boat-cloak, a tin box containing her dry sextant mirrors, and a cloth sack of hard rye biscuit and dried northern apples.
+Inside the main cabin, a single brass hanging lamp swung steadily over the oak chart table. Its warm yellow light washed across plain iron-gray wooden walls with no gold trim and no painted portraits anywhere.
 
-Three paces away, Marshal Yuusha straddled a wooden mess chair backwards, chin propped on folded forearms over the top rail, nursing a dented pewter mug of spiced spruce beer. She wore her heavy Marine watch-coat unfastened over salt-stained leather crossbelts.
+Commander Yuuki stood beside her sea-chest, dropping gear into a plain waterproof canvas sea-bag with calm, unhurried ease. In went two pairs of thick knitted mittens, a heavy waterproof boat coat, a tin box holding her dry navigation mirrors, and a cloth sack of hard rye biscuits and dried northern apples.
 
-**Yuusha:** "No dress uniform? No silver gorget? Half the admirals in Solvara are going to show up draped in enough gold braid to sink a jolly-boat, and you packed like we are hunting walrus off the Ice Spit."
+Three steps away, Marshal Yuusha sat backwards on a wooden dining chair, her chin propped on folded arms over the backrest. She sipped spiced spruce beer from a dented metal mug, wearing her heavy Marine watch-coat unbuttoned over salt-stained leather chest straps.
 
-**Yuuki:** "Gold braid catches on shroud ratlines and rusts in salt spray. Besides, I am not sitting inside a parlor drinking watered wine with envoys."
+**Yuusha:** "No dress uniform? Not even a silver collar badge? Half the admirals from Solvara are going to show up draped in enough gold braid to sink a rowboat, and you packed like we're hunting walrus off the Ice Spit."
 
-Yuuki pulled the canvas drawstring shut, knotted it cleanly, and set the bag beside her rolled slate oilskins.
+**Yuuki:** "Gold braid snags on rope ladders and rusts in salt spray. Besides, I'm not sitting inside some warm parlor drinking watered wine with envoys."
 
-**Yuuki:** "Grand Chancellor Yuurei takes *Stormhound* inside the harbor under the truce pennant. Captain Lindholm and *Frostwatch* hold Needle Spit once Lieutenant Soren confirms High General Durn's garrison is clear of the grain wharves and boards for departure. *Ironbreaker* sails three cables astern of you to drop anchor on Whitecliff's outer truce line."
+Yuuki pulled the canvas drawstring shut, tied a clean knot, and set the bag beside her rolled gray raincoats.
 
-**Yuusha:** "Sixty-eight guns' worth of bad temper parked right outside the harbor buoys?"
+**Yuuki:** "Grand Chancellor Yuurei takes *Stormhound* inside Whitecliff harbor under the white truce flag. Captain Lindholm and *Frostwatch* hold Needle Spit once Lieutenant Soren confirms High General Durn's soldiers are clear of the grain docks and boards to sail with us. *Ironbreaker* follows right behind you and drops anchor out on Whitecliff's outer truce line."
 
-Yuusha grinned into her pewter mug, warm eyes crinkling.
+**Yuusha:** "Sixty-eight guns' worth of bad temper parked right outside the harbor markers?"
 
-**Yuusha:** "Keeps you out of the formal tea speeches until you want to row ashore, while reminding everyone not to start a brawl. Classic Yuuki."
+Yuusha grinned into her metal mug, warm crinkles forming around her eyes.
 
-**Yuuki:** "If Durn decides to send a private courier boat after Yuurei, or if Solvara brings three extra frigates under false papers, somebody with a working compass needs to sit outside Whitecliff's reef watching the wind."
+**Yuusha:** "Keeps you out of all the stiff tea speeches until you feel like rowing ashore, while reminding everyone not to start a brawl. Classic Yuuki."
 
-*Yuusha set her empty mug down on a spare oak cask and reached inside her heavy wool coat.*
+**Yuuki:** "If Durn decides to send a private messenger boat after Yuurei, or if Solvara sneaks in three extra warships under fake papers, somebody with a working compass needs to sit outside Whitecliff's reef watching the wind."
 
-**Yuusha:** "Before I row back over to *Stormhound*, Yuurei sent this copy down from the Chancellery an hour ago. Said our fleet liaison ought to know every hull and name anchoring in Whitecliff Bay."
+*Yuusha set her empty mug down on a spare oak barrel and reached inside her heavy wool coat.*
 
-She tossed a folded square of thick slate-bordered Veyr dispatch paper onto the chart table. Yuuki smoothed it flat beneath the swinging lamp, weighting the corners with two lead sounding blocks.
+**Yuusha:** "Before I row back over to *Stormhound*, Yuurei sent this copy down from the Chancellery an hour ago. Said our fleet liaison ought to know every ship and name dropping anchor in Whitecliff Bay."
 
-Her eyes ran mechanically across ship drafts first: *Sovereign Sun*, seventy-four guns; *Silver Tern*, thirty-eight; *Blue Heron*, royal cedar yacht; *Sea Pine*, twenty-eight. Then her gaze shifted left to the twelve envoy names ink-listed under the four crowns.
+She tossed a folded square of thick gray-bordered Veyr message paper onto the map table. Yuuki smoothed it flat beneath the swinging lamp and held the corners down with two heavy lead depth weights.
 
-Yuuki did not jump. She did not swear. Her hand simply went still on the lead sounding block, eyelids dropping halfway in that deadpan, unreadable slant that had baffled Veyr war councils for six years.
+Her eyes ran mechanically across the ship sizes first: *Sovereign Sun*, seventy-four guns; *Silver Tern*, thirty-eight; *Blue Heron*, royal cedar yacht; *Sea Pine*, twenty-eight. Then her gaze slid left to the twelve envoy names listed under the four crowns.
 
-**Yuusha:** "Take your time. I read it twice on the wharf before I checked if the clerk had been drinking."
+Yuuki didn't jump. She didn't curse. Her hand simply stopped dead on the lead weight, her eyelids drooping halfway into that flat, unreadable look that had puzzled Veyr war councils for six years.
 
-Yuusha's grin had faded into something quieter and far more attentive. She leaned her elbows onto the chair back, watching Yuuki's face in the shifting yellow glow.
+**Yuusha:** "Take your time. I read it twice standing on the dock before I went to check if the clerk had been drinking."
 
-**Yuusha:** "Yuuna commanding Solvara's fleet. Yuuka wearing Amahara's crown. Yuumi running Veloria's Senate, and Yuura sailing their fast frigates. Go ahead, Commander. Tell me it is just an old coastal naming fashion."
+Yuusha's playful grin had faded into something much quieter and sharper. She rested her elbows on the chair back, watching Yuuki's face under the swaying yellow glow.
 
-Yuuki let go of the lead block, turned slowly toward the dark stern windows, and unrolled her autumn star chart across the transom bench. Sleet ticked softly against the thick leaded panes.
+**Yuusha:** "Yuuna commanding Solvara's fleet. Yuuka wearing Amahara's crown. Yuumi running Veloria's Senate, and Yuura sailing their fast warships. Go ahead, Commander. Tell me it's just some old coastal naming habit."
 
-She leaned both palms on the oiled vellum, tracing the faint copperplate lines of the northern sky for October. Right above the central ocean horizon sat the tight seven-star arc sailors called **the Crown**.
+Yuuki let go of the lead weight, turned slowly toward the dark back windows, and unrolled her autumn star map across the wooden bench. Sharp sleet ticked steadily against the thick glass panes.
 
-Frostgate's freezing wind faded behind her ribs.
+She leaned both palms on the waxed map paper, tracing the fine inked lines of the northern October sky. Right above the central ocean horizon sat the tight seven-star curve sailors called **the Crown**.
 
-She was twelve again, sitting bare-headed on a sun-warmed basalt pier at low tide, salt air soft and mild against her ankles. Eleven other girls crammed close along the dark stones beside her, knees tucked beneath salt-stiff linen skirts, elbows bumping whenever someone reached for the chipped tin cup of warm barley water making its way down the row.
+Frostgate's freezing howl faded right out of her ears.
 
-A tall white lighthouse stood behind them against the fading purple sky, its upper brass mirror catching the last band of dusk. Overhead, the seven bright stars of the Crown hung clear above the calm central strait.
+She was twelve years old again, sitting bare-headed on a sun-warmed black stone pier at low tide, mild salt air brushing against her bare ankles. Eleven other girls crowded close along the dark stones beside her, knees tucked beneath salt-stiff linen skirts, elbows bumping whenever someone reached for the chipped tin cup of warm barley water passing down the row.
 
-Yuuki remembered lying back on her elbows, half-groaning at how dramatic the older ones were being, until a steady voice beside her shoulder asked if she was really going to stay lazy when the winter tides turned. Then twelve ink-stained hands stacked together on the warm black stone, rough voices and quiet ones overlapping in a stubborn childhood oath: no matter how big the ocean got, no matter what storms blew across the strait, none of them would ever abandon the others.
+A tall white lighthouse stood behind them against the fading purple sky, its high brass mirror catching the last warm band of dusk. Overhead, the seven bright stars of the Crown hung clear above the calm central strait.
 
-A sudden gust slammed *Ironbreaker*'s rudder pintles, jolting the stern timbers.
+Yuuki remembered leaning back on her elbows, half-groaning at how dramatic the older girls were being, until a steady voice beside her shoulder asked if she really planned to stay lazy when the winter tides turned.
 
-Yuuki blinked, staring down at cold inked paper under an iron bulkhead. She let out a slow breath that clouded faintly in the chill cabin air.
+Then twelve ink-stained hands stacked together on the warm black stone. Rough voices and quiet ones overlapped in a stubborn childhood promise: no matter how big the ocean got, no matter what storms blew across the strait, none of them would ever abandon the others.
 
-**Yuuki:** "The basalt stayed warm for an hour after sunset. Better than these planks."
+A sudden gust of wind slammed *Ironbreaker*'s heavy rudder hinges, jolting the wooden deck beneath her boots.
 
-Yuusha went very quiet behind her. When she spoke again, every ounce of tavern bluster had vanished, leaving the razor-clear tone her Marines trusted under fire.
+Yuuki blinked, staring back down at cold inked paper beneath an iron-gray wall. She let out a slow breath that clouded faintly in the chill cabin air.
 
-**Yuusha:** "I kept thinking I dreamed that pier, Yuuki. Some nights aboard *Stormhound* I remember a girl who stole hot sweet buns out of a brick oven, and a quiet little one who always smelled like boiled willow bark when she tied rags around our scraped knees. Then I wake up in Ironhaven and tell myself a sailor's head invents warm places when winter hits."
+**Yuuki:** "The dark stone stayed warm for a full hour after sunset. Better than these floorboards."
 
-**Yuuki:** "We did not invent it."
+Yuusha went very quiet behind her. When she spoke again, every trace of loud joking was gone, replaced by the razor-clear tone her Marines trusted under cannon fire.
 
-Yuuki turned back to the table, looking straight at Yuusha beneath the swaying lamp.
+**Yuusha:** "I kept thinking I made that pier up, Yuuki. Some nights out on *Stormhound*, I'd remember a girl who stole hot sweet buns straight out of a brick oven. And a quiet little one who always smelled like boiled willow bark when she tied clean rags around our scraped knees."
 
-**Yuuki:** "Three of us wound up in Veyr. You got taken in by old Marine Sergeant Torsten's dockside family; I got pulled off a northern cod boat by Admiral Lind's uncle; and Yuurei went straight into the Chancellery wards. None of us ever sat in the same room talking about before Year 397."
+**Yuuki:** "And then morning hit."
 
-**Yuusha:** "Wait a second."
+**Yuusha:** "Yeah. I'd wake up in Ironhaven with frost on my blanket and tell myself a tired sailor's head invents warm places when winter rolls in."
 
-Yuusha stood up, boots thudding softly on the pine deck as she stepped beside the table and pointed one calloused finger at the Veyr column.
+**Yuuki:** "We didn't invent it."
 
-**Yuusha:** "What about Yuurei? When she handed me this copy at the jetty, her face did not move a hair."
+Yuuki turned back to the oak table, looking straight at Yuusha beneath the swaying brass lamp.
 
-**Yuuki:** "Yuurei notices a crooked comma three ledger pages away in the dark. She read those twelve names before the ink dried, and she locked her face down the way she always does when she has already started counting exits."
+**Yuuki:** "Three of us ended up in Veyr. You got taken in by old Marine Sergeant Torsten's dockside family. I got pulled off a northern cod boat by Admiral Lind's uncle. And Yuurei went straight into the Chancellery wards. None of us ever sat in one room talking about before Year 397."
 
-**Yuusha:** "Think she plans to tell us before we reach Whitecliff?"
+**Yuusha:** "Hold on a second."
 
-**Yuuki:** "No. Yuurei treats old loyalties like loose powder near a match. She will measure everyone in that treaty hall before she admits she remembers their voices."
+Yuusha pushed off the chair, her heavy boots thudding softly on the pine planks as she stepped up to the table and jabbed one calloused finger at the Veyr column.
+
+**Yuusha:** "What about Yuurei? When she handed me this paper out on the dock, her face didn't twitch a single hair."
+
+**Yuuki:** "Yuurei can spot a crooked comma three ledger pages away in the dark. She read all twelve names before the ink even dried, and she locked her face down the exact way she always does when she's already started counting the exits."
+
+**Yuusha:** "Do you think she plans to bring it up before we reach Whitecliff?"
+
+**Yuuki:** "No chance. Yuurei treats old loyalties like loose gunpowder sitting next to a lit match. She'll measure every single person inside that treaty hall before she ever admits she remembers their voices."
 
 Yuusha rubbed the back of her neck, letting out a short, rough laugh without much humor in it.
 
-**Yuusha:** "Twelve years of fighting northern gales, and now I have to sail south under a white flag to stare at eleven ghosts wearing enemy coats. What if Solvara's High Admiral decides her seventy-four guns matter more than a promise made on a rock?"
+**Yuusha:** "Twelve years fighting northern winter storms, and now I have to sail south under a white flag to stare at eleven ghosts wearing rival uniforms. What if Solvara's High Admiral decides her seventy-four cannons matter more than a promise made on a rock?"
 
-**Yuuki:** "Then you keep *Stormhound*'s swivel guns dry, watch Yuurei's back inside that hall, and look for two green lantern flashes from *Ironbreaker*'s fore-top once we anchor off the western headland."
+**Yuuki:** "Then you keep *Stormhound*'s small rail cannons dry, watch Yuurei's back inside that hall, and keep an eye out for two green lantern flashes from *Ironbreaker*'s high front mast once we anchor off the western point."
 
-Yuuki picked up a slate pencil, jotted her shuttered-lantern recognition code onto a narrow scrap of linen, and pressed it into Yuusha's palm.
+Yuuki picked up a slate pencil, jotted her shuttered-lantern signal code onto a narrow strip of linen, and pressed it into Yuusha's palm.
 
-**Yuuki:** "Burn it once you memorize the counts. I am not letting Durn or Solvara turn this summit into an ambush."
+**Yuuki:** "Burn that the second you memorize the counts. I'm not letting Durn or Solvara turn this peace summit into a trap."
 
-Yuusha folded her fingers tight around the linen strip, her steady warmth returning as she clapped one heavy hand once against Yuuki's shoulder.
+Yuusha closed her fingers tight around the linen strip. Her steady warmth came back as she clapped one heavy hand once against Yuuki's shoulder.
 
-**Yuusha:** "Two green flashes off the western headland. Try not to fall asleep on *Ironbreaker*'s quarterdeck, Commander."
+**Yuusha:** "Two green flashes off the western point. Got it. Try not to fall asleep on *Ironbreaker*'s back deck, Commander."
 
-**Yuuki:** "Get off my deck before the ebb takes your gig boat, Marshal."
+**Yuuki:** "Get off my ship before the outgoing tide drags your rowboat out to sea, Marshal."
 
-Boots clattered up the companionway ladder, followed by the bosun's sharp pipe out in the sleet. Alone in the cold cabin, Yuuki rolled up the northern star chart, yet lingered one long moment with her thumb resting over the seven inked points of the Crown before snuffing the gimbal lamp.
+Heavy boots clattered up the cabin ladder, followed by the sharp trill of the bosun's whistle out in the sleet. Alone in the cold cabin, Yuuki rolled up her northern star map, pausing one long moment with her thumb resting over the seven inked points of the Crown before putting out the swinging lamp.
 
 ---
 
 ### Midnight, Sealed Scroll Vaults, Cedar Palace, Hoshizora
 
-Midnight rain whispered through the wet pines outside Cedar Palace, dripping off curved eaves onto mossy stone lanterns. Down along Hoshizora's sheltered royal jetty, the slender hull of KMS *Blue Heron* rocked gently on the dark tide while Warden Yuunagi's patrol frigate *Sea Pine* lay moored two cables further out, her hooded bow lanterns glowing pale amber through the mist.
+Midnight rain whispered through the wet pine trees outside Cedar Palace, dripping off curved tiled roofs onto mossy stone lanterns.
 
-Royal Physician Yuuri hurried softly along the quiet eastern corridor with a waxed-leather archive satchel strapped across her indigo traveling coat. Inside sat Callum Gray's sworn deposition, the matching marks of all three other rescued Solvaran sailors, and Captain Haruto Ren's authenticated *White Heron* log. She had meant to make one final pass through the Sealed Scroll Vaults before grabbing three hours of rest ahead of dawn embarkation.
+Down at Hoshizora's sheltered royal dock, the slender hull of KMS *Blue Heron* rocked gently on the dark tide. A short distance farther out sat Warden Yuunagi's patrol warship *Sea Pine*, her covered front lanterns glowing pale amber through the mist.
 
-At the top of the volcanic stone steps leading down to the archive grille, Yuuri halted.
+Royal Physician Yuuri hurried softly along the quiet eastern hallway with a waxed-leather archive bag strapped across her dark blue traveling coat. Inside sat Callum Gray's sworn written statement, the matching marks of all three other rescued Solvaran sailors, and Captain Haruto Ren's verified *White Heron* ship log. She had planned to make one last check inside the Sealed Scroll Vaults before grabbing three hours of sleep before their dawn departure.
 
-A single brass oil lamp sat on the low cedar bench beside the archway. Queen Yuuka stood in the quiet yellow pool, wearing a plain dark indigo traveling kimono stripped of court brocade or hairpins. In her hand hung the cream-colored delegation roster dispatched from Whitecliff Neutral Port.
+At the top of the dark volcanic stone steps leading down to the iron archive gate, Yuuri stopped short.
 
-Yuuri stepped closer softly so she would not startle her.
+A single brass oil lamp sat on the low cedar bench beside the archway. Queen Yuuka stood in the quiet yellow light wearing a plain dark indigo traveling kimono stripped of all gold embroidery and royal hairpins. Hanging loose in her hand was the cream-colored envoy list from Whitecliff Neutral Port.
 
-**Yuuri:** "Your Majesty? Patrol Master Daichi signaled half an hour ago that the tides turn at five. You have not slept since sunset."
+Yuuri stepped closer gently so she wouldn't startle her.
 
-Yuuka lowered the parchment slightly, turning with a faint, tired smile that did not try to hide the strain beneath her eyes.
+**Yuuri:** "Your Majesty? Patrol Master Daichi signaled half an hour ago that the tides turn at five. You haven't slept at all since sunset."
+
+Yuuka lowered the paper a little, turning with a faint, tired smile that didn't try to hide the dark strain beneath her eyes.
 
 **Yuuka:** "Neither have you, Yuuri. Old Mei told me you were still grinding salve for Callum Gray's arm an hour ago."
 
-**Yuuri:** "His blisters needed fresh linseed before I leave him in Mei's care. Did something new arrive from Whitecliff?"
+**Yuuri:** "His blisters needed fresh plant oil before I leave him in Mei's care. Did something new arrive from Whitecliff?"
 
-For a quiet heartbeat, Yuuka looked back down at the neat columns of ink. Then she held the sheet out toward Yuuri.
+For a quiet heartbeat, Yuuka looked back down at the neat columns of black ink. Then she held the sheet out to Yuuri.
 
-**Yuuka:** "All four crowns have confirmed their delegations. Read the names, Yuuri."
+**Yuuka:** "All four crowns confirmed their teams. Read the names, Yuuri."
 
-Yuuri shifted her satchel gently and angled the paper beneath the oil lamp. Her observant eyes moved down the Solvaran column, across Thalassia, and finally down Veyr's slate-sealed list.
+Yuuri shifted her heavy bag and tilted the paper beneath the oil lamp. Her careful eyes moved down the Solvaran column, across Thalassia, and finally down Veyr's slate-sealed list.
 
-Her breath caught softly in her throat. The quiet composure she kept in the infirmary wavered as her fingertips trembled slightly against the parchment margin.
+Her breath caught softly in her throat. The steady calm she always kept inside the palace sickroom slipped, and her fingertips trembled slightly against the paper edge.
 
 **Yuuri:** "Yuuna. Yuume. Yuusei. Yuumi, Yuuko, Yuura. Yuurei, Yuuki, Yuusha."
 
@@ -362,83 +410,93 @@ She lifted wide, startled eyes to the Queen's face.
 
 **Yuuka:** "Twelve names, counting us and Yuunagi."
 
-Yuuka leaned one shoulder lightly against the cool volcanic stone pillar, folding her arms inside her wide dark sleeves. The polished royal grace that held Lord Katsuro Mori's council chamber at bay fell away in the empty corridor.
+Yuuka leaned one shoulder lightly against the cool dark stone pillar, folding her arms inside her wide dark sleeves. Out here in the empty hallway, the polished royal poise that held Lord Katsuro Mori's council at bay fell completely away.
 
-**Yuuka:** "When Lord Regent Takeda brought the three of us ashore at Hoshizora fifteen years ago, I was sixteen, and Amahara had no heir left after the fever winter. He sat beside me on the palace veranda and told me that a small island kingdom survives only when its sovereign belongs completely to its people, with no divided heart and no past that foreign courts can pull apart."
+**Yuuka:** "When Lord Regent Takeda brought the three of us ashore at Hoshizora fifteen years ago, I was sixteen, and Amahara had no heir left after the fever winter. He sat beside me on the palace porch and told me a small island kingdom only survives when its ruler belongs completely to her people, with no split heart and no past that foreign courts can tear apart."
 
-Yuuka's voice dropped low, steady yet carrying the rough edge of an old ache she had never spoken aloud.
+Yuuka's voice dropped low, steady yet carrying the rough edge of an old ache she had never spoken aloud before.
 
-**Yuuka:** "So I buried it, Yuuri. I stopped sketching stars in the margins of my court lessons. Whenever Yuunagi smelled pine resin and went quiet, I changed the subject to harbor dredging. Whenever you woke up crying from dreams of a harbor bell, I held your hand and let the palace tutors tell you it was just an autumn storm."
+**Yuuka:** "So I buried it, Yuuri. I stopped sketching stars in the margins of my court lessons. Whenever Yuunagi smelled pine sap and went quiet, I changed the subject to harbor clearing. Whenever you woke up crying from dreams of a harbor bell, I held your hand and let the palace tutors tell you it was just an autumn storm."
 
-**Yuuri:** "You were trying to keep us safe, Yuuka. And keep Amahara from breaking."
+**Yuuri:** "You were trying to keep us safe, Yuuka. And keep Amahara from breaking apart."
 
-**Yuuka:** "I worked so hard to become the Queen this palace needed that I convinced myself those nine other girls had drifted into ordinary lives where I would never have to look them in the face."
+**Yuuka:** "I worked so hard to become the Queen this palace needed that I talked myself into believing those nine other girls drifted into quiet, ordinary lives where I'd never have to look them in the face."
 
-Yuuka tapped one slim finger lightly against the cream parchment.
+Yuuka tapped one slim finger lightly against the cream paper.
 
-**Yuuka:** "And now one of them commands Solvara's battleships, one governs Thalassia's Senate, and one holds Veyr's Chancellery seal. In ten days, we sit across one wooden table trying to stop our own sisters from burning each other's sailors."
+**Yuuka:** "And now one of them commands Solvara's battleships, one leads Thalassia's Senate, and one holds Veyr's Chancellery seal. In ten days, we'll sit across one wooden table trying to stop our own sisters from burning each other's sailors."
 
-Silence settled over the stairwell while rain pattered softly on the garden stones outside. Yuuri looked at the Queen who carried an entire island kingdom on her narrow shoulders, then thought of the dusty shadow-shelf two stories beneath their feet.
+Silence settled over the stone stairwell while rain pattered softly on the garden paths outside. Yuuri looked at the Queen who carried an entire island kingdom on her narrow shoulders, then thought of the dusty shadow-shelf two stories beneath their feet.
 
-Her soft voice steadied with that quiet, immovable stubbornness that appeared whenever she refused to look away from an unhealed wound.
+Her gentle voice steadied with that quiet, stubborn resolve that always surfaced when she refused to look away from an unhealed wound.
 
-**Yuuri:** "Yuuka. Nine days ago, when I filed *White Heron*'s log in the lower vault, I found something behind a shelf post in Lord Regent Takeda's estate transfer bay."
+**Yuuri:** "Yuuka. Nine days ago, when I filed *White Heron*'s ship log in the lower vault, I found something hidden behind a shelf post in Lord Regent Takeda's estate records section."
 
-Yuuka straightened slowly, her dark eyes sharpening.
+Yuuka straightened slowly, her dark eyes sharpening right away.
 
-**Yuuri:** "A narrow cedar box pushed out of sight beneath *Estate Transfers, Year 408*. Someone scraped the margin label off with a knife years ago, leaving only the dents in the paper. It said *Autumn, Year 397*, and *Lantern Haven*, with a tiny four-pointed star beside the name."
+**Yuuka:** "What kind of something?"
+
+**Yuuri:** "A narrow cedar box pushed out of sight beneath *Estate Transfers, Year 408*. Someone scraped the side label off with a knife years ago, leaving only the pen dents pressed into the paper. It said *Autumn, Year 397*, and *Lantern Haven*, with a tiny four-pointed star drawn right beside the name."
 
 A faint tremor crossed Yuuka's mouth at hearing that island named aloud inside Cedar Palace for the first time in fifteen years.
 
-**Yuuka:** "Lord Takeda told me before he died that every private record from that year was lost at sea."
+**Yuuka:** "Lord Takeda swore to me before he died that every private paper from that year was lost at sea."
 
-**Yuuri:** "The box is still down there, locked with an old green-tarnished bronze padlock my archive keys will not turn. Before we board *Blue Heron* at dawn, I want you to see it."
+**Yuuri:** "The box is still sitting down there, locked shut with an old green-rusted bronze padlock my archive keys won't turn. Before we board *Blue Heron* at dawn, I want you to see it with your own eyes."
 
-Without hesitating, Yuuka lifted the brass oil lamp from the bench.
+Without hesitating, Yuuka lifted the brass oil lamp from the cedar bench.
 
 **Yuuka:** "Lead the way, Yuuri."
 
-Yuuri unlocked the heavy iron grille and guided Yuuka down the dry stone steps into the cool camphor-and-cedar stillness of the Sealed Scroll Vaults. Their soft slippers whispered across volcanic flagstones past rows of tidy tax rolls, harbor deeds, and treaty scrolls.
+Yuuri unlocked the heavy iron gate and guided Yuuka down the dry stone steps into the cool camphor-and-cedar quiet of the Sealed Scroll Vaults. Their soft slippers whispered across dark volcanic flagstones past neat rows of tax rolls, harbor deeds, and old treaty scrolls.
 
-At the rear alcove beneath the small brass plaque reading *Estate Transfers, Lord Regent Haruki Takeda, Year 408*, Yuuri knelt beside the lowest shadow-shelf and set her satchel on the stone. Yuuka crouched beside her, angling the yellow lamplight past the upright cedar beam.
+At the back alcove beneath the small brass plaque reading *Estate Transfers, Lord Regent Haruki Takeda, Year 408*, Yuuri knelt beside the lowest shadowed shelf and set her bag on the floor. Yuuka crouched next to her, angling the warm yellow lamplight past the upright cedar beam.
 
-There sat the narrow cedar box, coated in fine gray dust. Yuuka reached out slowly, her fingertips brushing the scraped linen label where faint pen-dents still spelled *Autumn, Year 397* and *Lantern Haven*. Her thumb tested the heavy green-tarnished bronze padlock hanging through the iron hasp.
+There sat the narrow cedar box, coated in fine gray dust. Yuuka reached out slowly, her fingertips brushing the scraped linen label where faint pen dents still spelled *Autumn, Year 397* and *Lantern Haven*. Her thumb tested the heavy green-tarnished bronze padlock hanging through the iron clasp.
 
-**Yuuka:** "Solid bronze wards. Not standard palace smithing."
+**Yuuka:** "Solid bronze inner lock. This isn't standard palace metalwork."
 
-**Yuuri:** "I tried every archive pass-key on my ring last week. None of them even enter the throat. Should I fetch a cold chisel from the carpenters' shed?"
+**Yuuri:** "I tried every single archive pass-key on my ring last week. None of them even fit inside the keyhole. Should I run to the carpenters' shed and grab a cold chisel?"
 
-Yuuka paused, weighing the locked chest in silence while the lamp flame stood upright and clear.
+Yuuka paused, weighing the locked chest in silence while the lamp flame burned straight and clear.
 
-**Yuuka:** "No. Break Lord Takeda's private seal with an iron bar tonight, and Lord Mori's wardens will find splintered wood before we even reach Whitecliff. Whatever my guardian locked inside this box has waited fifteen years; we will find his proper estate key when we come home."
+**Yuuka:** "No. If we smash Lord Takeda's private lock with an iron bar tonight, Lord Mori's guards will find splintered wood before we even reach Whitecliff. Whatever my guardian locked inside this box has waited fifteen years. We'll track down his proper estate key when we come home."
 
-Yuuri nodded quietly, respecting the weight in Yuuka's voice. Still, before pulling her hands back, she gripped the dusty cedar sides and eased the heavy box two inches forward across the shelf to check whether an estate tag or key cord hung tied to its rear brass ring.
+Yuuri nodded quietly, respecting the calm weight in Yuuka's voice. Still, before pulling back, she gripped the dusty cedar sides and eased the heavy box two inches forward across the shelf to check whether an estate tag or spare key cord hung tied to its back brass ring.
 
-Nothing hung from the back hasp. Instead, Yuuri's fingertips struck a smooth, rounded cylinder wedged tight into the deep shadow between the cedar box and the rough volcanic rear wall.
+Nothing hung from the back latch. Instead, Yuuri's fingertips bumped against a smooth, rounded cylinder wedged tight in the deep shadow between the cedar box and the rough dark stone back wall.
 
 **Yuuri:** "Wait. Something rolled behind it."
 
-Reaching carefully into the narrow gap, Yuuri drew out a slender foot-long map-tube of dark indigo-lacquered cedar, its surface dulled by years of vault dust. Unlike the padlocked box, no wax sealed its cap and no iron clasp bound its neck.
+Reaching carefully into the narrow gap, Yuuri drew out a slender foot-long map tube of dark indigo-painted cedar, its polished finish dulled by years of vault dust.
 
-*Yuuka tilted the oil lamp closer as Yuuri brushed gray dust off the lacquer and twisted the snug wooden lid free.*
+**Yuuka:** "No wax seal? No lock on the cap?"
 
-Inside rested no rolled harbor chart. Yuuri tipped the tube gently over her open palm, and a small, heavy bundle slid out into the warm lamplight with a soft metallic clink.
+**Yuuri:** "Nothing. Just dust. Hold the lamp steady."
 
-Wrapped around a dull metal disk lay a folded strip of unbleached linen, salt-faded to pale straw along its creases. Slowly, Yuuri parted the frayed cloth.
+*Yuuka tilted the oil lamp closer as Yuuri brushed gray dust off the wood and twisted the snug cap free.*
 
-Resting in the center of her palm sat a corroded **four-pointed brass compass star**, no wider than two silver crowns, green verdigris clinging to the recessed lines etched along its four slender points. Threaded through a small hole drilled in its upper tip hung a short, stiffened leather watch-cord frayed clean through at one end, as if snapped in a hurry.
+Inside rested no rolled harbor map. Yuuri tipped the tube gently over her open palm, and a small, heavy bundle slid out into the warm yellow light with a soft metal clink.
 
-Yuuka's breath went completely silent. Slowly, she reached across and laid one fingertip against the tarnished brass point.
+**Yuuka:** "That's not a map. What's wrapped inside that cloth?"
+
+Wrapped around a dull metal disk was a folded strip of plain linen, faded by salt to pale straw along every crease. Slowly, Yuuri parted the frayed cloth.
+
+Resting in the center of her palm sat a corroded **four-pointed brass compass star**, no wider than two silver coins. Green rust clung to the carved lines running along its four slender points. Threaded through a tiny hole drilled in its top tip hung a short, stiff leather cord frayed clean through at one end, as if someone had snapped it in a rush.
+
+Yuuka's breath went completely still. Slowly, she reached across and laid one fingertip against the tarnished brass point.
 
 **Yuuka:** "Our watch-tokens."
 
 **Yuuri:** "Mara carved the wooden ones first when we were little, then cast twelve in brass the winter before..."
 
-Yuuri could not quite finish the sentence. Her gaze dropped to the salt-faded strip of linen resting across her knees beneath the oil lamp.
+Yuuri couldn't quite finish the sentence. Her eyes dropped to the salt-faded strip of linen resting across her knees under the warm lamplight.
 
-Spread flat along the pale cloth ran a neat vertical column written in brown, aged iron-gall ink. Every narrow serif and crisp downward tail belonged to a single steady hand both women recognized instantly: the neat cartographer's script of Mara Veylen.
+**Yuuka:** "Wait, there's writing on the cloth. Look at the ink."
 
-No treaties. No political charges. Just a simple watch-roll dated *Autumn, Year 397*, followed by twelve childhood names written in order of age, each beside a tiny inked star mark.
+Spread flat along the pale cloth ran a neat vertical list written in faded dark-brown ink. Every crisp letter and careful tail belonged to one steady hand both women recognized instantly: the neat mapmaker's handwriting of Mara Veylen.
+
+There were no treaties and no political orders. Just a simple watch-roll dated *Autumn, Year 397*, followed by twelve childhood names written in order of age, each beside a tiny inked star mark.
 
 *Yuuka. Yuurei.*
 *Yuuna. Yuunagi. Yuusha.*
@@ -448,24 +506,28 @@ No treaties. No political charges. Just a simple watch-roll dated *Autumn, Year 
 
 Below the last name sat three faded words in the same careful hand: *Keep the light.*
 
-Neither woman spoke for a long time. Down in the dry volcanic quiet beneath Cedar Palace, the brass oil lamp burned steady and warm over twelve names and one salt-corroded compass star.
+Neither woman spoke for a long time. Down in the dry stone quiet beneath Cedar Palace, the brass oil lamp burned steady and warm over twelve names and one salt-worn compass star.
 
-Yuuka stared at her own name at the top of the list beside Yuurei's, and down at Yuuri's at the bottom beside Yuura's. All the years of careful distance, court ceremony, and locked doors seemed very thin beside a foot of salt-stained cloth.
+Yuuka stared at her own name at the top of the list beside Yuurei's, and all the way down at Yuuri's at the bottom beside Yuura's. All the years of careful distance, royal rules, and locked palace doors felt suddenly paper-thin beside a foot of salt-stained cloth.
 
-**Yuuri:** "Takeda did not burn it. He kept the token and Mara's roll tucked right behind his locked box."
+**Yuuri:** "Takeda didn't burn it. He kept the token and Mara's list tucked right behind his locked box."
 
-**Yuuka:** "And none of us drowned in that storm."
+**Yuuka:** "And not a single one of us drowned in that storm."
 
-Yuuka lifted her eyes from the linen to meet Yuuri's calm, glistening gaze. Quiet resolve hardened behind the grief on the Queen's face.
+Yuuka lifted her eyes from the linen to meet Yuuri's calm, glistening gaze. Quiet determination hardened right behind the grief on the Queen's face.
 
-**Yuuka:** "We do not tell Lord Mori about this vault, and we do not show this token across a crowded treaty table until we know who still remembers what it meant. Even Yuunagi has enough weight guarding *Blue Heron* through Solvaran waters; I will show her once we clear Great Koto's reefs."
+**Yuuka:** "We don't tell Lord Mori a word about this vault, and we don't put this token out on a crowded treaty table until we know who still remembers what it meant."
+
+**Yuuri:** "What about Yuunagi? She deserves to see it."
+
+**Yuuka:** "She does, and I'll show her myself. Right now she has enough pressure guiding *Blue Heron* safely through Solvaran waters. Once we clear Great Koto's reefs, I'll put it straight into her hand."
 
 **Yuuri:** "And what do we say when we stand face to face with the other nine at Whitecliff?"
 
-Yuuka looked once more at the corroded four-pointed brass star glinting faintly in Yuuri's palm.
+Yuuka looked down once more at the corroded four-pointed brass star glinting faintly in Yuuri's palm.
 
 **Yuuka:** "We find out whether the crowns we wear left anything of Mara's girls alive underneath."
 
-Carefully, Yuuri folded the salt-faded strip of linen back around the brass compass star and its snapped leather cord. She slipped the bundle deep inside the inner pocket of her waxed archive satchel, right beside Callum Gray's sworn statement and *White Heron*'s deck log.
+Carefully, Yuuri folded the salt-faded strip of linen back around the brass compass star and its snapped leather cord. She slipped the bundle deep inside the inner pocket of her waxed archive bag, right beside Callum Gray's sworn statement and *White Heron*'s ship log.
 
-Sliding the empty lacquered tube back behind Takeda's locked cedar box so the shelf looked untouched, Yuuri rose and took the brass oil lamp from Yuuka's hand. Together they locked the iron archive grille and climbed the cool stone stairs toward the pre-dawn rain, where KMS *Blue Heron* and *Sea Pine* waited on the turning tide to carry them out into the middle of the Nacrean Ocean.
+Sliding the empty painted tube back behind Takeda's locked cedar box so the shelf looked untouched, Yuuri stood up and took the brass oil lamp from Yuuka's hand. Together they locked the iron archive gate and climbed the cool stone stairs toward the pre-dawn rain, where KMS *Blue Heron* and *Sea Pine* waited on the turning tide to carry them out into the middle of the Nacrean Ocean.

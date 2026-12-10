@@ -1,299 +1,351 @@
 # Chapter 1: The Ocean Between Crowns
 
-### Late Afternoon, Southern Pearl Current
+### Late Afternoon, Out on the Pearl Current
 
-The Pearl Current ran dark indigo beneath the keel of the *White Heron*, pushing her south-southwest at seven knots while the autumn trade wind hummed in her tarred shrouds.
+The Pearl Current ran deep dark blue beneath the trade ship *White Heron*. A warm autumn wind filled her wide sails and pushed her steadily south.
 
-Captain Haruto Ren braced his bare heels on the cedar quarterdeck and lifted his brass sextant. Through the smoked shade glass, the late afternoon sun hung two hands above the western haze, laying copper bands across the swell. He brought the solar disc down to the horizon, read the vernier scale before salt spray blurred it, and penciled the sight onto his waxed slate.
+On the raised back deck, Captain Haruto Ren stood barefoot on the warm wood. He held a small brass measuring tool up to his eye, checking how high the afternoon sun hung above the western haze. He jotted the reading into his waxed notebook and checked the small sand timer beside the ship's wheel.
 
-*September twenty-eighth, Year 412.* He checked the sandglass beside the binnacle and glanced up at the full belly of the main topsail.
+*September twenty-eighth, Year 412.*
 
-**Taro:** "Still holding south by west, Captain?"
+First Mate Taro walked up to the railing beside him, wiping tree sap off his hands onto his faded blue pants. Taro had sailed these eastern waters since he was a boy, and he trusted the color of the sea more than any brass tool.
 
-First Mate Taro stepped to the windward rail, wiping cedar resin onto his faded indigo breeches. He had sailed the Eastern Drift since boyhood and trusted water color over brass instruments.
+**Taro:** "Still heading south, Captain?"
 
-**Haruto:** "Ahead of what I promised Hoshizora. If this wind holds past midnight, we raise Salt Arch by the second watch tomorrow."
+**Haruto:** "We're ahead of schedule. If this wind holds past midnight, we'll reach Salt Arch by tomorrow morning."
 
-**Taro:** "Unless Sable Shoals drags us east into the rocks. Look at that pale chop off the larboard bow."
+**Taro:** "Unless the current pulls us into those rocks first. Look at the rough white waves off our front left."
 
-Three miles to port, the cobalt current broke into churning froth over the half-submerged black basalt ridges of Sable Shoals.
+Three miles to their left, the dark blue sea smashed into white foam over a long line of half-hidden black rocks. Every sailor in the region knew them as Sable Shoals.
 
-**Haruto:** "Keep the helm half a point to starboard and set a leadsman at dusk. I have no desire to feed forty bolts of Amaharan indigo silk to the crabs."
+**Haruto:** "Steer a little to the right to keep clear, and put a man on the side to check the water depth once it gets dark. I'm not feeding forty rolls of Amaharan blue silk to the crabs."
 
-**Dario:** "Nor do my partners in Veloria, Captain."
+**Dario:** "Neither are my business partners in Veloria, Captain."
 
-Dario, a stout Thalassian cloth factor guarding his warehouse consignment aboard *White Heron*, climbed the ladder clutching his felt hat. He squinted west with the anxious eye of a man who read marine insurance quotes before breakfast.
+Dario climbed up the deck stairs, holding onto his felt hat so the wind wouldn't steal it. He was a stocky Thalassian cloth trader traveling with his expensive silk shipment, and he always looked like a man worrying about money before breakfast.
 
-**Dario:** "Two days out of Amahara and we have passed more gunports than fishing skiffs. Look to windward."
+He squinted out across the sunny water and frowned.
 
-Two miles off the starboard quarter sailed a heavy Solvaran grain freighter out of Port Aurelia under crimson and gold, an imperial customs cutter with brass swivel guns hugging her weather flank. Farther south, a sleek Thalassian packet brigantine under teal and bronze sliced west across their wake. Beyond her on the northern rim lumbered a dark Veyr timber barque flying slate gray and iron, tall northern pine spars lashed across her waist.
+**Dario:** "Two days out of Amahara, and we've passed more warships than fishing boats. Look over on our right."
 
-Four flags in a single turn of the eye, all riding the same clockwise current.
+Haruto followed his gaze. Two miles away sailed a heavy Solvaran grain ship out of Port Aurelia, flying a red-and-gold flag. A fast imperial customs gunboat stayed right beside her, small brass cannons mounted along its rails.
 
-*Yet nobody was hailing anybody.*
+Farther south, a sleek Thalassian mail ship cut across the waves under teal and bronze. Beyond that, near the northern horizon, a heavy dark Veyr timber ship moved slowly along under a slate-gray flag, tall northern pine logs stacked across her middle deck.
 
-Normally, merchant skippers dipped their ensigns and shouted harbor prices across the chop. Today the Solvaran freighter held stiff beneath her escort's guns, and the Thalassian packet gave them half a mile of sea room.
+Four different nations' flags, all visible in one slow sweep of the eye, all riding the same warm trade current.
 
-**Taro:** "Third time this month Solvaran customs cutters have crept down the Eastern Drift. They used to stay west of Whitecliff."
+*Yet nobody waved, and nobody called out.*
 
-**Dario:** "Imperial clerks held my cousin's brig six hours off Cinder Point probing oil casks with iron rods, then slapped a four-percent security levy onto the transit toll. On the Veloria Bourse last month, war-risk premiums jumped by half, and Magistrate Valen's clerks just smiled and said the sea was getting rough."
+Usually, trade captains lowered their flags to say hello and yelled out market prices across the water. Today, the Solvaran grain ship kept straight ahead under its gunboat's watch, and the Thalassian ship steered half a mile wide just to stay away from them.
 
-*Haruto buckled his sextant into its leather case.*
+**Taro:** "That's the third time this month Solvaran customs boats have drifted down into our eastern trade lane. They used to stay west of Whitecliff."
 
-**Haruto:** "The sea is always rough. Men in dry counting houses decide what it costs to cross it."
+**Dario:** "It's getting worse everywhere. Imperial officers held my cousin's ship for six hours off Cinder Point last week. They poked iron rods into his oil barrels looking for trouble, then charged him a four-percent security tax just to sail past."
 
-**Taro:** "It is more than tolls, Captain. In Sora Bay, two tuna masters swore they saw two dark brigantines slipping out of dawn fog near Sable Shoals. Fast boats, raked masts, no harbor numbers on the sterns. They cut straight through drift nets without slowing, then vanished into the basalt gaps after dark."
+**Haruto:** "That's steep, even for Solvara."
 
-**Dario:** "The Four Crowns have kept peace on these lanes for fifteen years. Nobody risks a war over fishing nets."
+**Dario:** "Tell me about it. Back at the Veloria trade market last month, shipping insurance prices jumped by fifty percent overnight. When we complained, Magistrate Valen's clerks just smiled and said the sea was getting rough."
 
-**Haruto:** "Nobody means to burn a galley when they spill tallow near the stove, Dario. They just assume the planks are too damp to catch."
+*Haruto put his brass tool back into its leather case and snapped it shut.*
 
-Above them, bare heels slapped the foretop masthead. Young Jiro leaned over the yardarm, pointing northeast.
+**Haruto:** "The sea is always rough, Dario. Men sitting in dry offices are the ones deciding how much it costs to cross it."
 
-**Jiro:** "Sail ho! Three points off the larboard bow, coming down fast!"
+**Taro:** "It isn't just taxes, Captain. Last week in Sora Bay, two tuna fishermen swore they saw two dark, fast ships slipping out of the morning fog right near Sable Shoals."
 
-Haruto grabbed his spyglass from the binnacle box and braced his elbows on the rail.
+**Dario:** "Smugglers?"
 
-**Jiro:** "Tall three-master, white gun-stripe down her flank! Big Solvaran frigate!"
+**Taro:** "Didn't look like it. Two masts, built for speed, no harbor numbers painted on the back. They sliced straight through the fishermen's nets without slowing down, then disappeared between the black rocks after dark."
 
-Haruto drew out the brass tubes until she snapped clear: towering topsails over dark oak, two rows of gunports under crimson trim, and a long Solvaran war pennant flying from the main truck. A forty-four gun heavy frigate driving south with foam high at her stem.
+Dario shook his head, trying to sound calm.
 
-**Taro:** "What business has an imperial forty-four off Sable Shoals?"
+**Dario:** "Come on, Taro. The Four Crowns have kept peace on these trade routes for fifteen years. Nobody starts a war over a few torn fishing nets."
 
-**Jiro:** "Two more sails closer to the reef, Captain! Low dark hulls slipping out from behind the black rocks!"
+**Haruto:** "Nobody means to burn down a kitchen when they spill cooking grease near the stove, Dario. They just assume the wood is too wet to catch fire."
 
-Haruto nudged the glass left. From the purple haze along the reef spit glided two narrow twin-masted brigantines with sharply raked masts, unpainted gunwales, and bare gaffs showing no flags. They were steering straight across the Solvaran frigate's lee bow.
+Before Dario could answer, bare feet slapped down hard on the wooden lookout post high up the front mast. Young Jiro leaned over the beam and pointed northeast.
+
+**Jiro:** "Ship ahead! Front left, coming down fast!"
+
+Haruto grabbed his telescope from the box beside the wheel and leaned on the railing.
+
+**Jiro:** "Big three-master! White stripe along her side! It's a Solvaran warship!"
+
+Haruto pulled the brass telescope open until the distant ship snapped into clear focus. Tall white sails towered over a dark oak hull, two long rows of cannon doors lined her sides under crimson paint, and a long Solvaran war flag snapped at the top of her mast. She was a forty-four gun heavy frigate, charging south with white foam piled high at her front.
+
+**Taro:** "What is a big imperial warship doing all the way out by Sable Shoals?"
+
+**Jiro:** "Wait! Two more boats closer to the rocks, Captain! Low, dark hulls slipping right out from behind the black reef!"
+
+Haruto shifted the telescope slightly left. Out of the purple evening mist near the rocks glided two narrow, dark two-masted ships. Their tall masts leaned back for speed, their sides were unpainted, and their flagpoles were completely bare.
+
+They were steering straight across the Solvaran warship's path.
 
 **Dario:** "Imperial escorts?"
 
-**Haruto:** "Imperial escorts do not wait behind unmarked reefs with bare gaffs."
+**Haruto:** "Imperial escorts don't hide behind unmarked rocks with no flags."
 
-Haruto snapped the glass shut and glanced up at *White Heron*'s indigo-and-white Amaharan ensign.
+Haruto snapped the telescope shut and glanced up at *White Heron*'s own indigo-and-white Amaharan flag.
 
-**Haruto:** "Taro, haul in the studding sails and brace two points to starboard. Give both the shoals and that warship two clean miles of water. Light our running lanterns early and fill the waist buckets."
+**Haruto:** "Taro, pull in the extra sails and turn us two points to the right. I want two clean miles of water between us, those rocks, and that warship. Light our night lanterns early, and fill the fire buckets on the main deck."
 
-As the crew hauled the yards round, Haruto looked back once toward the violet dusk to the west. Far behind the brigantines, a fourth sail caught the last copper gleam of daylight: low, swift, striped in Thalassian teal and white, driving hard across the wind toward the reef.
+**Taro:** "You think they're about to shoot?"
+
+**Haruto:** "I don't plan on sticking around to find out. Move!"
+
+As the crew hurried to pull the heavy sail ropes, Haruto looked back once toward the fading orange sunset to the west.
+
+Far behind the two dark ships, a fourth sail caught the last copper gleam of daylight. She was low, sleek, and painted in Thalassian teal and white, racing hard across the wind straight toward the rocks.
 
 ---
 
-### Dusk, Aboard TRV Silver Tern
+### Sunset, Aboard the Thalassian Warship *Silver Tern*
 
-Wind tore the ribbon from Grand Commodore Yuura's dark hair as TRV *Silver Tern* buried her coppered bowsprit in a green roller.
+The sea wind pulled the ribbon right out of Grand Commodore Yuura's dark hair as her ship, *Silver Tern*, smashed her nose into a tall green wave.
 
-Cold spray burst across the forecastle, shining along the teal-and-white strakes and the long bronze barrels of the forward chase guns. Yuura stood with one boot hooked into the weather mizzen shrouds, thirty-eight guns of lean Thalassian oak humming beneath her soles. Her dark teal coat hung unbuttoned at the throat, tarnished bronze epaulettes dull in the copper light, while her spyglass swung from its wrist cord.
+Cold sea spray exploded across the front deck, shining on the teal-and-white wood and the long bronze cannons pointing forward. Yuura stood comfortably with one boot hooked into the side ropes, feeling thirty-eight guns of lean Thalassian warship hum beneath her feet. Her dark teal uniform coat hung unbuttoned at the collar, her bronze shoulder badges dulled by salt, and her telescope swung freely from a strap around her wrist.
 
-Below her, young topman Beppo dropped from the futtock shrouds beside a coil of gaskets.
+Right below her, a young sailor named Beppo dropped down from the high ropes next to a pile of sail ties.
 
-**Yuura:** "Watch that fore-topgallant brace, Beppo! Snap another block before midnight and Bosun Vico will have you splicing hemp till your thumbs go numb."
+**Yuura:** "Hey, watch that upper sail line, Beppo! Snap another pulley before midnight and Bosun Vico will have you tying rope until your thumbs go numb."
 
-**Beppo:** "Not a chance, Commodore! Greased slicker than a Velorian banker's palms!"
+**Beppo:** "Not a chance, Commodore! I greased it smoother than a Velorian banker's palms!"
 
-Low laughter ran along the waist gun crews. Broad-shouldered Bosun Vico scowled upward with no real heat.
+A wave of low laughter rolled across the nearby cannon crews. Broad-shouldered Bosun Vico glared up at Beppo, though there was no real anger in his face.
 
-**Vico:** "Quit encouraging him, Commodore. Last time you praised his knotwork, he climbed the spritsail yard with a bowl of bean stew in his teeth."
+**Vico:** "Stop encouraging him, Commodore. Last time you praised his rope work, he climbed all the way out onto the front mast holding a bowl of bean stew in his teeth."
 
-**Yuura:** "He did not spill a drop, Vico. That counts as seamanship in my book. Did the larboard watch get hot bowls before we trimmed?"
+**Yuura:** "Yeah, and he didn't spill a single drop, Vico. That counts as skill in my book. Hey, did the left-side watch get hot food before we turned?"
 
-**Vico:** "Aye, ma'am. Hot beans, salt pork, and sour wine."
+**Vico:** "Yes, ma'am. Hot beans, salt pork, and sour wine."
 
-**Yuura:** "Good. Nobody sails sharp on cold hardtack."
+**Yuura:** "Good. Nobody sails sharp on cold dry biscuits."
 
-Yuura dropped onto the scrubbed quarterdeck planks, taking the stern's pitch on easy knees. Beside the glowing binnacle lamp waited First Lieutenant Clara Bellini, holding a slate board and a folded reef chart pinned with brass dividers. At twenty-six, Clara had the crisp linen neckcloth and tight dark braid Port Brass admirals wished Yuura would copy.
+Yuura jumped lightly down onto the scrubbed back deck, keeping her balance easily as the ship rolled. Waiting beside the glowing compass box was First Lieutenant Clara Bellini. At twenty-six, Clara had the neat white collar, straight posture, and tight dark braid that the admirals back at Port Brass wished Yuura would copy.
 
-**Clara:** "If First Consul Yuumi saw you riding the shrouds like a cabin boy while we close on an imperial warship, she would dock your wine ration for a year."
+Clara held a waxed writing board and a folded map pinned down with brass measuring dividers. She gave Yuura a dry look.
 
-**Yuura:** "Yuumi only docks wine if I lose the weather gage. Which I did not."
+**Clara:** "If First Consul Yuumi saw you hanging off the ropes like a deckhand while we're chasing an imperial warship, she'd cut your wine ration for a whole year."
 
-Yuura tapped the compass housing and glanced up at the wind-vane streaming cleanly from the main truck.
+**Yuura:** "Yuumi only cuts my wine if I lose the wind advantage. And I didn't lose it."
 
-**Yuura:** "Wind is backing north-northwest as the air cools. Gives us the upper hand over anyone hugging the shoals. What did your silhouette book make of the three-master ahead?"
+Yuura tapped the brass compass and glanced up at the little wind-flag streaming straight back from the top of the mast.
 
-*Clara tilted her thin leather recognition ledger toward the binnacle light.*
+**Yuura:** "Wind's shifting north-northwest as the evening cools. That puts it right behind our backs and traps anyone hugging those rocks. Now, what did your ship book say about that big three-master ahead?"
 
-**Clara:** "Forty-four guns, gilded spear-point at the bowsprit, pale band under the quarter galleries. HIS *Vanguard Spire*, out of Port Aurelia."
+*Clara tilted her thin leather ship-guide toward the warm compass lamp.*
 
-Yuura's grin vanished. She braced her forearms on the rail and raised her glass toward the dimming eastern chop.
+**Clara:** "Forty-four guns, gold spearhead on the front beam, pale stripe under the back windows. That's the imperial warship *Vanguard Spire*, out of Port Aurelia."
+
+Yuura's easy grin vanished. She leaned her elbows on the wooden railing and lifted her telescope toward the darkening eastern waves.
 
 **Yuura:** "*Vanguard Spire* patrols the Western Reach. What on earth is Captain Mercer's forty-four doing skimming Sable Shoals in September?"
 
-**Clara:** "Flag-waving? Solvaran customs cutters have crept farther down the Eastern Drift every week since August."
+**Clara:** "Showing off? Solvaran customs boats have been creeping deeper into the eastern lanes every week since August."
 
-**Yuura:** "A heavy frigate does not slip past Sable Shoals at dusk without a convoy just to show off gilt paint. And she does not bring two unmarked brigantines out of the basalt rocks to greet her. Look four points off the larboard bow."
+**Yuura:** "A heavy frigate doesn't sneak past Sable Shoals at sunset without a convoy just to show off gold paint. And she sure doesn't bring two unmarked boats out from behind the rocks to greet her. Look off our front left."
 
-Clara raised her own glass. Out of the violet mist along the outer surf glided two low, dark hulls with smoke-stained canvas built to blend into night water, angling smoothly across *Vanguard Spire*'s forward quarter.
+Clara raised her own glass. Out of the purple mist along the surf glided two low, dark hulls with smoke-stained sails made to hide in dark water. They were angling smoothly right across *Vanguard Spire*'s front.
 
-**Clara:** "Same raked masts and shallow draft the Salt Arch captains reported. Every missing merchant skiff this month vanished within twenty miles of here."
+**Clara:** "Same fast masts and shallow build that the Salt Arch captains warned us about. Every missing trade boat this month disappeared within twenty miles of this spot."
 
-**Yuura:** "Watch the lead brigantine's gaff."
+**Yuura:** "Hold on. Watch the lead boat's flagpole."
 
-*Through the lens, dark cloth climbed the halyard at the brigantine's stern.*
+*Through the telescope, dark cloth climbed swiftly up the back pole of the lead ship.*
 
-Two long swallowtail pennants unfurled against the sea mist, broad stripes of Thalassian teal and bronze standing out sharply against the dark sails.
+Two long, split-tail flags snapped open against the sea mist. Broad stripes of Thalassian teal and bronze stood out bright and clear against the dark sails.
 
-**Clara:** "Thalassian privateer colors?"
+**Clara:** "Wait. Thalassian privateer flags?"
 
-**Yuura:** "Look at the forked tails, Clara. The Grand Senate retired the swallowtail bronze-anchor burgee twelve years ago. Every licensed Republican auxiliary flies a square teal border with a gold merchant star."
+**Yuura:** "Look at the forked tails, Clara. The Grand Senate retired that split-tail bronze-anchor flag twelve years ago. Every real Republic patrol ship flies a square teal border with a gold merchant star."
 
-**Clara:** "And no sane privateer runs two light brigantines into the broadside of a forty-four gun Solvaran frigate."
+**Clara:** "And no sane privateer sails two tiny boats straight into the cannons of a forty-four gun Solvaran warship."
 
-**Yuura:** "Unless they want *Vanguard Spire* firing on Thalassian colors right in front of that Amaharan barque two miles west. If they trade shots in the dark, every tavern from Hoshizora to Solmere will swear the Republic ambushed Solvara."
+**Yuura:** "Unless they *want* *Vanguard Spire* to open fire on Thalassian colors right in front of that Amaharan trade ship two miles west. If they trade shots in the dark, every tavern from Hoshizora to Solmere will swear Thalassia ambushed Solvara."
 
-**Clara:** "Our Port Brass orders cover patrol observation and convoy escort, Commodore."
+Clara lowered her glass slightly, her voice turning cautious.
 
-**Yuura:** "We are not fighting Solvara. I am cutting between them, hailing those impostors with a speaking trumpet, and flashing our official Republican recognition lanterns so Captain Mercer knows they are outlaws."
+**Clara:** "Our orders from Port Brass are patrol and escort only, Commodore."
 
-A sharp rush of adrenaline warmed Yuura's ribs. At twenty-seven, she had outmaneuvered smugglers, customs patrols, and autumn squalls alike; speed and crisp seamanship had never failed her yet. *Silver Tern* was the swiftest thirty-eight in the Nacrean Ocean, and she held the wind.
+**Yuura:** "We're not fighting Solvara, Clara. I'm going to cut right between them, yell at those fakes through a megaphone, and flash our official Republic light code so Captain Mercer knows they're outlaws."
 
-**Yuura:** "Quiet quarters, Clara. No drums. Cast loose the forward chase guns, shutter the battle lanterns, and put two leadsmen in the chains. Signalman Nino!"
+A sharp rush of excitement warmed Yuura's chest. At twenty-seven, she had outrun smugglers, dodged customs patrols, and beaten autumn storms. Speed and quick thinking had never failed her once. *Silver Tern* was the fastest thirty-eight gun ship in the Nacrean Ocean, and she had the wind on her side.
 
-A wiry sailor with a wooden lantern box strapped to his chest hurried up the steps.
+**Yuura:** "Quiet battle stations, Clara. No drums. Ready the front chase cannons, close the shutters on our battle lanterns, and put two men on the sides to call out water depth. Signalman Nino!"
+
+A thin, quick sailor with a wooden signal lantern strapped to his chest ran up the steps.
 
 **Nino:** "Here, Commodore!"
 
-**Yuura:** "Ready green over white, Republican navy recognition code, by the lee shrouds. Helmsman, up helm two points, steer east-southeast, and let her draw full!"
+**Yuura:** "Get ready to flash green over white, official Republic navy code, from the dark side of the deck. Helmsman! Steer right, east-southeast, and let the sails catch full wind!"
 
-**Clara:** "All hands, quiet stations! Leadsmen to the chains! Stand by braces and sheets, no shouting!"
+**Clara:** "All hands, quiet stations! Depth callers to the sides! Ready the ropes, and keep your voices down!"
 
-No drum beat aboard *Silver Tern*. Bare feet pattered across holystoned pine, gun tackles clacked loose, and sand buckets thudded along the waist as the frigate leaned onto her port tack and drove into the dark.
+No drum beat aboard *Silver Tern*. Bare feet slapped softly across the clean wooden deck, cannon ropes clacked loose, and heavy sand buckets thudded along the middle deck as the warship leaned hard into the wind and raced into the dark.
 
 ---
 
 ### Night, Off Sable Shoals
 
-Night settled thick over Sable Shoals beneath a thin crescent moon sliding behind broken clouds.
+Night settled thick and heavy over Sable Shoals. A thin crescent moon slipped in and out behind broken clouds.
 
-Surf hammered unseen basalt rocks to starboard while a leadsman's low chant drifted aft from the chains: *By the deep twelve... and a half eleven...*
+Waves hammered unseen black rocks off to the right. From the side of the ship, a sailor's low, steady chant drifted back through the dark: *Twelve fathoms deep... eleven and a half... plenty of water!*
 
-*Silver Tern* sliced through black chop at nine knots. Through her night glass, Yuura watched *Vanguard Spire* loom ahead, amber stern-lanterns glowing beneath her quarter galleries, while the two dark brigantines closed within two cables of her lee bow with their counterfeit pennants flapping dimly.
+*Silver Tern* sliced through the black waves at nine knots. Through her night glass, Yuura watched *Vanguard Spire* grow huge ahead, warm amber lanterns glowing under her back windows. Close off her front side, the two dark ships crept nearer, their fake Thalassian flags flapping dimly in the breeze.
 
-**Clara:** "Half a mile to the Solvaran frigate, Commodore. Eleven fathoms steady."
+**Clara:** "Half a mile from the Solvaran warship, Commodore. Eleven fathoms steady."
 
-**Yuura:** "Flash our recognition code, Nino! Green, white, green!"
+**Yuura:** "Flash our code, Nino! Green, white, green!"
 
-Nino worked his brass shutters by the shrouds. Emerald light stabbed the dark, blinked clear white, and flashed emerald again.
+Nino worked the brass shutters beside the ropes. Bright green light stabbed across the dark water, blinked clear white, then flashed green again.
 
-*Vanguard Spire* did not answer *Silver Tern*. From her quarterdeck rail, a shuttered white-and-red lantern blinked furiously toward the brigantines, followed a heartbeat later by a yellow tongue of flame from her bow chaser.
+*Vanguard Spire* didn't answer *Silver Tern*. Instead, a white-and-red shuttered lamp blinked wildly from her back deck toward the two dark boats. A heartbeat later, a bright yellow flash burst from her front cannon.
 
 *BOOM.*
 
-The warning shot skipped twice across the black swells ahead of the lead brigantine, throwing up pale plumes of spray.
+The warning shot skipped twice across the black waves ahead of the lead dark ship, kicking up pale plumes of spray.
 
-**Yuura:** "Warning shot. Keep flashing, Nino! Bosun, the speaking trumpet!"
+**Yuura:** "That's a warning shot. Keep flashing, Nino! Bosun, hand me the megaphone!"
 
-The brigantines did not veer off. Both swung to port past *Vanguard Spire*'s lee quarter at pistol range, blue-white flashes popping from light deck guns while sulfur smoke pots hissed onto the waves.
+The two dark boats didn't turn away. Both swung sharply past *Vanguard Spire*'s side at close range. Small blue-white flashes popped from tiny deck cannons while thick smoke pots hissed down onto the waves.
 
-**Clara:** "Six-pounders, maybe nine-pounders. Barely a scratch against imperial oak."
+**Clara:** "Tiny six-pounders, maybe nine-pounders. They can barely scratch thick Solvaran oak."
 
-Splinters flicked weakly off *Vanguard Spire*'s upper rails like pebbles off a wall. One broadside from her eighteen-pounders would have turned both brigantines into kindling.
+Wooden splinters flicked weakly off *Vanguard Spire*'s upper railings like pebbles off a stone wall. One full blast from her big eighteen-pound cannons would have smashed both dark boats into firewood.
 
-Then *Vanguard Spire* lit up from inside.
+Then *Vanguard Spire* lit up from the inside.
 
-Deep inside her lower hull, behind the dark gunports, white-orange fire erupted straight up through her main hatchway. For half a heartbeat, the warship glowed like a pierced paper lantern, every timber rib black against searing light.
+Deep inside her lower hull, behind the dark rows of cannon doors, blinding white-orange fire blasted straight up out of her center hatch. For half a heartbeat, the whole warship glowed like a paper lantern from within, every thick wooden rib showing black against the glare.
 
-Then her main powder magazine blew.
+Then her main gunpowder room exploded.
 
-A column of orange fire and black smoke tore higher than the frigate's mainmast. Furnace heat rolled across half a mile of sea, followed by a slamming concussion that slapped *Silver Tern*'s sails flat against her masts and rattled the iron pins in her rail.
+A giant pillar of orange fire and black smoke tore higher than the ship's tallest mast. Furnace heat rolled across half a mile of dark water, followed by a massive blast wave that slapped *Silver Tern*'s sails flat against her masts and rattled the iron pins in her railings.
 
-Yuura staggered back against the binnacle stanchion, her ears ringing fiercely. High in the burning cloud, blazing oak beams and the snapped upper half of *Vanguard Spire*'s foremast tumbled end over end before plunging into the sea in hissing towers of steam.
+Yuura staggered back against the compass post, her ears ringing hard. High inside the burning cloud, flaming oak beams and the broken upper half of *Vanguard Spire*'s front mast tumbled end over end before crashing into the sea in hissing walls of steam.
 
-**Clara:** "Down! Watch for falling spars!"
+**Clara:** "Get down! Watch for falling wood!"
 
-Sailors threw themselves flat as glowing embers and charred splinters rained across *Silver Tern*, sizzling on wet canvas and tarred decks.
+Sailors threw themselves flat as glowing sparks and charred splinters rained down over *Silver Tern*, sizzling on the wet sails and deck planks.
 
-Yuura pushed herself upright at the taffrail, staring with dry, stunned eyes. *Vanguard Spire* had snapped clean in two abaft the foremast, pouring blazing rivers of lamp oil and pitch across the waves. Above the crackle of burning oak carried dozens of high, thin screams from the dark water.
+Yuura pushed herself back up at the railing, staring with dry, stunned eyes. *Vanguard Spire* had snapped cleanly in half behind her front mast. Burning rivers of lamp oil and ship tar poured out across the black waves. Above the roar and crackle of burning wood rose dozens of high, thin screams from the dark water.
 
-**Yuura:** "That was not cannon fire. That was her magazine..."
+**Yuura:** "That wasn't cannon fire. That was her gunpowder room..."
 
-In the fierce orange glare, the two unmarked brigantines stood out sharply for three seconds, untouched by a single splinter, their oversized counterfeit teal-and-bronze swallowtails streaming high from their main gaffs. Then both trimmed their mainsails flat, caught the inshore breeze, and slid straight into the razor-narrow basalt channels of Sable Shoals.
+In the fierce orange glare, the two unmarked boats stood out clearly for three seconds. Not a single burning splinter had touched them. Their huge, fake teal-and-bronze split-tail flags streamed high in the firelight. Then both crews pulled their sails tight, caught the breeze, and slid straight into the razor-narrow rock channels of Sable Shoals.
 
-**Clara:** "They are running the reef gaps! Follow on our draft and we rip our keel out on the sandbars!"
+**Clara:** "They're running straight through the reef gaps! Our hull sits too deep, Commodore. If we follow them in there, we'll rip the bottom out on the sandbars!"
 
-Every fighting instinct in Yuura screamed to put the helm over and hunt them down before they cleared the rocks. Her knuckles turned white on the rail.
+Every fighting instinct in Yuura screamed to turn the wheel and hunt them down before they escaped past the rocks. Her knuckles went white around the wooden rail.
 
-Then a flaming stretch of *Vanguard Spire*'s stern collapsed in sparks, and three tiny dark heads thrashed desperately inside the glowing oil slick two cables away.
+Then a flaming piece of *Vanguard Spire*'s back deck collapsed in a shower of sparks. Out in the glowing oil slick, three tiny dark heads thrashed desperately in the water.
 
 *Nearly three hundred sailors crewed a Solvaran forty-four.*
 
-The bright thrill of the chase drained out of Yuura's chest, leaving a cold, hollow weight she had never known.
+The sharp thrill of the chase drained straight out of Yuura's chest, leaving a cold, hollow weight she had never felt before.
 
-**Yuura:** "Let them go. We are not leaving those men to burn. Back the main topsail, Clara! Heave to upwind of the slick, lower both cutters and the jolly boat, and tell the surgeon to clear his table!"
+**Yuura:** "Let them go. We're not leaving those men to burn. Stop our forward speed, Clara! Hold upwind of the fire, drop every rescue boat we have, and tell the ship's doctor to clear his table!"
 
-Boats hit the red-lit swell while sulfur smoke rolled across *Silver Tern*. Yuura kicked off her sea-boots, shed her coat, and vaulted into the waist as *Vanguard Spire*'s broken bow sank with a shuddering groan. Off the starboard quarter glided *White Heron*, backing her sails cleanly while her crew lowered a cedar skiff toward the far flames.
+Wooden boats splashed down into the red-lit waves while thick sulfur smoke rolled over *Silver Tern*. Yuura kicked off her heavy boots, threw her coat over the rail, and vaulted down to the middle deck just as *Vanguard Spire*'s broken front half sank with a deep, shuddering groan.
 
-**Beppo:** "Commodore! First cutter alongside!"
+Off to their right, the Amaharan trade ship *White Heron* also slowed her sails cleanly, lowering a wooden boat toward the far edge of the flames.
 
-Yuura leaned down from the gangway steps, caught Bosun Vico's painter, and helped Beppo haul a coughing, oil-slicked young officer over the bulwark. Barely twenty, wearing scorched Solvaran crimson with one sleeve burned off a blistered forearm, he collapsed onto the pine planks retching smoke. Yuura knelt and pressed a wool blanket around his shaking shoulders.
+**Beppo:** "Commodore! First rescue boat coming alongside!"
 
-**Yuura:** "Easy, breathe slow. You are safe. Beppo, call the surgeon's mate with linseed oil and clean water!"
+Yuura leaned down from the side steps, caught the rope Vico threw up, and helped Beppo pull a coughing, oil-covered young officer over the railing. He looked barely twenty, wearing a scorched Solvaran red uniform with one sleeve burned right off a blistered arm. He collapsed onto the wooden planks coughing up smoke.
 
-The officer wiped oily salt from his eyes, stared at Yuura's bronze buttons and teal coat draped on the rail, and scrambled back against a gun carriage.
+Yuura knelt beside him and wrapped a thick wool blanket around his shaking shoulders.
 
-**Hale:** "Thalassian... you are Thalassian..."
+**Yuura:** "Easy, breathe slow. You're safe. Beppo, call the doctor's assistant with burn oil and clean water!"
 
-**Yuura:** "Hold still, you are bleeding! Grand Commodore Yuura, *Silver Tern*. We did not fire a gun tonight."
+The young officer wiped oily saltwater from his eyes. Then he saw Yuura's bronze buttons and the teal uniform coat hanging on the railing behind her.
 
-**Hale:** "Liar! Midshipman Martin Hale, *Vanguard Spire*! I held the quarterdeck watch! Two brigs flying teal and bronze came straight out of the shoals and fired!"
+He scrambled backward until his shoulders hit a cannon wheel, eyes wide with panic.
 
-**Yuura:** "They flew retired privateer rags twelve years out of date. We were flashing recognition lanterns to warn you when your ship blew."
+**Hale:** "Thalassian... you're Thalassian!"
 
-Hale shivered violently, clutching the wool blanket.
+**Yuura:** "Hold still, you're bleeding! I'm Grand Commodore Yuura, *Silver Tern*. We didn't fire a single shot tonight."
 
-**Hale:** "Their shot barely dented our upper rails, nothing near the waterline. Captain Mercer had just shouted to run out the larboard battery... then the deck lifted under our boots. Fire came straight up the main hatchway from the forward magazine. Two locked doors and a marine sentry guard that room. No six-pound ball from outside could have reached it."
+**Hale:** "Liar! I'm Midshipman Martin Hale, *Vanguard Spire*! I was on watch! Two ships flying teal and bronze came straight out of the rocks and shot at us!"
 
-Yuura went very still as the other cutters unloaded groaning, soot-blackened men toward the cockpit below. A calm voice hailed from the larboard chop.
+**Yuura:** "They were flying fake privateer flags that Thalassia retired twelve years ago! We were flashing signal lights to warn you when your ship blew up."
 
-**Haruto:** "Ahoy, frigate! Amaharan barque *White Heron*! We pulled six Solvaran hands from the far slick. Four are safe aboard my deck, two are badly burned, and I carry no surgeon."
+Hale shivered violently, pulling the wool blanket tight around his chest. For a moment, his anger faltered as he replayed what had happened.
 
-**Yuura:** "Bring them to the ladder, Captain! Beppo, rig the whip-tackle!"
+**Hale:** "Their shots barely dented our upper railings. Nothing even hit near the waterline. Captain Mercer had just yelled to roll out our left-side cannons... and then the whole floor lifted right under our boots."
 
-Once the wounded were hoisted below, Captain Haruto Ren steadied his cedar skiff off *Silver Tern*'s side with one scarred hand, looking up into the lantern glow.
+**Yuura:** "Where did the blast come from?"
 
-**Haruto:** "Haruto Ren, out of Hoshizora. Those two brigantines lay behind the reef with bare gaffs until *Vanguard Spire* arrived, then hoisted ragged Thalassian swallowtails, popped light guns, and bolted into the basalt gaps the instant she blew. I logged every bearing, time, and color, witnessed by my mate and a Velorian passenger. I turn back for Hoshizora at dawn for Queen Yuuka's harbor office, with a duplicate left at Salt Arch."
+**Hale:** "Straight up the main hatch from the front gunpowder room. Two locked doors and a marine guard stand between that room and the deck. No tiny six-pound cannonball from outside could ever have reached it."
 
-**Yuura:** "Send it to Harbor Master Matteo Corvi in Veloria, or straight to the Foreign Office. Thank you for turning back into the smoke, Captain."
+Yuura went completely still. Around her, the other rescue boats were lifting groaning, soot-blackened men onto the deck and carrying them down to the doctor's room below.
 
-**Haruto:** "Drowning men do not fly flags, Commodore. Fair winds. You will need them."
+Then a calm voice called up from the dark water on the left side.
 
-His skiff slid back toward *White Heron*'s lanterns. Behind Yuura, heavy boots hit the planks as Bosun Vico climbed aboard from the final cutter, drenched and grease-streaked, every trace of his rough grin gone.
+**Haruto:** "Ahoy, warship! Amaharan trade ship *White Heron*! We pulled six Solvaran sailors out of the far side of the oil. Four are safe on my deck, two are badly burned, and I don't have a doctor."
 
-**Vico:** "Last of them, Commodore. Nineteen aboard *Silver Tern*, four more on the Amaharan barque. Three sweeps until the slick went cold. Nobody else left."
+**Yuura:** "Bring them to the side ladder, Captain! Beppo, lower the rope sling!"
 
-Twenty-three men out of nearly three hundred. Yuura shut her eyes for one slow breath as muffled groans and the reek of vinegar and charred wool drifted up the main hatch. Two hours ago she had been laughing in the shrouds over bean stew.
+Once the two burned men were carefully lifted aboard and carried below, Captain Haruto Ren held his wooden boat steady beside *Silver Tern*'s hull with one scarred hand, looking up into the lantern light.
 
-**Yuura:** "Log every survivor's name and set a quiet marine sentry by the cockpit door so nobody panics."
+**Haruto:** "Haruto Ren, out of Hoshizora. I saw the whole thing from two miles west. Those two dark ships waited behind the rocks with bare flagpoles until *Vanguard Spire* showed up. Then they raised old Thalassian split-tail flags, fired light guns, and ran into the rock gaps the second she exploded."
 
-**Vico:** "Aye, ma'am. One more thing. A boatman hooked a drifting slab of *Vanguard Spire*'s outer hull plank beside the slick. You need to see what is stuck in it."
+**Yuura:** "You saw their flags go up?"
 
-Two sailors laid a jagged four-foot slab of charred Solvaran oak on the deck. Clara stepped down from the quarterdeck with a bright lantern and held it low over the splintered wood.
+**Haruto:** "Clearly. I wrote down every time, direction, and color in my ship's log, signed by my first mate and a Velorian trader on board. I'm turning back for Hoshizora at dawn to hand it to Queen Yuuka's harbor office, and I'll leave a copy at Salt Arch."
 
-*Half-buried in the scorched outer strake sat a heavy round cannonball, dull greenish-brown under fresh black soot.*
+**Yuura:** "Send a copy to Harbor Master Matteo Corvi in Veloria too, or straight to the Foreign Office. And thank you for turning back into the smoke, Captain."
 
-Yuura wedged an oak belaying pin behind the shot and pried hard. With a dry snap of wood fibers, the ball popped free and rolled heavily onto the planks. It was bronze, nine pounds by the heft in Yuura's blackened palms, cold and rough beneath the powder smudge.
+**Haruto:** "Drowning men don't fly flags, Commodore. Fair winds to you. You're going to need them."
 
-**Clara:** "Bronze nine-pounder shot. Matches those brigantines' light guns."
+His little boat glided back into the dark toward *White Heron*'s glowing lanterns. Behind Yuura, heavy wet boots hit the deck as Bosun Vico climbed aboard from the last rescue boat. He was soaked and streaked with black oil, every trace of his earlier grin gone.
 
-**Yuura:** "Look closer at the metal."
+**Vico:** "That's the last of them, Commodore. Nineteen men on *Silver Tern*, four more on the Amaharan ship. We searched three times until the water went quiet. Nobody else is left."
 
-Yuura scrubbed her damp linen sleeve hard across the curved face. Pale green verdigris coated the bronze beneath the soot, dotted with deep salt-pits and two pale file scratches where someone had scraped off old sea barnacles. Stamped faintly into the corroded metal sat a small emblem: a crescent moon balanced over merchant scales.
+Twenty-three men alive out of nearly three hundred.
 
-Clara drew a sharp breath.
+Yuura closed her eyes for one slow breath as muffled groans and the sharp smell of vinegar and burned wool floated up from below deck. Two hours ago she had been laughing in the ropes about bean stew.
 
-**Clara:** "Port Brass Arsenal. The Old Guild foundry mark."
+**Yuura:** "Write down every survivor's name, and put a quiet marine guard by the medical room door so nobody panics."
 
-**Yuura:** "The Republic melted down those molds twenty years ago, back when First Consul Yuumi was still in school. No Thalassian warship has carried crescent-stamped bronze shot in two decades."
+**Vico:** "Yes, ma'am. Oh, one more thing. One of my men hooked a floating piece of *Vanguard Spire*'s outer hull out of the water. You need to see what's stuck in it."
 
-Yuura turned the pitted ball slowly under the yellow flame, watching light catch the raw file marks.
+Two sailors carried a jagged four-foot slab of charred Solvaran oak onto the deck and set it down. Clara stepped over with a bright lantern and held it low over the splintered wood.
 
-**Yuura:** "Someone dragged this shot from an old wreck or a salvage cellar, loaded it into unmarked brigantines under retired Thalassian pennants, and waited off Sable Shoals for a Solvaran frigate whose own magazine was rigged to blow from inside."
+*Buried halfway into the burned plank was a heavy round cannonball, dull greenish-brown beneath a fresh coat of black soot.*
 
-**Clara:** "They fired light bronze solely to leave Thalassian shot and colors floating across the wreck."
+Yuura wedged a sturdy wooden pin behind the ball and pried hard. With a dry crack of wood, the cannonball popped loose and rolled heavily across the deck.
 
-Cold woodsmoke drifted across the quarterdeck as the last sparks blinked out on the black Pearl Current, leaving only the steady roar of surf on Sable Shoals. Yuura stood with the pitted bronze shot cradled against her hip, her afternoon restlessness gone cold and sharp. Fast Solvaran cutters would soon carry word of a shattered imperial frigate to Solmere and Port Aurelia, and once Lord Vane's Admiralty Board heard that tale, polite letters from Veloria would stop nothing.
+She picked it up with both blackened hands. It felt like about nine pounds of solid bronze, cold and rough under the gunpowder smudge.
 
-**Yuura:** "Lock this bronze ball and that plank inside my cabin sea-chest, Clara. Nobody touches them except you, me, and Chancellor Yuuko. Hoist the boats and put *Silver Tern* onto the southern tack for Port Brass under every inch of canvas she will bear."
+**Clara:** "A nine-pound bronze ball. Matches the small guns on those two dark ships."
+
+**Yuura:** "Hold the lamp lower. Look closer at the metal."
+
+Yuura rubbed her wet sleeve hard across the curved surface. Underneath the fresh soot sat pale green rust, deep saltwater pits, and two bright scratch marks where someone had recently filed off old sea barnacles.
+
+Stamped faintly into the worn bronze was a tiny mark: a crescent moon balanced over a pair of merchant scales.
+
+Clara let out a sharp breath.
+
+**Clara:** "Port Brass Arsenal. That's the Old Guild factory stamp."
+
+**Yuura:** "Thalassia melted down those molds twenty years ago, back when First Consul Yuumi was still in school. No Thalassian warship has carried crescent-stamped bronze shot in two decades."
+
+Yuura turned the pitted metal ball slowly in the yellow lamplight, watching the flame catch those fresh scrape marks.
+
+**Yuura:** "Someone dug this shot out of an old shipwreck or a dusty cellar, loaded it onto unmarked ships flying retired Thalassian flags, and waited behind Sable Shoals for a Solvaran warship whose own gunpowder room was already rigged to blow from the inside."
+
+**Clara:** "They only fired those small bronze guns to leave Thalassian cannonballs and Thalassian colors floating in the wreckage."
+
+Cold woodsmoke drifted across the deck as the last sparks died out on the black water, leaving only the steady roar of waves crashing against Sable Shoals.
+
+Yuura stood with the pitted bronze ball resting heavily against her hip. All her playful restlessness from the afternoon had turned cold and sharp. Fast Solvaran messenger boats would soon carry the news of a destroyed imperial warship back to Solmere and Port Aurelia. Once Lord Vane's war leaders heard that story, polite letters from Veloria wouldn't stop anything.
+
+**Yuura:** "Lock this bronze ball and that wooden plank inside my cabin chest, Clara. Nobody touches them except you, me, and Chancellor Yuuko. Pull up the rescue boats and turn *Silver Tern* south for Port Brass. Put up every sail she can carry."
 
 **Clara:** "And the Solvaran survivors?"
 
-**Yuura:** "Tend every burn, feed them our best beef, and let Midshipman Hale inspect this pitted shot himself once his fever drops. If we do not lay this on First Consul Yuumi's desk before Solvara's war orders reach the fleet, the whole Nacrean Ocean will burn before winter."
+**Yuura:** "Treat every burn, feed them our best beef, and let Midshipman Hale inspect this old cannonball himself as soon as his fever drops. If we don't lay this proof on First Consul Yuumi's desk before Solvara's war orders reach their fleet, the whole Nacrean Ocean is going to burn before winter."
 
-*Silver Tern* answered the helm with a long groan of oak and hemp, swinging south-southwest as her broad topsails filled against the night wind. Alone by the taffrail while the crew hauled the braces taut, Yuura stared back at the empty dark water where a forty-four gun frigate had sailed an hour before, feeling the cold weight of twenty-year-old bronze waiting locked in her cabin below.
+*Silver Tern* answered the wheel with a long groan of wood and rope, swinging south as her broad sails filled against the night wind.
+
+Standing alone by the back railing while the crew hurried to trim the sails, Yuura looked back at the empty black sea where a forty-four gun warship had sailed an hour ago, feeling the cold weight of twenty-year-old bronze locked in her cabin below.

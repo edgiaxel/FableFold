@@ -2,328 +2,336 @@
 
 ### Morning, Frostgate Sound
 
-A blank salvo from the upper granite battery rolled across Frostgate Sound, shaking frost off the coastal pines and driving gulls into the gray mist.
+A loud blank cannon blast rolled down from the stone cliff fort above Frostgate Sound. The boom shook white frost off the pine trees and sent hundreds of seabirds wheeling into the gray mist.
 
-At the starboard rail of VDN *Ironbreaker*, Commander Yuuki rested her chin on a gloved knuckle and watched dirty powder smoke drift across the swell. Sixty-eight iron guns sat quiet behind her double-planked dark-slate hull. She wore her heavy wool greatcoat buttoned to the chin, dark hair tucked beneath a salt-rimmed cap.
+Commander Yuuki stood at the right-side railing of the Veyr warship *Ironbreaker*, resting her chin on a gloved knuckle. Beneath her boots, sixty-eight heavy iron cannons sat quiet behind dark-gray, double-layered wooden walls. She wore her thick wool coat buttoned to the chin, dark hair tucked under a salt-stained cap.
 
-Across the bay, a twelve-oared barge pulled stiffly toward *Ironbreaker*'s entry port. Three trumpeters stood on its bow, blowing a brass fanfare that went flat whenever the chop lifted their heels.
+Dirty gunpowder smoke drifted across the rolling water. Out on the bay, a twelve-oared rowboat pulled stiffly toward *Ironbreaker*'s side gate. Three trumpeters stood at the front, blowing a brass fanfare that went flat every time a wave lifted their heels.
 
-**Soren:** "Two kegs of priming powder gone to scare gulls, ma'am. High General Durn plans to defeat Solvara by giving them a headache."
+**Soren:** "There go two whole barrels of starting gunpowder just to scare the gulls, ma'am. High General Durn plans to beat Solvara by giving them a bad headache."
 
-Flag Lieutenant Soren Lind leaned beside the brass binnacle, rolled chart under his arm, wearing the dry squint of six northern winters.
+Flag Lieutenant Soren Lind leaned beside the brass compass box with a rolled sea chart under his arm. Six northern winters had given him a permanent squint and a dry way of seeing everything.
 
-**Yuuki:** "Three kegs. West Battery fired late, so their major pulled a second lanyard. Tell Master Gunner Oskar we answer with nine guns, half-charges, plain wadding."
+**Yuuki:** "Three barrels, Soren. West Battery fired late, so their major pulled a second firing cord. Tell Master Gunner Oskar we're answering with nine guns, half-charges, and plain cloth stuffing."
 
-**Soren:** "The General's launch requested a full seventeen-gun broadside at dawn."
+**Soren:** "The General's boat asked for a full seventeen-gun salute at dawn."
 
-**Yuuki:** "Readiness means dry powder when a hostile sail clears Kestrel Rock. Tell Durn the fog dampened my spirits."
+**Yuuki:** "Readiness means dry gunpowder when an enemy sail clears Kestrel Rock. Tell Durn the fog put me in a quiet mood."
 
-*Soren hid a grin behind his slate board and walked forward.*
+*Soren hid a smile behind his writing board and walked forward.*
 
-Bosun's pipes shrilled as High General Rurik Durn climbed aboard without touching the side-boys' ropes. At fifty-eight, his clipped silver beard and iron-gray coat carried the stiff weight of old coastal wars, and his pale eyes swept the deck with open irritation.
+A few minutes later, sharp whistles sounded as High General Rurik Durn climbed aboard without touching the side ropes. At fifty-eight, he had a clipped silver beard, a stiff iron-gray coat, and pale eyes scanning the deck for trouble.
 
 Yuuki straightened and saluted.
 
-**Yuuki:** "Welcome aboard *Ironbreaker*, General. Watch the main hatch coaming; mist froze thin before dawn."
+**Yuuki:** "Welcome aboard *Ironbreaker*, General. Watch the main hatch rim. The mist froze thin before sunrise."
 
-**Durn:** "Nine half-charges, Commander? My shore forts burn full service loads, and the Northern Fleet whispers back like a customs cutter."
+**Durn:** "Nine half-charges, Commander? My cliff forts burn full war loads, and the Northern Fleet whispers back like a little harbor customs boat."
 
-**Yuuki:** "Full charges crack cold breeching ropes, sir. My shipwrights have real refits before November without splicing hemp for theater."
+**Yuuki:** "Full charges crack freezing cannon ropes, sir. My repair crews have real winter work before November without fixing ropes for a show."
 
-Durn stopped two paces off, gloved hands behind his back while two aides trailed with brass dispatch tubes.
+Durn stopped two steps off, gloved hands locked behind his back, while two aides trailed with brass message tubes.
 
-**Durn:** "Theater? A Solvaran heavy frigate blew apart off Sable Shoals eight days ago. Port Aurelia is loading extra shot and pressing crews. The south is arming, and you treat readiness like a chore."
+**Durn:** "A show? A Solvaran heavy warship blew apart off Sable Shoals eight days ago. Port Aurelia is loading extra cannonballs and forcing sailors onto ships. The south is arming, and you treat readiness like a chore."
 
-**Yuuki:** "I read the packet before breakfast. *Vanguard Spire* sank five hundred miles south of our outermost beacon. No Solvaran ship of the line reaches Frostgate Sound inside six days."
+**Yuuki:** "I read the report before breakfast, General. *Vanguard Spire* sank five hundred miles south of our farthest beacon. No Solvaran battleship reaches Frostgate Sound inside six days."
 
-**Durn:** "And when they come, half your squadron will be swinging behind the bar! Tonight I press His Majesty for full fortress mobilization and a sortie past Kestrel Rock. Show our iron in the Northern Passage before Emperor Aldric thinks Veyr has gone soft."
+**Durn:** "And when they come, half your fleet will be stuck behind the harbor sandbar! Tonight I'm pressing His Majesty for a full war call-up and a patrol past Kestrel Rock. Show our iron in the Northern Passage before Emperor Aldric thinks Veyr went soft."
 
-Yuuki glanced toward the channel mouth, where slate surf hammered Needle Spit. Her eyelids drooped slightly, lending her the half-bored air that drove shore commanders mad.
+Yuuki glanced toward the channel mouth, where dark waves slammed into Needle Spit. Her eyelids drooped slightly, giving her the half-bored look that drove shore generals crazy.
 
-**Yuuki:** "Sending four warships past Kestrel Rock in October burns twelve days of salt beef, tears canvas in early squalls, and leaves this mouth open behind us. A raider would thank you for clearing the door."
+**Yuuki:** "Sending four warships past Kestrel Rock in October burns twelve days of salt beef, shreds sails in early storms, and leaves this mouth open behind us. A raider would thank you for clearing the door."
 
-**Durn:** "Forty-two twenty-four-pounders line those cliffs! Nothing floats past Frostgate batteries."
+**Durn:** "Forty-two heavy twenty-four-pound cannons line those cliffs! Nothing floats past Frostgate's forts."
 
-**Yuuki:** "Heavy guns are fine, General, right up until a ship gets underneath them."
+**Yuuki:** "Heavy guns are fine, General. Right up until a ship sails underneath them."
 
-Durn stepped closer, dropping his voice.
+Durn stepped closer and dropped his voice.
 
-**Durn:** "You have dozed too long in northern fog, Yuuki. Our fathers watched foreign hulls shell Ironhaven when the capital hesitated. Tonight I lay my report before King Henrik III. Let us see if your gun decks pass muster before I inspect West Battery."
+**Durn:** "You've napped too long in northern fog, Yuuki. Our fathers watched foreign ships shell Ironhaven when the capital hesitated. Tonight I lay my report before King Henrik III. Let's see if your gun decks pass inspection before I check West Battery."
 
-*Yuuki inclined her head and gestured toward the companionway.*
+*Yuuki nodded slightly and waved him toward the deck stairs.*
 
-For twenty stiff minutes, Durn strode along *Ironbreaker*'s gun deck, wiping white gloves over iron trucks and barking range checks at powder boys. Every breech rope sat taut and every crew held motionless lines. Even Durn found nothing loose to fault.
+For twenty stiff minutes, Durn strode down *Ironbreaker*'s gun deck, wiping white gloves over iron gun wheels and barking range questions at young powder boys. Every cannon rope sat tight and every crew stood motionless. Even Durn found nothing loose to fault.
 
-When his barge pulled away toward West Battery's stone stairs, the trumpeters blew one more rattling blast. Yuuki waited until they cleared the outer buoy before exhaling into the chill air.
+When his boat pulled away toward West Battery's stone stairs, the trumpeters blew one last rattling blast. Yuuki waited until they cleared the outer buoy before exhaling into the cold air.
 
-**Soren:** "You looked ready to nap on the binnacle, ma'am. I thought he might chew through his collar."
+**Soren:** "You looked ready to nap on the compass box, ma'am. I thought he might chew right through his collar."
 
 **Yuuki:** "Shouting at Durn just makes him shout louder. Spread the reef chart on the skylight and fetch Master Gunner Oskar."
 
-The lazy slant vanished from Yuuki's posture. Soren weighted the oiled sheepskin soundings with brass dividers while stocky, powder-speckled Oskar hurried up the ladder.
+The sleepy slant vanished from Yuuki's posture. Soren weighted the oiled sheepskin map with brass measuring tools while stocky, gunpowder-speckled Oskar hurried up the ladder.
 
-Yuuki tapped a curved notch under the northwestern cliff where soundings dropped from nine fathoms to three.
+Yuuki tapped a curved notch under the northwestern cliff where the depth numbers dropped fast.
 
-**Yuuki:** "West Battery sits eighty feet up that ledge. Check this week's spring ebb."
+**Yuuki:** "The water drops from nine fathoms, over fifty feet deep, down to three fathoms near the rocks. West Battery sits eighty feet up that ledge. Check this week's low tide, Soren."
 
 Soren leaned close, his dry look sharpening.
 
-**Soren:** "At low water, a shallow frigate hugging the kelp inside Needle Spit passes seventy yards off the cliff foot."
+**Soren:** "At this week's strong low tide, a shallow warship hugging the seaweed inside Needle Spit passes seventy yards off the cliff foot. Eighteen feet of water is plenty."
 
-**Yuuki:** "And how low can Durn's stone embrasures depress their barrels?"
+**Yuuki:** "And how low can Durn's stone wall openings tilt those cannons, Oskar?"
 
-**Oskar:** "Not steep enough to hit a hull inside two hundred yards, ma'am. Their shot whistles over her mastheads."
+**Oskar:** "Not steep enough to hit a hull inside two hundred yards, ma'am. Their shot whistles right over her masts."
 
-**Yuuki:** "Right. Three kegs of powder spent bragging about forty-two guns that miss a brig slipping through our back door at slack tide."
+**Yuuki:** "Right. Three barrels of gunpowder spent bragging about forty-two guns that miss a two-masted raider slipping through our back door at calm tide."
 
-She walked the dividers to a gravel shelf three hundred yards southeast of the gap and pricked the mark.
+She walked her brass divider to a gravel bank three hundred yards southeast of the gap and pricked the mark.
 
-**Yuuki:** "We shift *Ironbreaker* two cables east on a spring cable and slide *Frostwatch* behind the inner shoal. Our starboard broadsides rake that shelf clean before any hull clears Needle Spit. Signal Captain Lindholm to warp south on slack water and put a picket sloop behind the rocks with shuttered red lanterns."
+**Yuuki:** "We pull *Ironbreaker* four hundred yards east on an angled anchor line and slide *Frostwatch* behind the inner shallow bank. Our right-side cannons sweep that shelf clean before any ship clears Needle Spit."
 
-**Soren:** "If West Battery asks why we moved?"
+**Soren:** "Want me to signal Captain Lindholm on *Frostwatch* now?"
 
-**Yuuki:** "Say the current dragged our anchor. Durn's clerks never check lead lines."
+**Yuuki:** "Yes. Have him pull south on calm water and hide a small lookout boat behind the rocks with covered red lanterns."
+
+**Soren:** "And if West Battery asks why we moved?"
+
+**Yuuki:** "Say the current dragged our anchor. Durn's clerks never check depth lines."
 
 She turned briskly to Oskar.
 
-**Yuuki:** "Skip blank charges. Tether two tarred herring barrels across that gap at three hundred yards and run silent elevation drills with chalk marks on the quoins."
+**Yuuki:** "Skip blank charges. Tie two tarred herring barrels across that gap at three hundred yards and run quiet aiming drills with chalk marks on the wooden wedges."
 
-**Oskar:** "Saves twelve stone of powder and half a day scrubbing cold iron, ma'am."
+**Oskar:** "Saves over a hundred and sixty pounds of gunpowder and half a day scrubbing cold iron, ma'am."
 
-**Yuuki:** "Give the watch hot oat broth once the cables hold."
+**Yuuki:** "Give the watch hot oat soup once the anchor lines hold."
 
-Signal flags rattled up the mizzen halyards toward the fifty-gun *Frostwatch*. Yuuki walked back to the stern rail. Pale autumn sun broke through the clouds over Ironhaven's twin granite breakwaters and the heavy iron harbor chain slung between them.
+Signal flags rattled up the back mast ropes toward the fifty-gun *Frostwatch*. Yuuki walked to the rear railing. Pale autumn sun broke over Ironhaven's twin stone seawalls and the heavy iron harbor chain stretched between them.
 
 **Soren:** "Think the King backs Durn tonight?"
 
 **Yuuki:** "Henrik listens to Chancellor Yuurei. And Yuurei hates wasting silver even more than I hate parades."
 
-**Soren:** "Generals with forty thousand boots on shore do not always wait for chancellors, ma'am."
+**Soren:** "Generals with forty thousand boots on shore don't always wait for chancellors, ma'am."
 
-Yuuki watched gray smoke still trailing off West Battery's wall. For years she had kept to cold water, leaving Ironhaven's stone halls to politicians and garrison officers. Looking at those dark cliffs now, she doubted staying out at sea would keep shore politics off her deck much longer.
+Yuuki watched gray smoke still trailing off West Battery's wall. For years she had kept to cold water, leaving Ironhaven's stone halls to politicians and army officers. Looking at those dark cliffs now, she doubted staying at sea would keep shore politics off her deck much longer.
 
 ---
 
 ### Afternoon, Ironhaven Harbor Barracks
 
-Cold rain slanted off the cliffs by two o'clock, turning the pine deck of VDN *Stormhound* slick as tallow.
+Cold rain slanted off the cliffs by two o'clock, turning the pine deck of the Veyr warship *Stormhound* slick as grease.
 
-Four soaked hemp boarding nets hung from the thirty-four gun assault frigate's chains above a stripped cargo hulk moored alongside. Twelve Veyr Naval Marines waited on the hulk's wet waist in wool tunics and leather crossbelts, clutching blunt ashwood cutlasses and short pikes.
+Four soaked rope boarding nets hung from the thirty-four-gun ship's side above a stripped cargo ship tied alongside. Twelve Veyr Naval Marines waited on the old ship's wet middle deck in wool jackets and leather chest straps, holding blunt wooden swords and short spears.
 
-On *Stormhound*'s wet bulwark, Marshal Yuusha balanced on muddy boots, rain plastering dark hair to her cheek. She grinned down at the defenders, spun her weighted ash blade once, and whistled sharp through her teeth.
+Balanced on *Stormhound*'s slick wooden side wall, Marshal Yuusha grinned down at the defenders, rain plastering dark hair to her cheek. She spun her weighted wooden blade once and whistled sharp through her teeth.
 
-**Yuusha:** "First squad, on my heels! Slip into the drink and you buy the mess salt herring tonight!"
+**Yuusha:** "First squad, on my heels! Slip into the cold water and you buy the mess salt herring tonight!"
 
-Without waiting for a gangplank, Yuusha seized the wet hemp, vaulted off the rail, and dropped down the swaying net in three quick strides. Her boots slammed the hulk's gunwale, knees flexing as she ducked under the first raised pike.
+Without waiting for a boarding plank, Yuusha grabbed the wet rope net, jumped off the railing, and dropped down the swaying cords in three quick steps. Her boots slammed the outer deck edge, knees flexing as she ducked under the first wooden spear.
 
-Ashwood cracked against oak. She swept the shaft high with her forearm, stepped inside the defender's reach, and tapped his leather chest twice with her flat blade.
+Wood cracked hard against wood. She swept the shaft high with her forearm, stepped inside the defender's reach, and tapped his leather chest twice with the flat of her blade.
 
 **Yuusha:** "Too high, Nils! Aim for my ribs, not my hat! Next!"
 
-Twenty Marines poured down the nets behind her, boots skidding across wet planks as wooden blades clattered. Out from behind the capstan stepped Sergeant Bram Halvorsen, forty-five, broad as a dray horse, rain dripping off his gray mustache.
+Twenty Marines poured down the nets behind her, boots skidding across wet planks as wooden blades clacked. Out from behind the big wooden rope drum stepped Sergeant Bram Halvorsen, forty-five, broad as a work horse, rain dripping off his gray mustache.
 
 Halvorsen swung a heavy low cut straight at Yuusha's knees.
 
-*Yuusha laughed, hopped back half a pace, and caught the blow near her brass guard.*
+*Yuusha laughed, hopped back half a step, and caught the blow near her brass guard.*
 
-**Halvorsen:** "Dropped your left shoulder off the net, Marshal! A Thalassian topman would have pinned your coat to the rail!"
+**Halvorsen:** "Dropped your left shoulder off the net, Marshal! A Thalassian rigging fighter would've pinned your coat to the rail!"
 
-**Yuusha:** "He would have to catch his breath first, Bram!"
+**Yuusha:** "He'd have to catch his breath first, Bram!"
 
-She twisted her wrist, threw his guard wide, and bumped her shoulder into his chest to break his balance. Halvorsen braced a heel against a ringbolt and drove her back with a fast overhead chop.
+She twisted her wrist, threw his guard wide, and bumped her shoulder into his chest to break his balance. Halvorsen jammed a heel against an iron deck ring and drove her back with a fast overhead swing.
 
-Around them, Marines clashed in drenched pairs until an inland recruit tripped over a hatch coaming and landed hard on his wrist. Yuusha slapped Halvorsen's blade clear and raised her free hand.
+Around them, Marines clashed in drenched pairs until an inland recruit tripped over a raised hatch edge and landed hard on his wrist. Yuusha slapped Halvorsen's blade aside and raised her free hand.
 
 **Yuusha:** "Hold! Rest blades!"
 
-The clatter stopped in three seconds. Breathing hard, warm mist rising from her damp shoulders, Yuusha knelt beside the wincing lad and checked his wrist with gentle, calloused thumbs.
+The clatter stopped in three seconds. Breathing hard, warm mist rising off her damp shoulders, Yuusha knelt beside the wincing young Marine and checked his wrist with gentle, rough thumbs.
 
-**Yuusha:** "Move your thumb, Erik. Good. No snap, just a bruised joint. Corporal Tove, walk him to the surgeon for a cold wrap and dry socks."
+**Yuusha:** "Move your thumb, Erik. Good. Nothing's broken, just a bruised joint. Corporal Tove, walk him to the surgeon for a cold wrap and dry socks."
 
-**Tove:** "Aye, Marshal. Up you get, Erik."
+**Tove:** "Yes, Marshal. Up you get, Erik."
 
 Yuusha stood, wiped rain off her forehead, and looked across her dripping squads.
 
-**Yuusha:** "Cleaner spacing on the second wave! Tomorrow we grease the planks at dawn until your boots hold. Check every flintlock pan before supper. One speck of orange rust and the whole squad scrubs *Stormhound*'s bilge pump by hand. Dismissed to dry wool!"
+**Yuusha:** "Cleaner spacing on the second wave! Tomorrow we grease the planks at dawn until your boots hold. Check every musket firing pan before supper. One speck of orange rust and the whole squad pumps *Stormhound*'s bottom water by hand. Dismissed to dry clothes!"
 
-A cheerful roar answered as the Marines trooped toward the stone harbor barracks. Yuusha handed off her wooden blade, grabbed a dry wool cloak from the guardhouse, and fell into step beside Halvorsen along the wet stone wharf.
+A cheerful shout answered as the Marines trooped down the wooden ramp toward the stone harbor barracks. Yuusha handed off her wooden blade, grabbed a dry wool cloak from the guardhouse, and fell into step beside Halvorsen along the wet stone docks.
 
-**Yuusha:** "My shoulder will bark tomorrow, Bram. You swing harder every autumn."
+**Yuusha:** "My shoulder's going to ache tomorrow, Bram. You swing harder every autumn."
 
-**Halvorsen:** "Because you still climb the net first like a green corporal, Marshal. One frayed knot and the Dominion loses its Marine commander to a mooring post."
+**Halvorsen:** "Because you still jump down the net first like a brand-new corporal, Marshal. One frayed knot and Veyr loses its Marine commander to a dock post."
 
-**Yuusha:** "If I stand dry on the poop deck waving a spyglass while they eat wet hemp, why would they follow me onto a burning ship? Come on. Hot spiced rum at the Anchor and Tallow is on my purse."
+**Yuusha:** "If I stand dry on the high back deck waving a telescope while they eat wet rope, why would they follow me onto a burning ship? Come on. Hot spiced rum at the Anchor and Tallow is on my coin."
 
-They turned onto Ironhaven's cobbled quay, where boiled cod, tarred rope, and coal smoke hung beneath low clouds. Three doors from the stevedores' hall squatted the Anchor and Tallow, leaded windows fogged with peat smoke.
+They turned onto Ironhaven's stone waterfront road, where boiled cod, tarred rope, and coal smoke hung under low clouds. Three doors from the dock loaders' hall sat the Anchor and Tallow, small-paned windows fogged with peat smoke.
 
-Dockworkers nodded as Yuusha ducked inside, ordering two hot tin mugs of spiced rum and rye bread at a scarred window table. For ten minutes they traded harbor news: delayed crossbelt leather, *Stormhound*'s swivel guns, and southern rumors.
+Dockworkers nodded as Yuusha ducked inside, ordering two hot tin mugs of spiced rum and rye bread at a scarred window table. For ten minutes they traded harbor news: delayed leather chest straps, *Stormhound*'s small rail cannons, and southern rumors.
 
-**Halvorsen:** "Skipper off a pine barque told my brother Solvara closed two grain anchorages near Port Aurelia. Freight jumped before the *Vanguard Spire* ink dried."
+**Halvorsen:** "A timber ship captain told my brother that Solvara shut down two grain ports near Port Aurelia. Shipping fees jumped before the ink dried on the *Vanguard Spire* reports."
 
-**Yuusha:** "And Thalassia's underwriters doubled winter insurance north. Half the loaders here are already cursing flour prices."
+**Yuusha:** "And Thalassia's shipping insurers doubled winter rates north. Half the loaders here are already cursing flour prices."
 
-A heavy, measured thud rattled the glass. Hundreds of iron-shod boots struck wet cobbles in lockstep, followed by supply wagons. Yuusha wiped a circle through the window fog and squinted out.
+A heavy, steady thud shook the glass. Hundreds of iron-nailed boots struck wet stones in lockstep, followed by supply wagons. Yuusha wiped a circle through the window fog and squinted out.
 
-Two companies of Veyr land infantry marched through the drizzle in General Durn's stiff iron-gray coats, muskets shoulder-high with socket bayonets fixed. Four covered carts rolled behind muffled drums under mounted officers with red collar tabs.
+Two companies of Veyr land infantry marched through the drizzle in General Durn's stiff iron-gray coats, muskets high with long bayonets fixed. Four covered carts rolled behind muffled drums under mounted officers with red collar badges.
 
-**Halvorsen:** "Fifth Ironhaven Garrison. What are they doing on the merchant quay? The cliff road turns back two blocks."
+**Halvorsen:** "Fifth Ironhaven Garrison. What are they doing on the merchant waterfront? The cliff road turns off two blocks back."
 
-Yuusha pushed her bench clear and stepped under the dripping eaves, Halvorsen close behind.
+Yuusha pushed her bench aside and stepped under the dripping roof edge, Halvorsen close behind.
 
-Dockworkers paused beside coiled hawsers as the column splashed past, pulling caps lower. Beside the stone arches of the Municipal Grain Warehouses, a garrison captain barked a halt. Half the lead company peeled off, posting armed sentries across the granary doors and the alley facing the Dockworkers' Guild Hall.
+Dockworkers paused beside coiled dock ropes as the gray column splashed past, pulling caps low. Beside the stone arches of the Municipal Grain Warehouses, a garrison captain barked a halt. Half the front company peeled off, planting armed guards across the granary doors and the alley facing the Dockworkers' Guild Hall.
 
-Yuusha's warmth vanished, eyes fixed on the bayonets guarding Ironhaven's winter flour.
+Yuusha's warmth vanished, eyes fixed on steel bayonets guarding Ironhaven's winter flour.
 
 **Yuusha:** "Bram."
 
 **Halvorsen:** "I see them, Marshal."
 
-**Yuusha:** "Coastal defense takes gunners on the cliffs and Marines on the wharves. Since when do Solvaran frigates sail up a paved quay to rob rye sacks?"
+**Yuusha:** "Coastal defense takes gunners on the cliffs and Marines on the piers. Since when do Solvaran warships sail up a paved dock road to rob rye sacks?"
 
 **Halvorsen:** "They don't."
 
-Halvorsen dropped his voice as two garrison sergeants chalked billet marks on a warehouse shutter.
+Halvorsen dropped his voice as two garrison sergeants chalked troop housing marks onto a warehouse shutter.
 
-**Halvorsen:** "Odd thing at victualling this morning. One of Durn's clerks asked the paymaster for our Marine home-parish rolls. Wanted to know which squads grew up in Ironhaven's dock wards."
+**Halvorsen:** "Odd thing at the supply office this morning. One of Durn's clerks asked the paymaster for our Marine home-neighborhood lists. Wanted to know which squads grew up in Ironhaven's dock wards."
 
 Yuusha turned slowly, her voice flat.
 
-**Yuusha:** "He wanted to know which of my Marines have fathers and brothers working those docks."
+**Yuusha:** "He wanted to know which of my Marines have fathers and brothers working these docks."
 
-**Halvorsen:** "Could be mobilization lists. Could be planning ahead if bread doubles by December and stevedores refuse to load war barges."
+**Halvorsen:** "Could be call-up lists. Or planning ahead if bread doubles by December and dock loaders refuse to load war barges."
 
-Rain dripped off the eaves between them. Across the quay, a sentry shifted his wet musket strap while two dock boys hurried past with a handcart of salted cod, eyes down.
+Rain dripped off the roof edge between them. Across the road, a sentry shifted his wet musket strap while two dock boys hurried past with a handcart of salted cod, eyes down.
 
 **Yuusha:** "We swore our oath to the Crown and the people of Veyr, Bram. Not to garrison officers waving steel at flour carts."
 
-**Halvorsen:** "Question is whether High General Durn remembers."
+**Halvorsen:** "Question is whether High General Durn still remembers."
 
-Yuusha watched the last wagon vanish into the lower harbor mist, her hand resting on her brass hanger pommel. She stepped back inside only to drop two silver coins on the table, her taste for rum gone cold.
+Yuusha watched the last wagon disappear into the harbor mist, her hand resting on the brass handle of her short sword. She stepped back inside only to leave two silver coins on the table, her taste for rum gone cold.
 
 ---
 
 ### Night, Iron Chancellery
 
-Rain hammered the tall lancet windows of the Iron Chancellery, smearing Ironhaven's breakwater beacons across dark glass.
+Rain hammered the tall narrow windows of the Iron Chancellery, smearing Ironhaven's harbor lights across dark glass.
 
-In the upper council chamber, peat and oak crackled in a slate hearth, lighting iron sconces and a walnut table spread with sea charts weighted by lead blocks.
+In the upper council room, peat and oak crackled in a stone fireplace, lighting iron wall lamps and a walnut table spread with sea charts weighted by lead blocks.
 
-Grand Chancellor Yuurei sat motionless to the left of the head chair, slender hands folded atop a locked black leather ledger with a thin brass clasp. She wore dark slate wool and a spotless white collar after fourteen hours of state work. At thirty-one, she never raised her voice to hold a room; she simply waited until louder men ran out of breath.
+Grand Chancellor Yuurei sat motionless to the left of the head chair, slender hands folded atop a locked black leather ledger with a thin brass clasp. She wore dark gray wool and a spotless white collar after fourteen hours of state work. At thirty-one, she never raised her voice to hold a room; she simply waited until louder men ran out of breath.
 
 At the head sat King Henrik III, twenty-six, lean and tired in a silver-trimmed coat, faint worry lines pressed between his brows. Opposite Yuurei stood High General Rurik Durn, knuckles planted on the northern chart.
 
-**Durn:** "The facts are plain, Your Majesty. A Solvaran frigate explodes off Sable Shoals. Solvara blames Thalassia and calls out Port Aurelia's yards. Before the smoke clears, Queen Yuuka of Amahara sends yachts begging everyone to meet at Whitecliff Neutral Port."
+**Durn:** "The facts are plain, Your Majesty. A Solvaran warship explodes off Sable Shoals. Solvara blames Thalassia and calls out Port Aurelia's shipyards. Before the smoke clears, Queen Yuuka of Amahara sends fast ships begging everyone to meet at Whitecliff Neutral Port."
 
 Durn slapped his palm onto Whitecliff's inked cliffs.
 
-**Durn:** "A trap! While envoys trade bows over tea, Solvara's heavy line pushes north past Cinder Point before winter ice. Sign the mobilization decree tonight, sire. Send Commander Yuuki's fleet past Kestrel Rock and place Ironhaven's docks under military control!"
+**Durn:** "It's a trap! While diplomats bow over tea, Solvara's heavy fleet pushes north past Cinder Point before winter ice. Sign the emergency war order tonight, sire. Send Commander Yuuki's fleet past Kestrel Rock and put Ironhaven's docks under military rule!"
 
-Henrik glanced from the red wax draft toward Yuurei's calm face.
+Henrik glanced from the red-wax draft toward Yuurei's calm face.
 
-**Henrik:** "I value your vigilance, General. Yet winter gales start within three weeks, and mobilizing before harvest ships clear the Eastern Drift..."
+**Henrik:** "I respect your caution, General. Yet winter gales start inside three weeks, and calling up the kingdom before harvest ships clear the Eastern Drift..."
 
-**Durn:** "Harvest ships mean nothing if Ironhaven burns! Even your fleet commander refused to fire full readiness charges this morning. Softness at the top spreads fast."
+**Durn:** "Harvest ships mean nothing if Ironhaven burns! Even your fleet commander refused to fire full readiness charges this morning. Weakness at the top spreads fast."
 
 *Yuurei turned the small brass key in her black leather ledger with one crisp click.*
 
 She opened the dark book to a ribboned page. Her voice entered the room soft and clear.
 
-**Yuurei:** "Commander Yuuki saved three hundred pounds of fine powder this morning, General, and shifted *Ironbreaker* and *Frostwatch* to cover a low-tide blind spot under West Battery that fortress engineers missed for four years. Her log reached my desk an hour before your carriage."
+**Yuurei:** "Commander Yuuki saved three hundred pounds of fine gunpowder this morning, General, and shifted *Ironbreaker* and *Frostwatch* to cover a low-tide blind spot under West Battery that fortress engineers missed for four years. Her log reached my desk an hour before your carriage."
 
 Durn's neck flushed dull red.
 
-**Durn:** "She had no right altering anchorages without fortress command's leave!"
+**Durn:** "She had no right moving warships without fortress command's leave!"
 
 **Yuurei:** "She holds channel authority inside Frostgate Sound under the Coastal Charter of Year 399, Clause Four. Drafted with your late uncle's signature."
 
 Yuurei turned one smooth page, lifting dark eyes mildly to meet his glare.
 
-**Yuurei:** "As for mobilization, I checked the municipal grain books today. Ironhaven holds eleven weeks of rye and salted cod. Three neutral barques carrying Amaharan rice and southern barley pass Kestrel Rock within nine days. Sign emergency mobilization tonight, and every neutral skipper turns south before dawn."
+**Yuurei:** "As for calling up the fleet, I checked the city grain books today. Ironhaven holds eleven weeks of rye and salted cod. Three neutral trade ships carrying Amaharan rice and southern barley pass Kestrel Rock within nine days. Sign a war order tonight, and every neutral captain turns south before sunrise."
 
-**Henrik:** "Eleven weeks? General, your summary claimed stores were secure through March."
+**Henrik:** "Eleven weeks? General, your summary claimed food stores were safe through March."
 
-**Durn:** "Under early rationing and requisition, they are! A threatened fortress cannot coddle trade clerks."
+**Durn:** "Under strict food limits and taking civilian grain, they are! A threatened fortress can't baby trade clerks."
 
 **Yuurei:** "Which explains why two companies of the Fifth Garrison marched to the Municipal Grain Warehouses with fixed bayonets this afternoon? Before His Majesty signed a single warrant?"
 
 Silence dropped across the hearth. Henrik stared sharply at Durn.
 
-**Henrik:** "You posted armed infantry at the city granaries without royal consent?"
+**Henrik:** "You posted armed soldiers at the city grain stores without royal permission?"
 
-**Durn:** "Precautionary sentry rotation, sire. Stevedores talk loosely when bread rises a copper."
+**Durn:** "A careful guard rotation, sire. Dock loaders talk loosely when bread rises by a copper."
 
-**Yuurei:** "Stevedores talk loosely when bayonets block their families' flour, General. Pulling infantry off the wharf tonight steadies the port faster than steel."
+**Yuurei:** "Dock loaders talk loosely when bayonets block their families' flour, General. Pulling infantry off the waterfront tonight steadies the port faster than steel."
 
 She closed her black ledger gently, palm flat on the cover.
 
-**Yuurei:** "Further, Your Majesty, Queen Yuuka's courier delivered a sworn merchant log from Sable Shoals. *Vanguard Spire* did not sink from a Thalassian broadside. Witnesses saw an internal magazine blast beside two unmarked brigantines flying flags retired twelve years ago. Someone wants all four crowns fighting blind before anyone asks who lit the fuse."
+**Yuurei:** "Further, Your Majesty, Queen Yuuka's messenger delivered a sworn trade-ship log from Sable Shoals. *Vanguard Spire* didn't sink from a Thalassian cannon volley. Witnesses saw an internal gunpowder-room blast beside two unmarked two-masted ships flying flags retired twelve years ago. Someone wants all four crowns fighting blind before anyone asks who lit the fuse."
 
 Henrik exhaled slowly and sat back, weighing Durn's anger against Yuurei's quiet certainty.
 
-**Henrik:** "Then we do not walk blind into anyone's fire. General Durn, withdraw the Fifth Garrison from the granaries before midnight. Keep your cliff guns dry and share watch tables with Commander Yuuki."
+**Henrik:** "Then we don't walk blind into anyone's fire. General Durn, pull the Fifth Garrison off the granaries before midnight. Keep your cliff guns dry and share watch tables with Commander Yuuki."
 
-**Durn:** "Sire, while Solvara loads warshot..."
+**Durn:** "Sire, while Solvara loads iron cannonballs..."
 
 **Henrik:** "Veyr will attend the Council of Four at Whitecliff Neutral Port."
 
 His voice firmed enough to halt Durn mid-protest.
 
-**Henrik:** "Grand Chancellor Yuurei represents the Crown aboard Marshal Yuusha's frigate *Stormhound* under truce pennant within the week. Our fleet stays home and alert until we learn who is lying."
+**Henrik:** "Grand Chancellor Yuurei represents the Crown aboard Marshal Yuusha's warship *Stormhound* under a white truce flag within the week. Our fleet stays home and sharp until we learn who is lying."
 
-Durn held rigid for three beats, knuckles white on the chart, then snapped a stiff bow toward the throne.
+Durn held rigid for three beats, knuckles white on the map, then snapped a stiff bow toward the young king.
 
-**Durn:** "As Your Majesty commands. I pray parchment stops steel better than it did fifteen years ago."
+**Durn:** "As Your Majesty orders. I hope paper stops iron better than it did fifteen years ago."
 
 Heavy boots faded past the iron doors. Once the latch fell, Henrik rubbed his eyes.
 
-**Henrik:** "He thinks I am weak, Yuurei. Half the Citadel thinks the same."
+**Henrik:** "He thinks I'm weak, Yuurei. Half the Citadel thinks the same."
 
 **Yuurei:** "Loud men drain treasuries and bury sons before spring thaw, sire. Tonight you kept Ironhaven's bread ships sailing."
 
 **Henrik:** "And if Whitecliff collapses?"
 
-**Yuurei:** "Then *Ironbreaker* waits in Frostgate Sound with full magazines, and I will have seen the other three crowns face to face before a Veyr sailor dies."
+**Yuurei:** "Then *Ironbreaker* waits in Frostgate Sound with full gunpowder rooms, and I will have seen the other three crowns face to face before a single Veyr sailor dies."
 
-Henrik nodded gratefully and rose with his escort. Once their lanterns cleared the stair, Yuurei took one hand-lamp down the slate corridor toward her study in the western archive wing.
+Henrik nodded gratefully and rose with his guards. Once their lanterns cleared the stairs, Yuurei carried one hand-lamp down the slate hallway toward her study in the western archive wing.
 
-At the vestibule desk, Clerk Anders blinked over customs tallies.
+At the front desk, Clerk Anders blinked sleepily over customs lists.
 
-**Yuurei:** "Go home, Anders. Lock the outer grille and tell the watch nobody enters the wing before six."
+**Yuurei:** "Go home, Anders. Lock the outer iron gate and tell the watch nobody enters the wing before six."
 
-**Anders:** "Yes, Chancellor. The Amaharan sailing packet is on your blotter."
+**Anders:** "Yes, Chancellor. The Amaharan sailing packet is waiting on your desk pad."
 
-The grille clanged shut. Silence settled over the stone wing, broken only by rain and the low moan of Ironhaven's foghorn.
+**Yuurei:** "Thank you. Good night, Anders."
 
-Inside her dim study, Yuurei set her black ledger beside the oil lamp. Wire-grated archive shelves lined the walls; red embers glowed low in the narrow hearth. She crossed to check the iron bolt on her recessed treaty alcove.
+**Anders:** "Good night, ma'am."
 
-Her step stopped half a pace short.
+The heavy iron gate clanged shut. Silence settled over the stone wing, broken only by rain and the low moan of Ironhaven's foghorn.
 
-Wedged beneath the alcove's iron lock-plate lay a folded square of waxed sailcloth, pale against dark stone.
+Inside her dim study, Yuurei set her black ledger beside the oil lamp. Wire-grated archive shelves lined the walls, and red embers glowed low in the narrow fireplace. She crossed to check the iron bolt on her wall-set treaty cabinet.
 
-Yuurei stood motionless, listening. Easing her study door open an inch, she checked the corridor both ways: empty stone, steady shadows, no retreating heels. She shut the door, shot the night bolt home, and carried the packet by one gloved corner into the lamplight.
+She stopped half a step short.
 
-No wax sealed the fold. Neither a courier stamp nor a docket marked the linen. Whoever had placed it beneath her private archive lock knew both guard rotations and which corridor stayed unbolted during council.
+Wedged beneath the cabinet's iron lock-plate lay a folded square of waxed sailcloth, pale against dark stone.
 
-*Yuurei parted the dry waxed cloth with a slender steel paper knife.*
+Yuurei stood still, listening. Easing her study door open an inch, she checked the hallway both ways: empty stone, steady shadows, no footsteps. She shut the door, slid the night bolt home, and carried the packet by one gloved corner into the lamplight.
 
-Inside lay a yellowed fragment torn from an old vellum maritime chart, salt-browned along its lower rim across careful hand-inked soundings.
+No wax sealed the fold. No messenger stamp or clerk's label marked the stiff cloth. Whoever placed it beneath her private lock knew both the guard shifts and which hallway stayed unlocked during council.
 
-She recognized those basalt contours instantly: the central straits of the Nacrean Ocean, the jagged Sunken Crown Shoals, and the solitary cliff of Beacon Isle at the center.
+*Yuurei slit the dry waxed cloth open with a thin steel letter knife.*
 
-Pinned flat into the upper right margin sat a small four-pointed brass compass star, tarnished dull green around its points like an old cartographer's seal. Directly beneath it, written in iron-gall ink faded brown with age, stood four words she had not seen in fifteen years.
+Inside lay a yellowed piece torn from an old parchment sea chart, browned by sea salt along its bottom edge across careful hand-inked depth numbers.
+
+She recognized those black stone coastlines instantly: the central straits of the Nacrean Ocean, the jagged Sunken Crown Shoals, and the lonely cliff of Beacon Isle right at the center.
+
+Pinned flat into the upper right margin sat a small four-pointed brass compass star, dulled with green rust around its points like an old mapmaker's seal. Directly beneath it, written in old dark ink faded brown with age, stood four words she hadn't seen in fifteen years.
 
 *Mara Veylen, Lantern Haven.*
 
-The Grand Chancellor did not gasp or drop her knife. Cold drained slowly from her fingertips as her breath stopped for two long seconds.
+The Grand Chancellor didn't gasp or drop her knife. Cold drained slowly from her fingertips as her breath stopped for two long seconds.
 
-Memory hit in sharp flashes: hot cedar pitch and wet wool by a stone hearth, ink-stained fingers guiding a girl's cold hands across brass dividers, a harbor bell clanging through choking smoke, black water slapping an overloaded boat drifting from a burning cliff.
+Memory hit in sharp flashes: hot cedar tar and wet wool beside a stone fireplace, ink-stained fingers guiding a girl's cold hands over brass measuring tools, a harbor bell clanging through choking smoke, and black water slapping an overloaded boat drifting from a burning cliff.
 
-Yuurei let her breath out silently. Along the torn bottom edge ran a neat line in fresh graphite:
+Yuurei let her breath out silently. Along the torn bottom edge ran a neat line written in fresh dark pencil:
 
 *State Chest Four, Sub-Vault B. Year 397. Before you sail to Whitecliff, ask what your predecessors signed in the dark.*
 
-She stared at the graphite letters while the lamp flame shivered in a draft. Far below the cliffs, the breakwater foghorn blew one long, hollow note out into the rain.
+She stared at the penciled letters while the lamp flame shivered in a draft. Far below the cliffs, the harbor foghorn blew one long, hollow note out into the rain.
 
-Her right thumb brushed the tarnished edge of the four-pointed brass compass star, and for the first time all night, a faint tremor crossed her fingertip. Someone inside Ironhaven knew who she had been before the Chancellery gave her a slate coat, and wanted her opening Veyr's buried vaults before four rival crowns sat together at Whitecliff.
+Her right thumb brushed the green-rusted edge of the four-pointed brass star, and for the first time all night, a tiny tremor crossed her fingertip. Someone inside Ironhaven knew who she had been before the Chancellery gave her a dark gray coat, and wanted her opening Veyr's buried vaults before four rival crowns sat together at Whitecliff.
 
-Yuurei turned the small brass key on her black leather ledger and slid the yellowed chart fragment flat into the hidden pocket inside its front cover. She snapped the brass clasp tight and stood watching the dying embers while autumn rain kept falling over the northern sea.
+Yuurei turned the small brass key in her black leather ledger and slid the yellowed chart piece and brass star flat into the hidden pocket inside its front cover. She snapped the brass clasp tight and stood watching the dying embers while autumn rain kept falling over the northern sea.

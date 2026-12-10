@@ -2,165 +2,169 @@
 
 ### Dawn, Port Aurelia Drydocks
 
-Cold salt fog rolled off Red Spire Gulf at dawn, wrapping Port Aurelia's granite drydocks in gray mist and pitch smoke.
+Cold salt fog rolled off Red Spire Gulf at dawn, wrapping Port Aurelia's stone drydocks in gray mist and boiling tar smoke.
 
-High Admiral Yuuna walked the wet catwalk beside Graving Dock Three in her buttoned crimson greatcoat. Below her boots, caulkers hammered oakum into HIS *Sovereign Sun*, seventy-four guns of dark Solvaran oak resting dry on keel blocks with her gilded sunburst figurehead wrapped in canvas.
+High Admiral Yuuna walked the wet wooden walkway beside Drydock Three in her buttoned crimson greatcoat. Far below her boots, ship workers swung heavy mallets, hammering tarred rope stuffing into the seams of HIS *Sovereign Sun*. The massive seventy-four-gun warship sat dry on heavy timber blocks, her golden sunburst figurehead wrapped in plain canvas.
 
-At thirty, Yuuna had sea-burn across her nose, a thin scar along her left jaw from a parted brace-block, and no patience for drydocks. Flag Captain Owen Thorne kept pace beside her, salt-grayed and steady at forty-two, notebook under one arm.
+At thirty, Yuuna had sunburn across her nose, a thin scar along her left jaw from a snapped rope pulley, and zero patience for drydocks. Flag Captain Owen Thorne walked steadily beside her, forty-two with salt-gray hair and a thick notebook tucked under one arm.
 
-**Thorne:** "Master shipwright wants four more days on the starboard strakes, Admiral. Three chainplate bolts rusted thin as knitting needles."
+**Thorne:** "The head shipbuilder wants four more days on the right-side outer planks, Admiral. His men pulled three iron rigging bolts rusted as thin as knitting needles."
 
-**Yuuna:** "Pull every bad bolt between stem and rudder post. I am not taking seventy-four guns into autumn swell held together by iron lace."
+**Yuuna:** "Pull every bad bolt from the front tip to the back rudder. I'm not taking seventy-four guns into rough autumn waves held together by rusted iron lace."
 
-Halfway across the gangway, Yuuna halted. On the lower stage, a dockyard overseer barked at a shivering apprentice to brush white paint over a weeping seam.
+Halfway across the walkway, Yuuna stopped dead. On a narrow lower scaffold, a dockyard overseer was shouting at a shivering young apprentice to brush white paint over a dark wooden seam that was still leaking water.
 
-Yuuna fired a flat whistle between two fingers that stopped six mallets at once.
+Yuuna fired a sharp whistle between two fingers. Six wooden mallets froze in midair.
 
-**Yuuna:** "Drop that brush before I toss you into the bilge sump."
+**Yuuna:** "Drop that paintbrush before I toss you straight into the dirty water pit at the bottom of this dock."
 
-**Overseer:** "Begging your pardon, Admiral! Yard Superintendent ordered the starboard wale dressed before noon!"
+The overseer spun around, saw Yuuna's crimson coat and gold braid, and went pale.
 
-**Yuuna:** "The Superintendent does not sleep on the orlop deck when seawater weeps through wet paint. Scrape that seam dry, drive fresh oakum till the iron rings, and give the boy a wider plank before he breaks his neck."
+**Overseer:** "Sorry, Admiral! The Yard Superintendent ordered the right side painted clean before noon!"
 
-The apprentice scrambled for a broader board while the overseer grabbed a scraping iron.
+**Yuuna:** "The Superintendent doesn't sleep on the bottom deck when seawater leaks through fresh paint. Scrape that seam dry, hammer in fresh tarred rope until the wood rings solid, and give that boy a wider plank before he breaks his neck."
 
-*Thorne hid a grin behind his glove as they stepped onto the quarterdeck.*
+The apprentice scrambled for a broader board while the overseer grabbed an iron scraper.
 
-**Thorne:** "The Admiralty Board pays good silver for glossy paint, ma'am. And half our new midshipmen still confuse clew-garnets with buntlines."
+*Thorne hid a quick grin behind his glove as they climbed up onto the ship's raised back deck.*
 
-**Yuuna:** "Let the Board sail barges around palace fountains. Put hot oat porridge in those boys before dawn muster. Nobody learns wet shrouds on an empty belly."
+**Thorne:** "The Admiralty Board pays good silver for shiny paint, ma'am. And half our new young officer trainees still mix up the corner sail lines with the middle lift ropes."
 
-Across the outer granite mole, a watch-bell clanged three rapid pairs.
+**Yuuna:** "Let the Board sail fancy boats around palace fountains. Put hot oat porridge in those boys before morning roll call. Nobody learns to climb wet rigging ropes on an empty stomach."
 
-Through the thinning mist raced a sleek two-masted brig under full topsails and jib, heeling steeply inside the breakwater without a pilot. Crimson-and-gold stripes snapped from her main truck above a black-bordered express burgee.
+Across the outer stone sea wall, a watch-bell clanged three quick pairs of strikes.
 
-**Thorne:** "HIS *Aurelia's Arrow*. Fast dispatch brig off the southern line."
+Through the thinning mist raced a sleek two-masted messenger ship. Her high sails and front sail stayed fully open, leaning hard to one side as she cut inside the harbor wall without waiting for a harbor guide. Red-and-gold stripes snapped from her main mast right above a black-bordered urgent message flag.
 
-**Yuuna:** "Nobody carries topsails inside the mole unless a port is burning or a warship is gone."
+**Thorne:** "HIS *Aurelia's Arrow*. Fast dispatch ship off the southern line."
 
-Yuuna strode down to the packet steps, Thorne at her heel. Before *Aurelia's Arrow* made fast, a windburned lieutenant vaulted onto the quay and saluted, pressing a canvas packet sealed in double black Admiralty wax into her hand.
+**Yuuna:** "Nobody keeps full sails up inside the harbor wall unless a port is burning or a warship is gone."
 
-**Courier:** "Express relay from Cinder Point, Admiral! Five days against headwinds. Duplicate already riding to Solmere."
+Yuuna strode fast down to the stone landing steps, Thorne right behind her. Before *Aurelia's Arrow* finished tying up, a windburned lieutenant vaulted onto the stone dock, saluted, and pressed a canvas pouch sealed in double black Admiralty wax into her hand.
 
-**Yuuna:** "Speak before I cut the cord, Lieutenant. Whose ship?"
+**Courier:** "Urgent relay from Cinder Point, Admiral! Five days fighting dead headwinds. A second copy is already riding by horse to Solmere."
 
-**Courier:** "HIS *Vanguard Spire*, ma'am. Forty-four guns, Captain Mercer. Blown apart the night of September twenty-eighth off Sable Shoals. Nearly three hundred aboard, only twenty-three pulled from the sea."
+**Yuuna:** "Talk before I cut the string, Lieutenant. Whose ship?"
 
-Dockyard noise fell away behind thick glass. Yuuna had shared cheap rum and salt cod with Thomas Mercer two winters back off Kestrel Rock. *Thorne removed his tricorn and muttered a quiet curse.*
+**Courier:** "HIS *Vanguard Spire*, ma'am. Forty-four guns, Captain Mercer. She blew apart the night of September twenty-eighth off Sable Shoals. Nearly three hundred aboard, and only twenty-three pulled from the sea."
 
-Yuuna snapped the twine and read Cinder Point's tight copperplate summary.
+All the dockyard noise faded behind thick glass. Two winters ago, Yuuna had shared cheap rum and salted fish with Thomas Mercer during a freezing gale off Kestrel Rock.
 
-*Sept 28, off Sable Shoals. HIS Vanguard Spire engaged after dusk by two fast brigantines under Thalassian privateer colors. Forward magazine detonation sank vessel in twenty minutes. Roughly 277 lost, including Capt. Mercer. Nineteen survivors taken aboard Thalassian frigate Silver Tern; four by Amaharan barque White Heron. Cinder Point cutter swept outer drift Sept 30 and retrieved charred oak holding Thalassian bronze shot.*
+*Thorne took off his three-cornered hat and muttered a quiet curse.*
 
-A cold knot hardened behind Yuuna's ribs.
+Yuuna snapped the twine and read Cinder Point's neat slanted summary.
 
-**Yuuna:** "Two light brigantines under Thalassian flags? Against Mercer's forty-four?"
+*September 28, off Sable Shoals. HIS Vanguard Spire attacked after dusk by two fast two-masted ships flying Thalassian privateer flags. Explosion in the front gunpowder room sank the warship in twenty minutes. Roughly 277 lost, including Captain Mercer. Nineteen survivors taken aboard the Thalassian frigate Silver Tern, and four aboard the Amaharan trade ship White Heron. A Cinder Point patrol boat searched the wreckage on September 30 and pulled out burned oak planks holding Thalassian bronze cannon shot.*
 
-**Thorne:** "Mercer mounted twenty-two eighteen-pounders on his main deck alone. Privateer brigs could pound his oak till dawn."
+A cold knot tightened behind Yuuna's ribs.
 
-**Yuuna:** "Cinder Point blames bronze shot reaching his magazine, while *Silver Tern* floated half a mile off."
+**Yuuna:** "Two light two-masted ships under Thalassian flags? Against Mercer's forty-four-gun frigate?"
 
-**Courier:** "One last line on the back, ma'am. Lord Vane summoned the Privy Council for dusk."
+**Thorne:** "Mercer carried twenty-two heavy eighteen-pound cannons on his main deck alone. Light raider ships could shoot at his oak sides till sunrise without sinking him."
 
-**Yuuna:** "Get dry boots and hot broth below, Lieutenant."
+**Yuuna:** "Cinder Point blames bronze shot reaching his front gunpowder room, while *Silver Tern* just floated half a mile away."
 
-She tucked the dispatch inside her greatcoat and turned toward the brick warehouses behind the docks.
+**Courier:** "One last line on the back, ma'am. Lord Vane called an emergency meeting of the Privy Council for dusk tonight."
 
-**Yuuna:** "Stay with *Sovereign Sun*, Owen, and double the magazine watch. I am seeing Yuusei before I cross to Solmere."
+**Yuuna:** "Get dry boots and hot soup below, Lieutenant."
+
+She tucked the dispatch inside her greatcoat and turned toward the brick supply warehouses behind the docks.
+
+**Yuuna:** "Stay with *Sovereign Sun*, Owen, and double the guards outside her gunpowder room. I'm seeing Yuusei before I cross to Solmere."
 
 ---
 
-### Midday, Port Aurelia Victualling Yards
+### Midday, Port Aurelia Naval Supply Yards
 
-The counting loft above Port Aurelia's Victualling Yards smelled of brine casks, wet ink, oak resin, and bitter roasted barley-chicory steaming in a chipped tin mug.
+The accounting loft above Port Aurelia's naval supply yards smelled of salt-water barrels, wet ink, oak sap, and a bitter roasted barley drink steaming inside a chipped tin mug.
 
-Naval Logistics Minister Yuusei perched on a draftsman's stool with rolled sleeves and three open ledgers across a scarred pine table. At twenty-nine, she rationed sleep like salt pork, dark smudges beneath her sharp eyes, ink on her thumb, and an iron pen tucked behind her ear.
+Naval Logistics Minister Yuusei sat perched on a tall wooden stool with her sleeves rolled up and three open account books across a scarred pine table. At twenty-nine, she rationed sleep like salted pork, with dark circles under her sharp eyes, ink smudged on her thumb, and an iron pen tucked behind her ear.
 
-She took a slow sip from the tin mug and studied Master Dorian Pell, sleek in velvet wool, standing beside grizzled Yard Foreman Gareth Cole.
+She took a slow sip from her tin mug and looked at Master Dorian Pell. Sleek in dark velvet wool, Pell stood beside tough, gray-stubbled Yard Foreman Gareth Cole.
 
-**Pell:** "The Crown Timber Syndicate delivered six hundred fathoms of anchor cable three days early. The Harbor Board countersigned our three-thousand-four-hundred-crown draft."
+**Pell:** "The Crown Timber Syndicate delivered six hundred fathoms of heavy anchor rope three days early. That's more than half a mile of line, and the Harbor Board already signed off on our three-thousand-four-hundred-crown payment bill."
 
-**Yuusei:** "Gareth, show him what they signed for."
+**Yuusei:** "Gareth, show him what the Board signed for."
 
-Gareth dropped a cut of tarred cable beside Pell's gloves and wrenched against the lay. Glossy strands cracked open, spilling gray rot and mildewed dust across the invoice.
+Gareth dropped a cut length of tar-coated rope beside Pell's leather gloves and twisted it hard against the weave. The glossy tar cracked right open, spilling gray rot and moldy dust straight across Pell's bill.
 
-**Gareth:** "Three-year-old scraps dipped in hot tar, Minister. Hang a warship on that in autumn chop and she drags onto the rocks."
+**Gareth:** "Three-year-old scrap rope dipped in hot tar, Minister. Hang a warship on that in rough autumn waves and she drags straight onto the rocks."
 
-**Pell:** "One damp coil! Hardly grounds to reject forty loads of hillside oak too!"
+**Pell:** "One damp coil! That's no reason to reject forty cartloads of hillside oak too!"
 
-**Yuusei:** "Your oak weeps green sap under a chisel, Pell. Unseasoned planking warps in winter seas until seams open. Haul your rotted hemp and wet timber back onto your barges."
+**Yuusei:** "Your oak leaks green sap the second a chisel touches it, Pell. Wet, fresh-cut boards warp in winter seas until the hull seams split open. Haul your rotted rope and wet wood back onto your barges."
 
-**Pell:** "Lord Vane demanded urgent readiness! Stall us and the Privy Council hears who crippled Solvara's yards!"
+**Pell:** "Lord Vane demanded urgent fleet readiness! Keep stalling us and the Privy Council will hear who crippled Solvara's shipyards!"
 
-Yuusei leaned her elbows onto the open ledger, studying the clean velvet cuffs on Pell's wrists while wet harbor wind rattled the loft glass behind him.
+Yuusei leaned her elbows onto her open ledger, studying Pell's spotless velvet cuffs while wet harbor wind rattled the loft glass behind him.
 
-**Yuusei:** "Tell Vane to moor his yacht on your cable. And ask why three powder barges sat blocked at the locks for six days while your lighters hauled palace brandy and silk bunting. Take a number from Gareth."
+**Yuusei:** "Tell Vane to tie his own yacht up with your rope. And ask why three gunpowder barges sat blocked at the harbor locks for six days while your supply boats hauled palace brandy and silk party banners. Take a waiting number from Gareth."
 
-Pell snatched his rejected invoice, brushed mildewed hemp dust from his sleeve, and slammed the loft door hard enough to shake the inkwell.
+Pell snatched his rejected bill, brushed moldy rope dust off his sleeve, and slammed the loft door hard enough to jump the ink bottle.
 
-*Yuusei rubbed the bridge of her nose and took another slow swallow of barley-chicory.*
+*Yuusei rubbed the bridge of her nose and took another slow swallow of her bitter barley brew.*
 
-Gareth swept the gray rot off the pine table into a wooden scrap bucket with one calloused palm.
+Gareth swept the gray rot off the pine table into a wooden scrap bucket with one rough palm.
 
-**Gareth:** "One day those dogs buy enough council votes to ship you to a border fort, Minister. Forty barrels of *Gilded Stag*'s beef turned green from short brine too. Rolled them out to the soap-boilers."
+**Gareth:** "One day those dogs will buy enough council votes to ship you off to a border fort, Minister. Also, forty barrels of *Gilded Stag*'s salted beef turned green because they didn't use enough salt. I rolled them out to the soap-makers."
 
-**Yuusei:** "Hold the packer's silver till he replaces every pound."
+**Yuusei:** "Hold the packer's silver until he replaces every single pound."
 
-Crisp footsteps climbed the outside steps, admitting Lady Elara Vance in a plain slate-blue wool cloak. At forty-nine, Elara ran twelve grain freighters and spoke for Port Aurelia's moderate shipping houses, knowing every sandbar in Red Spire Gulf by heart.
+Crisp footsteps climbed the outside stairs, and Lady Elara Vance stepped in wearing a plain slate-blue wool cloak. At forty-nine, Elara ran twelve grain ships and spoke for Port Aurelia's moderate merchant houses, knowing every sandbar in Red Spire Gulf by heart.
 
-**Elara:** "Passed Dorian Pell looking like he drank vinegar. Bad cordage?"
+**Elara:** "I just passed Dorian Pell looking like he drank sour vinegar. Bad rope again?"
 
-**Yuusei:** "Rotten through. Gareth, give us five minutes and send up a fresh pot before I nod off."
+**Yuusei:** "Rotten straight through. Gareth, give us five minutes and send up a fresh pot before I fall asleep."
 
-Gareth touched his cap and clattered downstairs. Elara drew up a narrow wooden chair, her usual dry warmth fading as iron dock cranes clanked below the window.
+Gareth touched his cap and clattered downstairs. Elara pulled up a narrow wooden chair, her usual dry warmth fading as iron dock cranes clanked below the window.
 
-**Elara:** "Word from *Aurelia's Arrow* hit the harbor taverns twenty minutes ago, Yuusei. Brokers whisper Thalassia sank *Vanguard Spire*. Nearly three hundred dead."
+**Elara:** "Word from *Aurelia's Arrow* hit the harbor taverns twenty minutes ago, Yuusei. Brokers are whispering that Thalassia sank *Vanguard Spire*. Nearly three hundred dead."
 
-Yuusei laid her pen gently in its porcelain tray. Her tired shoulders sagged a fraction as she pictured the cramped brick tenements behind the ropewalks, where half the yard's sailors left their wives and children when warships weighed anchor.
+Yuusei gently laid her pen in its porcelain tray. Her tired shoulders sagged slightly as she pictured the crowded brick homes behind the rope sheds, where half the yard's sailors left their wives and children when warships sailed out.
 
 **Yuusei:** "Mercer's frigate."
 
-**Elara:** "War-risk rates jumped forty percent at the exchange, and speculators are already hoarding hemp and salt fish. Worse, on September thirtieth, three days before anyone here knew *Vanguard Spire* was overdue, Vane's shipping syndicates privately leased twelve coastal supply lighters at double rates."
+**Elara:** "Shipping war insurance prices jumped forty percent at the trade market, and speculators are already hoarding rope and salted fish. Worse, on September thirtieth, three full days before anyone here knew *Vanguard Spire* was missing, Vane's shipping syndicates privately rented twelve coastal supply lighters, flat cargo barges for loading warships, at double rates."
 
-Yuusei lifted her head sharply, fatigue clearing from her eyes.
+Yuusei lifted her head sharply, every trace of exhaustion vanishing from her eyes.
 
-**Yuusei:** "Three days before *Arrow* raised the breakwater?"
+**Yuusei:** "Three days before *Arrow* even reached the harbor wall?"
 
-**Elara:** "Someone on the Crimson Bench knew war charters were coming. Watch your powder tallies, Yuusei. My houses want open trade, not press-gangs."
+**Elara:** "Someone on the Crimson Bench knew war transport orders were coming. Watch your gunpowder counts, Yuusei. My shipping houses want open trade, not Navy press-gangs dragging our sailors off the streets."
 
-Heavy sea-boots hammered up the stairs. High Admiral Yuuna pushed the door open without knocking, nodded once to Elara as she slipped downstairs with a quiet squeeze of Yuusei's wrist, and laid the Cinder Point dispatch beside the rotted hemp dust.
+Heavy sea-boots hammered up the wooden stairs. High Admiral Yuuna pushed the door open without knocking, nodded once to Elara as the older woman squeezed Yuusei's wrist and slipped downstairs, and laid the Cinder Point dispatch beside the rotted rope dust.
 
 **Yuuna:** "You heard."
 
-**Yuusei:** "Ten minutes ago. Sorry about Mercer, Yuuna. He never shorted his crew's rations."
+**Yuusei:** "Ten minutes ago. I'm sorry about Mercer, Yuuna. He never cheated his crew on food."
 
-Some iron tension left Yuuna's shoulders. Out of every minister in Solvara, Yuusei never wasted breath on hollow court speeches when sailors died.
+Some of the iron tension left Yuuna's shoulders. Out of every minister in Solvara, Yuusei never wasted breath on fake royal speeches when sailors died.
 
 **Yuuna:** "Vane called the Privy Council for dusk. Give me honest sailing numbers for *Sovereign Sun*, *Gilded Stag*, and four heavy frigates in seventy-two hours."
 
-Yuusei spun her red supply ledger across the pine table, letting the neat columns of shortages speak before she did.
+Yuusei spun her red supply book across the pine table, letting the neat columns of shortages speak first.
 
-**Yuusei:** "You might as well order seasoned oak trees by Thursday. *Sovereign Sun* needs four days in drydock, *Gilded Stag* lost forty barrels of beef and needs topsail canvas, today's hemp is rot, and my powder barges sit stuck behind noble cargo."
+**Yuusei:** "You might as well order dry, aged oak trees by Thursday. *Sovereign Sun* needs four days in drydock, *Gilded Stag* lost forty barrels of beef and needs upper sail cloth, today's rope is rot, and my gunpowder barges sit stuck behind noble luxury cargo."
 
-Yuuna leaned her knuckles on the desk, tracing the columns until her finger halted halfway down the powder tally.
+Yuuna leaned her knuckles on the desk, scanning the columns until her finger stopped halfway down the gunpowder tally.
 
-**Yuuna:** "Port Aurelia's shore magazine held twelve hundred barrels last week. You list seven hundred."
+**Yuuna:** "Port Aurelia's shore gunpowder house held twelve hundred barrels last week. You wrote seven hundred."
 
-**Yuusei:** "Holt walked in six days ago with Vane's writ and took five hundred barrels into *Red Bastion* and two sloops. Vane's secretary told me logistics ministers do not question strategy."
+**Yuusei:** "Rear Admiral Holt walked in six days ago, back on September twenty-seventh, with Vane's signed order and took five hundred barrels onto *Red Bastion* and two smaller escort ships. Vane's secretary told me supply ministers don't question battle plans."
 
-Yuusei drained her lukewarm tin mug and set it down with a dull clink. Outside, gulls wheeled crying above the tar kettles of Graving Dock Three.
+Yuusei drained her lukewarm tin mug and set it down with a dull clink. Outside, gulls wheeled and cried above the tar pots of Drydock Three.
 
-**Yuusei:** "Ships do not sail on crimson flags and pride, Yuuna. Push four squadrons out this week and we run short of powder by November while dockside families riot over bread before frost."
+**Yuusei:** "Ships don't sail on crimson flags and noble pride, Yuuna. Push four squadrons out this week and we'll run out of gunpowder by November while dockside families riot over bread before the first frost."
 
-Yuuna rested one palm on her plain brass sword hilt, watching the gray harbor through salt-streaked glass.
+Yuuna rested one palm on her plain brass sword handle, watching the gray harbor through the salt-streaked glass.
 
-**Yuuna:** "Two hundred seventy-seven of our people sit on the bottom off Sable Shoals, Yuusei. I cannot sit behind the breakwater counting pork casks."
+**Yuuna:** "Two hundred seventy-seven of our people are sitting on the ocean floor off Sable Shoals, Yuusei. I can't stay behind the harbor wall counting pork barrels."
 
-**Yuusei:** "Sailing half-found hulls into winter will kill ten times more boys than Sable Shoals did. Check the facts tonight before letting Vane hand you a torch."
+**Yuusei:** "Sending half-repaired ships into winter storms will kill ten times more young sailors than Sable Shoals did. Check the facts tonight before you let Vane hand you a lit torch."
 
-**Yuuna:** "Send Gareth down to *Sovereign Sun* with clean oak this afternoon."
+**Yuuna:** "Send Gareth down to *Sovereign Sun* with clean, dry oak this afternoon."
 
-**Yuusei:** "Sent it an hour ago. Try not to punch Holt before supper. It ruins the carpet."
+**Yuusei:** "Sent it an hour ago. Try not to punch Holt before dinner. It ruins the council carpet."
 
 A crooked half-smile crossed Yuuna's mouth.
 
@@ -170,13 +174,13 @@ A crooked half-smile crossed Yuuna's mouth.
 
 ### Evening, The Privy Council Chamber, Solmere
 
-Two hours by fast gig across Red Spire Gulf brought Yuuna beneath Solmere's white limestone terraces, where crimson banners snapped against dusk.
+Two hours in a fast Navy boat across Red Spire Gulf brought Yuuna beneath Solmere's white limestone terraces, where crimson flags snapped in the evening wind.
 
-Inside the Privy Council Chamber, forty beeswax candles warmed tall leaded windows overlooking the bay, filling the airless room with lemon wax and lavender polish. Emperor Aldric V's gilded chair stood empty beneath a purple mantle; physicians had confined the frail sovereign with a lung chill two days earlier.
+Inside the Privy Council Chamber, forty beeswax candles warmed tall glass windows overlooking the bay, filling the airless room with lemon wax and lavender polish. Emperor Aldric V's gold chair stood empty beneath a purple robe; doctors had ordered the frail emperor to stay in bed with a lung chill two days earlier.
 
-Beside the throne sat Lord Cassian Vane, gaunt at sixty-four beneath spotless crimson velvet, silver hair combed smooth over sunken temples. Next to him sat Rear Admiral Marcus Holt in bright gold braid, one gloved palm flat over a chart of the Southern Trade Road. Four Crimson Bench peers and two clerks lined the far side.
+Beside the throne sat Lord Cassian Vane, gaunt at sixty-four in spotless crimson velvet, silver hair combed smooth over sunken temples. Next to him sat Rear Admiral Marcus Holt in bright gold braid, one gloved palm flat over a chart of the Southern Trade Road. Four Crimson Bench lords and two clerks lined the far side of the green felt table.
 
-**Vane:** "High Admiral Yuuna. Fresh from the drydocks. Forgive our urgency, but the Empire cannot wait on pitch kettles tonight."
+**Vane:** "High Admiral Yuuna. Straight from the drydocks. Sorry for the late rush, but the Empire can't wait on tar pots tonight."
 
 A shallow rattle caught in Vane's chest. He pressed a spotless white linen handkerchief to his lips, coughed twice with quiet control, and folded the cloth away.
 
@@ -184,156 +188,158 @@ A shallow rattle caught in Vane's chest. He pressed a spotless white linen handk
 
 She took the oak chair facing Holt without removing her salt-stained gloves.
 
-**Holt:** "You read Cinder Point's dispatch. *Vanguard Spire* blown to splinters under Thalassian privateer colors, with a Republican frigate loitering half a mile away."
+**Holt:** "You read Cinder Point's report. *Vanguard Spire* blown to splinters under Thalassian privateer flags, with a Thalassian Navy frigate floating half a mile away."
 
-**Yuuna:** "Five days late by second-hand relay, Holt, without one sworn line from the twenty-three survivors."
+**Yuuna:** "Five days late by secondhand relay, Holt, without a single sworn line from the twenty-three survivors."
 
-**Holt:** "Nineteen of them sit inside a Thalassian frigate! Give Veloria a week to bribe them and they will swear Mercer lit his own fuse. *Red Bastion* and my Second Squadron can weigh anchor at dawn. Grant the seal, Lord Vane, and I bottle Veloria inside Salt Arch before their Senate finishes debating."
+**Holt:** "Nineteen of them are sitting inside a Thalassian warship! Give Veloria a week to bribe them and they'll swear Mercer lit his own fuse. *Red Bastion* and my Second Squadron can sail at dawn. Grant the royal seal, Lord Vane, and I'll trap Veloria inside Salt Arch before their Senate finishes arguing."
 
-Murmurs of approval rolled down the Crimson Bench. Yuuna kept her voice flint-dry.
+Murmurs of approval rolled down the Crimson Bench. Yuuna kept her voice ice-dry.
 
-**Yuuna:** "Ready at dawn because you stripped five hundred powder barrels from Port Aurelia six days ago, Marcus. Sharp foresight before Solmere knew Mercer was missing."
+**Yuuna:** "Ready at dawn because you pulled five hundred gunpowder barrels from Port Aurelia six days ago, Marcus. Sharp guessing before Solmere even knew Mercer was missing."
 
-Color darkened Holt's thick neck.
+Dark red color climbed Holt's thick neck.
 
-**Holt:** "A vigilant commander keeps full magazines when raiders prowl the shoals. Spend less time coddling drydock apprentices and *Sovereign Sun* might sail beside me."
+**Holt:** "A sharp commander keeps full gunpowder rooms when raiders prowl near the rocks. Spend less time babying drydock apprentices and *Sovereign Sun* might sail beside me."
 
-**Yuuna:** "My apprentices keep oak from splitting in winter swells. Push heavy hulls blindly into Salt Arch without scout frigates, and Veloria's cruisers will bleed your flanks dry before November."
+**Yuuna:** "My apprentices keep oak planks from splitting open in winter waves. Push heavy ships blindly into Salt Arch without fast scout frigates, and Veloria's cruisers will tear your sides apart before November."
 
-Lord Vane lifted two pale fingers. Silence dropped instantly.
+Lord Vane lifted two pale fingers. Silence dropped instantly across the room.
 
-**Vane:** "Enough. Four decades of treaties taught me one truth, Yuuna: rival senates keep peace only while they fear Solvaran broadsides. Answer two hundred seventy-seven dead sailors with timid letters, and Veloria claims every lane west of Whitecliff by spring."
+**Vane:** "That's enough. Forty years of peace treaties taught me one truth, Yuuna. Rival senates keep peace only while they fear Solvaran cannons. Answer two hundred seventy-seven dead sailors with polite letters, and Veloria claims every trade lane west of Whitecliff by spring."
 
-*Vane pressed his white linen to his mouth, muffling another quiet, wet-edged cough.*
+*Vane pressed his white linen cloth to his mouth, muffling another quiet, wet-edged cough.*
 
-**Vane:** "His Majesty approved two directives before retiring: a formal demand to First Consul Yuumi for restitution and our survivors, and wartime readiness across the Imperial Fleet."
+**Vane:** "His Majesty approved two orders before retiring: a formal demand to First Consul Yuumi for payment and our survivors, and wartime readiness across the Imperial Fleet."
 
-Smooth as river stone, yet Yuuna spotted a neat stack of cream envelopes already wax-sealed beside Vane's inkstand.
+Vane sounded smooth as river stone, yet Yuuna spotted a neat stack of thick cream envelopes already sealed with wax beside his inkstand.
 
-**Yuuna:** "Wartime readiness means press-gangs in Port Aurelia and green oak in our hulls. Yuusei needs three weeks to fit the Battle Squadron cleanly. Send a sloop to Veloria and Hoshizora for sworn logs first."
+**Yuuna:** "Wartime readiness means forcing local sailors into the Navy in Port Aurelia and putting green oak into our hulls. Yuusei needs three weeks to outfit the Battle Squadron cleanly. Send a fast ship to Veloria and Hoshizora for sworn logbooks first."
 
-**Vane:** "Envoys chase logs till winter, Admiral. A fleet commander prepares for the storm already gathering."
+**Vane:** "Diplomats chase paperwork until winter, Admiral. A fleet commander prepares for the storm that's already gathering."
 
-He slid one cream envelope stamped with crimson wax across the baize.
+He slid one cream envelope stamped with crimson wax smoothly across the green felt cloth.
 
-**Vane:** "Your Contingency Readiness Orders for the First Battle Squadron. Open them privately outside this chamber. Holt will direct staging at Cinder Point while *Sovereign Sun* finishes caulking."
+**Vane:** "Your Contingency Readiness Orders for the First Battle Squadron. Open them privately outside this room. Holt will lead forward staging at Cinder Point while *Sovereign Sun* finishes hull repairs."
 
-Holt's smug smile died under Yuuna's stare. She lifted the heavy envelope and stood without waiting for a toast.
+Holt's smug grin died under Yuuna's stare. She picked up the heavy envelope and stood without waiting for a toast.
 
-**Yuuna:** "If we are mobilizing, I will inspect Cinder Point's salvage myself before signing a sailing roll. Good evening, my lords."
+**Yuuna:** "If we're mobilizing, I'll inspect Cinder Point's wreckage myself before signing a single sailing order. Good evening, my lords."
 
-She marched out as the oak doors closed softly over Vane's polite cough.
+She marched out as the tall oak doors closed softly over Vane's polite cough.
 
 ---
 
 ### Late Night, The Slate Wing, Solmere
 
-Two flights of cold limestone steps beneath the Chancellery, the Slate Wing smelled of damp stone, sealing wax, and tallow smoke.
+Two flights of cold limestone steps beneath the Chancellery, the Slate Wing smelled of damp stone, melted sealing wax, and candle smoke.
 
-Imperial Intelligence Director Yuume sat behind a walnut desk with heavy heeled leather boots propped on an iron strongbox, tallying courier receipts. At twenty-eight, she pinned her dark hair with two steel needles and wore plain black wool bare of court gold. Every month Vane's clerks tried to trim her budget, and every month Yuume clawed back every silver crown.
+Imperial Intelligence Director Yuume sat behind a walnut desk with heavy-heeled leather boots propped on an iron lockbox, checking courier bills. At twenty-eight, she pinned her dark hair with two plain steel needles and wore simple black wool bare of court gold. Every month Vane's clerks tried to cut her budget, and every month she fought back for every silver crown.
 
-Beside a slate bench hovered nervous cipher-runner Clerk Tobias Finch, hugging decoded strips.
+Beside a stone bench hovered nervous code clerk Tobias Finch, hugging decoded paper strips.
 
-**Yuume:** "Fourteen silver crowns for horse hire from Cinder Point? Did our rider rent a palace charger?"
+**Yuume:** "Fourteen silver crowns for horse hire from Cinder Point? Did our rider rent a palace warhorse?"
 
-**Finch:** "The creek bridge washed out, Director! He bought two farm mounts in the dark so our packet beat the Admiralty courier!"
+**Finch:** "The creek bridge washed out, Director! He bought two farm horses in the dark so our packet beat the Admiralty courier!"
 
-**Yuume:** "Twelve crowns, and a receipt by Friday or I dock his stipend. Lock the freight rolls and bank the cipher wheels before you go."
+**Yuume:** "Twelve crowns, and a receipt by Friday or I take it out of his pay. Lock the shipping rolls and put the code wheels away before you leave."
 
-Finch hurried out until the outer iron grille clicked shut. Yuume dropped her boots onto the flagstones and stepped to the hooded brass oil lamp, where a jagged lump of greenish-brown metal rested on oiled linen beside a blackened oak splinter and a Cinder Point watcher's note: *Pulled from an upper bulwark timber west of Sable Shoals, Sept 30. Three silver crowns bought this sheared half-ball before the major sealed the crate.*
+Finch hurried out until the outer iron gate clicked shut. Yuume dropped her boots onto the stone floor and walked to the hooded brass oil lamp.
 
-Heavy boots echoed down the corridor. The grille rattled under a senior Admiralty key, and Yuuna stepped into the lamplight smelling of harbor mist and council wax.
+On oiled cloth rested a jagged chunk of greenish-brown metal beside a blackened oak splinter and a Cinder Point watcher's note: *Pulled from an upper side rail timber west of Sable Shoals, Sept 30. Three silver crowns bought this broken half-ball before the major sealed the crate.*
+
+Heavy sea-boots echoed down the hall. A senior Admiralty key rattled the iron gate, and Yuuna stepped into the lamplight smelling of harbor mist and council wax.
 
 **Yuuna:** "Your clerk told the guard you were awake. Show me what Cinder Point sent."
 
-**Yuume:** "Always charming when you kick through locked doors, High Admiral."
+**Yuume:** "Always so charming when you kick through locked doors, High Admiral."
 
-Yuuna lifted the jagged bronze scrap in her bare palm, weighing it.
+Yuuna lifted the jagged bronze lump in her bare palm, testing its weight.
 
-**Yuuna:** "Nine-pounder bronze. Thalassian auxiliaries carry bronze chase guns."
+**Yuuna:** "Nine-pound bronze cannonball. Thalassian support ships carry bronze chase guns."
 
-**Yuume:** "Look closer instead of reciting gunnery manuals."
+**Yuume:** "Look closer instead of quoting gunnery books."
 
-Yuume tilted the lamp lower. Beneath fresh powder soot, pale-green verdigris crusted inside salt pits, scored by two bright file scratches where someone had scraped off old barnacles before loading.
+Yuume tilted the oil lamp lower. Beneath fresh black soot, pale green rust sat crusted inside old salt pits, cut across by two bright file scratches where someone had scraped off dried barnacles before loading it.
 
-**Yuume:** "That shot sat in a wreck or damp cellar for ten years before someone filed it clean. Now check the oak splinter."
+**Yuume:** "That shot sat in a shipwreck or damp cellar for ten years before someone filed it clean. Now check the oak splinter."
 
-**Yuuna:** "Two inches into an upper bulwark rail."
+**Yuuna:** "Only went two inches deep into an upper wooden side rail."
 
-**Yuume:** "Now explain how a nine-pounder scratching an upper rail blew a forty-four-gun frigate's forward magazine through two decks of oak below the waterline."
+**Yuume:** "Now explain how a light nine-pound shot scratching an upper rail blew up a forty-four-gun frigate's front gunpowder room through two thick oak decks below the waterline."
 
-**Yuuna:** "Heated shot, or an incendiary down an open hatch."
+**Yuuna:** "Red-hot cannonball, or a fire bomb dropped down an open hatch."
 
-**Yuume:** "Brigantines do not haul shot furnaces on cramped decks, and nobody leaves a magazine hatch open under fire."
+**Yuume:** "Fast two-masted raiders don't haul iron ovens to heat cannonballs on cramped decks, and nobody leaves a gunpowder hatch open under fire."
 
-Yuuna dropped the bronze onto the linen with a sharp clink, dawn's bottled anger breaking loose.
+Yuuna dropped the bronze onto the cloth with a sharp clink, all her bottled anger since dawn breaking loose.
 
-**Yuuna:** "Watch your tongue, Yuume. Two hundred seventy-seven sailors died screaming in burning oil five nights ago. Captain Mercer ran the tightest powder room in the Western Reach. Are you claiming his own crew blew their ship up?"
+**Yuuna:** "Watch your tongue, Yuume. Two hundred seventy-seven sailors died screaming in burning oil five nights ago. Captain Mercer ran the tightest gunpowder room in the Western Reach. Are you claiming his own crew blew up their ship?"
 
-**Yuume:** "I never called Mercer careless! Stop swinging a cutlass at the wrong wall and listen!"
+**Yuume:** "I never called Mercer careless! Stop swinging a sword at the wrong wall and listen!"
 
-Yuume planted both hands flat on the cold slate bench, leaning into the yellow pool of oil light until their shoulders nearly touched. Her crisp poise slipped, showing the hard strain underneath.
+Yuume planted both palms flat on the cold stone bench, leaning into the yellow pool of oil light until their shoulders nearly touched. Her cool mask cracked, showing the hard strain underneath.
 
-**Yuume:** "No careless gunner sank *Vanguard Spire*, and no outside nine-pounder sank her either. Someone set fire inside her magazine before she sailed, or slipped a saboteur aboard, then parked two brigantines under Thalassian flags off Sable Shoals to spray antique bronze across her rails."
+**Yuume:** "No careless gunner sank *Vanguard Spire*, and no outside nine-pound shot sank her either. Someone planted fire inside her gunpowder room before she sailed, or slipped a saboteur aboard, then parked two fast ships under Thalassian flags off Sable Shoals to spray antique bronze across her upper rails."
 
-Silence pressed against the damp stone vault. Upstairs, councilors were already drinking claret over war charts.
+Heavy silence pressed against the damp stone vault. Upstairs, council lords were already drinking red wine over war maps.
 
-**Yuuna:** "You are accusing someone of murdering two hundred seventy-seven Solvaran sailors from inside."
+**Yuuna:** "You're accusing someone of murdering two hundred seventy-seven Solvaran sailors from the inside."
 
-**Yuume:** "I am reading oak and bronze instead of Lord Vane's fairy tales. Mercer patrolled the Western Reach. Who detached him three hundred miles east without notifying the High Admiral?"
+**Yuume:** "I'm reading oak and bronze instead of Lord Vane's fairy tales. Mercer patrolled the Western Reach. Who sent him three hundred miles east without telling the High Admiral?"
 
-Yuuna went rigid. That question had nagged her across Red Spire Gulf.
+Yuuna went completely stiff. That exact question had nagged her all the way across Red Spire Gulf.
 
-**Yuuna:** "Admiralty detached orders sometimes bypass fleet command."
+**Yuuna:** "Special Admiralty orders sometimes bypass fleet command."
 
-**Yuume:** "Or someone wanted a lone frigate burning where Port Aurelia could not watch."
+**Yuume:** "Or someone wanted a lone frigate burning where Port Aurelia couldn't watch."
 
-Yuume stepped back and folded her arms over her black coat, sharp cynicism snapping shut to hide how sick the casualty tally made her feel.
+Yuume stepped back and folded her arms over her black coat, snapping her sharp cynicism shut to hide how sick the death count made her feel.
 
-**Yuume:** "Take an unproven rumor upstairs tomorrow and Vane hands my office to Holt's lapdogs by dusk. So I count horse-hire coins while tracing who bought old bronze and signed Mercer's orders."
+**Yuume:** "Take an unproven rumor upstairs tomorrow and Vane hands my office to Holt's lapdogs by sundown. So I count horse-hire coins while tracking down who bought old bronze and signed Mercer's transfer orders."
 
-Yuuna's jaw worked once, hard. Without answering, she pulled Vane's thick cream envelope from her greatcoat and slapped it onto the slate beside the bronze scrap.
+Yuuna's jaw tightened once, hard. Without answering, she pulled Vane's thick cream envelope from her greatcoat and slapped it onto the stone bench beside the bronze scrap.
 
 **Yuuna:** "Want signed paper? Read what Vane handed me."
 
-She sliced cleanly beneath the crimson Admiralty wax with her folding knife and smoothed three heavy vellum sheets beneath the hooded lamp. Yuume leaned in beside her elbow, heeled leather boots clicking once on the flagstones. High in Solmere's limestone towers, midnight bells tolled the quiet turn into October fourth.
+She sliced cleanly under the crimson Admiralty wax with her folding knife and smoothed three heavy parchment sheets beneath the hooded lamp. Yuume leaned in beside her elbow, heeled leather boots clicking once on the stone floor. High in Solmere's limestone towers, midnight bells tolled the quiet turn into October fourth.
 
-Yuuna read the stiff black chancery ink aloud, her voice flattening line by line. Contingency Order Forty-Seven canceled winter refits for *Sovereign Sun*, *Gilded Stag*, and attached frigates immediately, authorizing coastal impressment warrants across Port Aurelia within ten days.
+Yuuna read the formal black court ink aloud, her voice going flatter with each line. Contingency Order Forty-Seven canceled winter repairs for *Sovereign Sun*, *Gilded Stag*, and their escort frigates right away, authorizing orders to force local sailors into the Navy across Port Aurelia within ten days.
 
-She flipped to the second sheet, knuckles turning pale against the parchment margin.
+She flipped to the second sheet, knuckles turning pale against the parchment edge.
 
-**Yuuna:** "Forward staging at Cinder Point. Three mortar brigs, four marine companies, and twelve chartered lighters under Holt by October fourteenth to blockade Salt Arch."
+**Yuuna:** "Forward staging at Cinder Point. Three mortar ships, four marine companies, and twelve chartered supply lighters under Holt by October fourteenth to blockade Salt Arch."
 
 *Yuume's breath caught softly.*
 
-**Yuume:** "Twelve lighters. Yuusei's clerks have not even posted tenders."
+**Yuume:** "Twelve supply lighters? Yuusei's clerks haven't even posted public bids for supply barges yet."
 
-**Yuuna:** "Vane's syndicates leased twelve lighters three days ago, before *Arrow* made port. And Holt stripped five hundred powder barrels three days before that."
+**Yuuna:** "Vane's syndicates privately leased twelve supply lighters three days ago, on September thirtieth, before *Arrow* reached harbor. And Holt pulled five hundred gunpowder barrels three days before that, on the twenty-seventh."
 
-Yuume traced one slim finger down to the embossed Admiralty seal on the final sheet. Every supply quota, anchorage grid, and marine roster sat engrossed in spotless chancery script without a single hurried correction, four full days of senior clerk labor.
+Yuume traced one slim finger down to the raised Admiralty seal on the last page. Every supply quota, harbor anchoring plan, and marine troop list sat written in spotless formal handwriting without a single rushed fix, easily four full days of senior clerk work.
 
-**Yuume:** "Look at the registry stamp, Yuuna. Batch four-twelve-nine. Drafted and sealed before October first, while Solmere still believed *Vanguard Spire* was safe."
+**Yuume:** "Look at the registry stamp, Yuuna. Batch four-twelve-nine. Drafted and sealed before October first, while Solmere still believed *Vanguard Spire* was completely safe."
 
-Yuuna stared down at the neat black ink. Hot anger drained from her face, leaving something colder and steadier behind, like a captain hearing breakers where her chart promised deep water.
+Yuuna stared down at the neat black ink. Hot anger drained from her face, leaving something colder and steadier behind, like a captain hearing crashing breakers where her chart promised deep water.
 
-**Yuuna:** "Vane told the Council we were only preparing for a storm."
+**Yuuna:** "Vane told the Council we were just preparing for a storm."
 
-**Yuume:** "He did not wait for a storm. He built the harbor and stacked the firewood in advance."
+**Yuume:** "He didn't wait for a storm. He built the harbor and stacked the firewood in advance."
 
-Yuuna folded the vellum once along its crease, eyes shifting from the crimson wax to the pitted lump of antique bronze resting on oiled linen.
+Yuuna folded the parchment once along its crease, her eyes shifting from the crimson wax to the pitted chunk of antique bronze on oiled cloth.
 
-**Yuuna:** "If Thalassia ambushed Mercer, I sink them myself. If someone in our council struck a match beneath two hundred seventy-seven sailors to buy a war, they are not getting my flagship."
+**Yuuna:** "If Thalassia ambushed Mercer, I'll sink them myself. If someone on our own council struck a match under two hundred seventy-seven sailors to buy a war, they're not getting my flagship."
 
-**Yuume:** "Then stall *Sovereign Sun* under Yuusei's ledgers and stay quiet around Holt."
+**Yuume:** "Then keep *Sovereign Sun* stalled behind Yuusei's supply books and stay quiet around Holt."
 
-Yuume set her brass calipers neatly beside the bronze shard. Outside in the damp stone passage, a corridor guard's slow footsteps paused and moved on.
+Yuume set her brass measuring tool neatly beside the bronze piece. Out in the damp stone hall, a corridor guard's slow footsteps paused, then walked on.
 
-**Yuume:** "My sharpest runner leaves for Port Aurelia before sunrise to audit every clerk who touched *Vanguard Spire*'s manifests. When Amahara or Veloria calls a neutral inquiry, we will not walk in blind."
+**Yuume:** "My sharpest runner leaves for Port Aurelia before sunrise to audit every clerk who touched *Vanguard Spire*'s supply lists. When Amahara or Veloria calls for a neutral investigation, we won't walk in blind."
 
-Yuuna tucked Vane's orders inside her coat and buttoned the wool to her chin.
+Yuuna tucked Vane's orders inside her coat and buttoned the wool up to her chin.
 
-**Yuuna:** "Send word through Yuusei's timber dispatches if you find who rerouted Mercer."
+**Yuuna:** "Send word inside Yuusei's timber dispatches if you find out who rerouted Mercer."
 
 **Yuume:** "Do I look like an amateur, High Admiral? Good night."
 
-The iron grille clanged behind Yuuna's steady footsteps. Alone in the chilled vault, Yuume pulled her black expenditure book beneath the lamp, dipped her nib, and wrote one unbilled line at the bottom of the page: *Cinder Point bronze shard, three silver crowns. Balance owed: two hundred seventy-seven.*
+The iron gate clanged shut behind Yuuna's steady footsteps. Alone in the chilled vault, Yuume pulled her black expense book under the lamp, dipped her pen tip, and wrote one unbilled line at the bottom of the page: *Cinder Point bronze piece, three silver crowns. Balance owed: two hundred seventy-seven.*

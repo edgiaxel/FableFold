@@ -2,268 +2,310 @@
 
 ### Afternoon, Sunken Crown Shoals
 
-Cold February wind drove gray clouds across Lantern Strait as VDN *Ironbreaker* glided toward the northern jaw of Sunken Crown Shoals, her sixty-eight guns secured behind closed ports.
+Cold February wind pushed gray clouds across Lantern Strait as the Veyr warship *Ironbreaker* glided toward the northern entrance of Sunken Crown Shoals. All sixty-eight of her cannons stayed tucked quietly behind closed wooden gun doors.
 
-On the quarterdeck, Commander Yuuki braced her spyglass against the main shrouds. Across a mile of chop rose Beacon Isle, scarred halfway up by the charred stone stump of Mara Veylen's lighthouse. Above it on Beacon Ridge, four thirty-two-pounders crouched behind yellow earthworks with coal smoke drifting from a shot furnace.
+Up on the raised back deck, Commander Yuuki steadied her telescope against the main side ropes. Across a mile of rough winter waves rose Beacon Isle, scarred halfway up its rocky slope by the burned stone stump of Mara Veylen's lighthouse. High above the ruined tower stood Beacon Ridge, where four heavy thirty-two-pounder cannons crouched behind packed yellow dirt walls, coal smoke drifting upward from a brick furnace beside them.
 
-**Soren:** "Durn hauled iron grates from Ironhaven. He plans on heating red-hot shot before sunrise."
+**Soren:** "Durn hauled iron grates all the way from Ironhaven, Commander. He's building a furnace to heat red-hot cannonballs before sunrise."
 
-Flag Lieutenant Soren Lind held his chart board tight against the sleet.
+Flag Lieutenant Soren Lind held his wooden map board tight against his chest as freezing sleet stung their faces.
 
-**Yuuki:** "Red-hot shot needs dry air and calm crews. Give Holt and Durn an hour of winter fog and their own gunners will drop a hot ball down a water bucket."
+**Yuuki:** "Red-hot iron needs dry air and calm gun crews, Soren. Give Holt and Durn one hour of winter fog, and their own men will drop a glowing ball straight into a water bucket."
 
-**Soren:** "Even cold shot will smash the neutral island fleet if they round the cape at dawn, Commander. And look down by the burned tower: Durn has two working parties hauling tar barrels toward the cellar arches."
+**Soren:** "Even cold iron will smash the neutral island fleet if they round the cape at dawn. And look lower down by the burned tower."
 
-**Yuuki:** "Trying to finish burning whatever observatory vaults Mara left standing. They will not get the chance."
+Yuuki tilted her telescope toward the ruined lighthouse base, where tiny figures in dark coats rolled heavy wooden barrels through the sleet.
 
-Yuuki swung her glass down to the crescent cove. Fifteen tar-blackened hulls rode at anchor inside the stone basin: Rear Admiral Marcus Holt's eighty-gun *Red Bastion* dead center, High General Rurik Durn's seventy-four-gun *Kestrel Crown* off her larboard quarter, and Pietro Valen's black-sailed twin-masted lugger *Vespera* tucked close under the burned pier.
+**Soren:** "Durn has two work teams hauling tar barrels straight toward the cellar arches."
 
-**Soren:** "That lugger arrived since yesterday, Commander. Velorian lines, by the rake of her spars."
+**Yuuki:** "Trying to finish burning whatever star-watching vaults Mara left standing. They won't get the chance."
 
-**Yuuki:** "Valen's *Vespera*. Looks like the Thalassian Senate finally lost patience with his bookkeeping."
+Yuuki swung her telescope lower into the curved stone cove below the ridge. Fifteen tar-blackened warships rode at anchor inside the sheltered basin.
 
-Out near the cove's southern horn lay four privateer brigantines: *Black Cormorant*, *Salt Ghost*, *Gilded Pike*, and *Salt Hawk*, anchored noticeably clear of Holt's broadsides.
+**Soren:** "Fifteen hulls total, Commander. Rear Admiral Holt's eighty-gun *Red Bastion* sits dead center, and High General Durn's seventy-four-gun *Kestrel Crown* is anchored off her back left side."
 
-Two hundred yards ahead, the twenty-eight-gun Amaharan frigate KMS *Sea Pine* threaded white reef foam under shortened topsails as a leadsman cast from her chains.
+**Yuuki:** "Wait. Aim your telescope under the burned pier. That black-sailed two-master wasn't here yesterday."
 
-**Leadsman:** "By the mark, five! Hard stone bottom!"
+Soren squinted through his own telescope and frowned.
 
-At *Sea Pine*'s taffrail, Royal Maritime Warden Yuunagi flashed two white pulses and one green from a shuttered lantern while Patrol Master Daichi Kurosawa dropped an indigo-flagged cork buoy over the stern.
+**Soren:** "Look at the steep backward slant of her masts. That's Velorian shipwork."
 
-**Yuuki:** "Half-spoke larboard, Soren. Signal *Gray Seal* and *Northwind* to hold three cables astern inside *Sea Pine*'s wake."
+**Yuuki:** "Pietro Valen's *Vespera*. Looks like the Thalassian Senate finally ran out of patience with his crooked account books."
 
-**Soren:** "Half-spoke larboard, aye. Signalman, flash the white-green repeater astern."
+**Soren:** "And check the southern tip of the bay, Commander. Four hired two-masted warships: *Black Cormorant*, *Salt Ghost*, *Gilded Pike*, and *Salt Hawk*. Notice where they dropped anchor?"
 
-*Ironbreaker*'s rudder bit the peaking spring flood, swinging her double-planked bow cleanly past the marker. Farther east, Amahara's thirty-two-gun cruiser *Kuroshio Wind* glided through the narrower gut to seal the leeward shelf.
+**Yuuki:** "Well clear of *Red Bastion*'s heavy side cannons. Smart captains. When a rich merchant starts hiding behind imperial battleships, hired sailors like keeping an open exit to the sea."
 
-Ahead, *Sea Pine* backed her main topsail until *Ironbreaker*'s bowsprit drew abreast across forty yards of swell. Yuunagi stepped onto a gun carriage with a tin speaking horn.
+Two hundred yards ahead of *Ironbreaker*, the twenty-eight-gun Amaharan warship KMS *Sea Pine* threaded carefully through white reef foam under half-rolled upper sails. Out on her side platform, a depth-checker swung a weighted rope and dropped it into the churning gray water.
 
-**Yuunagi:** "Four feet under your keel at the second buoy, Yuuki! Drift six yards east and you leave Veyr pine on Amaharan rock!"
+**Leadsman:** "Mark five! Thirty feet! Hard stone bottom!"
 
-Yuuki raised her brass trumpet over the rail, voice flat as a harbor clerk's.
+At *Sea Pine*'s back railing, Royal Maritime Warden Yuunagi raised a covered brass lantern and blinked two white flashes followed by one green. Beside her, Patrol Master Daichi Kurosawa tossed a cork float flying an indigo flag straight over the back.
 
-**Yuuki:** "If my keel scrapes your rocks, I send the repair bill to Cedar Palace. How hard does tonight's ebb pull?"
+**Yuuki:** "Half a turn left on the wheel, Soren. Signal *Gray Seal* and *Northwind* to hold six hundred yards behind us and stay strictly inside *Sea Pine*'s trail."
 
-**Yuunagi:** "Full winter spring drop! High water holds slack until midnight, then falls four feet in six hours. By dawn, the outer bar at Beacon Cove carries barely nineteen feet!"
+**Soren:** "Half a turn left, yes ma'am! Signalman, flash the white-green repeat to the ships behind us!"
 
-*Red Bastion* drew twenty-three feet fully armed. *Kestrel Crown* drew twenty-two.
+*Ironbreaker*'s heavy rudder bit into the peaking winter high tide, swinging her thick double-planked front cleanly past the floating marker. Farther east, Amahara's thirty-two-gun warship *Kuroshio Wind* glided through the narrower eastern passage to seal the sheltered side of the reef.
 
-**Yuuki:** "Nineteen feet over black basalt. Holt and Durn thought the cove gave them shelter beneath their ridge guns."
+**Soren:** "*Kuroshio Wind* is through the eastern slot cleanly, Commander. *Sea Pine*'s slowing down to speak with us."
 
-**Soren:** "Shelter turns into a stone drydock once the bottom comes up to meet you, Commander."
+Ahead, *Sea Pine* turned her upper sails against the wind until *Ironbreaker*'s front beam pulled even across forty yards of rolling waves. Yuunagi stepped onto a wooden gun frame and lifted a tin speaking horn.
 
-Yuuki raised her trumpet again.
+**Yuunagi:** "Four feet of water under your bottom at the second float, Yuuki! Drift six yards east and you'll leave Veyr pine splinters on Amaharan rock!"
+
+Yuuki raised her own brass speaking horn over the side rail, her voice as flat and dry as a harbor clerk's.
+
+**Yuuki:** "If my hull scrapes your rocks, I'm sending the repair bill straight to Cedar Palace! How hard does tonight's outgoing tide pull?"
+
+**Yuunagi:** "Full winter spring drop! High water stays still until midnight, then falls four feet in six hours. By dawn, the outer rock bar across Beacon Cove carries barely nineteen feet!"
+
+Soren let out a low whistle beside Yuuki and tapped his chalk against his slate.
+
+**Soren:** "*Red Bastion* sits twenty-three feet deep fully armed, Commander. *Kestrel Crown* needs twenty-two."
+
+**Yuuki:** "Nineteen feet over jagged black volcanic stone. Holt and Durn thought that cove gave them shelter beneath their ridge guns."
+
+**Soren:** "Shelter turns into a stone trap fast once the sea bottom climbs up to meet your hull."
+
+Yuuki raised her brass horn again before the wind pushed the two ships apart.
 
 **Yuuki:** "Where are *Blue Heron* and *Sovereign Sun*?"
 
-**Yuunagi:** "Four miles west-northwest with the neutral island fleet, clear of Beacon Ridge's long shot! Daichi is marking the eastern shelf now. Set your springs before dusk hides the buoys!"
+**Yuunagi:** "Four miles west-northwest with the neutral island fleet, clear of Beacon Ridge's long shots! Daichi is marking the eastern shelf right now. Set your side anchor ropes before dusk hides the floats!"
 
-Yuunagi waved once as *Sea Pine*'s topsail filled again, sliding her shallow cedar hull toward the eastern channel. Yuuki handed off her trumpet and walked aft to the binnacle.
+Yuunagi gave one brisk wave as *Sea Pine*'s sails snapped full again, sliding her shallow cedar hull smoothly toward the eastern passage. Yuuki handed her brass horn off and walked back to the wooden compass box.
 
-**Yuuki:** "Furl courses and topsails together, Soren. Ready the best bower forward, and bend a ten-inch spring cable from the stern hawsehole onto the anchor ring before we drop."
+**Yuuki:** "Roll up the lower and upper sails together, Soren. Ready the main front anchor, and tie a ten-inch rope from our back opening straight onto the anchor ring before we drop it."
 
-**Soren:** "Springs across the northern lip. Pivoting broadsides without waiting on the wind."
+**Soren:** "A side-pull rope across the northern lip. We can crank our whole row of side cannons into aim without waiting on the wind."
 
-**Yuuki:** "Holt carries forty guns on a side, and Durn sits right behind him. If they spot the trap before midnight and rush the mouth under topsails, I want *Ironbreaker*, *Gray Seal*, and *Northwind* swung sideways across the slot like an iron gate."
+**Yuuki:** "Exactly. Holt carries forty guns on a side, and Durn sits right behind him. If they spot the trap before midnight and rush the channel under sails, I want *Ironbreaker*, *Gray Seal*, and *Northwind* swung sideways across this slot like an iron gate."
 
-Booted feet thumped softly across sanded planks. No bosun's pipes sounded; every order passed by hand signal and hushed voice so the north wind carried no warning into the cove. Topmen bundled wet canvas tight along the yards while gun crews hauled heavy hemp springs aft to the capstan.
+**Soren:** "Silent deck, Commander?"
 
-Across the cove, a lookout on *Kestrel Crown* spotted dark spars beyond the northern foam. Signal flags snapped up Durn's mizzen halyard, and a puff of white smoke bloomed on Beacon Ridge as a coastal gun fired a ranging shot.
+**Yuuki:** "Not a single whistle. Pass every order by hand signal and hushed voice. This north wind carries straight into their cove, and I don't want Holt hearing us lock his front door."
 
-The thirty-two-pound ball howled over the strait and plunged four hundred yards short of *Ironbreaker*'s bow.
+Booted feet thumped softly across the sanded planks. Sailors climbed the wet ropes in silence to tie canvas tight along the crossbeams while gun crews hauled the thick anchor rope back to the turning winch.
 
-Nobody on deck flinched. Lind checked his glass and chalked his slate.
+Across the gray water, a sharp-eyed lookout on *Kestrel Crown* finally spotted their dark masts rising beyond the northern foam. Signal flags snapped up Durn's back mast, and a puff of white smoke bloomed high on Beacon Ridge as one coastal gun fired a test shot.
 
-**Soren:** "Four hundred yards short, Commander. Even at full elevation, those ridge pieces cannot touch the northern lip unless Durn drags them down off the parapet."
+*BOOM!*
 
-**Yuuki:** "Which he will not try while he expects Yuuna through the main strait at daylight. Let go the best bower."
+The thirty-two-pound iron ball howled over the strait and plunged into the waves four hundred yards short of *Ironbreaker*'s front. Nobody on deck even flinched. Soren checked the white splash through his telescope and scribbled on his slate.
+
+**Soren:** "Four hundred yards short, Commander. Even cranked up to full height, those ridge cannons can't touch the northern lip unless Durn drags them down off the dirt wall."
+
+**Yuuki:** "Which he won't try while he's expecting Yuuna through the main strait at daylight. Drop the main anchor, Soren."
+
+**Soren:** "Let go the main anchor!"
 
 *SPLASH!*
 
-The anchor dropped cleanly off the cathead, hawser rumbling low until the flukes bit behind the reef shelf. Heaving on the capstan aft, *Ironbreaker*'s crew hauled her spring cable taut, swinging her sixty-eight-gun hull thirty degrees broadside to the channel mouth.
+The heavy anchor plunged cleanly off the front beam, its thick rope rumbling low until the iron hooks bit hard behind the reef shelf. Turning the back winch, *Ironbreaker*'s crew pulled the side-pull rope tight, swinging her sixty-eight-gun hull thirty degrees sideways across the channel mouth.
 
-Astern, *Gray Seal* and *Northwind* locked into line behind her while *Sea Pine* and *Kuroshio Wind* anchored inside the eastern reef shadow.
+**Soren:** "*Gray Seal* and *Northwind* are swinging into line behind us, Commander. *Sea Pine* and *Kuroshio Wind* just dropped inside the eastern reef shadow."
 
-**Yuuki:** "Flash one green confirmation to *Sea Pine* and *Sovereign Sun*, Soren. Pipe cold beef and spruce beer, and keep every galley fire dark until dawn."
+**Yuuki:** "Flash one green confirmation to *Sea Pine* and *Sovereign Sun*, Soren. Hand out cold beef and spruce beer, and keep every kitchen fire dark until dawn."
 
-**Soren:** "Aye, Commander. Northern channel locked."
+**Soren:** "Yes, Commander. Northern channel locked."
 
-One crisp green pulse blinked from *Ironbreaker*'s shielded stern lantern and faded into the dusk.
+One crisp green pulse blinked from *Ironbreaker*'s covered back lantern and faded into the dusk.
 
 ---
 
 ### Dusk, Southern Approaches to Beacon Isle
 
-Winter twilight deepened to violet along the southern approaches. Two miles clear of Beacon Ridge's guns, the twenty-four-gun consular frigate TRV *Velorian Swan* hove to under reefed topsail while TRV *Silver Tern* held the weather gage two cables upwind, bronze chase guns clear.
+Winter twilight deepened to violet along the southern approaches to Beacon Isle. Two miles clear of Beacon Ridge's cannons, the twenty-four-gun diplomatic warship TRV *Velorian Swan* waited quietly under tied-down upper sails while TRV *Silver Tern* held the wind advantage four hundred yards upwind, bronze front cannons cleared.
 
-On *Velorian Swan*'s deck, Chancellor Yuuko checked the waxed seams on four oilskin dispatch pouches weighted with flattened lead shot. Beside her in a white wool-lined cloak, First Consul Yuumi inspected the four matching wax seals pressed across the final parchment: Solmere's crimson eagle, Hoshizora's indigo cedar crest, Veloria's teal Senate die, and Ironhaven's iron-gray Chancellery seal.
+On *Velorian Swan*'s deck, Chancellor Yuuko pressed her thumb along the waxed seams of four oilskin pouches weighted with flattened lead balls. Beside her in a white wool-lined cloak, First Consul Yuumi tilted the final parchment sheet toward a deck lantern to check the row of wax seals across the bottom.
 
-**Yuumi:** "Ninety-six votes to eleven in the Senate, four matching customs seals on one sheet, and Pietro Valen still thinks a black lugger and four hired brigs can outrun a ledger."
+**Yuumi:** "Solmere's crimson eagle, Hoshizora's indigo cedar crest, Veloria's teal Senate stamp, and Ironhaven's iron-gray Chancellery seal. Ninety-six votes to eleven in the Senate, four matching port seals on one sheet, and Pietro Valen still thinks a black two-master and four hired warships can outrun a ledger."
 
-**Yuuko:** "He spent twenty years assuming credit obeys whoever shouts loudest in the Bourse. He never read his own default clauses."
+**Yuuko:** "He spent twenty years assuming credit obeys whoever shouts loudest in the Veloria Trade House. He never bothered reading his own penalty rules."
 
-Yuuko knotted the cord around the fourth pouch, fingers steady in the wind.
+Yuuko knotted the waxed cord tight around the fourth pouch, her fingers steady in the bitter wind.
 
-**Yuuko:** "Every pouch holds the Vault Four freeze order, Factor Ugo Marini's sworn audit extract, Valen's piracy warrant, and the Four-Port Amnesty Proclamation. Once those hired captains see their bonds cannot buy salt pork in Solmere, Hoshizora, Veloria, or Ironhaven, Valen turns into dead ballast."
+**Yuuko:** "Every pouch holds the Vault Four freeze order, Factor Ugo Marini's signed audit report, Valen's piracy warrant, and the Four-Port Amnesty Proclamation. Once those hired captains see their payment notes can't buy salt pork in Solmere, Hoshizora, Veloria, or Ironhaven, Valen turns into dead weight."
 
-Yuumi looked down at four swift, unarmed guild cutters bobbing beside the gangway under white trade pennants.
+Yuumi walked to the side rail and looked down at four swift, unarmed guild rowboats bobbing beside the ladder under snapping white trade flags.
 
-**Yuumi:** "Which means the skipper on *Gilded Pike* will be twitchy enough to fire a swivel gun before he reads a line. Let Master Rinaldi's coxswain take the lead boat, Yuuko. You do not need to stand in musket range to serve court writs."
+**Yuumi:** "Which means the captain on *Gilded Pike* will be jumpy enough to fire a small rail cannon before he reads a single line. Let Master Rinaldi's lead boatman take the first boat, Yuuko. You don't need to stand in musket range just to serve court papers."
 
-Yuuko slung the satchel across her chest and stepped to the ladder. Two months ago in Veloria's Ledger Hall, she would have agreed; now she knew numbers alone never stopped a cannon unless someone stood behind them.
+Yuuko slung the satchel across her chest and stepped to the ladder. Two months ago in Veloria's Ledger Hall, she would have agreed without hesitating. Now she knew numbers alone never stopped a cannon unless someone stood behind them.
 
-**Yuuko:** "Rinaldi's coxswain does not know House Valen's bond serials by heart, Yuumi. If that skipper smells empty bluster, he fires grape and hides behind Holt. I am taking the first boat."
+**Yuuko:** "Rinaldi's boatman doesn't know House Valen's bond serial numbers by heart, Yuumi. If that captain smells empty bluffing, he fires scatter-shot and hides behind Holt. I'm taking the first boat."
 
-Yuumi held her gaze for two beats before straightening Yuuko's wool scarf.
+Yuumi held her gaze for two quiet beats before reaching out to straighten Yuuko's wool scarf against the freezing spray.
 
-**Yuumi:** "If a musket ball tears that coat, I am billing the Foreign Office for the tailor."
+**Yuumi:** "If a musket ball tears that coat, I'm billing the Foreign Office for the tailor."
 
-**Yuuko:** "File it under maritime salvage. Keep *Silver Tern* upwind so they remember the price of firing on white pennants."
+**Yuuko:** "File it under sea recovery costs. Tell Yuura to keep *Silver Tern* upwind so they remember the price of firing on white flags."
 
-A green-and-white flash answered from *Silver Tern*'s quarterdeck as Yuura's frigate glided upwind of the outer anchorage, First Lieutenant Clara Bellini training her glass straight on *Gilded Pike*.
+**Yuumi:** "She's already watching them like a hawk. Look up toward her back deck."
 
-Yuuko dropped into the lead cutter, where five broad-shouldered Velorian oarsmen braced their heels on the wet stretchers. She raised her hand, and all four unarmed boats pulled smoothly into the violet twilight beneath snapping white trade pennants while *Silver Tern* paced silently upwind. Ten minutes later, *Gilded Pike*'s twenty-two-gun hull loomed fifty yards ahead, black rag snapping at her peak and six flintlock muskets leveling over her rail.
+A green-and-white flash answered cleanly from *Silver Tern* as Yuura's warship glided upwind of the outer cove, First Lieutenant Clara Bellini training her telescope straight on *Gilded Pike*.
 
-**Lookout:** "Hold your oars, boat! One more stroke and we rake your bows!"
+Yuuko climbed down into the lead rowboat, where five broad-shouldered Velorian oarsmen braced their heels on the wet wooden footrests. She raised her hand, and all four unarmed boats pulled smoothly into the purple twilight under white trade flags while *Silver Tern* paced silently upwind.
 
-Yuuko stood in the pitching fore-sheets, knees flexed to the chop, and raised a brass speaking trumpet.
+Ten minutes later, *Gilded Pike*'s dark twenty-two-gun hull loomed fifty yards ahead, a ragged black flag snapping at her peak and six flintlock muskets leveling over her side wall.
 
-**Yuuko:** "Hold your fire, *Gilded Pike*! Unarmed consular cutter under four-crown white flag! I am Chancellor Yuuko of the Thalassian Republic, carrying a court writ for Captain Grell!"
+**Lookout:** "Hold your oars, boat! One more stroke and we shoot straight down your front!"
 
-A heavy-shouldered man in a tarpaulin coat and cracked tricorne shoved between two musketeers, a brass boarding pistol resting across his wrist.
+**Yuuko:** "Easy, men. Hold steady right here."
 
-**Grell:** "Senate clerks do not row out to Beacon Isle in winter chop, lady! Magistrate Valen paid half our charter in silver and holds our balance bonds aboard *Vespera*! Pull off before I blow your white rag into the kelp!"
+Yuuko stood up in the rocking bow, knees bent to the waves, and lifted a brass speaking horn.
 
-**Yuuko:** "Check your sea-chest, Captain Grell! Bond series four-fourteen through four-twenty-eight, drawn on House Valen Vault Four, countersigned by Factor Ugo Marini!"
+**Yuuko:** "Hold your fire, *Gilded Pike*! Unarmed diplomatic boat under a four-crown white flag! I am Chancellor Yuuko of the Thalassian Republic, carrying a court order for Captain Grell!"
 
-Grell's pistol hand twitched. Beside him, two deckhands traded startled glances in the lantern glow.
+A heavy-shouldered man in a tarred rain coat and cracked three-cornered hat shoved between two musketeers, a brass boarding pistol resting across his wrist.
 
-**Yuuko:** "Five days ago, Veloria's Grand Senate voted ninety-six to eleven to repeal the Admiralty Act, lock Vault Four under armed guard, and issue a capital piracy warrant for Pietro Valen! Solmere, Hoshizora, and Ironhaven stamped matching credit freezes onto the same writ! Every bond in your chest is worthless paper from Kestrel Rock to Sora Bay!"
+**Grell:** "Senate clerks don't row out to Beacon Isle in winter waves, lady! Magistrate Valen paid half our contract in silver and holds our balance bonds aboard *Vespera*! Pull off before I blow your white rag into the seaweed!"
 
-A rough murmur rippled down *Gilded Pike*'s waist. Sailors crowded the rail, musket muzzles dipping slightly to listen.
+**Yuuko:** "Check your sea chest, Captain Grell! Bond series four-fourteen through four-twenty-eight, drawn on House Valen Vault Four, signed by Factor Ugo Marini!"
+
+Grell's pistol hand twitched. Beside him, two deckhands traded startled looks in the lantern glow.
+
+**Yuuko:** "Five days ago, Veloria's Grand Senate voted ninety-six to eleven to cancel the Admiralty Act, lock Vault Four under armed guard, and issue a death-penalty piracy warrant for Pietro Valen! Solmere, Hoshizora, and Ironhaven stamped matching credit freezes onto the exact same order! Every bond in your chest is worthless paper from Kestrel Rock to Sora Bay!"
+
+A rough murmur rippled down *Gilded Pike*'s middle deck. Sailors crowded the wooden rail, letting their musket barrels dip lower to listen.
 
 **Grell:** "Easy talk from an open boat! Show me proof or pull back!"
 
-Yuuko dropped the trumpet, braced her boots wide, swung the lead-weighted pouch in two low arcs, and heaved it upward.
+Yuuko dropped the speaking horn, braced her boots wide, swung the lead-weighted pouch in two low circles, and heaved it upward.
 
 *THUD!*
 
-The oilskin bundle cleared *Gilded Pike*'s nettings cleanly and slid straight to Grell's boots. Across the dark water, the other three cutters tossed matching weighted pouches onto *Salt Hawk*, *Salt Ghost*, and *Black Cormorant*.
+The oilskin bundle cleared *Gilded Pike*'s side netting cleanly and slid straight to Grell's boots. Across the dark water, the other three rowboats tossed matching weighted pouches onto *Salt Hawk*, *Salt Ghost*, and *Black Cormorant*.
 
-Grell kept his pistol cocked while his bosun slashed the twine and held the vellum sheet beside a deck lantern. From thirty yards off, Yuuko watched Grell's jaw harden as his thumb traced all four wax seals along the bottom margin.
+Grell kept his pistol cocked while his bosun slashed the twine and held the stiff parchment beside a deck lantern. From thirty yards out, Yuuko watched Grell's jaw harden as his thumb traced all four wax seals along the bottom edge.
 
-**Bosun:** "By the salt, Skipper... that is the real Bourse iron die. Solmere's eagle too. Even Marini's clerk signature is struck void in red ink."
+**Bosun:** "By the salt, Captain... that's the real Trade House iron stamp. Solmere's eagle too. Even Marini's clerk signature is crossed out void in red ink."
 
 **Grell:** "Shut your mouth, Enzo."
 
-Grell stared at the writ for five heavy seconds, glanced back toward *Vespera* huddled beneath the burned pier, and glared down at Yuuko.
+**Bosun:** "Captain, if those four ports froze his vaults, we can't even buy fresh water in Port Brass with those slips."
 
-**Grell:** "And what does your righteous Senate offer a crew holding dead paper and twenty-two guns?"
+**Grell:** "I said shut up!"
 
-Yuuko lifted the brass trumpet one final time, pitching her voice loud enough for *Salt Hawk* to hear as well.
+Grell stared at the frozen credit order for five heavy seconds, glanced back toward *Vespera* huddled beneath the burned pier, and glared down at Yuuko.
 
-**Yuuko:** "Read the fourth sheet, Captain! Immediate amnesty and safe-conduct home to Port Brass for any hired skipper who strikes his black rag before dawn and clears the strait! Stay anchored beside Pietro Valen at sunrise, and every customs court in four nations hangs your whole crew without appeal!"
+**Grell:** "And what does your righteous Senate offer a crew stuck holding dead paper and twenty-two cannons?"
 
-No gun fired. Grell eased his pistol hammer down and shoved it into his sash, eyes darting sideways toward *Salt Hawk*.
+Yuuko lifted the brass horn one final time, pitching her voice loud enough for *Salt Hawk* to hear every word too.
 
-**Yuuko:** "Back water, lads. Let them do their own arithmetic."
+**Yuuko:** "Read the fourth sheet, Captain! Immediate pardon and safe passage home to Port Brass for any hired captain who lowers his black flag before dawn and clears the strait! Stay anchored beside Pietro Valen at sunrise, and every port court in four nations hangs your whole crew with no appeal!"
 
-The four cutters backed smoothly toward *Velorian Swan* and *Silver Tern*. Behind them, unrest broke visibly across the outer anchorage. Shouts rang between *Gilded Pike* and *Salt Hawk*, and two ship's gigs splashed off davits, rowing hard between the hired brigs as deck lanterns clustered thick on their quarterdecks.
+No gun fired. Grell eased his pistol hammer down and shoved the weapon into his belt, eyes darting sideways toward *Salt Hawk*.
 
-Deep inside the cove, angry crimson flashes erupted from *Vespera*'s stern lantern, ordering the privateers to hold station. Not one brig answered.
+**Yuuko:** "Back water slowly, lads. Let them do their own math."
 
-Yuuko sat back on the wet thwart and exhaled slowly. Half of Valen's outer screen was already coming apart without a shot fired.
+The four rowboats backed smoothly toward *Velorian Swan* and *Silver Tern*. Behind them, loud unrest broke out across the outer anchorage as shouts rang between *Gilded Pike* and *Salt Hawk*, and two small ship's boats splashed down from side hoists to row hard between the hired warships.
+
+Deep inside the cove, angry red flashes burst from *Vespera*'s back lantern, ordering the hired captains to hold position. Not a single ship answered.
+
+**Yuuko:** "Keep rowing steady, men. Half of Valen's outer screen just fell apart without a single shot fired."
+
+Yuuko sat back on the wet wooden bench and exhaled slowly into the cold violet dusk.
 
 ---
 
-### Midnight, Basalt Cliffs Beneath Beacon Ridge
+### Midnight, Sea Cliffs Beneath Beacon Ridge
 
-Pitch darkness cloaked the seaward cliffs of Beacon Isle as cold white surf battered the basalt ledges beneath Beacon Ridge. Thirty yards off the rocks rode four oar-muffled assault cutters from VDN *Stormhound*, sweeps wrapped in tallowed sheepskin so they moved with barely a hiss.
+Pitch darkness covered the seaward cliffs of Beacon Isle while cold white surf hammered the black volcanic ledges beneath Beacon Ridge. Thirty yards off the rocks rode four muffled assault boats from VDN *Stormhound*, every long oar wrapped in greased sheepskin so it barely made a hiss.
 
-In the lead bow crouched Marshal Yuusha, left shoulder aching tightly inside its linen brace under her wool jacket. Beside her, Sergeant Bram Halvorsen checked the greased sacking wrapped around a four-pronged grapnel while eight Marines sat ready with blackened straps, oiled flintlock pistols, cutlasses, iron gun-spikes, and wooden mallets. Across a boat-length of chop, Corporal Tove held cutter two dead level with thirty more picked Veyr Marines spread across the remaining boats.
+In the front of the lead boat crouched Marshal Yuusha, her left shoulder aching sharply inside its cloth brace beneath her wool jacket. Beside her, Sergeant Bram Halvorsen checked the greased sacking wrapped around a four-pronged iron climbing hook while eight Veyr Marines sat ready with blackened straps, oiled flintlock pistols, short boarding swords, iron cannon spikes, and wooden mallets.
 
-**Halvorsen:** "Swell drops two feet on the seventh roller, Marshal. Mads has the stern oar. Give the word and we touch the shelf."
+Across a boat-length of rough waves, Corporal Tove held the second boat dead level with thirty more hand-picked Veyr Marines spread across the remaining boats.
 
-Yuusha counted the rollers smashing the cliff foot. Five. Six. Seven.
+**Halvorsen:** "Boats two, three, and four are steady, Marshal. How's that left shoulder holding up in the damp?"
 
-The surf sighed back off a narrow, kelp-slick rock shelf.
+**Yuusha:** "Good enough to climb sixty feet of rock, Bram. Save the nursing talk for tomorrow."
 
-**Yuusha:** "In now. Soft oars."
+**Halvorsen:** "Suit yourself. The waves drop two feet right after the seventh big roller. Mads has the back steering oar. Say the word and we touch the shelf."
 
-Mads kissed the bow cleanly onto wet stone without a knock. Yuusha vaulted ashore first, braced arm tucked against her ribs, followed by Halvorsen, Tove, and all forty Marines before the four cutters backed silently into the mist.
+Yuusha counted the heavy waves smashing the cliff foot. Five. Six. Seven. The white surf sighed back off a narrow, seaweed-slick ledge of dark stone.
 
-Overhead rose sixty feet of sheer, unguarded basalt. Halvorsen held out the spliced sixty-foot grapnel line in the spray.
+**Yuusha:** "In now. Quiet oars."
 
-**Halvorsen:** "You promised Commander Yuuki I drive the first iron, Marshal. Do not argue in the surf."
+Mads guided the front cleanly onto wet stone without a single knock. Yuusha vaulted ashore first with her braced arm tucked tight against her ribs, followed by Halvorsen, Tove, and all forty Marines before the four empty boats backed silently into the mist.
+
+Overhead rose sixty feet of sheer, unguarded black rock. Halvorsen held out the knotted sixty-foot hook rope in the icy spray.
+
+**Halvorsen:** "You promised Commander Yuuki I'd climb first and drive the iron, Marshal. Don't argue with me in the surf."
 
 **Yuusha:** "Climb clean, Bram. Make it bite."
 
-Halvorsen spun the padded iron and cast upward. Greased sacking muffled the catch inside an upper seam, and four lines soon bit solid along the wet face. Halvorsen climbed first while Marines below kept the rope tails still.
+Halvorsen spun the padded iron hook and threw it upward. Greased cloth muffled the catch inside an upper rock crack, and four ropes soon held solid along the wet cliff face. Halvorsen climbed first while Marines below kept the rope ends steady.
 
-Once four climbers held the mid-cliff ledge, Yuusha gripped the freezing hemp, pulling mostly with her right arm while her braced left hand guided the knots. Thirty feet up, her left boot skated half an inch on wet lichen.
+Once four climbers held the halfway ledge, Yuusha gripped the freezing rope, pulling mostly with her right arm while her braced left hand guided the knots. Thirty feet up, her left boot skated half an inch on wet moss.
 
-Her weight dropped onto her left shoulder, tearing a white bolt of pain beneath the linen brace. Yuusha bit the inside of her cheek to choke back any sound and jammed her knee into a cleft. Above her, Tove locked a strong hand onto her right wrist and hauled her silently onto the shelf.
+Her weight dropped suddenly onto her bad left shoulder, tearing a white bolt of pain beneath the cloth brace. Yuusha bit the inside of her cheek to choke back any sound and jammed her right knee into a rock crack. Above her, Tove locked a strong hand onto her right wrist and hauled her silently onto the ledge.
 
-Ten feet higher, a basalt flake tore loose beneath a Marine's heel and rattled into the surf. Every climber froze flat against the rock.
+**Tove:** "Got you, Marshal. Need ten seconds to catch your breath?"
 
-Above on Beacon Ridge, yellow lantern light shifted across the mist.
+**Yuusha:** "No. Keep climbing before the fog lifts."
 
-**Sentry:** "You hear stone fall off the sea wall, Jorgen?"
+Ten feet higher, a loose flake of dark stone broke beneath a Marine's heel and clattered down into the surf. Every climber froze flat against the wet cliff.
 
-**Second Sentry:** "Just winter frost cracking rock. Nobody climbs that wet face in February unless they want to drown. Pass that flask back before the sergeant checks the pit."
+Above on Beacon Ridge, yellow lantern light drifted across the mist.
 
-The lantern bobbed back behind the earthworks. Waiting ten heartbeats, Yuusha tapped twice beside Tove's boot, and all forty Marines cleared the final twenty feet in unbroken silence, flattening into a heather-tufted hollow fifty yards below Durn's lantern-lit earthworks.
+**Sentry:** "Did you hear stone fall off the sea wall, Jorgen?"
 
-Parting wet heather, Yuusha counted all four iron thirty-two-pounders behind sandbags, covered powder tubs, and ten sentries in Dominion slate greatcoats warming hands by two coal braziers. Men who had drilled on the same cold Ironhaven parade ground as her own squad.
+**Jorgen:** "Just winter frost cracking rock. Nobody climbs that wet face in February unless they want to drown. Pass that flask back before the sergeant checks the pit."
 
-Halvorsen crawled beside her elbow, unstrapping his leather-faced mallet and iron gun-spikes.
+The lantern bobbed back behind the packed dirt walls. Waiting ten heartbeats, Yuusha tapped twice beside Tove's boot, and all forty Marines cleared the final twenty feet in unbroken silence, flattening into a low hollow of wet wild heather fifty yards below Durn's lantern-lit gun pits.
 
-**Halvorsen:** "Four pits, ten Marines per team, Marshal. Two sentries walking the flank, eight huddled by the coals. When dawn fog thickens, we cross those fifty yards in twelve seconds, drive spikes down every touch-hole, and crack heads with mallet butts before anyone reaches a slow-match."
+Parting the cold heather, Yuusha looked up at four iron thirty-two-pounder cannons tucked behind sandbags and covered gunpowder tubs. Ten guards in Dominion gray heavy coats stood warming their hands by two glowing iron coal baskets. Men who had drilled on the exact same frozen Ironhaven training yard as her own squad.
 
-**Yuusha:** "Mallet butts and pistol hilts first, Bram. Draw steel only if a man fights past surrender. Half those gunners still think they are guarding Veyr from an invasion."
+Halvorsen crawled beside her elbow, unstrapping his leather-covered wooden mallet and a bundle of iron cannon spikes.
 
-**Tove:** "And if their captain tries to fire the center gun anyway?"
+**Halvorsen:** "Four gun pits, ten Marines per team, Marshal. Two guards walking the side edge, eight huddled by the coals. When dawn fog thickens, we cross those fifty yards in twelve seconds flat, hammer iron spikes down every cannon's firing hole, and crack heads with mallet handles before anyone reaches a lit fuse."
 
-**Yuusha:** "Then I take the center gun myself. Check dry flints under oiled flaps, stay flat in the heather, and hold for dawn."
+**Yuusha:** "Mallet handles and pistol grips first, Bram. Draw blades only if a man keeps fighting past surrender. Half those gunners still think they're guarding Veyr from an invasion."
 
-Quiet clicks ran along the ridge as forty Marines checked their pans and spikes. Yuusha eased onto her right elbow and cracked her brass pocket watch by faint starlight.
+**Tove:** "And if their pit captain tries to fire the center gun anyway?"
 
-Ten minutes past midnight.
+**Yuusha:** "Then I take the center gun myself. Check dry gun flints under oiled covers, stay flat in the heather, and wait for dawn."
 
-Below the cliffs, the booming surf shifted pitch. The winter spring flood paused against the drowned reefs and began pulling seaward with a low, steady hiss.
+Quiet clicks ran along the ridge as forty Marines checked their pistols and iron spikes. Yuusha eased onto her right elbow and cracked her brass pocket watch open by faint starlight.
 
-The tide had turned to fall.
+**Yuusha:** "Ten minutes past midnight."
 
-Yuusha looked across Lantern Strait. Below the ridge stood the blackened shell of Mara Veylen's lighthouse, quiet above the cove where *Red Bastion*, *Kestrel Crown*, and *Vespera* rode at anchor while four feet of winter ocean began draining beneath their keels. Out near the southern horn, two hired privateer brigs had already swung stern-to-wind on shortened cables to bolt before sunrise.
+Below the cliffs, the booming surf shifted pitch. The winter spring high tide paused against the underwater reefs and began pulling seaward with a low, steady hiss.
 
-Then, along the northern reef lip, a shuttered lantern blinked clean green.
+**Halvorsen:** "Hear that? The tide just turned to fall."
 
-*Flash. Flash.*
+Yuusha looked across Lantern Strait. Below the ridge stood the blackened shell of Mara Veylen's lighthouse, quiet above the cove where *Red Bastion*, *Kestrel Crown*, and *Vespera* rode at anchor while four feet of winter ocean began draining beneath their hulls. Out near the southern point, two hired warships had already swung their backs to the wind on shortened anchor ropes to bolt before sunrise.
 
-VDN *Ironbreaker*, locked across the northern channel.
-
-Three seconds later, off the eastern shoal, two crisp green flashes answered.
+Then, out along the northern reef lip, a covered lantern blinked clean green.
 
 *Flash. Flash.*
 
-KMS *Sea Pine* and *Kuroshio Wind*, sealing the eastern gut.
+**Tove:** "North channel. That's VDN *Ironbreaker*, locked across the slot."
 
-Far to windward across the western swell, twin green sparks blinked high on a cross-tree.
+Three seconds later, off the eastern reef, two crisp green flashes answered.
 
 *Flash. Flash.*
 
-HIS *Sovereign Sun*, holding the weather gage with *Blue Heron* and the neutral island fleet astern.
+**Halvorsen:** "East reef. KMS *Sea Pine* and *Kuroshio Wind*, sealing the narrow passage."
+
+Far upwind across the western waves, twin green sparks blinked high on a mast beam.
+
+*Flash. Flash.*
+
+**Yuusha:** "HIS *Sovereign Sun*, holding the wind advantage with *Blue Heron* and the neutral island fleet right behind her."
 
 Last of all, from the southern approaches, two sharp green flashes cut clean through the mist.
 
 *Flash. Flash.*
 
-TRV *Silver Tern* and *Velorian Swan*.
+**Tove:** "And there's TRV *Silver Tern* and *Velorian Swan*."
 
-Four sovereign flags surrounded one burned island rock in quiet concert. Beside Yuusha in the damp heather, Halvorsen exhaled slowly into the freezing air.
+Four proud flags surrounded one burned island rock in quiet unity. Beside Yuusha in the damp heather, Halvorsen exhaled slowly into the freezing air.
 
-**Halvorsen:** "All four lanterns green, Marshal. Tide is running out."
+**Halvorsen:** "All four lanterns green, Marshal. The tide's running out."
 
-Yuusha snapped her pocket watch shut and wrapped her right hand around her cutlass hilt with six hours left until low water and dawn.
+Yuusha snapped her brass pocket watch shut and wrapped her right hand around her sword handle, with six hours left until low water and dawn.
 
 **Yuusha:** "Hold steady, Sergeant. When sunrise hits these cliffs, nobody leaves that cove without answering to all twelve of us."

@@ -2,276 +2,376 @@
 
 ### Morning, Cedar Palace Council Hall, Hoshizora
 
-November wind blew red maple leaves across Cedar Palace's veranda, bringing kiln smoke and brine into the council hall.
+November wind blew red maple leaves across the wooden porch of Cedar Palace, carrying kiln smoke and sea salt into the council hall.
 
-Queen Yuuka sat straight at the head of the low table in plain indigo silk, a silver heron pin holding back her dark hair. Before her lay the Thirty-Day Maritime Standstill, weighted with river stones. Along its lower edge sat four wax seals: crimson crest, indigo heron, teal winged compass, and slate-gray iron crown. Seventeen days remained before those seals expired.
+Queen Yuuka sat straight at the head of the low table in plain indigo silk, a silver heron pin holding back her dark hair. She had slept only four hours, yet none of her tiredness showed. Right in front of her lay the Thirty-Day Maritime Standstill, held flat by river stones.
 
-Halfway down the table, Lord Saburo Hori shut his travel notebook with a dry snap. Back from Whitecliff barely a week, Mori's fifty-five-year-old retainer looked as if sea spray had rusted his temper.
+Four wax seals lined its bottom edge: Solvara's red crest, Amahara's indigo heron, Thalassia's teal winged compass, and Veyr's slate-gray iron crown. Seventeen days remained before those seals expired.
 
-**Hori:** "Fourteen days from Great Koto, Your Majesty, and that paper is all we carried home. A fire-pot hurled at the neutral archive, stolen inquiry files, and three admirals trading threats. Thirty days buys Solmere time to load powder in Port Aurelia. It buys Amahara nothing."
+Halfway down the table, Lord Saburo Hori shut his travel notebook with a dry snap. Back from Whitecliff barely a week, Mori's fifty-five-year-old ally looked as if the sea wind had rusted his temper.
 
-Silence tightened along the eastern mat where seven Cedar Lords sat stiff-backed. Lord Jin Tanaka stared at Solvara's crimson wax as though it might blister the wood.
+**Hori:** "Fourteen days away from Great Koto, Your Majesty, and that sheet of paper is all we carried home."
 
-Lord Katsuro Mori leaned forward onto scarred knuckles. At sixty-one, he had fought coastal raiders in his youth, and the dread in his eyes was blunt and real.
+**Yuuka:** "That paper kept a war from breaking out last week, Lord Hori."
 
-**Mori:** "Saburo speaks truth, Your Majesty. Signing a truce after masked men firebombed the treaty hall is dangerous appeasement."
+**Hori:** "Masked men threw a fire-pot at the neutral archive, stole the inquiry files, and left three admirals trading threats. Thirty days just buys Solmere time to load gunpowder in Port Aurelia. It buys Amahara nothing."
 
-Yuuka lifted her clay cup, letting roasted tea settle her stomach after four hours of sleep. None of her fatigue showed in her posture.
+Silence tightened along the eastern mat where seven Cedar Lords sat stiff-backed. Lord Jin Tanaka stared at Solvara's red wax seal as if it might burn the wood.
 
-**Yuuka:** "Article One halted Solvaran boarding actions across the Pearl Current on the exact morning Rear Admiral Holt awaited sailing orders, Lord Mori. Every grain barque unloading at Hoshizora quay today sailed under those seals."
+Lord Katsuro Mori leaned forward on his scarred knuckles. At sixty-one, he had fought coastal raiders in his youth, and the fear in his eyes was blunt and real.
 
-**Mori:** "And on day thirty-one, when Solvara's seventy-four-gun ships cross our outer reefs? Bolt Hoshizora's harbor chains before dusk. Mobilize the island clan fleets and bar foreign flags until Solvara and Thalassia bleed each other dry."
+**Mori:** "Saburo's telling the truth, Your Majesty. Signing a truce after masked men firebombed the treaty hall is dangerous weakness."
 
-Across the mat, Harbor Master Kenji Sato shifted forward, ink dark on his cuff.
+Yuuka lifted her clay cup and took a slow sip of roasted tea to settle her stomach.
 
-**Sato:** "Bolt the chains this week, Lord Mori, and forty-two coastal boats sit trapped outside the reef before December gales shut the pass. Our kiln wood, lamp oil, and winter salt-rice ride those runs."
+**Yuuka:** "Article One stopped Solvaran boarding raids across the Pearl Current the exact morning Rear Admiral Holt was waiting for sailing orders, Lord Mori. Every grain ship unloading at Hoshizora's docks today sailed safely under those seals."
 
-**Mori:** "Men burn pine branches in winter and live, Sato. Let an imperial garrison land on Great Koto, and nobody owns the trees."
+**Mori:** "And on day thirty-one, when Solvara's seventy-four-gun battleships cross our outer reefs? Lock Hoshizora's harbor chains before dusk. Call up the island clan fleets and shut out foreign flags until Solvara and Thalassia bleed each other dry."
 
-**Sato:** "Ask Sora Bay's families how pine branches pay for salted autumn mackerel when no neutral coasters can reach their docks."
+Across the mat, Harbor Master Kenji Sato shifted forward, fresh ink dark on his cuff.
 
-**Hori:** "Neutral coasters! Even before we left Whitecliff, harbor talk spoke of unmarked black hulls probing the central islets. While Her Majesty spoke privately with foreign envoys who seemed remarkably familiar with one another's faces, raiders were already sounding our coves."
+**Sato:** "Lock the chains this week, Lord Mori, and forty-two of our coastal boats sit trapped outside the reef before December storms close the pass. Our kiln wood, lamp oil, and winter salted rice all ride those runs."
+
+**Mori:** "People burn pine branches in winter and live, Sato. Let a Solvaran army land on Great Koto, and nobody owns the trees."
+
+**Sato:** "Ask Sora Bay's families how pine branches pay for salted autumn mackerel when no neutral trade boats can reach their docks."
+
+Hori tapped his notebook sharply against the wood.
+
+**Hori:** "Neutral trade boats! Even before we left Whitecliff, harbor talk spoke of unmarked black hulls scouting the central islands. While Her Majesty spoke privately with foreign representatives who seemed awfully familiar with each other's faces, raiders were already measuring the water in our coves."
 
 The hall went stone quiet. Lord Tanaka's eyes flicked sharply to Yuuka. A cold prickle crossed her collarbone, yet her face stayed calm.
 
-*She set both palms flat beside the treaty parchment.*
+*She set both palms flat beside the treaty.*
 
-**Yuuka:** "Mind your tongue, Lord Hori. You sailed on *Blue Heron* as council observer, not dockside gossiper. If you dispute Articles One through Three, cite the clause."
+**Yuuka:** "Watch your tongue, Lord Hori. You sailed on *Blue Heron* as a council observer, not a dockside gossip. If you disagree with Articles One through Three, point to the exact rule."
 
-Hori's cheekbones flushed above his beard.
+Hori's cheeks flushed dark red above his beard.
 
-**Hori:** "Article Three leaves our sworn statements in a foreign library, Your Majesty. And my eyes still see when our sovereign addresses Solvara's High Admiral without a clerk between them."
+**Hori:** "Article Three leaves our sworn reports in a foreign library, Your Majesty. And my eyes still work just fine when our queen speaks straight to Solvara's High Admiral without a single clerk between them."
 
-**Mori:** "Quiet, Saburo. Yet the outer coves are real. Fishermen report unmarked sails off the Aoi Chain and missing boats in fog. Raise the clan banners now, Your Majesty."
+Lord Tanaka shifted forward on his mat, frowning.
 
-Yuuka met each weathered face along the mat. None of these men craved conquest; they wanted walls high enough to keep bigger crowns out.
+**Tanaka:** "Is that true, Your Majesty? You met Solvara's commander alone?"
 
-**Yuuka:** "Count the guns on our chart, Lord Mori. Solvara floats twelve ships of the line mounting up to eighty cannon. Veyr holds heavy warships, and Thalassia sails fast thirty-eight-gun frigates. Amahara holds twenty-eight-gun cedar frigates and reef sloops."
+**Yuuka:** "I spoke to every commander there so Amahara wouldn't be brushed aside, Lord Tanaka."
 
-**Mori:** "Which is why we fight inside our reefs, where deep hulls tear open!"
+**Mori:** "Quiet, both of you. Still, the outer coves are real, Your Majesty. Fishermen report unmarked sails off the Aoi Chain and missing boats in the fog. Raise the clan war banners now."
 
-**Yuuka:** "Bolt our chains and mobilize clan fleets while the Standstill holds, and we hand Solvara's Privy Council the exact pretext Lord Cassian Vane lacked at Whitecliff. Fear does not cast heavier cannon, Lord Mori. It starts a war Amahara cannot survive alone. Open harbors under doubled customs watch feed our outer towns and deny Solmere any excuse to blockade Great Koto."
+Yuuka met each weathered face along the mat. None of these men wanted conquest. They simply wanted walls high enough to keep bigger crowns out.
 
-Mori sat rigid before speaking softly.
+**Yuuka:** "Count the guns on our chart, Lord Mori. Solvara floats twelve huge warships carrying up to eighty cannons each. Veyr has heavy warships, and Thalassia sails fast thirty-eight-gun frigates. Amahara has twenty-eight-gun cedar frigates and reef patrol boats."
 
-**Mori:** "Late Lord Regent Takeda kept foreign ships off these quays for thirty years. Had he sat here today, the chains would hang taut."
+**Mori:** "Which is why we fight inside our own reefs, where deep hulls tear open!"
+
+**Yuuka:** "Lock our chains and call up clan fleets while the Standstill holds, and we hand Solvara's Privy Council the exact excuse Lord Cassian Vane couldn't find at Whitecliff."
+
+**Hori:** "Solvara doesn't need an excuse!"
+
+**Yuuka:** "They need one to keep Thalassia and Veyr out of it, Lord Hori. Fear doesn't cast heavier cannons, Lord Mori. It starts a war Amahara can't survive alone. Keeping harbors open under double customs watch feeds our outer towns and gives Solmere zero reason to blockade Great Koto."
+
+Mori sat completely still before speaking softly.
+
+**Mori:** "Late Lord Regent Takeda kept foreign ships off these docks for thirty years. If he sat here today, the harbor chains would hang tight."
 
 The dead guardian's name fell heavy across the boards.
 
-**Yuuka:** "Lord Regent Takeda served this realm faithfully, Lord Mori. He also swore me to rule the sea before us, not thirty years ago."
+**Yuuka:** "Lord Regent Takeda served this nation faithfully, Lord Mori. He also made me swear to rule the sea in front of us, not thirty years ago."
 
-She pressed her ivory seal-stamp cleanly onto the patrol order.
+She pressed her ivory seal-stamp cleanly onto the fresh patrol order.
 
-**Yuuka:** "The Standstill holds. Harbor Master Sato keeps Hoshizora open under doubled quay watch. KMS *Sea Pine* and *Kuroshio Wind* patrol the Aoi Chain, with Warden Yuunagi ordered to drive off any unmarked hull threatening villages. No clan raises levies without my seal."
+**Yuuka:** "The Standstill holds. Harbor Master Sato keeps Hoshizora open with double dock guards."
 
-Mori bowed stiffly, eyes cold as he rose. Without a word, Lord Hori, Lord Tanaka, and three retainers stood in lockstep beside him.
+**Mori:** "And what about the outer islands watching black sails in the fog?"
 
-**Mori:** "The Cedar Lords obey the seal, Your Majesty. Only remember: if an outer village burns while our chains sit oiled in sheds, no wax from Whitecliff will explain why the palace kept its swords sheathed."
+**Yuuka:** "KMS *Sea Pine* and *Kuroshio Wind* patrol the Aoi Chain, and Warden Yuunagi has my orders to drive off any unmarked ship threatening villages. No clan calls up fighters or war boats without my seal."
 
-They filed past the screens, sandals clicking down the veranda.
+Mori bowed stiffly, eyes cold as he rose. Without a word, Lord Hori, Lord Tanaka, and three retainers stood right up beside him.
 
-Once the hall emptied, Kenji Sato exhaled slowly.
+**Mori:** "The Cedar Lords obey the seal, Your Majesty. Just remember: if an outer village burns while our chains sit oiled in storage sheds, no wax from Whitecliff will explain why the palace kept its swords put away."
 
-**Sato:** "Three of those lords voted with you on spring dredging, Your Majesty. Today they stood on Mori's heel, and he invited northern kelp-clan elders to a private supper tonight. He is no traitor. He believes you are walking us blind into Solvara's net."
+They filed past the screens, wooden sandals clicking down the porch.
 
-**Yuuka:** "Which makes him harder to answer than a traitor. Send fresh powder and salt-beef to Kuroshio Watch for Yuunagi's patrols, Kenji."
+Once the hall emptied, Kenji Sato let out a long breath.
 
-Sato bowed and slipped out. Moments later, Yuuri entered past the inner screen with roasted barley tea, camphor dust pale on her sleeve.
+**Sato:** "Three of those lords voted with you back in spring when we cleared the harbor mud, Your Majesty. Today they walked right out on Mori's heel, and he invited the northern kelp-clan elders to a private supper tonight."
 
-**Yuuri:** "Lord Hori spoke loud enough that Old Mei heard him from the herb yard. She offered him bitter wormwood."
+**Yuuka:** "Do you think he's planning to defy my seal?"
+
+**Sato:** "He's no traitor. He truly believes you're walking us blind into Solvara's net."
+
+**Yuuka:** "Which makes him harder to answer than a traitor. Send fresh gunpowder and salted beef to Kuroshio Watch for Yuunagi's patrols, Kenji."
+
+**Sato:** "At once, Your Majesty."
+
+Sato bowed and slipped out. Moments later, Yuuri entered past the inner screen with roasted barley tea, pale camphor dust on her sleeve.
+
+**Yuuri:** "Lord Hori spoke loud enough that Old Mei heard him from the herb yard. She walked right up and offered him bitter wormwood."
 
 A tired smile touched Yuuka's mouth as she took the warm cup.
 
-**Yuuka:** "Chains, levies, and another sermon on Lord Takeda. I sat across from nine women whose names we once carved on slates, dodged fire-pots at Whitecliff, and came home to hear my council praise Takeda for keeping us blind."
+**Yuuka:** "Harbor chains, clan fighters, and another sermon on Lord Takeda. I sat across from nine women whose names we once carved on writing slates, dodged fire-pots at Whitecliff, and came home to hear my own council praise Takeda for keeping us blind."
 
-Yuuri knelt quietly.
+Yuuri knelt quietly across the low table.
 
-**Yuuri:** "In the Scroll Vault before Whitecliff, you told me not to pry Lord Takeda's padlock with a chisel. You said we would find his estate key when we came home. Seventeen days remain on the Standstill, Yuuka. Whatever Takeda scraped off that box fifteen years ago is already reaching our coast."
+**Yuuri:** "In the Scroll Vault before Whitecliff, you told me not to pry Lord Takeda's padlock with a chisel. You said we'd find his estate key once we came home."
 
-Yuuka set her cup down slowly, looking briefly like the sixteen-year-old girl who had stepped onto Hoshizora's rainy pier smelling of woodsmoke.
+**Yuuka:** "I remember."
 
-**Yuuka:** "His writing desk stands untouched in the small north study behind my rooms. Search it after midnight with a shuttered lamp so Mori's servants see nothing. If a key sits there, open that box and bring me whatever lies inside before dawn."
+**Yuuri:** "Seventeen days remain on the Standstill, Yuuka. Whatever Takeda scraped off that cedar box fifteen years ago is already reaching our coast."
 
-**Yuuri:** "I will be careful, Yuuka."
+Yuuka set her cup down slowly. For a brief heartbeat she looked just like the sixteen-year-old girl who had stepped onto Hoshizora's rainy pier smelling of woodsmoke.
 
-**Yuuka:** "Only promise you will not read alone in the dark if it breaks your heart."
+**Yuuka:** "His writing desk stands untouched in the small north study behind my rooms. Search it after midnight with a covered lamp so Mori's servants see nothing. If a key sits there, open that box and bring me whatever lies inside before dawn."
+
+**Yuuri:** "I'll be careful, Yuuka."
+
+**Yuuka:** "Just promise me you won't read it alone in the dark if it's going to break your heart."
 
 ---
 
 ### Afternoon, Sora Bay, Aoi Chain
 
-Two days later, gray November squalls swept across the outer Aoi Chain, whipping swells into white chop against black volcanic reefs.
+Two days later, gray November rainstorms swept across the outer Aoi Chain, whipping rolling waves into rough white water against black volcanic reefs.
 
-Bare-headed on the wet quarterdeck of KMS *Sea Pine*, Royal Maritime Warden Yuunagi braced one boot against the coaming while rain ran off her oilskin cloak. Overhead, the twenty-eight-gun frigate's reefed topsails drummed tight in the southwest gust.
+Bare-headed on the wet back deck of KMS *Sea Pine*, Royal Maritime Warden Yuunagi braced one boot against the wooden hatch rim while rain streamed off her waxed rain cloak. Overhead, the twenty-eight-gun frigate's tightly tied upper sails drummed hard in the southwest wind.
 
-Beside the double wheel, Patrol Master Daichi Kurosawa squinted toward Cormorant Spit half a mile ahead.
+Beside the double steering wheel, Patrol Master Daichi Kurosawa squinted toward Cormorant Spit half a mile ahead.
 
-**Daichi:** "Half-tide falling, Warden! Four knots across the outer teeth. Swing seaward past the stone beacon?"
+**Daichi:** "Tide's halfway out, Warden! Strong four-knot current pulling across the outer rocks. Swing out to sea past the stone beacon?"
 
-Yuunagi kept her spyglass lowered, catching a sour tang on the wet wind. Her easy grin vanished.
+Yuunagi kept her brass telescope lowered, catching a sour smell on the wet wind. Her easy grin vanished.
 
-**Yuunagi:** "Smell that, Daichi? Not hearth cedar. Hot pitch."
+**Yuunagi:** "Smell that, Daichi? That's not cedar hearth smoke."
 
-Snapping open her glass, she braced against the shrouds as *Sea Pine* cleared the headland. Through gray rain, Sora Bay curved around black shingle and wooden wharves stacked with drying mackerel.
+Daichi sniffed once against the rain and frowned.
 
-Black smoke boiled off the outer dried-fish wharf. Two fishing skiffs rowed desperately toward the kelp beds while an unmarked twelve-gun sloop lay hove-to three cables off the pilings. Painted flat matte-black with tarred spars and bare halyards flying no colors, she was hoisting back a six-oared gig stacked with clay fire-pots. Her bow brass swivel spat orange flame, showering splinters off the nearer skiff's stern.
+**Daichi:** "Hot black pitch?"
+
+**Yuunagi:** "Right on the nose."
+
+Snapping open her telescope, she braced against the side ropes as *Sea Pine* cleared the rocky headland. Through gray rain, Sora Bay curved around black pebble beaches and wooden docks stacked with drying mackerel.
+
+Thick black smoke boiled off the outer dried-fish dock. Two small fishing rowboats pulled desperately toward the kelp beds while an unmarked twelve-gun warship waited stopped in the water six hundred yards off the wooden posts.
+
+Painted flat dull black with tarred masts and bare flag ropes flying no flags, the strange ship was hoisting back a six-oar rowboat stacked with clay fire-pots. Her small front brass gun spat orange flame, showering wood splinters off the nearer fishing boat's back end.
 
 Dead-quiet stillness dropped over Yuunagi's face, stripping away every trace of deckside warmth.
 
-**Yuunagi:** "Clear for action, Daichi. Cast loose both batteries and hold fire until my hand drops."
+**Daichi:** "Whose ship is that, Warden? I don't see a flag!"
 
-**Daichi:** "Aye, Warden! Clear the waist! Run out the twelve-pounders!"
+**Yuunagi:** "No flag, no markings, and fire-pots on deck. Clear for action, Daichi. Untie both sides of cannons and hold fire until my hand drops."
 
-Bosun's pipes trilled through the squall. Sand hit wet planks, gunports thumped open, and gun captains stood steady beside hooded slow-match tubs.
+**Daichi:** "Yes, Warden! Clear the middle deck! Roll out the twelve-pound cannons!"
 
-Yuunagi eyed the foaming cut slicing between Cormorant Spit and the inner reef wall. Fishermen called it Goro's Gut: sixty yards wide, sixteen feet deep at half-ebb. Swinging round the beacon would hand the black sloop ten clean minutes to bolt seaward. *Sea Pine* drew twelve feet flat.
+Signal whistles trilled through the rain. Dry sand hit wet planks for grip, cannon doors thumped open, and gun captains stood steady beside covered tubs of burning rope.
 
-**Yuunagi:** "Forget the beacon, Daichi. Put the helm down and take Goro's Gut. Put young Ken in the chains with the lead."
+Yuunagi eyed the foaming narrow cut slicing between Cormorant Spit and the inner reef wall. Fishermen called it Goro's Gut: sixty yards wide, sixteen feet deep at half-low tide. Swinging around the stone beacon would hand the black ship ten clean minutes to escape seaward. *Sea Pine* sat twelve feet deep in the water.
+
+**Yuunagi:** "Forget the beacon, Daichi. Turn the wheel hard and take Goro's Gut. Put young Ken on the side platform with the depth rope."
 
 Daichi's mouth twitched once, half grin and half veteran nerve.
 
-**Daichi:** "Four feet under our copper and black rock on both cheeks, Warden."
+**Daichi:** "Four feet of water under our hull and black rock on both sides, Warden."
 
-**Yuunagi:** "Then hold her true. Give her the fore-staysail. I want the weather gage upwind of that sloop before her gig clears the water."
+**Yuunagi:** "Then steer her true. Raise the front triangle sail. I want the wind on our side above that ship before her rowboat even clears the water."
 
-*Sea Pine* heeled into the roaring gap between slick walls of basalt. Surf rattled the binnacle glass as the young leadsman swung smoothly in the chains.
+**Daichi:** "Hard over! Up with the front sail! Ken, out on the platform and call the depth!"
 
-**Leadsman:** "By the mark three! Quarter less three!"
+*Sea Pine* leaned sharply into the roaring gap between slick black rock walls. Spray rattled the compass box glass as young Ken swung his weighted depth rope smoothly over the foam.
 
-Yuunagi stood motionless beside the compass, wet hair plastered to her cheek, watching the pale green streak of deep water thread between boulders.
+**Ken:** "Eighteen feet! Still eighteen!"
 
-**Yuunagi:** "Steady, Daichi. Ease the jib sheet. Now bring her up!"
+A wave lifted the hull and dropped her hard between the boulders.
 
-*Sea Pine* burst out of the cut into Sora Bay with the southwest wind clean astern. Three cables downwind, the matte-black sloop's lookouts spotted Amahara's indigo pennant. Shouts drifted across the chop as her crew scrambled to haul their gig aboard and spin their wheel seaward.
+**Ken:** "Sixteen and a half! Rock close on the left!"
 
-Daichi eyed the fourteen run-out twelve-pounders along *Sea Pine*'s starboard side.
+Yuunagi stood motionless beside the compass, wet hair plastered to her cheek, watching the pale green streak of deep water thread between the reefs.
 
-**Daichi:** "Clean range, Warden! One broadside puts that black rat on the bottom!"
+**Yuunagi:** "Hold steady, Daichi. Loosen the front sail rope."
 
-Yuunagi shook her head once, voice flat and decisive.
+**Daichi:** "Loosening up! Almost clear!"
 
-**Yuunagi:** "Sora Bay's autumn herring nets and oyster pilings sit right beneath her keel, Daichi. Sink burning pitch into this cove and half the village starves till spring. Starboard bow chaser! One nine-pound round shot, ten yards ahead of her figurehead."
+**Yuunagi:** "Now bring her around!"
 
-On the forecastle, the gun captain waited for the trough and touched his linstock down.
+*Sea Pine* burst out of the cut into Sora Bay with the southwest wind right behind her. Six hundred yards downwind, the dull-black warship's lookouts spotted Amahara's indigo flag. Shouts drifted across the rough waves as her crew scrambled to haul their rowboat aboard and spin their wheel seaward.
+
+Daichi eyed the fourteen rolled-out twelve-pound cannons along *Sea Pine*'s right side.
+
+**Daichi:** "Clean range, Warden! One full volley puts that black rat right on the bottom!"
+
+Yuunagi shook her head once, voice flat and firm.
+
+**Yuunagi:** "Sora Bay's autumn herring nets and oyster poles sit right under her hull, Daichi. Sink burning pitch into this cove and half the village starves before spring."
+
+**Daichi:** "Then how do we stop her?"
+
+**Yuunagi:** "Right front chase cannon! One nine-pound iron ball, ten yards ahead of her nose."
+
+Up on the front deck, the gun captain waited for the wave to dip and touched his burning lighting stick down.
 
 *BOOM.*
 
-White smoke whipped downwind. A tall silver plume erupted ten yards clean ahead of the black sloop's bow, drenching her foredeck.
+White smoke whipped downwind. A tall silver plume exploded ten yards clean ahead of the black ship's nose, soaking her front deck.
 
-Instead of heaving to, the raider slammed open three larboard gunports and swung her bow toward the outer channel.
+Instead of stopping, the raider slammed open three left-side cannon doors and swung her nose toward the outer channel.
 
 Yuunagi's eyes went flat as winter slate.
 
-**Yuunagi:** "Load forward guns one and two with bar shot, Daichi. Sight high for her main gaff spar and throat halyards. Keep the waist battery silent with lit matches so her skipper counts every muzzle."
+**Yuunagi:** "Load front cannons one and two with chained iron bars, Daichi. Aim high for her main upper sail beam and lifting ropes."
 
-**Daichi:** "Forward one and two, bar shot! Raise muzzles for her main gaff! Stand fast on the waist!"
+**Daichi:** "And the middle deck, Warden?"
 
-*Sea Pine* glided downwind to half-cable range, close enough to see dark watch-caps and masked faces behind the black bulwarks, wearing no badge of any crown.
+**Yuunagi:** "Keep all fourteen middle cannons silent, with lit ropes raised so her captain counts every barrel."
+
+**Daichi:** "Front one and two, chained iron bars! Aim high for her upper sail beam! Hold fast on the middle deck!"
+
+*Sea Pine* glided downwind to a hundred yards away, close enough to see dark wool caps and masked faces behind the black wooden side walls, wearing no badge of any crown.
 
 **Yuunagi:** "Fire one and two."
 
-Twin orange flashes split the drizzle. Linked iron bars whirled aloft with a harsh metallic shriek.
+Twin orange flashes split the rain. Linked iron bars whirled upward with a harsh metallic shriek.
 
-Cedar cracked sharp as lightning. The sloop's main gaff spar sheared clean two feet from the mast jaws, parting her halyards in a spray of splinters. Her sodden mainsail collapsed across her quarterdeck, pinning men and gun tackles while leaving her hull intact above the nets.
+Wood cracked sharp as lightning. The raider's main upper sail beam sheared clean two feet from where it met the mast, slicing her ropes in a spray of splinters. Her wet mainsail dropped straight across her back deck, pinning sailors and gun ropes while leaving her hull unbroken above the fishing nets.
 
-*Sea Pine* swept across her weather beam, fourteen silent twelve-pounders rolling past at pistol shot with glowing slow-match poised.
+*Sea Pine* swept right past her upwind side, fourteen silent twelve-pound cannons sliding past at close pistol range with glowing fire-ropes hovering over every fuse.
 
-Yuunagi raised her brass speaking trumpet, voice dead-flat across the chop.
+Yuunagi raised her brass speaking horn, her voice dead-flat across the water.
 
-**Yuunagi:** "Shut your ports and haul seaward, or my next broadside takes your rudder post! Touch one boat along this chain again, and I will not aim for spars!"
+**Yuunagi:** "Shut your gun doors and head out to sea, or my next full volley takes off your steering rudder! Touch one boat along these islands again, and I won't aim for sails!"
 
-On the tangled deck, an oilskin-clad officer stared up at *Sea Pine*'s battery, then slashed his arm down. Gunports banged shut. Hands hacked the fouled mainsail free, raised a storm jib, and rode the ebb past the surf into the Pearl Current haze.
+On the tangled deck, an officer in a waxed rain coat stared up at *Sea Pine*'s cannons, then slashed his arm down. Cannon doors banged shut. Sailors chopped the fallen mainsail free, raised a small storm sail, and rode the outgoing tide past the surf into the Pearl Current haze.
 
-**Daichi:** "Run her down outside the reef, Warden? Without a gaff we catch her in twenty minutes."
+**Daichi:** "Want to run her down outside the reef, Warden? Without her main sail we'll catch her in twenty minutes."
 
-**Yuunagi:** "Not with a second cutter possibly behind Heron Cay. Log her bearing west-southwest, anchor clear of the nets, and lower my cutter."
+**Yuunagi:** "Not when a second fast boat could be hiding behind Heron Cay. Log her course west-southwest, drop anchor clear of the nets, and lower my rowboat."
 
-Twenty minutes later, *Sea Pine*'s cutter scraped Sora Bay's shingle beneath scorched pilings steaming in the rain. Yuunagi vaulted onto wet stone while her surgeon's mate hurried toward young Jiro's splinter-gashed arm. Elder Koji caught her painter, rain dripping from his white stubble.
+**Daichi:** "Right away, Warden!"
 
-**Elder Koji:** "Warden Yuunagi! Three more minutes and the curing house would have burned."
+Twenty minutes later, *Sea Pine*'s rowboat scraped onto Sora Bay's pebble beach beneath scorched dock posts steaming in the rain. Yuunagi jumped onto the wet stones while her doctor's assistant hurried toward young Jiro, who was gripping a splinter-gashed arm.
 
-Crouching beside shattered fire-pot shards smelling of pine tar, Yuunagi scooped up a snapped coil of hemp smeared with matte-black hull tar and tucked it into her pouch.
+**Jiro:** "I'm alright, Warden! They didn't even hole our boat!"
 
-Fisherwoman Sachi set down two water buckets and wiped soot across her cheek.
+**Yuunagi:** "Sit still and let him wrap that before it gets infected, Jiro."
 
-**Sachi:** "Third time in ten days those black hulls probed our outer anchorages, Warden. First lead lines at dusk, then robbing two kelp skiffs off Heron Cay, now fire. One barked in Solvaran trade-speech, another cursed like a Velorian dockhand."
+Elder Koji caught her tie-up rope, rain dripping from his white stubble.
 
-Elder Koji glanced toward a shut net shed along the northern shingle, shoulders sagging.
+**Elder Koji:** "Warden Yuunagi! Three more minutes and the fish-curing house would've burned down."
 
-**Elder Koji:** "And three weeks back, Mina of Sora Bay sailed off the southern banks on her uncle's smack *Kingfisher*. Never came home. Only a scorched piece of rudder drifted back onto the kelp rocks. Half the village prays she reached a neutral isle; the rest know those raiders ran her down."
+Crouching beside shattered clay fire-pot pieces smelling of pine tar, Yuunagi scooped up a snapped coil of hemp rope smeared with dull-black hull tar and tucked it into her pouch.
 
-Yuunagi went still, fingers tightening on her cloak clasp. She remembered twenty-four-year-old Mina well: sharp-tongued, deft with a sailmaker's needle, quick to toss *Sea Pine*'s watch fresh squid.
+Fisherwoman Sachi set down two empty water buckets and wiped black soot across her cheek.
 
-**Yuunagi:** "Keep dry pine-torches ready on both headlands tonight, Koji. I am leaving two marines ashore with shuttered lanterns and signaling *Kuroshio Wind* down before sunrise."
+**Sachi:** "Third time in ten days those black hulls snooped around our outer coves, Warden. First dropping depth ropes at dusk, then robbing two kelp boats off Heron Cay, and now fire."
 
-Back on *Sea Pine*'s quarterdeck, she handed Daichi the tarred lanyard and looked north toward Great Koto.
+**Yuunagi:** "Did you hear them speak or see any badge?"
 
-**Yuunagi:** "Log the raider's lines, her black pitch, and Mina's missing smack. When *Kuroshio Wind* relieves us at dawn, crowd every sail for Hoshizora. Queen Yuuka needs this before Lord Mori tears her hall apart."
+**Sachi:** "No badges, masks over their faces. Still, one barked orders in Solvaran trade talk, and another cursed like a Velorian dockworker."
+
+Elder Koji glanced toward a shut net shed along the north beach, shoulders sagging.
+
+**Elder Koji:** "And three weeks back, Mina of Sora Bay sailed out to the southern banks on her uncle's fishing boat *Kingfisher*. Never came home."
+
+Yuunagi went still, fingers tightening on her cloak clasp. She knew twenty-four-year-old Mina well: sharp-tongued, skilled with a sail needle, always quick to toss *Sea Pine*'s crew fresh squid.
+
+**Yuunagi:** "Did anything drift back?"
+
+**Elder Koji:** "Only one scorched piece of rudder on the kelp rocks. Half the village prays she reached a neutral island. The rest of us know those raiders ran her down."
+
+Yuunagi looked out across the rain-swept bay, keeping her voice steady for the villagers listening.
+
+**Yuunagi:** "Keep dry pine torches ready on both headlands tonight, Koji. I'm leaving two marines ashore with covered signal lanterns, and I'm signaling *Kuroshio Wind* down before sunrise."
+
+**Elder Koji:** "And *Sea Pine*?"
+
+**Yuunagi:** "We sail north."
+
+Back on *Sea Pine*'s wet back deck, she handed Daichi the tar-smeared rope and looked north toward Great Koto.
+
+**Yuunagi:** "Write down the raider's shape, her black tar, the voices Sachi heard, and Mina's missing boat in the log. The minute *Kuroshio Wind* takes over watch at dawn, put up every sail for Hoshizora. Queen Yuuka needs this before Lord Mori tears her hall apart."
+
+**Daichi:** "We'll have every sail ready before first light, Warden."
 
 ---
 
 ### Midnight, Sealed Scroll Vaults, Hoshizora
 
-Cold sea mist drifted over Cedar Palace's eaves after the midnight bell faded.
+Cold sea mist drifted over Cedar Palace's roof edges after the midnight bell faded.
 
-Inside late Lord Regent Haruki Takeda's former study, Yuuri angled her shuttered brass oil lamp low against her indigo sleeve. The room smelled of dry cedar, aged inksticks, and dust untouched since Year 408.
+Inside late Lord Regent Haruki Takeda's old north study, Yuuri angled her covered brass oil lamp low against her indigo sleeve. The room smelled of dry cedar, old ink blocks, and dust untouched since Year 408.
 
-Takeda's black-cedar desk sat beneath a scroll reading *Still Water Holds the Mountain*. Yuuri checked the upper drawers carefully: blank mulberry sheets, dry inkcakes, old tax rolls. Kneeling by the right pedestal, she slid out the bottom drawer, then felt a faint catch pushing it back. The front panel halted half an inch short on the right.
+Takeda's black-cedar desk sat beneath a hanging scroll reading *Still Water Holds the Mountain*. Yuuri checked the top drawers carefully: blank mulberry sheets, dry ink blocks, and old tax lists.
 
-Drawing the drawer clear, she angled her shuttered beam inside the dark cavity. Pinned to the rear brace by a wooden peg hung a narrow oiled-silk packet.
+Kneeling by the right side of the desk, she slid out the bottom drawer, then felt a faint catch when pushing it back. The front panel stopped half an inch short on the right.
 
-Pulse quick against her ribs, Yuuri eased the peg loose and unfolded a single tarnished bronze key, heavy and broad-toothed, pale green verdigris on its bow. Not palace smithing. Sliding the drawer flush, she tucked the key inside her sleeve and slipped down the eastern stone stairs.
+Drawing the whole drawer clear, she tilted her narrow lamp beam inside the dark hollow space. Pinned to the back wooden brace by a carved peg hung a narrow oiled-silk packet.
 
-Two stories beneath the gardens, the Sealed Scroll Vaults held volcanic coolness and dry camphor. Once the heavy iron grille clicked shut behind her, no courtier could hear a step.
+**Yuuri:** "There you are."
 
-Yuuri hurried past harbor logs to the rear alcove marked *Estate Transfers, Lord Regent Haruki Takeda, Year 408*. Kneeling beside the upright beam, she drew out the narrow cedar box whose scraped linen label still showed faint reed-pen dents: *Autumn, Year 397*, *Lantern Haven*, and a tiny four-pointed star.
+Pulse quick against her ribs, she eased the peg loose and unfolded a single tarnished bronze key, heavy and broad-toothed, with pale green rust on its ring handle. Not palace metalwork. Sliding the drawer flush, she tucked the key inside her sleeve and slipped down the eastern stone stairs.
 
-Setting the box between her knees, she fitted the tarnished bronze key into the green-tarnished padlock. For one breathless second, fifteen years of salt-damp stiffness resisted. Bracing the lid, she applied steady pressure.
+Two floors beneath the gardens, the Sealed Scroll Vaults held cool volcanic stone and dry camphor scent. Once the heavy iron gate clicked shut behind her, no lord upstairs could hear a step.
 
-A dry click echoed through the alcove. The shackle sprang open.
+Yuuri hurried past harbor logs to the back corner marked *Estate Transfers, Lord Regent Haruki Takeda, Year 408*. Kneeling beside the upright wooden post, she pulled out the narrow cedar box whose scraped cloth label still showed faint pen dents: *Autumn, Year 397*, *Lantern Haven*, and a tiny four-pointed star.
 
-Yuuri lifted the cedar lid into clean camphor scent. Nestled in oiled wool batting lay a heavy, foot-long watertight brass chronometer cylinder banded with three knurled rotating rings engraved with degree marks and coded letters. Salt pitting dusted the seams, yet both end-caps sat sealed solid. On the base cap sat Mara Veylen's four-pointed compass star, deeply etched down to the slender needle tips from their childhood watch-tokens.
+Setting the box between her knees, she fitted the tarnished bronze key into the green-rusted padlock. For one breathless second, fifteen years of sea-damp stiffness held fast. Bracing the lid, she applied steady pressure.
 
-Yuuri tested the middle ring with her thumb. It gave one tiny metallic tick and refused to turn.
+A dry click echoed through the quiet corner. The metal loop sprang open.
 
-Setting the cylinder on the lid, she lifted a folded sheet of cream mulberry paper from beneath the wool. Cracked black pine-resin wax clung to its flap, broken and refolded years earlier. Across the fold ran Takeda's unmistakable spare brush-hand:
+Yuuri lifted the cedar lid into clean camphor scent. Nestled in oiled wool padding lay a heavy, foot-long watertight brass cylinder ringed with three grooved spinning bands engraved with degree marks and coded letters. Salt pits dusted the seams, yet both end caps sat sealed solid. On the bottom cap sat Mara Veylen's four-pointed compass star, deeply carved down to the thin needle tips from their childhood watch-tokens.
 
-*For Yuuka, when she is strong enough to bear it, or never.*
+Yuuri tested the middle ring with her thumb. It gave one tiny metal click and refused to turn.
 
-Yuuri's fingers trembled against the margin. Remembering Yuuka's warning not to read alone, she hesitated one breath, then unfolded the paper beside her brass lamp. The ink had aged to iron-brown, every angular stroke belonging to the quiet guardian who had taught Yuuka to govern and patted twelve-year-old Yuuri's head after nightmares.
+Setting the brass cylinder on the lid, she lifted a folded sheet of cream mulberry paper from beneath the wool. Cracked black pine-resin wax clung to the flap, broken and refolded years ago. Across the fold ran Takeda's spare handwriting:
 
-*Autumn, Year 406. Written in my own hand before the winter cough takes my strength.*
+> For Yuuka, when she is strong enough to bear it, or never.
 
-*If you open this box, Yuuka, forgive an old man who lied to keep you alive. Lantern Haven did not burn in a storm.*
+Yuuri's fingers trembled against the edge. Remembering Yuuka's warning not to read alone, she hesitated one breath, then unfolded the paper beside her brass lamp. The ink had aged to iron-brown, every angular stroke belonging to the quiet guardian who taught Yuuka to rule and patted twelve-year-old Yuuri's head after nightmares.
 
-Yuuri's breath stopped cold in her throat. Her knuckles went white on the paper as her eyes raced down the columns.
+> Autumn, Year 406. Written in my own hand before the winter cough takes my strength.
+>
+> If you open this box, Yuuka, forgive an old man who lied to keep you alive. Lantern Haven did not burn in a storm.
 
-*In autumn of Year 397, word reached my chamber twelve hours too late that senior figures across the four crowns had authorized a covert midnight operation to raid Beacon Isle, burn Mara Veylen's observatory, and silence the papers she meant to publish. Men in Solmere and Ironhaven signed the stroke; southern merchant coin fitted out unmarked ships.*
+Yuuri's breath stopped cold in her throat.
 
-*Great Koto had neither the hulls nor the hours to contest them. I boarded a fast cutter with six sworn sailors and drove into the autumn squall hoping to warn Mara before their boats touched her pier.*
+**Yuuri:** "No..."
 
-*We sighted Beacon Isle two hours too late. Fire already swallowed the stone tower and dormitories, and the brass harbor bell hung silent.*
+Her knuckles went white on the paper as her eyes raced down the columns.
 
-Tears blurred Yuuri's lashes. She tilted her chin slightly so no drop fell onto Takeda's ink, reading every remaining line.
+> In the autumn of Year 397, word reached my room twelve hours too late. Senior figures across the four crowns had approved a secret midnight raid on Beacon Isle to burn Mara Veylen's observatory and silence the papers she planned to publish. Men in Solmere and Ironhaven signed the order, and southern merchant gold paid to equip unmarked ships.
 
-*Outside the eastern reef, through smoke and breaking surf, my sailors pulled three children from a half-swamped wooden longboat: Yuuka, sixteen, gripping a cracked spruce oar; Yuunagi, fifteen, refusing to loose her younger sister's wrist; and Yuuri, twelve, shivering with fever. Beneath the thwart sat a tarred chart-bag holding one sealed brass cylinder etched with Mara's compass star and a snapped watch-cord bearing twelve names.*
+Yuuri swallowed hard, reading the next lines through a tight throat.
 
-*We searched the dark water until dawn and found no other boats. I do not know whether the other nine children drowned or drifted into foreign hands.*
+> Great Koto had neither the ships nor the hours to fight them. I boarded a fast sailboat with six loyal sailors and drove into the autumn storm, hoping to warn Mara before their boats touched her pier. We sighted Beacon Isle two hours too late. Fire already swallowed the stone tower and sleeping halls, and the brass harbor bell hung silent.
 
-The brush pressed heavier along the final paragraph.
+Tears blurred Yuuri's eyelashes. She tilted her chin slightly so no drop fell onto Takeda's ink, reading every remaining line.
 
-*When I brought you ashore at Hoshizora, I scraped Beacon Isle off our logs, locked Mara's cylinder in this cedar box, and let official gazettes blame a freak tempest and stray privateers. Had I accused Solvara and Veyr of burning a refuge in neutral water, seventy-four-gun fleets would have closed Great Koto's reefs before spring and crushed small Amahara to splinters.*
+> Outside the eastern reef, through smoke and crashing waves, my sailors pulled three children from a half-sunk wooden boat: Yuuka, sixteen, gripping a cracked wooden oar; Yuunagi, fifteen, refusing to let go of her younger sister's wrist; and Yuuri, twelve, shaking with fever.
 
-*I chose silence so Amahara would survive, and so three frightened girls could sleep safely behind cedar walls. My own hands are stained by that silence. Remember this if the four crowns ever raise their banners again: the fire that destroyed your home was lit by men who still sit behind polished tables.*
+She pressed her free hand over her mouth as her gaze slid to the bottom of the column.
 
-*Haruki Takeda.*
+> Under the wooden seat sat a tarred bag holding one sealed brass cylinder marked with Mara's compass star and a snapped watch-cord bearing twelve names. We searched the dark water until dawn and found no other boats. I do not know whether the other nine children drowned or drifted into foreign hands.
+
+The brush pressed heavier along the final lines.
+
+> When I brought you ashore at Hoshizora, I scraped Beacon Isle off our logs, locked Mara's cylinder in this cedar box, and let official news sheets blame a freak storm and stray pirates. If I had accused Solvara and Veyr of burning a refuge in neutral water, seventy-four-gun fleets would have trapped Great Koto's reefs before spring and crushed small Amahara to splinters.
+
+Yuuri read the last words through hot, silent tears.
+
+> I chose silence so Amahara would survive, and so three frightened girls could sleep safely behind cedar walls. My own hands are stained by that silence. Remember this if the four crowns ever raise their war flags again: the fire that destroyed your home was lit by men who still sit behind polished tables.
+>
+> Haruki Takeda.
 
 The brass oil lamp burned steady beside Yuuri's knee, holding back the volcanic dark.
 
-Yuuri sat motionless on the cold flagstones, trembling lightly around the mulberry sheet. Fifteen years of nightmares of basalt stairs and clanging bells, while palace nurses whispered that autumn storms were cruel. It had never been weather. Men behind council tables had ordered that fire, and the guardian who pulled three shivering girls from the smoke had buried the truth to keep small Amahara from being drowned under imperial guns.
+Yuuri sat motionless on the cold stone floor, shaking lightly around the mulberry sheet. Fifteen years of nightmares about black rock stairs and clanging bells, while palace nurses whispered that autumn storms were cruel.
 
-Looking down at Mara's unbroken compass star gleaming on the sealed brass cylinder, Yuuri steadied her shaking breath. Takeda had hidden this to protect three children. Leaving it buried now would leave Queen Yuuka facing the same hands blindfolded.
+**Yuuri:** "It was never weather."
 
-Carefully, Yuuri refolded Takeda's confession and tucked it inside her inner coat pocket against her chest. She wrapped the heavy brass cylinder back in oiled wool, cradled it against her left arm, and slid the relocked cedar box behind the shelf beam.
+Men behind council tables had ordered that fire, and the guardian who pulled three shivering girls from the smoke had buried the truth to keep small Amahara from being drowned under imperial cannons.
 
-Lifting her shuttered lamp, Yuuri rose from the cold stone, clicked the iron vault grille shut behind her, and climbed the dark stairs to carry the devastating truth straight to Queen Yuuka.
+Looking down at Mara's unbroken compass star shining on the sealed brass cylinder, Yuuri steadied her breath. Takeda had hidden this to protect three children. Leaving it buried now would leave Queen Yuuka facing those same men blindfolded.
+
+Carefully, Yuuri refolded Takeda's letter and tucked it inside her inner coat pocket against her chest. She wrapped the heavy brass cylinder back in oiled wool, cradled it against her left arm, and slid the relocked cedar box behind the shelf post.
+
+Lifting her covered lamp, Yuuri rose from the cold stone, clicked the iron vault gate shut behind her, and climbed the dark stairs to carry the devastating truth straight to Queen Yuuka.

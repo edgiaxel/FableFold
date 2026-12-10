@@ -1,275 +1,327 @@
 # Chapter 26: The Last Negotiation
 
-### Morning, February 13, Aboard Neutral Barque Albatross, Off Whitecliff
+### Morning, February 13, Aboard the Neutral Ship Albatross, Off Whitecliff
 
-Winter swell rolled under the neutral barque *Albatross*, swinging her whale-oil lamps above the bolted oak table. Half a mile off stood Whitecliff Neutral Port, its charred archive wing patched with cedar planks, while white truce flags snapped at *Albatross*'s masthead and stern.
+Cold winter waves rolled beneath the neutral three-masted ship *Albatross*. Overhead, whale-oil lamps swung back and forth above a heavy oak table bolted straight into the floorboards.
 
-Queen Yuuka steadied her hands on the oak. Outside the salt-streaked stern windows, four bruised squadrons lay wide apart beyond the truce buoys, three days after Lantern Strait's fire ships and cross-tides had ended in smoke and floating timber.
+Half a mile across the gray water stood Whitecliff Neutral Port. Fresh cedar boards patched the burned-out archive wing, while crisp white truce flags snapped at the top of *Albatross*'s tallest mast and at her back railing.
 
-At dawn, she had watched Solvara's *Gilded Stag* limp southwest under jury-rigged yards, her lee quarter and mizzen chains scorched black by Holt's pitch hulks. Every loyal fleet ran low on powder and biscuit, while a dawn cutter warned that Rear Admiral Holt's *Red Bastion* and General Durn's *Kestrel Crown* were reinforcing the iron guns on Beacon Ridge.
+Queen Yuuka pressed both hands flat on the rocking table to keep steady. Through the salt-streaked back windows, four battered fleets floated wide apart beyond the white truce buoys. Only three days had passed since the battle in Lantern Strait ended in fire ships, tangled tides, thick smoke, and floating wreckage.
 
-Sixteen people packed benches built for eight in air thick with wet wool and ink. Alderman Gregor Falk sat at the head beside his clerk Willem. At the foot sat L.A.N.G.L.E.Y., porcelain catching lamp glow, brass ear-vanes pivoting toward every voice while Mara Veylen's *Free Current Compact* lay beneath her calipers. Beside her sat Mina of Sora Bay in salt-stiff indigo wool, hands folded over an island elders' petition.
+Earlier at sunrise, Yuuka had watched Solvara's warship *Gilded Stag* limp southwest under patched-up wooden sail poles. Her sheltered back side and rear mast ropes were burned pitch-black from Rear Admiral Holt's flaming tar boats.
 
-Opposite Yuuka sat First Consul Yuumi, Chancellor Yuuko, and Syndic Paolo Venier of Veloria's Silk and Shipping Guilds, beside Lady Elara Vance for Solvara's Harbor Lords with Logistics Minister Yuusei's yard tallies. On the northern bench sat Councilor Torsten Holm for King Henrik's civilian moderates, with Yuurei silent behind him in plain slate wool, black ledger shut across her knees. At Yuuka's elbow sat Lord Saburo Hori of the Cedar Lords, jaw locked white.
+Every loyal fleet was running low on gunpowder and hard ship bread. Worse still, a fast messenger boat had arrived at dawn with bad news: Rear Admiral Holt's *Red Bastion* and General Durn's *Kestrel Crown* were already hauling more heavy iron cannons up onto Beacon Ridge.
 
-Falk rapped his gavel twice.
+Inside the main cabin, sixteen people squeezed onto wooden benches built for eight. The air smelled thick with damp wool, cold salt, and fresh ink.
 
-**Falk:** "We meet afloat because Whitecliff's roofs hold too many eyes, and salt water reminds envoys how thin oak feels in February. Three days ago, sailors drowned in Lantern Strait without settling one border. Draft One of the Charter of the Open Current lies before you. Speak plainly."
+Alderman Gregor Falk sat at the head of the table with his clerk Willem beside him. At the far end sat L.A.N.G.L.E.Y., her white porcelain face catching the warm lamplight. Her brass ear-vanes turned smoothly toward every small sound, and Mara Veylen's *Free Current Compact* lay open beneath her brass measuring dividers.
 
-Hori slapped his palm onto his notes.
+Right beside L.A.N.G.L.E.Y. sat Mina of Sora Bay in salt-stiff dark blue wool. Her weathered hands rested quietly over a folded petition from the island elders.
 
-**Hori:** "Start with Article Four. This draft proposes joint four-flag patrols through the central straits. Amahara will not sign one line bringing Solvaran or Veyr warships within sight of the Aoi Chain."
+Across the table from Yuuka sat First Consul Yuumi, Chancellor Yuuko, and Guild Leader Paolo Venier of Veloria's Silk and Shipping Guilds. Beside them sat Lady Elara Vance for Solvara's Harbor Lords, keeping Logistics Minister Yuusei's shipyard totals tucked neatly inside her sleeve.
 
-Yuuka kept her voice steady; excluding Lord Mori's Cedar Lords would split Hoshizora the day she returned.
+On the northern bench sat Councilor Torsten Holm for King Henrik's civilian moderates. Directly behind him in plain gray wool sat Yuurei, completely silent, her black notebook closed across her knees. Right at Yuuka's elbow sat Lord Saburo Hori of the Cedar Lords, his jaw clenched tight.
 
-**Yuuka:** "Article Four caps patrols below thirty-two guns, Lord Hori, and bars foreign keels from our reefs without a local pilot."
+*Alderman Falk rapped his wooden gavel twice on the oak.*
 
-**Hori:** "Today's limit is tomorrow's sounding chart, Your Majesty. Two months ago Solvaran sloops sounded Sora Bay by moonlight. License foreign hulls off our fishing shoals, and Great Koto turns tributary by autumn."
+**Falk:** "We're meeting on the water because Whitecliff's roofs hold too many spies, and freezing salt water reminds people how thin wooden planks feel in February. Three days ago, sailors drowned in Lantern Strait without settling a single border. Draft One of the Charter of the Open Current is sitting right in front of you. Speak plainly."
 
-Lady Elara Vance scoffed and turned a ledger leaf.
+Lord Hori slapped his palm down on his stack of notes.
 
-**Elara:** "Spare us lectures on conquest, Lord Hori. Half Port Aurelia's yards missed wages since November because Vane drained our oak. My Harbor Lords will back Emperor Aldric and open customs books, yet we refuse Thalassia's punitive war indemnity. Taxing our tonnage three million crowns ruins forty honest shipwrights and hands every port tavern back to the Crimson Bench."
+**Hori:** "Fine. Let's start with Article Four. This draft calls for shared four-flag patrols right through the central straits. Amahara won't sign a single line that brings Solvaran or Veyr warships anywhere within sight of the Aoi Chain."
 
-**Yuuko:** "Nineteen Thalassian sailors died off Sable Shoals, twelve drowned off *Pearl Finch*, and *Bronze Ledger* lies crippled in Port Brass. Someone pays the widows and repairs those hulls."
+Yuuka kept her voice calm and even. Pushing out Lord Mori's Cedar Lords would split Hoshizora in half the very day she sailed home.
 
-**Elara:** "Take it from Vane's estates and Valen's vaults, not from a Port Aurelia rope-maker whose son came off *Gilded Stag* missing three fingers."
+**Yuuka:** "Article Four keeps every patrol ship under thirty-two cannons, Lord Hori. It also bans foreign ships from entering our reefs without a local guide."
 
-Beside Yuumi, Syndic Paolo Venier shoved his woolen cuffs back, color rising across his jowls as the lantern swung overhead.
+**Hori:** "Today's limit is tomorrow's depth map, Your Majesty. Two months ago, Solvaran scout ships measured water depths in Sora Bay by moonlight. Give foreign warships a license off our fishing grounds, and Great Koto will be taking orders from them by autumn."
 
-**Venier:** "Read Article Six aloud before calling Veloria greedy. An eight-percent cap on wartime cover? Open registries naming every Bourse partner? My guilds marched on Grand Bridge to break Valen, not to hand rival crowns our private books. Cap rates in winter gales, and honest houses shut by April."
+Lady Elara Vance let out a dry laugh and flipped a page in her ledger.
 
-Councilor Torsten Holm's deep voice cut across the cabin like cold iron. He pressed one scarred hand flat over Article Three.
+**Elara:** "Spare us the lecture about conquering anyone, Lord Hori. Half the shipyards in Port Aurelia haven't made payroll since November because Vane drained all our oak timber. My Harbor Lords will back Emperor Aldric and open our customs records, yet we won't accept Thalassia's punishing war fine. Taxing our cargo ships for three million crowns will bankrupt forty honest shipbuilders and drive every harbor tavern right back to the Crimson Bench."
 
-**Holm:** "Ironhaven hit three weeks of flour in December because your Bourse priced wheat cover at twenty-four percent while Solvaran cruisers stopped hulls off Cinder Point. Four days ago, Durn's garrison used empty bread carts to keep bayonets outside King Henrik's doors. Veyr will not stand down one coastal gun at Ironhaven or Kestrel Rock until Article Three guarantees an inviolable winter grain corridor from November through March, with vessel forfeiture for anyone detaining a bread hull."
+**Yuuko:** "Nineteen Thalassian sailors died off Sable Shoals, Lady Vance. Twelve more drowned on *Pearl Finch*, and *Bronze Ledger* is sitting crippled in Port Brass. Somebody has to pay those widows and fix our ships."
 
-**Hori:** "Policed by whose frigates, Councilor? Yours, cruising off our outer islands?"
+**Elara:** "Then take it from Vane's estates and Valen's vaults. Don't take it from a Port Aurelia rope-maker whose son came off *Gilded Stag* missing three fingers."
 
-**Venier:** "And who covers wrecked rye hulls off Sable Shoals if my guilds cannot price winter gales?"
+Beside Yuumi, Guild Leader Paolo Venier shoved his woolen cuffs up his wrists. Angry red crept across his cheeks as the overhead lamp swung past his face.
 
-**Elara:** "Solvara will not sign forfeiture writs drafted by a Senate still holding forty men on Valen's silver!"
+**Venier:** "Before anyone calls Veloria greedy, try reading Article Six out loud! An eight-percent limit on wartime shipping insurance? Public books listing every single partner in our trade market? My guilds marched onto Grand Bridge to bring Valen down, not to hand rival crowns our private account books. Cap insurance prices during winter storms, and honest trade houses will shut their doors by April."
 
-Voices clashed under the dripping beams while chop slapped the hull. Hori rose halfway; Venier shook a blotted schedule at Yuuko. Across the planks, Yuuka met Yuumi's weary eyes while Yuurei sat motionless behind Holm.
+Councilor Torsten Holm's deep voice cut across the room like cold iron. He pressed one scarred hand flat over Article Three.
 
-At the foot of the oak, L.A.N.G.L.E.Y.'s amber ocular shutters clicked once, her brass ear-vanes turning toward Falk.
+**Holm:** "Ironhaven was down to three weeks of flour in December because your trade market pushed wheat insurance to twenty-four percent while Solvaran warships stopped ships off Cinder Point."
 
-**LANGLEY:** "Eleven minutes from the gavel, Alderman. Four minutes faster than the Year Three Eighty-Nine Fishery Conference, though they waited until noon before shouting over dried cod."
+Nobody answered him. Holm's eyes stayed hard.
 
-Falk slammed his gavel hard enough to bounce an inkpot.
+**Holm:** "Four days ago, Durn's soldiers used empty bread carts as an excuse to keep armed guards outside King Henrik's palace doors. Veyr won't stand down one shore cannon at Ironhaven or Kestrel Rock until Article Three guarantees a protected Winter Grain Corridor from November through March. And anyone who stops a grain ship loses their own ship on the spot."
 
-**Falk:** "Sit down, Lord Hori! Syndic Venier, lower that page! We break for cold beef on deck. Split this cabin before dusk, and Holt and Durn will write the next charter from Beacon Ridge with thirty-two-pound shot."
+**Hori:** "Guarded by whose warships, Councilor? Yours, cruising right past our outer islands?"
 
-Benches scraped across the pitching floor. Rising, Yuuka caught one glance of Mina of Sora Bay, who had spoken not a word all morning and watched the four loud delegations with quiet, weathered disdain.
+**Venier:** "And who pays for wrecked rye ships off Sable Shoals if my guilds can't charge fair rates for winter gales?"
+
+**Elara:** "Solvara won't sign ship-seizure orders written by a Senate that still has forty men taking Valen's silver!"
+
+Voices collided under the low dripping beams while rough waves slapped hard against the wooden hull. Hori rose halfway off his bench, and Venier waved an ink-blotted schedule straight at Yuuko.
+
+Across the narrow table, Yuuka caught Yuumi's exhausted eyes. Behind Holm, Yuurei did not move a muscle.
+
+At the foot of the table, L.A.N.G.L.E.Y.'s amber eye shutters clicked softly once. Her brass ear-vanes pivoted neatly toward Alderman Falk.
+
+**LANGLEY:** "Eleven minutes since the gavel, Alderman. That's four minutes faster than the Year 389 Fishing Talks, though at least those men waited until noon before yelling over dried cod."
+
+Falk slammed his gavel down hard enough to make a brass inkpot jump.
+
+**Falk:** "Sit down, Lord Hori! Guild Leader Venier, put that paper down right now! We're taking a break for cold beef up on deck. Walk out of this cabin before dark, and Holt and Durn will write the next treaty from Beacon Ridge with thirty-two-pound cannonballs."
+
+Wooden benches scraped noisily across the pitching floor. As Yuuka stood up, her eyes rested briefly on Mina of Sora Bay. Mina hadn't spoken a single word all morning, simply watching the four loud groups with quiet, weathered disgust.
 
 ---
 
 ### Afternoon, February 16, Main Cabin of Albatross
 
-Four days of rolling anchorage, sleet overhead, and cold biscuit had stripped all court polish from *Albatross*'s cabin.
+Four days of rolling at anchor, freezing sleet tapping the roof, and dry ship bread had scraped every scrap of royal politeness out of *Albatross*'s cabin.
 
-First Consul Yuumi flexed her cramped hand beside crossed-out drafts, ink dark on her thumb and teal cuff. Opposite her, Yuuka looked pale from three sleepless nights rewording clauses while Hori and Holm argued over every league of water. An hour earlier, a cutter from *Silver Tern* had dropped Yuura's penciled warning: *Red Bastion* and *Kestrel Crown* lay inside Beacon Isle's cove, hauling iron grates and shot up Beacon Ridge while Valen's brigs watched the northern cut.
+First Consul Yuumi flexed her cramped fingers beside pages buried in crossed-out lines. Dark ink stained her thumb and the edge of her teal sleeve.
 
-Deadlock held like iron.
+Across from her, Queen Yuuka looked pale from three sleepless nights rewriting rules while Hori and Holm fought over every single mile of sea.
 
-**Venier:** "I yielded on port dues and salvage courts, First Consul. I will not sign an open underwriter registry or fixed grain caps while Solvara floats twelve ships of the line."
+Just an hour earlier, a fast boat from *Silver Tern* had dropped off Grand Commodore Yuura's penciled warning. *Red Bastion* and *Kestrel Crown* were anchored inside Beacon Isle's cove, hauling iron cannon frames and shot up Beacon Ridge while Valen's fast two-masted warships watched the northern pass.
 
-**Elara:** "And Solvara keeps escort claims south of Sable Shoals if Valen's cousins can open a blind trust next week and buy another *Black Cormorant*."
+Still, the deadlock inside the cabin held like cold iron.
 
-**Holm:** "And I sail north tonight if Lord Hori cuts one word from the Winter Grain Corridor."
+**Venier:** "I already gave ground on harbor fees and shipwreck courts, First Consul. I won't sign an open insurance list or fixed grain limits while Solvara still floats twelve heavy battleships."
 
-Yuumi set her pen down. Opening Veloria's insurance books would cost her twenty Senate votes the week she went ashore, yet keeping those shadows intact meant another Pietro Valen would grow inside those same vaults ten years from now.
+**Elara:** "And Solvara keeps its escort claims south of Sable Shoals if Valen's cousins can open a secret account next week and buy another *Black Cormorant*."
 
-**Yuumi:** "Listen, Paolo. When Valen hid Gullsrest's payroll inside Vault Four under blind trust forty-two, honest Velorian skippers paid twenty-eight percent cover and buried nineteen boys from Port Brass. Secrecy let one patrician bleed your guilds dry."
+**Holm:** "And I'm sailing north tonight if Lord Hori cuts one single word out of the Winter Grain Corridor."
+
+Yuumi set her pen down carefully. She knew opening Veloria's insurance books would cost her twenty Senate votes the week she stepped ashore.
+
+Yet keeping those shadows locked up meant another Pietro Valen would grow inside those exact same vaults ten years from now.
+
+**Yuumi:** "Listen to me, Paolo. When Valen hid Gullsrest's payroll inside Vault Four under secret account forty-two, honest Velorian captains paid twenty-eight percent insurance and buried nineteen boys from Port Brass. Secrecy let one rich nobleman bleed your guilds dry."
 
 **Venier:** "The Senate will tear this paper to shreds, Yuumi!"
 
-**Yuumi:** "Then let the Senate read Lorenzo Bell's audit beside the dead rolls of *Bronze Ledger* and *Pearl Finch*, and see who defends blind trusts in daylight."
+**Yuumi:** "Then let the Senate read Lorenzo Bell's account report right next to the dead lists from *Bronze Ledger* and *Pearl Finch*. Let's see who stands up to defend secret accounts in broad daylight."
 
-She set both ink-stained palms flat on the oak facing Lady Elara Vance.
+She laid both ink-stained palms flat on the oak table, turning squarely toward Lady Elara Vance.
 
-**Yuumi:** "Thalassia accepts an open, solstice-audited marine-insurance registry naming every beneficial owner insuring Pearl Current hulls, inspected twice yearly by four-crown and island clerks, plus a nine-percent ceiling on winter and war-risk cover for grain, rice, salt fish, timber, and medicine."
+**Yuumi:** "Thalassia will accept a public shipping-insurance registry checked twice a year at each solstice. It will name every real owner insuring Pearl Current ships, and clerks from all four crowns and the islands will inspect the books."
 
-Venier drew breath, yet Yuuko laid one steady hand on his sleeve.
+She paused for half a heartbeat, holding Elara's gaze.
 
-**Yuuko:** "Nine percent leaves honest underwriters a three-percent margin across twenty years of winter losses. Only war speculators lose coin."
+**Yuumi:** "We'll also accept a nine-percent cap on winter and wartime insurance for grain, rice, salted fish, timber, and medicine."
 
-**Yuumi:** "In exchange, Solvara yields every claim to exclusive escort and unilateral boarding across the Pearl Current, and Thalassia drops all indemnities against Solvaran shipyards. Restitution comes strictly from confiscated estates and frozen vaults of Vane, Valen, and Durn's syndicate."
+Venier sucked in a sharp breath to argue, but Chancellor Yuuko laid one calm hand on his sleeve.
 
-Elara checked Yuuko's figures against Yuusei's yard tallies inside her cuff as gray swell rattled the glass.
+**Yuuko:** "Nine percent leaves honest insurers a steady three-percent profit based on twenty years of winter storm losses, Paolo. Only war gamblers lose money."
 
-**Elara:** "Solmere's Crimson Bench will call me a traitor, and Admiral Yuuna will face down half Port Aurelia's captains."
+**Yuumi:** "In return, Solvara drops every claim to exclusive warship escorts and solo ship searches across the Pearl Current. And Thalassia drops all war fines against Solvaran shipyards. Repayment comes strictly from the seized estates and frozen vaults of Vane, Valen, and Durn's circle."
 
-**Yuumi:** "And I face half Veloria's bankers. Can your Harbor Lords live with solstice audits, nine-percent caps, and zero shipyard levies?"
+Elara pulled Yuusei's shipyard totals from her cuff and compared them line by line against Yuuko's numbers. Gray waves rattled the cabin windows while everyone waited.
 
-Elara exhaled slowly, tension easing from her neck.
+**Elara:** "Solmere's Crimson Bench will call me a traitor for this. Admiral Yuuna will have to face down half the captains in Port Aurelia."
 
-**Elara:** "Port Aurelia's yards can survive that, and our merchants will rally behind Emperor Aldric to break Vane once peace will not ruin them. Solvara's moderates accept Articles Two and Six."
+**Yuumi:** "And I have to face half of Veloria's bankers. Can your Harbor Lords live with twice-yearly checks, nine-percent caps, and zero shipyard taxes?"
 
-Venier muttered bitterly yet kept his seat. One wall had given way.
+Elara let out a slow, steady breath, some of the tight stiffness leaving her shoulders.
 
-Across the oak, Queen Yuuka lifted her chin, eyes moving from Holm to Lord Saburo Hori. Yuumi watched closely, knowing what this would cost Yuuka in Hoshizora.
+**Elara:** "Port Aurelia's yards can survive that. Once our merchants see that peace won't ruin them, they'll rally behind Emperor Aldric to break Vane for good. Solvara's moderates accept Articles Two and Six."
 
-**Yuuka:** "Amahara will not break this table while Veyr faces winter blockade. Councilor Holm, we concede Article Four: rotational multi-flag strait patrols from November through March guarding the Winter Grain Corridor."
+Venier muttered bitterly under his breath, glaring at the inkpot, yet he stayed in his seat. One heavy wall had finally given way.
 
-Hori shot upright, stool scraping back.
+Across the oak table, Queen Yuuka lifted her chin. Her eyes moved calmly from Councilor Holm to Lord Saburo Hori. Yuumi watched her closely, knowing exactly how much the next sentence would cost Yuuka back in Hoshizora.
 
-**Hori:** "Your Majesty! Lord Mori gave clear orders! Foreign warships off the Aoi Chain breaks ninety years of Amaharan sea-law!"
+**Yuuka:** "Amahara won't break this table while Veyr is staring at a winter blockade. Councilor Holm, we agree to Article Four: shared multi-flag strait patrols taking turns from November through March to guard the Winter Grain Corridor."
 
-**Yuuka:** "Sit down, Lord Hori. Patrols stay below thirty-two guns, rotate command quarterly, carry mixed observers, and never sound or enter inner reefs without a local pilot. That gives Veyr binding winter grain security so your Assembly can stand down Kestrel Rock."
+Hori shot straight up, his wooden stool scraping loud across the planks.
 
-Holm glanced once back toward Yuurei, who gave one silent nod.
+**Hori:** "Your Majesty! Lord Mori gave clear orders! Letting foreign warships near the Aoi Chain breaks ninety years of Amaharan sea law!"
 
-**Holm:** "Mixed observers and binding transit guarantees. Henrik's Assembly can ratify that."
+**Yuuka:** "Sit down, Lord Hori. Patrols stay strictly below thirty-two cannons, command rotates every three months, every ship carries mixed observers, and nobody measures depths or enters inner reefs without a local pilot."
 
-**Hori:** "And what does Amahara buy for handing foreign keels maps to our outer shoals?"
+She looked back to Holm.
 
-**Yuuka:** "The lock preventing four crowns from ever writing another secret Pact."
+**Yuuka:** "That gives Veyr real winter grain security so your Assembly can stand down the cannons at Kestrel Rock."
 
-Yuuka slid Mara Veylen's *Free Current Compact* to the center of the oak.
+Holm glanced once over his shoulder at Yuurei. Behind him, Yuurei gave a single silent nod.
 
-**Yuuka:** "Amahara signs rotational patrols on one condition: Article One seats a formal Fifth Seat on the Maritime Council. The Central Island Council, seated at rebuilt Beacon Isle, elected by central fishing towns and neutral harbors, holding equal standing and veto power over any central-channel toll or patrol rule touching neutral waters."
+**Holm:** "Mixed observers and binding passage guarantees. King Henrik's Assembly can approve that."
 
-Stunned quiet held two seconds before all four benches erupted.
+Hori stayed tense, leaning forward over the wood.
 
-**Venier:** "A veto handed to net-menders? Village elders cannot stall Bourse lanes!"
+**Hori:** "And what does Amahara buy in return for handing foreign captains maps to our outer reefs?"
 
-**Elara:** "Beacon Isle is a charred rock, Your Majesty. Who backs customs law if small islets veto dues?"
+**Yuuka:** "The lock that stops four crowns from ever writing another secret pact."
 
-**Holm:** "What stops twenty fishing coves from halting winter rye over a harbor squabble?"
+Yuuka slid Mara Veylen's *Free Current Compact* into the center of the oak table.
 
-**Hori:** "Outer islands float zero ships of the line! The richest crown buys their mayors inside five years!"
+**Yuuka:** "Amahara signs the shared patrols on one condition. Article One creates an official Fifth Seat on the Maritime Council. The Central Island Council will sit on a rebuilt Beacon Isle, elected by the central fishing towns and neutral harbors. It will hold equal standing and full veto power over any central-channel fee or patrol rule touching neutral waters."
 
-They shouted across the blotted oak until Mina of Sora Bay stood up at the foot of the table.
+Shocked silence held for two full seconds. Then all four benches erupted at once.
 
-Wearing only faded indigo wool darned at the sleeve, she stepped forward three paces and set both palms flat beside Mara's chart. Twine scars crossed her palms from frozen nets; stitch-pricks lined her thumb from fourteen days locked in Gullsrest's sail loft.
+**Venier:** "A veto handed to net-menders? Village elders can't stall Veloria's trade lanes!"
 
-Her stillness shut Venier's mouth mid-word. The cabin went silent.
+**Elara:** "Beacon Isle is a burned rock, Your Majesty! Who backs up shipping law if tiny islands can veto port dues?"
 
-**Mina:** "Four days I sat back there listening to fine coats argue over who owns the sea. Not one of you named a single family that lives on it when your warships go home."
+**Holm:** "What stops twenty fishing coves from blocking winter rye over some local harbor fight?"
 
-Her voice stayed flat and steady.
+**Hori:** "The outer islands don't own a single heavy warship! The richest crown will buy off their mayors in five years!"
 
-**Mina:** "Four months back, an unmarked brig bought with Velorian silver and daubed in Solvaran pitch rammed my uncle's smack *Kingfisher* in the dark. We had no guns. They smashed our rudder, took our salt, burned the boat we spent twelve years paying off, and left my cousins clinging to a snapped boom. Then they locked me at Gullsrest to sew false flags so your admirals would shoot at each other."
+They shouted over the blotted table until Mina of Sora Bay stood up at the foot of the room.
 
-Venier dropped his eyes to his cuffs. Elara's mouth pressed thin.
+Wearing only faded dark blue wool mended at the sleeve, she stepped forward three paces and laid both palms flat beside Mara's chart. Thick twine scars crossed her palms from hauling frozen nets, and tiny needle pricks lined her thumb from fourteen days locked inside Gullsrest's sail loft.
 
-**Mina:** "Last month raiders burned Sora Bay's salt-shed while our boats hauled cod. Nearly three weeks earlier, our reef-pilots Kenzo and Renji drowned off *Pearl Finch* because someone in a warm room traded their convoy line like tallow. Kenzo's wife eats half a bowl of barley at dawn and asks the tide if winter currents wash bodies ashore."
+Her quiet stillness cut Venier off mid-word. The entire cabin went dead silent.
 
-Mina met Hori, Holm, Venier, and Elara in turn.
+**Mina:** "Four days I've sat back there listening to fine coats argue over who owns the sea. Not one of you named a single family that actually lives on it when your warships go home."
 
-**Mina:** "You ask what stops fishing coves from starving your cities? We starve first when blockades close the sea. You ask what ships guard Beacon Isle? Every reef pilot who knows where seventy-gun hulls rip open in fog, and every dory that drags your drowned boys off the rocks when admirals miss a bearing."
+Her voice stayed flat, plain, and completely steady.
 
-She tapped one scarred knuckle beside Mara's four-pointed star.
+**Mina:** "Four months ago, an unmarked two-masted warship bought with Velorian silver and smeared with Solvaran tar rammed my uncle's fishing boat *Kingfisher* in the dark. We had no guns. They smashed our rudder, stole our salt, burned the boat we spent twelve years paying off, and left my cousins clinging to a snapped wooden pole."
 
-**Mina:** "Fifteen years ago, four grand lords signed a secret paper deciding small islands had no voice. Look out that window at *Gilded Stag*'s burned planks and tell me how well your secret held. Give us our seat and veto in daylight, or keep fighting over ashes until no fishing boats remain to tax."
+She didn't raise her voice, yet every word hit like a stone.
 
-Silence locked the cabin, broken only by creaking oak knees and sleet on the skylight. Hori stared at his hands. Holm bowed over Article One. Color drained from Venier's cheeks.
+**Mina:** "Then they locked me up at Gullsrest to sew fake flags so your admirals would shoot at each other."
 
-Then crisp brass ticking rose from the foot of the table.
+Venier dropped his eyes to his wool cuffs. Elara pressed her lips into a thin line.
 
-L.A.N.G.L.E.Y. stood on clicking steel-and-brass joints, walked two paces to the head, and laid Mara's *Free Current Compact* beside Willem's fair vellum copy. Her amber ocular shutters clicked calmly as her calipers checked both margins. Drawing Mara's bronze four-pointed star seal-die from her satchel, she pressed it squarely into Falk's warm wax along the authentication strip.
+**Mina:** "Last month raiders burned Sora Bay's salt shed while our boats were out hauling cod. Almost three weeks before that, our reef pilots Kenzo and Renji drowned on *Pearl Finch* because someone sitting in a warm room traded their ship's route like cheap candle wax."
 
-**LANGLEY:** "Article One, Fifth Seat at Beacon Isle with channel-toll veto: matches Mara Veylen's Article Three. Articles Two and Six, solstice-audited insurance registry and nine-percent staple caps: matches her Commercial Appendix. Article Three, winter grain corridor: matches her northern codicil. Article Four, rotational light patrols under thirty-two guns with mixed observers and local pilot lock: acceptable variance."
+Mina met Hori, Holm, Venier, and Elara one by one, refusing to look away from any of them.
 
-Her brass ear-vanes pivoted cleanly around the quiet room.
+**Mina:** "Kenzo's wife eats half a bowl of barley at sunrise and asks the tide if winter currents wash bodies ashore. You ask what stops fishing coves from starving your cities? We starve first whenever your blockades shut down the sea."
 
-**LANGLEY:** "Mara wrote cleaner prose fifteen years ago with half as many lawyers, yet the ledger balances. I certify this brass-stamped vellum authentic to the Free Current Compact."
+She lifted her chin slightly.
 
-Yuumi exhaled slowly, dipped a quill, and stepped forward.
+**Mina:** "You ask what ships guard Beacon Isle? Every reef pilot who knows where seventy-gun warships rip their hulls open in the fog. And every small rowboat that drags your drowned boys off the rocks when your admirals lose their way."
 
-**Yuumi:** "This charter stands provisional until each crown breaks the hardliners holding Beacon Isle and ratifies it in open hall. I initial Thalassia's line now so every captain from Port Brass to Ironhaven sees what peace requires before the next shot."
+She tapped one scarred knuckle right beside Mara's four-pointed star.
 
-She wrote *Y.M.* in dark ink. After three tight seconds, Venier scowled and added his guild mark beside Yuuko's witness line. Elara signed for Solvara's Harbor Lords, followed by Holm for Veyr's civilian crown.
+**Mina:** "Fifteen years ago, four grand lords signed a secret paper deciding small islands had no voice. Look out that window at *Gilded Stag*'s burned planks and tell me how well your secret held. Give us our seat and our veto in broad daylight, or keep fighting over ashes until there aren't any fishing boats left to tax."
 
-Yuuka signed calmly for Amahara. Beside her, Hori hesitated five seconds before scratching cramped ink into the margin.
+Heavy silence locked the cabin. Only the creak of wet oak beams and the hiss of sleet on the roof glass filled the room. Hori stared down at his own hands. Holm bowed his head over Article One, and all the color drained out of Venier's cheeks.
 
-**Hori:** "Initialed solely as witness under formal Cedar Lord protest, pending open vote of the Council of Houses."
+Then crisp, steady brass ticking rose from the foot of the table.
+
+L.A.N.G.L.E.Y. rose on clicking steel-and-brass joints, walked two measured steps to the head of the table, and laid Mara's *Free Current Compact* beside Willem's clean parchment copy. Her amber eye shutters clicked softly as her brass dividers checked both margins.
+
+Pulling Mara's bronze four-pointed star stamp from her leather bag, she pressed it squarely into Falk's warm wax along the verification strip.
+
+**LANGLEY:** "Article One, Fifth Seat at Beacon Isle with channel-fee veto: matches Mara Veylen's Article Three. Articles Two and Six, twice-yearly checked insurance books and nine-percent caps on basic goods: matches her Trade Appendix. Article Three, the Winter Grain Corridor: matches her northern note. Article Four, shared light patrols under thirty-two cannons with mixed observers and local guide protection: acceptable change."
+
+She clicked her brass dividers shut and turned her ear-vanes cleanly around the quiet room.
+
+**LANGLEY:** "Mara wrote cleaner sentences fifteen years ago with half as many lawyers, yet the ledger balances. I confirm that this brass-stamped parchment matches the Free Current Compact."
+
+First Consul Yuumi let out a long breath, dipped a quill in ink, and stepped forward.
+
+**Yuumi:** "This Charter is temporary until each crown breaks the hardliners holding Beacon Isle and approves it in an open hall. I'm initialing Thalassia's line now so every captain from Port Brass to Ironhaven sees what peace requires before the next shot."
+
+She wrote *Y.M.* in dark ink. After three tight seconds, Venier scowled and scratched his guild mark beside Yuuko's witness line. Elara signed for Solvara's Harbor Lords, and Holm followed for Veyr's civilian crown.
+
+Queen Yuuka signed calmly for Amahara. Right beside her, Lord Hori hesitated for five full seconds before scratching cramped ink into the margin.
+
+**Hori:** "Initialed only as a witness under formal Cedar Lord protest, waiting for an open vote of the Council of Houses."
 
 **Yuuka:** "Recorded in full, Lord Hori. Thank you."
 
-Falk signed for Whitecliff and passed the quill to Mina of Sora Bay. Wiping her thumb on her sleeve, Mina wrote her name in plain letters beneath Mara's four-pointed wax star.
+Falk signed for Whitecliff and passed the quill down to Mina of Sora Bay. Wiping her thumb on her worn sleeve, Mina wrote her name in plain, steady letters beneath Mara's four-pointed wax star.
 
-Nobody cheered or shook hands across the oak. Every delegate went back to angry councils ashore. Yet as Falk sealed the provisional Charter of the Open Current inside its brass tube, Yuumi knew four crowns had finally placed an honest bargain onto vellum in daylight.
+Nobody cheered or shook hands across the oak table. Every person in the room was heading back to angry councils ashore.
+
+Yet as Falk sealed the temporary Charter of the Open Current inside its brass tube, Yuumi felt a quiet certainty settle inside her. After fifteen years of dark deals, four crowns had finally put an honest bargain onto paper in broad daylight.
 
 ---
 
-### Evening, February 16, Wet Stern Deck of Albatross
+### Evening, February 16, Wet Back Deck of Albatross
 
-Dusk closed cold over Whitecliff roadstead, throwing fine spray across *Albatross*'s slick stern planks. Below the gangway, the last delegates' gig pulled toward *Velorian Swan* and the northern cutter *Gray Gull*. Yellow stern lanterns swayed above wet rails while two watchmen leaned forward by the windlass, out of earshot.
+Cold dusk settled over Whitecliff's anchorage, flinging fine sea spray across *Albatross*'s slick back planks. Down below the side boarding rail, the last small boats rowed out toward *Velorian Swan* and the northern ship *Gray Gull*.
 
-Yuurei climbed the hatch into biting wind, pulling her plain slate wool coat tight. For four days she had sat silent behind Holm's bench without claiming a seat. Ten paces aft beside the taffrail stood Queen Yuuka and Chancellor Yuuko, waiting while *Blue Heron*'s launch stowed sealed copies of the Charter. At Yuurei's boots, Yuuko turned first, fingers tightening on her satchel clasp. Yuuka turned a beat slower, lantern light catching tired shadows beneath her eyes.
+Yellow back lanterns swayed above wet rails while two sailors on watch leaned forward by the front anchor crank, safely out of earshot.
 
-Yuurei stopped four paces short against the pitch.
+Yuurei climbed up the hatch into the biting wind, pulling her plain gray wool coat tight around her shoulders. For four straight days she had sat silently behind Holm's bench without claiming a seat.
 
-**Yuurei:** "Councilor Holm carries the northern draft aboard *Gray Gull*. She slips anchor on the tide in twenty minutes, and I am sailing north with her."
+Ten paces back beside the rear railing stood Queen Yuuka and Chancellor Yuuko, waiting while *Blue Heron*'s boat loaded sealed copies of the Charter. At the sound of Yuurei's boots, Yuuko turned first, her fingers tightening around her bag clasp. Yuuka turned a beat slower, lantern light catching tired dark shadows beneath her eyes.
 
-**Yuuko:** "Into Frostgate Sound? Durn still has an execution warrant nailed to Ironhaven's gate with your name on it."
+Yuurei stopped four paces short, bracing her boots against the rocking deck.
 
-**Yuurei:** "Durn's colonel holds the Citadel walls, not the harbor bar. Lindholm's guns on *Frostwatch* pin West Battery, Yuusha's Marine detachments hold the grain wharves, and half Ironhaven's aldermen bent only because Durn claimed Henrik signed willingly. With Mara's Pact minutes and this Charter ashore, we break Durn's junta inside two days."
+**Yuurei:** "Councilor Holm has the northern draft aboard *Gray Gull*. She pulls anchor on the tide in twenty minutes, and I'm sailing north with her."
 
-A dark swell slapped the rudder post. Yuurei met Yuuka's steady eyes.
+**Yuuko:** "Straight into Frostgate Sound? Durn still has an execution order nailed to Ironhaven's gate with your name on it."
 
-**Yuurei:** "Before I climb down that ladder, I will not leave pretending four days of quiet notes answered for December sixteenth."
+**Yuurei:** "Durn's colonel holds the Citadel walls, not the harbor entrance. Captain Lindholm's guns on *Frostwatch* have West Battery pinned down, Yuusha's Marines hold the grain docks, and half of Ironhaven's city council only bent because Durn claimed Henrik signed willingly."
 
-Yuuko's jaw locked hard.
+She met Yuuko's stare calmly.
 
-**Yuuko:** "We heard your reckoning at Salt Arch Cove, Yuurei. Three weeks of flour. Forty-eight hours from Durn. We know the math."
+**Yuurei:** "With Mara's old meeting notes and this Charter ashore, we'll break Durn's military rule inside two days."
 
-**Yuurei:** "I am not here to defend my math, Yuuko. Math was how I lied to myself while copying fourteen degrees, twenty-two minutes East onto plain vellum for Lord Vane's envoy."
+A dark wave slapped hard against the rudder post beneath them. Yuurei shifted her gaze to Queen Yuuka's steady eyes.
 
-At that bearing, Yuuko's breath caught once, cold anger cutting sharp.
+**Yuurei:** "Before I climb down that ladder, I won't walk away pretending four days of quiet note-taking answered for December sixteenth."
 
-**Yuuko:** "Twelve men drowned in eight minutes because you wrote down that column. *Pearl Finch*'s captain, nine lads from Veloria's canals, and Kenzo and Renji from Sora Bay. Mina stood below two hours ago talking about Kenzo's wife eating half a bowl of barley at dawn. Did you watch her hands?"
+Yuuko's jaw locked tight.
+
+**Yuuko:** "We heard your breakdown at Salt Arch Cove, Yuurei. Three weeks of flour left. Forty-eight hours from Durn. We already know your math."
+
+**Yuurei:** "I'm not here to defend my math, Yuuko. Math was how I lied to myself while copying fourteen degrees, twenty-two minutes East onto plain paper for Lord Vane's messenger."
+
+At those exact coordinates, Yuuko's breath caught once. Cold anger flashed sharp in her eyes.
+
+**Yuuko:** "Twelve men drowned in eight minutes because you wrote down that line. *Pearl Finch*'s captain, nine lads from Veloria's canals, and Kenzo and Renji from Sora Bay. Mina stood below two hours ago talking about Kenzo's wife eating half a bowl of barley at dawn. Did you watch her hands?"
 
 **Yuurei:** "Every second she stood there."
 
-No tears softened Yuurei's voice, and she did not flinch.
+No tears softened Yuurei's voice, and she did not flinch away.
 
-**Yuurei:** "I offer zero excuses and ask for zero mercy. Nothing I do in Ironhaven puts breath back into twelve drowned sailors. I came aft to tell you what happens the hour King Henrik walks free."
+**Yuurei:** "I have zero excuses, and I'm asking for zero mercy. Nothing I do in Ironhaven puts breath back into twelve drowned sailors. I came back here to tell you what happens the hour King Henrik walks free."
 
-She touched the plain pouch at her belt, where Clerk Anders's spare office keys clicked against her pocket watch.
+She touched the plain pouch at her belt, where Clerk Anders's spare office keys clinked softly against her pocket watch.
 
-**Yuurei:** "The moment Veyr's restored Assembly sits in open hall, I will walk to the Speaker's table, lay down the Iron Seal of the Chancellery, and resign for good. Then I will stand under oath before Henrik, the Assembly, and every foreign observer, and testify publicly to every single line I traded on December fourteenth."
+**Yuurei:** "The moment Veyr's restored Assembly meets in open hall, I'll walk up to the Speaker's table, lay down the Iron Seal of the Chancellery, and resign for good. Then I'll stand under oath in front of Henrik, the Assembly, and every foreign observer, and testify publicly to every single line I traded on December fourteenth."
 
-Spray hissed across the lantern glass. Shock broke briefly through Yuuko's bitterness.
+Fine spray hissed across the warm lantern glass. Genuine shock broke for a moment through Yuuko's bitterness.
 
-**Yuuko:** "Putting Crossing Seven into Ironhaven's public record under oath? Durn's remnants will scream treason. Even Henrik's moderates will bar you from public life."
+**Yuuko:** "Putting Crossing Seven into Ironhaven's public record under oath? Durn's remaining supporters will scream treason. Even Henrik's moderates will bar you from public life forever."
 
 **Yuurei:** "They should. Anyone who trades neutral crews in the dark has no business holding a Chancellery seal in daylight."
 
-She turned her unguarded gaze straight to Queen Yuuka.
+She turned her open, unguarded gaze straight to Queen Yuuka.
 
-**Yuurei:** "Four crowns spent fifteen years burying Lantern Haven because men like Takeda believed ugly secrets kept the sea quiet. If I keep my title after *Pearl Finch*, this Charter starts with the same rot under its planks. When Amahara and Thalassia ask who answers for fourteen degrees, twenty-two minutes East, you will have my sworn testimony in daylight."
+**Yuurei:** "Four crowns spent fifteen years burying Lantern Haven because men like Takeda convinced themselves ugly secrets kept the sea quiet. If I keep my title after *Pearl Finch*, this Charter starts with the exact same rot under its planks. When Amahara and Thalassia ask who answers for fourteen degrees, twenty-two minutes East, you'll have my sworn testimony in daylight."
 
-Wind whipped Yuuka's hood back, blowing wet hair across her cheek. She glanced toward Whitecliff's cliffs before turning back, December's wound raw behind her eyes.
+A cold gust whipped Yuuka's hood back, blowing wet hair across her cheek. She glanced toward Whitecliff's dark cliffs before looking back, December's wound still raw behind her eyes.
 
-**Yuuka:** "When Yuuri read Takeda's confession in Hoshizora, the sharpest cut was not learning he reached Beacon Isle late. It was realizing he smiled over morning tea for fifteen years while locking the truth in a cedar chest to spare me."
+**Yuuka:** "When Yuuri read Takeda's confession in Hoshizora, learning he reached Beacon Isle too late hurt badly enough. Realizing he smiled over morning tea for fifteen years while locking that truth inside a cedar chest to spare me cut even deeper."
 
-Yuuka stepped half a pace closer, voice low over the swell.
+Yuuka stepped half a pace closer, keeping her voice low above the rolling water.
 
-**Yuuka:** "I cannot forgive you tonight, Yuurei. Back in Sora Bay, I still have to look Kenzo's wife in the eye and stand beside Renji's father at the sea-shrine. That scar does not close because you lay down the Iron Seal."
+**Yuuka:** "I can't forgive you tonight, Yuurei. Back in Sora Bay, I still have to look Kenzo's wife in the eye and stand beside Renji's father at the sea shrine. That scar won't close just because you lay down the Iron Seal."
 
-**Yuurei:** "I know, Your Majesty. I would not trust a quick pardon."
+**Yuurei:** "I know, Your Majesty. I wouldn't trust a quick pardon."
 
-**Yuuko:** "Good, because you are not getting one from me either."
+**Yuuko:** "Good, because you aren't getting one from me either."
 
-Yuuko exhaled into the salt wind, a fraction of stiffness easing from her shoulders.
+Yuuko breathed out slowly into the salt wind, a tiny fraction of stiffness easing from her shoulders.
 
-**Yuuko:** "Twelve graves do not vanish under sworn ink. Still, if you stand in Ironhaven's hall under oath and put fourteen degrees, twenty-two minutes East onto the public ledger, nobody in Solmere or Veloria can claim this charter only punishes losers. Most chancellors would burn their notebooks and run."
+**Yuuko:** "Twelve graves don't disappear under sworn ink. Still, if you stand in Ironhaven's hall under oath and put fourteen degrees, twenty-two minutes East onto the public ledger, nobody in Solmere or Veloria can claim this Charter only punishes the losers. Most chancellors would burn their notebooks and run."
 
 Yuuka held Yuurei's eyes steadily beneath the swaying lamp.
 
-**Yuuka:** "Owning the truth in daylight is the only bridge left to build between us, Yuurei. Break Durn's grip on Henrik and stay alive until the Assembly opens. We still have Beacon Isle to settle before spring."
+**Yuuka:** "Owning the truth in daylight is the only bridge left between us, Yuurei. Break Durn's grip on Henrik and stay alive until the Assembly opens. We still have Beacon Isle to settle before spring."
 
-A stark steadiness settled beneath Yuurei's ribs. She bowed once to both women, answering plainly for her own wake.
+A quiet, firm steadiness settled beneath Yuurei's ribs. She bowed once to both women, answering plainly for the wake she had left behind.
 
 **Yuurei:** "Fair winds to Hoshizora and Veloria. Tell L.A.N.G.L.E.Y. to keep her brass dry for Beacon Isle."
 
-*Below the starboard chains, a bosun's pipe trilled twice softly as Gray Gull's gig bumped oak fenders against the hull.*
+*Down along the right side of the hull, a sailor's whistle gave two soft chirps as Gray Gull's rowboat bumped wooden bumpers against the planks.*
 
-Yuurei stepped through the gangway and swung down the wet rope ladder, dropping onto the thwarts beside Holm as spray stung her knuckles.
+Yuurei stepped through the side opening and swung down the wet rope ladder, dropping onto the wooden bench beside Holm as cold spray stung her knuckles.
 
-**Holm:** "All clear aft, Lady Yuurei?"
+**Holm:** "All clear up there, Lady Yuurei?"
 
-**Yuurei:** "All clear, Councilor. Give way."
+**Yuurei:** "All clear, Councilor. Push off."
 
-Six oars bit the dark swell together. Looking back once, Yuurei watched two hooded silhouettes motionless beside *Albatross*'s yellow stern lamp beneath the snapping white truce flag, fading into winter mist as the boat pulled north toward Ironhaven's cliffs.
+Six oars bit into the dark rolling waves together. Looking back once, Yuurei watched two hooded figures standing motionless beside *Albatross*'s yellow back lamp under the snapping white truce flag, slowly fading into winter mist as the boat pulled north toward Ironhaven's cliffs.
