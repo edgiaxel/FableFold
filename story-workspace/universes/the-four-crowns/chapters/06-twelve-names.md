@@ -2,6 +2,10 @@
 
 ### Evening, Port Aurelia Admiralty Quarters
 
+```fablefold-scene
+{"mood": "interior", "label": "Port Aurelia Admiralty Quarters", "effect": "none"}
+```
+
 Cold October fog pressed tight against the tall glass windows of Port Aurelia's Admiralty quarters. Through the damp cracks came the sharp salt smell of Red Spire Gulf and the sour coal smoke of the royal shipyards.
 
 Inside, two heavy sea-chests stood open on the clean pine floorboards beside a neat stack of brass-trimmed message tubes.
@@ -88,6 +92,21 @@ Finally, she read the three names printed beneath Veyr's iron seal.
 
 *Grand Chancellor Yuurei. Marshal of Naval Marines Yuusha, commanding VDN Stormhound. Commander Yuuki, Northern Fleet liaison, outer anchorage.*
 
+```fablefold-document
+{
+  "title": "Whitecliff Confirmed Envoy List",
+  "subtitle": "Circulated by Whitecliff Harbor Neutral Office",
+  "seal": "Whitecliff Port Registry",
+  "date": "October, Year 412",
+  "lines": [
+    "Solvara (aboard HIS Sovereign Sun): High Admiral Yuuna, Imperial Intelligence Director Yuume, Naval Logistics Minister Yuusei.",
+    "Amahara: Queen Yuuka, Lady Yuuri (Keeper of the Palace Archives), Royal Maritime Warden Yuunagi (commanding KMS Sea Pine).",
+    "Thalassia: First Consul Yuumi, Foreign Chancellor Yuuko, Grand Commodore Yuura (commanding TRV Silver Tern).",
+    "Veyr: Grand Chancellor Yuurei, Marshal of Naval Marines Yuusha (commanding VDN Stormhound), Commander Yuuki (Northern Fleet liaison, outer anchorage)."
+  ]
+}
+```
+
 Neither woman made a sound. In the iron fireplace, the glowing coals settled with a soft hiss.
 
 Yuuna stared at the ink until the letters seemed to blur against the cream paper. She had seen Queen Yuuka's name and First Consul Yuumi's name separately in foreign newspapers for years, always tucked behind royal titles and national flags like distant weather reports. Seeing all twelve stacked side by side on a single sheet hit like a bucket of cold seawater poured straight down her spine.
@@ -141,6 +160,10 @@ Yuume folded the cream envoy list into four exact squares and tucked it deep ins
 ---
 
 ### Late Night, Consular Palace, Veloria
+
+```fablefold-scene
+{"mood": "night", "label": "Consular Palace at Midnight", "effect": "none"}
+```
 
 Lantern light from the Grand Canal rippled in pale gold waves across the smooth ceiling of the First Consul's bedroom. Down below the tall arched windows, midnight water lapped softly against marble steps while shipyard bells chimed the half-hour from the Arsenale.
 
@@ -266,6 +289,10 @@ A brief, honest smile touched Yuumi's mouth before her calm consular mask settle
 
 ### Night, Cabin of VDN Ironbreaker, Frostgate Sound
 
+```fablefold-scene
+{"mood": "storm", "label": "Sleet Off Frostgate Sound", "effect": "none"}
+```
+
 Cold wind howled off the rocky cliffs of Frostgate Sound, rattling the heavy mast ropes of VDN *Ironbreaker* and throwing sharp sleet against her back cabin windows.
 
 Inside the main cabin, a single brass hanging lamp swung steadily over the oak chart table. Its warm yellow light washed across plain iron-gray wooden walls with no gold trim and no painted portraits anywhere.
@@ -373,6 +400,10 @@ Heavy boots clattered up the cabin ladder, followed by the sharp trill of the bo
 ---
 
 ### Midnight, Sealed Scroll Vaults, Cedar Palace, Hoshizora
+
+```fablefold-scene
+{"mood": "interior", "label": "Cedar Palace Scroll Vaults", "effect": "none"}
+```
 
 Midnight rain whispered through the wet pine trees outside Cedar Palace, dripping off curved tiled roofs onto mossy stone lanterns.
 
@@ -505,6 +536,28 @@ There were no treaties and no political orders. Just a simple watch-roll dated *
 *Yuura. Yuuri.*
 
 Below the last name sat three faded words in the same careful hand: *Keep the light.*
+
+```fablefold-scene
+{"mood": "interior", "label": "Twelve Names in Yellow Lamplight", "effect": "glow"}
+```
+
+```fablefold-document
+{
+  "title": "Watch-Roll of Lantern Haven",
+  "subtitle": "Inked on salt-faded linen in the hand of Mara Veylen",
+  "seal": "Four-Pointed Brass Compass Star",
+  "date": "Autumn, Year 397",
+  "lines": [
+    "Twelve childhood names written in order of age beside tiny inked star marks:",
+    "Yuuka, Yuurei",
+    "Yuuna, Yuunagi, Yuusha",
+    "Yuusei, Yuumi, Yuuki",
+    "Yuume, Yuuko",
+    "Yuura, Yuuri",
+    "Closing line: Keep the light."
+  ]
+}
+```
 
 Neither woman spoke for a long time. Down in the dry stone quiet beneath Cedar Palace, the brass oil lamp burned steady and warm over twelve names and one salt-worn compass star.
 

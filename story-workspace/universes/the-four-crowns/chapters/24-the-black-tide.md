@@ -2,6 +2,10 @@
 
 ### Evening, The Slate Wing, Solmere
 
+```fablefold-scene
+{"mood": "interior", "label": "Stolen Dispatches in the Slate Wing", "effect": "none"}
+```
+
 January sleet tapped against the iron grates overhead, sending thin trails of meltwater down the limestone walls of the Slate Wing.
 
 Imperial Intelligence Director Yuume shut her vault door and slid the brass lock home. Her wool cloak smelled of wet horsehair and four days of salt spray from the fast boat run out of Salt Arch.
@@ -69,6 +73,20 @@ Yuume read the final line twice, eyes narrowing.
 **Yuume:** "Aldric only sees the papers Vane's secretaries leave beside his pillow. Look under the map numbers."
 
 Boxed in black ink sat a meeting point thirty leagues, nearly ninety miles, west of Beacon Isle in the middle of the Pearl Current. Stamped beside it were two short code labels Yuume had last seen on a dead smuggler's slip at Whitecliff: *THA-B* and *VEY-M*.
+
+```fablefold-document
+{
+  "title": "Cinder Point Emergency Sailing Order",
+  "subtitle": "Recovered Privy Directive and South Slip Cargo Sheet",
+  "seal": "Three Crossed Spears Under Iron Crown",
+  "date": "January 21, Year 413",
+  "lines": [
+    "HIS Red Bastion (80 guns), three hardline frigates, and four stripped trade hulls loaded with three hundred barrels of pine pitch, tar-soaked rope, and slow-burning fuses ordered to sail under Rear Admiral Marcus Holt.",
+    "Once clear of Red Spire Shoals, every ship lowers the imperial red flag and paints its whole hull dull tar-black at sea.",
+    "Rendezvous boxed in black ink: thirty leagues (nearly ninety miles) west of Beacon Isle in the Pearl Current. Registry marks: THA-B and VEY-M."
+  ]
+}
+```
 
 **Finch:** "Those aren't Solvaran fleet marks, Director."
 
@@ -146,6 +164,10 @@ As Yuusei vanished back into the sleet, Yuume dipped her pen and wrote the warni
 
 ### Dawn, Frostgate Sound
 
+```fablefold-scene
+{"mood": "dawn", "label": "Battered Fishing Boat at Frostgate", "effect": "none"}
+```
+
 Thin white frost coated the pine side walls of VDN *Ironbreaker*, crunching under Commander Yuuki's sea boots as pale gray winter dawn broke over Frostgate Sound.
 
 About a hundred yards off her back left side, the fifty-gun VDN *Frostwatch* rode quietly at anchor, sails tied up against frozen wooden beams, an extra turn-rope rigged to swing her cannons fast. Beyond Ironhaven's granite sea walls rose the stacked stone shore forts where High General Rurik Durn's regiments watched Yuuki's loyal northern ships across two hundred yards of cold, rough water.
@@ -193,6 +215,19 @@ Jorik pulled a damp square of heavy printed paper from his vest, pierced near th
 Four narrow columns stood printed in black block type: Solvaran, Amaharan, Thalassian, and Veyr, under a stark carved ink stamp of a crossed anchor pinned beneath an iron bar. Yuuki read the Veyr column aloud, voice dry as frost.
 
 **Yuuki:** "'The Pearl Current and Beacon Isle's stone pier are closed by the Black Tide. Every grain lane into Solmere, Hoshizora, Veloria, and Ironhaven stays sealed until all four capitals surrender their reform ministers and sign a renewed military sea deal. Refuse, and every harbor starves through spring.'"
+
+```fablefold-document
+{
+  "title": "Proclamation of the Black Tide",
+  "subtitle": "Four-Language Broadsheet Spiked to Cairn Wren's Mast",
+  "seal": "Crossed Anchor Pinned Beneath an Iron Bar",
+  "lines": [
+    "Printed in four narrow columns: Solvaran, Amaharan, Thalassian, and Veyr.",
+    "The Pearl Current and Beacon Isle's stone pier are closed by the Black Tide.",
+    "Every grain lane into Solmere, Hoshizora, Veloria, and Ironhaven stays sealed until all four capitals surrender their reform ministers and sign a renewed military sea deal. Refuse, and every harbor starves through spring."
+  ]
+}
+```
 
 Soren let out a slow breath, every trace of dry humor gone.
 
@@ -245,6 +280,10 @@ Soren gave a tight, grim grin.
 ---
 
 ### Dusk, Kuroshio Watch, Aoi Chain
+
+```fablefold-scene
+{"mood": "sunset", "label": "Dusk Over Kuroshio Watch", "effect": "none"}
+```
 
 Cold February dusk turned the western sea dark purple as thin smudges of black smoke drifted far past the horizon of the Aoi Chain.
 
@@ -333,6 +372,10 @@ She lifted two shuttered brass signal lanterns from the bench and checked their 
 **Yuunagi:** "Keep your boats well clear of heavy cannons, Mina. I want Sora Bay's families alive for spring."
 
 Yuunagi carried both brass lanterns onto the windy stone wall of Kuroshio Watch, Daichi close at her shoulder. Full night claimed the Aoi Chain. Far west, cold winter stars hung over the faint memory of pitch smoke.
+
+```fablefold-scene
+{"mood": "night", "label": "Twin Green Flames at Kuroshio", "effect": "glow"}
+```
 
 Outside Goro's Gut, the two fast neutral courier boats rocked under shortened sails, crews watching the fortress signal pole.
 

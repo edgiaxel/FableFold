@@ -115,6 +115,7 @@ Fablefold renders chapter Markdown safely with distinct visual styling for narra
   - *Standard prose dialogue* when a universe explicitly specifies `literary-prose`.
 - **Standalone Action Beats:** Short italicized single-paragraph physical beats (`*He closed his brass case and looked out over the water.*`), used naturally and sparingly.
 - **Scene Breaks:** Standard Markdown horizontal rule (`---`).
+- **Immersive Story Components:** Fablefold supports optional interactive fenced blocks (`fablefold-scene`, `fablefold-document`, `fablefold-diagram`) rendered in Immersive mode (and cleanly skipped or flattened in Classic mode), alongside a universe-level `COMPANION_DATA.json` file for spoiler-gated maps, character webs, and clue logs. Follow [`IMMERSIVE_COMPONENTS.md`](./IMMERSIVE_COMPONENTS.md) for JSON schemas, strict chapter-gating rules, and reusable component patterns across any story or genre.
 - **Prohibited Markup:** Never embed raw HTML (`<div>`, `<script>`, `<span>`), `javascript:`/`data:` URLs, or unverified external images.
 
 ---

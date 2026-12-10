@@ -2,6 +2,10 @@
 
 ### Morning, October 26, Octagonal Treaty Hall, Whitecliff
 
+```fablefold-scene
+{"mood": "interior", "label": "Octagonal Treaty Hall", "effect": "none"}
+```
+
 Cold sea wind blew through the tall arched windows of the Octagonal Treaty Hall. It carried the smell of wet pine tar and burnt plaster up from the courtyard below.
 
 Outside, carpenters hammered cedar boards over the blackened archive window. Inside, the big eight-sided mahogany table sat polished and ready, though faint smoke still hung in the air.
@@ -104,6 +108,10 @@ Chairs scraped against limestone as the delegations rose into four careful clust
 
 ### Afternoon Break, Limestone Arches, Whitecliff
 
+```fablefold-scene
+{"mood": "day", "label": "Sunlit Limestone Arches", "effect": "none"}
+```
+
 Weak autumn sunlight warmed the pale stone arches along the south walkway above Whitecliff Bay. Past the white truce buoys swung four warships: *Sovereign Sun*, *Ironbreaker*, *Silver Tern*, and *Sea Pine*.
 
 Queen Yuuka stepped into the salty breeze with a porcelain cup of clear tea. Yuuri had stayed inside to check on Falk's injured guard with the town healer.
@@ -160,6 +168,20 @@ Yuuko stopped under the arch. Seeing Yuuka walk up, Yuusei nodded briskly and fl
 
 **Yuusei:** "At twenty-four percent, honest captains quit carrying wheat altogether. If autumn grain misses the November winds by three weeks, Solmere's southern mills run bare by January, Ironhaven's granaries hit bare floorboards before thaw, Veloria's dock parishes riot over bread, and Amahara's outer islands pay triple for barley meal. Fear alone will starve four coastlines before spring."
 
+```fablefold-document
+{
+  "title": "Autumn Grain & Insurance Tally",
+  "subtitle": "Rough dockyard notes kept by Naval Logistics Minister Yuusei",
+  "seal": "Logistics Working Sheet",
+  "date": "October 26, Year 412",
+  "lines": [
+    "Southern grain vessels running 11 days late; two Thalassian cargo ships anchored at Salt Arch rather than pay 22 percent war insurance.",
+    "House Valen brokers in Veloria quoting 24 percent insurance north of Sable Shoals.",
+    "Three-week delay beyond November winds empties Solmere mills by January, drains Ironhaven granaries before thaw, risks Veloria dock bread riots, and triples barley prices on Amahara's outer islands."
+  ]
+}
+```
+
 A cold knot tightened under Yuuka's ribs. Amahara's outer islands already lived lean after a wet summer.
 
 **Yuuko:** "Did your Admiralty Board see these numbers?"
@@ -208,6 +230,10 @@ Yuurei nodded politely and walked beside them back toward the doors. For the fir
 
 ### Late Afternoon, October 29, Octagonal Treaty Hall and West Archway
 
+```fablefold-scene
+{"mood": "interior", "label": "Signing the Maritime Standstill", "effect": "none"}
+```
+
 Three days of hard bargaining ended under steady rain tapping against the arched windows of the Octagonal Treaty Hall. Whale-oil lamps threw warm golden light over ink-stained parchment and four exhausted delegations.
 
 Grand Chancellor Yuurei sat straight at Veyr's bench while Alderman Falk read the final clean copy aloud. Inside her coat pocket rested her black leather notebook, its back flap holding two hidden papers: the salt-stained Lantern Haven map from Ironhaven, and a fresh parchment key for the watermarked three-nation convoy schedules.
@@ -234,6 +260,20 @@ Before the benches broke up, Willem slid an unmarked blue-linen folder along the
 
 The Thirty-Day Maritime Standstill was signed. Nobody clapped. Four crowns had bought thirty days of quiet while keeping every deeper suspicion intact.
 
+```fablefold-document
+{
+  "title": "The Thirty-Day Maritime Standstill",
+  "subtitle": "Signed by Queen Yuuka, First Consul Yuumi, High Admiral Yuuna, and Grand Chancellor Yuurei",
+  "seal": "Four-Crown Truce Wax",
+  "date": "October 29, Year 412",
+  "lines": [
+    "Article One: For 30 calendar days starting at midnight on October 30, Year 412, all four crowns suspend one-sided boarding searches against flagged trade and fishing ships across the Pearl Current and surrounding islands.",
+    "Article Two: Heavy warships of 50 guns or more remain clear of the central Pearl Current lane and outer reefs.",
+    "Article Three: All four powers approve a neutral Whitecliff inquiry, placing certified copies of Martin Hale's and Callum Gray's sworn statements, the White Heron ship log, and the salvaged bronze cannonball with the Whitecliff Maritime Library."
+  ]
+}
+```
+
 Falk rolled the treaty into a brass tube. At the doorway, L.A.N.G.L.E.Y. accepted it with crisp clicking joints, her shuttered amber glass eyes pausing briefly on Yuurei.
 
 **LANGLEY:** "Thirty days. How generous. I'll file it beside the previous four standstills in Vault Three. Two lasted nineteen days, one lasted twenty-four, and the fourth caught fire before the wax cooled."
@@ -245,6 +285,10 @@ Falk winced. Yuusha muffled a dry laugh behind her glove, earning a flat look fr
 **LANGLEY:** "Bookkeeping is duller than cheer, Grand Chancellor, and far more accurate. Watch the wet stones on your way down."
 
 L.A.N.G.L.E.Y. turned down the hall toward the Library, her steady clockwork tick fading under the rain.
+
+```fablefold-scene
+{"mood": "tension", "label": "Rain Under the West Arch", "effect": "none"}
+```
 
 Outside in the wet courtyard, clerks hurried toward harbor boats. Yuurei paused under the covered west archway with Yuuki and Yuusha.
 

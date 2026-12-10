@@ -2,6 +2,10 @@
 
 ### Afternoon, Whitecliff Treaty Hall Courtyard
 
+```fablefold-scene
+{"mood": "day", "label": "Treaty Hall Courtyard", "effect": "none"}
+```
+
 By early afternoon on October twenty-fourth, a cool sea wind snapped the blue-and-white flags above the stone courtyard of Whitecliff Neutral Port.
 
 Queen Yuuka paused under the western arch and looked over the bay. Inside the harbor markers floated three diplomatic ships and *Sovereign Sun*'s red royal boat, all flying white truce flags. Past the markers, four heavy warships swung at anchor.
@@ -110,6 +114,10 @@ Yuunagi nodded back just as steadily, careful and respectful.
 
 ### Late Afternoon, Treaty Hall Terrace
 
+```fablefold-scene
+{"mood": "sunset", "label": "Shadows Along the Terrace", "effect": "none"}
+```
+
 High Admiral Yuuna hated marble courtyards as much as silk neckties.
 
 At the terrace overlooking the bay, she watched HIS *Sovereign Sun* tug at her anchor chain beyond the harbor markers. Two hundred seventy-seven Solvaran sailors had drowned with *Vanguard Spire*, and Lord Vane had written Contingency Order Forty-Seven before the wreck cooled.
@@ -195,6 +203,10 @@ Behind them, Alderman Falk rang a brass handbell, calling the delegations inside
 ---
 
 ### Evening, Whitecliff Maritime Library Alcove
+
+```fablefold-scene
+{"mood": "interior", "label": "Whitecliff Maritime Library", "effect": "none"}
+```
 
 Supper tasted of roasted sea bass, dry wine, and stiff silence.
 
@@ -296,6 +308,10 @@ Two sharp knocks hit the cedar doors as Willem called out that the night watch w
 
 ### Midnight, Whitecliff Treaty House and Harbor Pier
 
+```fablefold-scene
+{"mood": "night", "label": "Fog Over the Treaty House", "effect": "none"}
+```
+
 By midnight, thick white fog rolled up from Whitecliff Bay, hiding the warships and blurring courtyard lanterns into orange halos.
 
 Yuuna paced the covered upper walkway, coat unbuttoned and sword buckled at her waist. L.A.N.G.L.E.Y.'s warning about burning chart rooms sat cold in her stomach.
@@ -313,6 +329,10 @@ A faint hiss split the air above the slate roof. Yuuna snapped her head up as tw
 **Yuuna:** "Fire-pots! Down! Get back!"
 
 Yuuna leaped over the railing onto the side stairs as the first clay jar smashed through the archive window. A roaring *whump* shook the stone, blasting orange flame and black pine-pitch smoke across the yard and knocking the nearest watchman flat.
+
+```fablefold-scene
+{"mood": "tension", "label": "Archive Wing Under Attack", "effect": "rumble"}
+```
 
 Half a heartbeat later, the second fire-pot spun toward the archway where Yuumi and Yuuka stood. Yuumi caught the spark, grabbed Yuuka's sleeve, and yanked her behind a stone pillar as the jar burst four feet away.
 

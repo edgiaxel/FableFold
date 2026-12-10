@@ -2,6 +2,10 @@
 
 ### Morning, Central Nacrean Waters
 
+```fablefold-scene
+{"mood": "day", "label": "Rendezvous West of Whitecliff", "effect": "none"}
+```
+
 November eighth broke gray and damp, three days' sail west of Whitecliff Neutral Port.
 
 TRV *Silver Tern* leaned into the rough waves under her upper sails, throwing cold spray past her front bronze cannons. Four hundred yards away on her sheltered side sailed VDN *Stormhound*, thirty-four guns of dark northern pine riding heavy through the water. Neither ship flew a truce flag, yet they moved together like two rival hunting dogs forced onto one leash.
@@ -138,6 +142,10 @@ Watching the rowboat pull back across the gray waves, Yuura felt cold tension se
 
 ### Midday, Gullsrest Harbor
 
+```fablefold-scene
+{"mood": "default", "label": "Quiet Oars Into Gullsrest Fog", "effect": "none"}
+```
+
 Inside the fog wall, the sea turned pale as milk.
 
 Marshal Yuusha knelt near the front of *Stormhound*'s longboat, mist beading on her eyebrows. Eight Veyr Marines pulled silent strokes through grease-wrapped oar rings while Sergeant Bram Halvorsen steered at the back with a pocket compass.
@@ -188,6 +196,10 @@ Wooden crates stood stacked with smeared Velorian dock marks. One pried-open lid
 
 **Vico:** "Wait, Commodore. Listen."
 
+```fablefold-scene
+{"mood": "tension", "label": "Raiders Slip the Western Gap", "effect": "none"}
+```
+
 A low wet rattle rolled from the western mist.
 
 Yuusha froze, hand dropping to her sword handle. Beyond the seawall's outer tip, where a narrow sea gap cut through black rocks, a gust off the cliffs tore the fog open for three heartbeats.
@@ -228,6 +240,58 @@ Beside Yuusha, Yuura struck flint to a waxed signal flare tube. She thrust the s
 
 Fog closed back over the rocky gap. Both shallow-bottomed raiders rode the fast four-knot current into thick mist while *Silver Tern* and *Stormhound*, needing twice as much water depth, sailed blind past the outer jagged rocks. Two muffled warning booms rolled in from out at sea, yet the dark sails were already gone.
 
+```fablefold-diagram
+{
+  "title": "Gullsrest Harbor Escape",
+  "caption": "Why two shallow raiders slipped clear while the deep-draft warships waited outside the fog.",
+  "kind": "tactical",
+  "nodes": [
+    {
+      "id": "warships",
+      "label": "Outer Warships",
+      "x": 20,
+      "y": 78,
+      "detail": "Silver Tern upwind of the rocky point and Stormhound south of the ledge, unable to enter at dead low tide."
+    },
+    {
+      "id": "mouth",
+      "label": "Harbor Mouth",
+      "x": 45,
+      "y": 66,
+      "detail": "Kelp-slick black cliffs pinched to two pistol shots wide where fourteen wrapped oars slipped inside."
+    },
+    {
+      "id": "seawall",
+      "label": "Repair Beach",
+      "x": 74,
+      "y": 52,
+      "detail": "Hidden pebble shore behind a crumbling seawall holding tar pots, red and teal paint, and bronze cannonballs."
+    },
+    {
+      "id": "raiders",
+      "label": "Two Dark Raiders",
+      "x": 26,
+      "y": 24,
+      "kind": "hazard",
+      "detail": "Black Cormorant and Salt Ghost cutting lines to ride the four-knot outgoing tide through the western rock gap."
+    },
+    {
+      "id": "sheds",
+      "label": "Salt Sheds",
+      "x": 80,
+      "y": 22,
+      "detail": "Shuttered coastal sheds backed against mist-covered volcanic cliffs and goat paths."
+    }
+  ],
+  "links": [
+    { "from": "warships", "to": "mouth", "label": "Wrapped oars", "dashed": true },
+    { "from": "mouth", "to": "seawall", "label": "Hidden cove", "dashed": true },
+    { "from": "seawall", "to": "raiders", "label": "Western gap", "dashed": false },
+    { "from": "raiders", "to": "warships", "label": "4-kt tide", "dashed": true }
+  ]
+}
+```
+
 **Beppo:** "They slipped right out!"
 
 **Yuura:** "Watch the sheds! Someone's moving!"
@@ -255,6 +319,10 @@ Yuusha spun and ran back as bright tar-fire climbed up the cedar doorframe.
 ---
 
 ### Afternoon, The Ruined Salt Sheds
+
+```fablefold-scene
+{"mood": "interior", "label": "Inside the Charred Salt Shed", "effect": "none"}
+```
 
 Smoke stung Yuura's throat before she reached the shed steps.
 
@@ -363,6 +431,20 @@ Yuura unfolded the brittle, half-burned account sheets. Fire had eaten the right
 Red-ink payment stamps across three pages drew credit straight from Veloria's canals.
 
 **Yuura:** "*Red Gull Recovery*. And *Meridien Marine*."
+
+```fablefold-document
+{
+  "title": "Burned Gullsrest Yard Bills",
+  "subtitle": "Recovered from Hearth Ash",
+  "seal": "Velorian Red-Ink Canal Credit Stamps",
+  "date": "August to October, Year 412",
+  "lines": [
+    "Right edges charred away by fire; left account columns remain legible.",
+    "Recorded outlays: hull timber for Black Cormorant and Salt Ghost, iron tar pots, forty kegs of gunpowder, salvaged bronze cannonballs, and shore repair wages.",
+    "Payment stamps across three pages draw credit through Velorian canal firms Red Gull Recovery and Meridien Marine."
+  ]
+}
+```
 
 **Yuusha:** "Thalassian salvage companies?"
 

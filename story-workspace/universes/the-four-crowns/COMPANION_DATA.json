@@ -1,10 +1,14 @@
 {
   "map": {
     "title": "The Nacrean Ocean",
-    "subtitle": "Unlocked ports and sea lanes up to your current chapter.",
+    "subtitle": "Unlocked ports, straits, and sea lanes up to your current chapter.",
     "terrainPaths": [
       {
         "d": "M 8 18 Q 22 14 34 25 L 36 42 Q 20 48 8 42 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 36 8 Q 49 5 64 11 L 62 20 Q 48 22 36 17 Z",
         "kind": "land"
       },
       {
@@ -29,7 +33,17 @@
         "unlockChapter": 1,
         "kind": "sea",
         "faction": "Open Trade Route",
-        "summary": "The warm clockwise ocean highway connecting the maritime powers. Trade ships normally greet each other here, though tensions have stopped friendly hails."
+        "summary": "The warm clockwise ocean highway connecting the maritime powers. Trade ships normally greet each other here, though tensions have stopped friendly hails.",
+        "updates": [
+          {
+            "chapter": 16,
+            "summary": "War clouds close the central lanes after heavy broadsides erupt across the shoals in morning storm fog."
+          },
+          {
+            "chapter": 32,
+            "summary": "Reopened as a treaty-protected open sea highway under the Charter of the Open Current."
+          }
+        ]
       },
       {
         "id": "sable-shoals",
@@ -44,6 +58,10 @@
           {
             "chapter": 2,
             "summary": "Solvaran patrol boats from Cinder Point searched these rocks on September 30 and recovered burned oak planks holding antique bronze shot."
+          },
+          {
+            "chapter": 16,
+            "summary": "Site of the November battle where Yuuna's Solvaran squadron and Yuura's Thalassian frigates collide in blind storm fog before realizing who they are fighting."
           }
         ]
       },
@@ -60,6 +78,10 @@
           {
             "chapter": 2,
             "summary": "Named in Solvara's secret Contingency Order Forty-Seven as the target for a possible October blockade staging from Cinder Point."
+          },
+          {
+            "chapter": 22,
+            "summary": "Hidden stone cave anchorage beneath Salt Arch hosts the midnight reunion where the four brass cylinders reveal Mara Veylen's truth."
           }
         ]
       },
@@ -71,7 +93,17 @@
         "unlockChapter": 1,
         "kind": "port",
         "faction": "Thalassian Republic",
-        "summary": "Thalassia's naval port and old foundry town. Home base for Silver Tern and First Consul Yuumi's naval leadership."
+        "summary": "Thalassia's naval port and old foundry town. Home base for Silver Tern and First Consul Yuumi's naval leadership.",
+        "updates": [
+          {
+            "chapter": 14,
+            "summary": "Patrician-backed harbor seizures choke outer-lagoon fishing boats until Yuumi intervenes at the anchorage."
+          },
+          {
+            "chapter": 31,
+            "summary": "Foundry docks shift from wartime hull repairs back to open merchant shipping after the truce."
+          }
+        ]
       },
       {
         "id": "port-aurelia",
@@ -81,7 +113,21 @@
         "unlockChapter": 2,
         "kind": "port",
         "faction": "Solvaran Empire",
-        "summary": "Solvara's main walled drydocks on Red Spire Gulf. Where Sovereign Sun is under repair and Minister Yuusei tracks naval timber, rope, and gunpowder supplies."
+        "summary": "Solvara's main walled drydocks on Red Spire Gulf. Where Sovereign Sun is under repair and Minister Yuusei tracks naval timber, rope, and gunpowder supplies.",
+        "updates": [
+          {
+            "chapter": 13,
+            "summary": "Yuusei exposes contractor fraud involving rusted iron hull bolts and quietly audits powder ledgers across the yards."
+          },
+          {
+            "chapter": 21,
+            "summary": "During the Longest Night, Yuusei stalls rogue powder barges at the wharves to delay Holt's strike force."
+          },
+          {
+            "chapter": 31,
+            "summary": "Admiralty docks stand down wartime requisitions and assist Amaharan and neutral relief shipping."
+          }
+        ]
       },
       {
         "id": "solmere",
@@ -91,7 +137,13 @@
         "unlockChapter": 2,
         "kind": "capital",
         "faction": "Solvaran Empire",
-        "summary": "White limestone imperial capital overlooking Red Spire Gulf. Seat of Emperor Aldric V, Lord Cassian Vane's Privy Council, and the underground Slate Wing."
+        "summary": "White limestone imperial capital overlooking Red Spire Gulf. Seat of Emperor Aldric V, Lord Cassian Vane's Privy Council, and the underground Slate Wing.",
+        "updates": [
+          {
+            "chapter": 27,
+            "summary": "In the Crimson Gallery, Emperor Aldric V confronts Lord Vane's pre-stamped war decrees and revokes unchecked Privy Council mobilization."
+          }
+        ]
       },
       {
         "id": "cinder-point",
@@ -104,44 +156,210 @@
         "summary": "Forward Solvaran naval station between Port Aurelia and the open ocean. Sent the urgent October dispatch claiming Thalassia attacked Vanguard Spire."
       },
       {
-        "id": "uncharted-east",
-        "name": "Eastern Island Realm",
+        "id": "hoshizora",
+        "name": "Hoshizora",
         "x": 81,
-        "y": 33,
+        "y": 32,
         "unlockChapter": 3,
         "kind": "capital",
-        "summary": "Details unlock once you reach Chapter 3.",
-        "lockedLabel": "Uncharted Eastern Isles"
+        "faction": "Kingdom of Amahara",
+        "summary": "Island capital of Amahara on Great Koto Island. Home to Queen Yuuka's Cedar Palace, Yuuri's infirmary, and the Sealed Scroll Vaults.",
+        "lockedLabel": "Uncharted Eastern Isles",
+        "updates": [
+          {
+            "chapter": 12,
+            "summary": "Inside the Sealed Scroll Vaults, Yuuri discovers Lord Regent Takeda's concealed Year 408 Estate Transfer ledger."
+          },
+          {
+            "chapter": 31,
+            "summary": "Queen Yuuka opens the Cedar Palace archives publicly to build lasting peace with all four maritime neighbors."
+          }
+        ]
       },
       {
-        "id": "uncharted-south",
-        "name": "Southern Republic Capital",
+        "id": "kuroshio-watch",
+        "name": "Kuroshio Watch",
+        "x": 88,
+        "y": 43,
+        "unlockChapter": 3,
+        "kind": "port",
+        "faction": "Kingdom of Amahara",
+        "summary": "Clifftop coastal fortress guarding Amahara's eastern reef currents and outer island approach under Maritime Warden Yuunagi.",
+        "lockedLabel": "Uncharted Eastern Headland",
+        "updates": [
+          {
+            "chapter": 24,
+            "summary": "Signal lanterns flash warning of a hostile joint fleet sweeping south toward the central islands."
+          }
+        ]
+      },
+      {
+        "id": "veloria",
+        "name": "Veloria",
         "x": 54,
         "y": 81,
         "unlockChapter": 4,
         "kind": "capital",
-        "summary": "Details unlock once you reach Chapter 4.",
-        "lockedLabel": "Uncharted Southern Capital"
+        "faction": "Thalassian Republic",
+        "summary": "Canal-threaded capital of the Thalassian Republic. Houses the Grand Senate, Maritime Ledger Hall, and Yuumi's Consular Palace.",
+        "lockedLabel": "Uncharted Southern Capital",
+        "updates": [
+          {
+            "chapter": 20,
+            "summary": "Crowds clash in Trade Market Square and Printers' Alley as Yuumi exposes House Valen's wartime insurance fraud."
+          },
+          {
+            "chapter": 27,
+            "summary": "The Grand Senate freezes House Valen's wartime letters of credit across Thalassian banks."
+          },
+          {
+            "chapter": 31,
+            "summary": "Open marine courts convene along the Grand Canal to repay wronged island captains and dockworkers."
+          }
+        ]
       },
       {
-        "id": "uncharted-north",
-        "name": "Northern Iron Coast",
+        "id": "ironhaven",
+        "name": "Ironhaven",
         "x": 47,
         "y": 14,
         "unlockChapter": 5,
         "kind": "capital",
-        "summary": "Details unlock once you reach Chapter 5.",
-        "lockedLabel": "Uncharted Northern Coast"
+        "faction": "Veyr Dominion",
+        "summary": "Granite northern capital of the Veyr Dominion. Houses the Iron Chancellery, Marine Barracks, and King Henrik III's Citadel.",
+        "lockedLabel": "Uncharted Northern Coast",
+        "updates": [
+          {
+            "chapter": 15,
+            "summary": "Sub-Vault B beneath the Iron Chancellery yields secret references to the Year 397 Pact of the Four Crowns."
+          },
+          {
+            "chapter": 19,
+            "summary": "High General Durn declares martial law across the Citadel until loyal Marines and municipal dockers resist the takeover."
+          },
+          {
+            "chapter": 27,
+            "summary": "Following Durn's flight south, Grand Chancellor Yuurei surrenders her chancellery seal before the Assembly Hall."
+          },
+          {
+            "chapter": 31,
+            "summary": "Ironhaven's Archive Wing opens to international observers under constitutional oversight."
+          }
+        ]
       },
       {
-        "id": "uncharted-neutral",
-        "name": "Central Neutral Cove",
+        "id": "frostgate-sound",
+        "name": "Frostgate Sound",
+        "x": 59,
+        "y": 13,
+        "unlockChapter": 5,
+        "kind": "sea",
+        "faction": "Veyr Dominion",
+        "summary": "Cold, narrow rock-bordered strait guarding Ironhaven's fleet anchorage and the winter patrol grounds of Commander Yuuki.",
+        "lockedLabel": "Uncharted Northern Strait",
+        "updates": [
+          {
+            "chapter": 19,
+            "summary": "Commander Yuuki uses freezing shoal channels to trap rebel shore batteries and hold VDN Ironbreaker outside Durn's reach."
+          }
+        ]
+      },
+      {
+        "id": "whitecliff",
+        "name": "Whitecliff",
         "x": 49,
         "y": 36,
         "unlockChapter": 7,
         "kind": "landmark",
-        "summary": "Details unlock once you reach Chapter 7.",
-        "lockedLabel": "Uncharted Central Strait"
+        "faction": "Neutral Free Port",
+        "summary": "Independent limestone harbor in the central ocean where envoys of all four crowns convene for the October peace council.",
+        "lockedLabel": "Uncharted Central Cove",
+        "updates": [
+          {
+            "chapter": 8,
+            "summary": "Its quiet Maritime Library connects twelve high officials back to shared childhood memories."
+          },
+          {
+            "chapter": 26,
+            "summary": "Waters off Whitecliff host final ceasefire talks aboard the neutral packet Albatross under the Charter of the Open Current."
+          }
+        ]
+      },
+      {
+        "id": "gullsrest",
+        "name": "Gullsrest Harbor",
+        "x": 40,
+        "y": 58,
+        "unlockChapter": 11,
+        "kind": "port",
+        "faction": "Outer Neutral Isles",
+        "summary": "Burned, neglected island cove whose broken salt sheds shelter survivors of unflagged privateer raids and conceal Cylinder Four.",
+        "lockedLabel": "Uncharted West-Central Cove",
+        "updates": [
+          {
+            "chapter": 31,
+            "summary": "Former fishers and harbor crews begin rebuilding the timber jetties under free municipal charter protection."
+          }
+        ]
+      },
+      {
+        "id": "sora-bay",
+        "name": "Sora Bay",
+        "x": 75,
+        "y": 44,
+        "unlockChapter": 12,
+        "kind": "port",
+        "faction": "Aoi Island Chain",
+        "summary": "Quiet fishing cove in the outer Aoi Chain threatened by food shortages and privateer harassment when trade lanes close.",
+        "lockedLabel": "Uncharted Outer Fishing Cove",
+        "updates": [
+          {
+            "chapter": 21,
+            "summary": "A modest bayfront infirmary shed shelters wounded islanders during the Longest Night blockade."
+          }
+        ]
+      },
+      {
+        "id": "beacon-isle",
+        "name": "Beacon Isle",
+        "x": 67,
+        "y": 36,
+        "unlockChapter": 17,
+        "kind": "landmark",
+        "faction": "Lantern Haven Sanctuary",
+        "summary": "Remote central basalt island holding the ruins of Mara Veylen's observatory and lighthouse, raided in Year 397 to silence the Free Current Compact.",
+        "lockedLabel": "Uncharted Central Lighthouse",
+        "updates": [
+          {
+            "chapter": 22,
+            "summary": "Spring equinox survey coordinates decoded from the four reunited cylinders confirm Beacon Isle as the heart of the Pact."
+          },
+          {
+            "chapter": 30,
+            "summary": "Scene of the final bloodless confrontation beneath Beacon Ridge Battery where all four powers stand down."
+          },
+          {
+            "chapter": 32,
+            "summary": "By Spring Year 414, the rebuilt basalt pier and Lantern Gallery guide ships safely under open international protection."
+          }
+        ]
+      },
+      {
+        "id": "lantern-strait",
+        "name": "Lantern Strait",
+        "x": 63,
+        "y": 25,
+        "unlockChapter": 23,
+        "kind": "sea",
+        "faction": "Contested Passage",
+        "summary": "Tide-swept northern strait flanked by the Sunken Crown ledges and reef channels between Beacon Isle and the northern approaches.",
+        "lockedLabel": "Uncharted Inner Reef Channel",
+        "updates": [
+          {
+            "chapter": 25,
+            "summary": "Fiery site of the Black Tide clash where fire ships, cross-tides, and Yuusei's supply block break the rogue battle fleet."
+          }
+        ]
       }
     ],
     "routes": [
@@ -176,6 +394,94 @@
         "label": "Forward Staging",
         "dashed": true,
         "unlockChapter": 2
+      },
+      {
+        "id": "route-kuroshio",
+        "from": "hoshizora",
+        "to": "kuroshio-watch",
+        "label": "Aoi Current",
+        "dashed": false,
+        "unlockChapter": 3
+      },
+      {
+        "id": "route-canal",
+        "from": "port-brass",
+        "to": "veloria",
+        "label": "Canal Artery",
+        "dashed": false,
+        "unlockChapter": 4
+      },
+      {
+        "id": "route-northern",
+        "from": "ironhaven",
+        "to": "frostgate-sound",
+        "label": "Northern Passage",
+        "dashed": false,
+        "unlockChapter": 5
+      },
+      {
+        "id": "route-summit-west",
+        "from": "cinder-point",
+        "to": "whitecliff",
+        "label": "Solvaran Envoy",
+        "dashed": true,
+        "unlockChapter": 7
+      },
+      {
+        "id": "route-summit-east",
+        "from": "hoshizora",
+        "to": "whitecliff",
+        "label": "Amaharan Envoy",
+        "dashed": true,
+        "unlockChapter": 7
+      },
+      {
+        "id": "route-summit-south",
+        "from": "veloria",
+        "to": "whitecliff",
+        "label": "Thalassian Envoy",
+        "dashed": true,
+        "unlockChapter": 7
+      },
+      {
+        "id": "route-summit-north",
+        "from": "ironhaven",
+        "to": "whitecliff",
+        "label": "Veyr Envoy",
+        "dashed": true,
+        "unlockChapter": 7
+      },
+      {
+        "id": "route-gullsrest",
+        "from": "salt-arch",
+        "to": "gullsrest",
+        "label": "Smuggler Drift",
+        "dashed": true,
+        "unlockChapter": 11
+      },
+      {
+        "id": "route-sora",
+        "from": "hoshizora",
+        "to": "sora-bay",
+        "label": "Island Relief",
+        "dashed": false,
+        "unlockChapter": 12
+      },
+      {
+        "id": "route-beacon",
+        "from": "whitecliff",
+        "to": "beacon-isle",
+        "label": "Equinox Track",
+        "dashed": true,
+        "unlockChapter": 17
+      },
+      {
+        "id": "route-lantern-gate",
+        "from": "lantern-strait",
+        "to": "beacon-isle",
+        "label": "Reef Approach",
+        "dashed": false,
+        "unlockChapter": 23
       }
     ]
   },
@@ -189,7 +495,25 @@
       "x": 66,
       "y": 34,
       "unlockChapter": 1,
-      "summary": "Twenty-seven-year-old commander of the fast frigate Silver Tern. Quick, bold, and protective of her crew, she risked chasing the ambushers so she could pull twenty-three Solvaran sailors from the sea."
+      "summary": "Twenty-seven-year-old commander of the fast frigate Silver Tern. Quick, bold, and protective of her crew, she risked chasing the ambushers so she could pull twenty-three Solvaran sailors from the sea.",
+      "updates": [
+        {
+          "chapter": 11,
+          "summary": "Sails into burned Gullsrest Harbor alongside Yuusha to question survivors and recover Cylinder Four."
+        },
+        {
+          "chapter": 16,
+          "summary": "Survives a shattering friendly-fire broadside off Sable Shoals that costs lives aboard Bronze Ledger and sobers her view of command."
+        },
+        {
+          "chapter": 20,
+          "summary": "Refuses corrupt Senate orders to protect neutral Amaharan grain freighters off Port Brass."
+        },
+        {
+          "chapter": 32,
+          "summary": "Brings Silver Tern to Beacon Isle's spring dedication to celebrate an open, peaceful sea."
+        }
+      ]
     },
     {
       "id": "clara",
@@ -200,7 +524,13 @@
       "x": 82,
       "y": 24,
       "unlockChapter": 1,
-      "summary": "Yuura's disciplined twenty-six-year-old second-in-command. Always neat and cautious, she recognized the retired Port Brass Arsenal stamp on the bronze cannonball."
+      "summary": "Yuura's disciplined twenty-six-year-old second-in-command. Always neat and cautious, she recognized the retired Port Brass Arsenal stamp on the bronze cannonball.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Holds Silver Tern's helm and signals clear through storm smoke when Bronze Ledger loses its mainmast."
+        }
+      ]
     },
     {
       "id": "vico",
@@ -222,7 +552,13 @@
       "x": 45,
       "y": 22,
       "unlockChapter": 1,
-      "summary": "Experienced Amaharan merchant captain carrying silk. Witnessed the two dark ships wait behind Sable Shoals with bare flagpoles before the blast, and rescued six Solvaran sailors."
+      "summary": "Experienced Amaharan merchant captain carrying silk. Witnessed the two dark ships wait behind Sable Shoals with bare flagpoles before the blast, and rescued six Solvaran sailors.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Provides neutral merchant testimony confirming two unflagged hulls staged near the ambush before flags went up."
+        }
+      ]
     },
     {
       "id": "hale",
@@ -244,7 +580,21 @@
       "x": 22,
       "y": 32,
       "unlockChapter": 2,
-      "summary": "Thirty-year-old commander of the 74-gun flagship Sovereign Sun. Tough, impatient with drydocks, and fiercely loyal to ordinary sailors, she refuses to be rushed into a crooked war."
+      "summary": "Thirty-year-old commander of the 74-gun flagship Sovereign Sun. Tough, impatient with drydocks, and fiercely loyal to ordinary sailors, she refuses to be rushed into a crooked war.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Fires devastating broadsides at Sable Shoals in storm fog before realizing Thalassian ships are piloted by Yuura."
+        },
+        {
+          "chapter": 25,
+          "summary": "Receives Yuume's unredacted proof aboard Sovereign Sun and refuses Vane's war plot."
+        },
+        {
+          "chapter": 30,
+          "summary": "Drives Sovereign Sun straight between the rogue dreadnoughts and Beacon Ridge to force a bloodless stand-down."
+        }
+      ]
     },
     {
       "id": "yuusei",
@@ -255,7 +605,21 @@
       "x": 19,
       "y": 62,
       "unlockChapter": 2,
-      "summary": "Twenty-nine-year-old supply chief in Port Aurelia who runs on roasted barley brew and refuses to let crooked contractors put bad rope or wet oak onto warships."
+      "summary": "Twenty-nine-year-old supply chief in Port Aurelia who runs on roasted barley brew and refuses to let crooked contractors put bad rope or wet oak onto warships.",
+      "updates": [
+        {
+          "chapter": 13,
+          "summary": "Tracks rusted hull bolts and missing gunpowder stores back toward Lord Vane's contractors."
+        },
+        {
+          "chapter": 21,
+          "summary": "Uses harbor permits and drydock delays during the Longest Night to starve rogue warships of fresh powder without firing a shot."
+        },
+        {
+          "chapter": 31,
+          "summary": "Redirects imperial supply barges toward feeding coastal towns once the truce holds."
+        }
+      ]
     },
     {
       "id": "yuume",
@@ -266,7 +630,17 @@
       "x": 38,
       "y": 78,
       "unlockChapter": 2,
-      "summary": "Twenty-eight-year-old head of the cold underground Slate Wing in Solmere. Sharp-tongued and practical, she traced the Cinder Point bronze shot back to an inside setup."
+      "summary": "Twenty-eight-year-old head of the cold underground Slate Wing in Solmere. Sharp-tongued and practical, she traced the Cinder Point bronze shot back to an inside setup.",
+      "updates": [
+        {
+          "chapter": 10,
+          "summary": "Crosses paths in Whitecliff's foggy warehouses while uncovering forged letters inside the Grey Ledger."
+        },
+        {
+          "chapter": 25,
+          "summary": "Breaks openly with Lord Vane by dispatching the full unredacted Vanguard Spire dossier directly to High Admiral Yuuna."
+        }
+      ]
     },
     {
       "id": "vane",
@@ -277,7 +651,21 @@
       "x": 14,
       "y": 14,
       "unlockChapter": 2,
-      "summary": "Frail, calculating sixty-four-year-old Solvaran statesman pushing wartime mobilization and pre-sealed Contingency Order Forty-Seven before Solmere even heard of the wreck."
+      "summary": "Frail, calculating sixty-four-year-old Solvaran statesman pushing wartime mobilization and pre-sealed Contingency Order Forty-Seven before Solmere even heard of the wreck.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "Revealed in Takeda's archived confession as one of the original Year 397 architects who ordered the Lantern Haven raid."
+        },
+        {
+          "chapter": 27,
+          "summary": "Stripped of unchecked Privy Council authority by Emperor Aldric V inside the Crimson Gallery."
+        },
+        {
+          "chapter": 30,
+          "summary": "Watches his rogue naval coalition collapse at Beacon Ridge without firing a final devastating salvo."
+        }
+      ]
     },
     {
       "id": "holt",
@@ -288,7 +676,13 @@
       "x": 36,
       "y": 16,
       "unlockChapter": 2,
-      "summary": "Eager Solvaran commander who withdrew 500 gunpowder barrels on September 27, one day before Vanguard Spire blew apart, and wants to trap Thalassia at Salt Arch."
+      "summary": "Eager Solvaran commander who withdrew 500 gunpowder barrels on September 27, one day before Vanguard Spire blew apart, and wants to trap Thalassia at Salt Arch.",
+      "updates": [
+        {
+          "chapter": 25,
+          "summary": "Advances into Lantern Strait with heavy warships before fire ships, shallow cross-tides, and empty supply barges shatter his formation."
+        }
+      ]
     },
     {
       "id": "thorne",
@@ -300,6 +694,361 @@
       "y": 44,
       "unlockChapter": 2,
       "summary": "Forty-two-year-old veteran captain under Yuuna who helps oversee hull repairs and gunnery readiness on Sovereign Sun."
+    },
+    {
+      "id": "yuuka",
+      "name": "Yuuka",
+      "role": "Queen of Amahara",
+      "faction": "Kingdom of Amahara",
+      "accentIndex": 2,
+      "x": 75,
+      "y": 13,
+      "unlockChapter": 3,
+      "summary": "Thirty-one-year-old monarch at Cedar Palace trying to keep her island kingdom free, fed, and out of an engineered war between giant maritime powers.",
+      "updates": [
+        {
+          "chapter": 12,
+          "summary": "Breaks with isolationist lords to order coastal relief toward Sora Bay while confronting uncomfortable gaps in palace records."
+        },
+        {
+          "chapter": 18,
+          "summary": "Deeply shaken when secret convoy timings reach Solvara after a quiet breach among fellow negotiators."
+        },
+        {
+          "chapter": 30,
+          "summary": "Unseals Amahara's royal archives publicly before the four fleets to anchor the Charter of the Open Current."
+        }
+      ]
+    },
+    {
+      "id": "yuuri",
+      "name": "Yuuri",
+      "role": "Royal Physician & Archivist",
+      "faction": "Kingdom of Amahara",
+      "accentIndex": 5,
+      "x": 88,
+      "y": 16,
+      "unlockChapter": 3,
+      "summary": "Gentle twenty-seven-year-old palace doctor and scroll keeper who notices overlooked ink marks, medical ledgers, and hidden grief.",
+      "updates": [
+        {
+          "chapter": 12,
+          "summary": "Discovers Lord Regent Takeda's concealed estate ledger linking old palace funds to an island mystery."
+        },
+        {
+          "chapter": 28,
+          "summary": "Carries authenticated Year 397 records across stormy winter waters to ensure the truth reaches Beacon Isle intact."
+        }
+      ]
+    },
+    {
+      "id": "yuunagi",
+      "name": "Yuunagi",
+      "role": "Royal Maritime Warden",
+      "faction": "Kingdom of Amahara",
+      "accentIndex": 1,
+      "x": 89,
+      "y": 39,
+      "unlockChapter": 3,
+      "summary": "Calm, fiercely protective thirty-year-old commander of cedar patrol frigate Sea Pine who knows every reef tide and fishing town along the Aoi Chain.",
+      "updates": [
+        {
+          "chapter": 25,
+          "summary": "Coordinates shallow cross-tides and fire lanes with Yuuki to pen heavier invading warships inside Lantern Strait."
+        }
+      ]
+    },
+    {
+      "id": "mori",
+      "name": "Lord Mori",
+      "role": "Leader of the Cedar Lords",
+      "faction": "Kingdom of Amahara",
+      "accentIndex": 7,
+      "x": 90,
+      "y": 70,
+      "unlockChapter": 3,
+      "summary": "Traditionalist sixty-one-year-old Amaharan noble pushing harbor chains and isolation out of genuine fear that foreign empires will swallow Amahara."
+    },
+    {
+      "id": "yuumi",
+      "name": "Yuumi",
+      "role": "First Consul, Thalassian Republic",
+      "faction": "Thalassian Republic",
+      "accentIndex": 6,
+      "x": 55,
+      "y": 76,
+      "unlockChapter": 4,
+      "summary": "Twenty-nine-year-old head of the Republic in Veloria. Believes honest books, open trade laws, and calm nerve beat patrician bribery and war panic.",
+      "updates": [
+        {
+          "chapter": 20,
+          "summary": "Walks unarmed into Veloria's angry canal guilds to expose House Valen's insurance fraud during a Senate attempt to unseat her."
+        },
+        {
+          "chapter": 27,
+          "summary": "Coaches Senate allies to freeze House Valen's wartime letters of credit across all major ports."
+        }
+      ]
+    },
+    {
+      "id": "yuuko",
+      "name": "Yuuko",
+      "role": "Chancellor of the Republic",
+      "faction": "Thalassian Republic",
+      "accentIndex": 3,
+      "x": 66,
+      "y": 86,
+      "unlockChapter": 4,
+      "summary": "Analytical twenty-eight-year-old head of Thalassia's Foreign Office who spots buried anomalies across shipping logs, coin ledgers, and coded treaties.",
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "Links House Valen's double-rate insurance payouts directly to ships sunk near Gullsrest Harbor."
+        },
+        {
+          "chapter": 22,
+          "summary": "Helps decode the united cipher cylinders alongside L.A.N.G.L.E.Y. and her estranged childhood sisters."
+        }
+      ]
+    },
+    {
+      "id": "valen",
+      "name": "Magistrate Valen",
+      "role": "Head of House Valen",
+      "faction": "Thalassian Republic",
+      "accentIndex": 7,
+      "x": 50,
+      "y": 90,
+      "unlockChapter": 4,
+      "summary": "Wealthy, scheming fifty-nine-year-old Thalassian patrician whose marine insurance syndicates profit wildly whenever false-flag attacks panic shipping lanes.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "Exposed as the banker who supplied two unmarked ships for the Year 397 attack to protect monopoly trade rates."
+        },
+        {
+          "chapter": 27,
+          "summary": "Finances collapse when the Grand Senate locks down House Valen's wartime credit network."
+        }
+      ]
+    },
+    {
+      "id": "corvi",
+      "name": "Matteo Corvi",
+      "role": "Port Master, Veloria Docks",
+      "faction": "Thalassian Republic",
+      "accentIndex": 2,
+      "x": 76,
+      "y": 80,
+      "unlockChapter": 4,
+      "summary": "Blunt, incorruptible docklands official who keeps real freight registries out of House Valen's hands and stands with harbor workers."
+    },
+    {
+      "id": "yuurei",
+      "name": "Yuurei",
+      "role": "Grand Chancellor of Veyr",
+      "faction": "Veyr Dominion",
+      "accentIndex": 3,
+      "x": 52,
+      "y": 15,
+      "unlockChapter": 5,
+      "summary": "Cool, softly spoken thirty-one-year-old strategist who guards King Henrik III's young throne with locked notebooks, memory, and cold diplomacy.",
+      "updates": [
+        {
+          "chapter": 18,
+          "summary": "Makes a bitter bargain to divert war away from Veyr's northern ports by quietly passing secret convoy schedules through Crossing Seven."
+        },
+        {
+          "chapter": 21,
+          "summary": "Nearly pays with her life during Durn's coup before Yuusha pulls her free across Ironhaven's sea-wall."
+        },
+        {
+          "chapter": 27,
+          "summary": "Surrenders her chancellery seal voluntarily before Veyr's Assembly Hall, accepting open accountability without asking for easy pardon."
+        }
+      ]
+    },
+    {
+      "id": "yuuki",
+      "name": "Yuuki",
+      "role": "Northern Fleet Commander",
+      "faction": "Veyr Dominion",
+      "accentIndex": 0,
+      "x": 63,
+      "y": 12,
+      "unlockChapter": 5,
+      "summary": "Deadpan twenty-nine-year-old admiral aboard 68-gun VDN Ironbreaker who hates parades and sees battlefield traps three moves ahead.",
+      "updates": [
+        {
+          "chapter": 19,
+          "summary": "Defies General Durn's illegal seizure orders, locking down Frostgate shoals and keeping Ironbreaker loyal to the crown."
+        },
+        {
+          "chapter": 30,
+          "summary": "Partners with Yuunagi's patrol ships to pin rogue dreadnoughts on the falling tide off Beacon Ridge."
+        }
+      ]
+    },
+    {
+      "id": "yuusha",
+      "name": "Yuusha",
+      "role": "Marshal, Veyr Naval Marines",
+      "faction": "Veyr Dominion",
+      "accentIndex": 4,
+      "x": 59,
+      "y": 24,
+      "unlockChapter": 5,
+      "summary": "Lively, fierce thirty-year-old Marine commander on assault frigate Stormhound who always leads boarding nets from the front.",
+      "updates": [
+        {
+          "chapter": 11,
+          "summary": "Lands with Yuura on Gullsrest's ruined beaches, turning mistrust into shared grit while rescuing clues from the salt sheds."
+        },
+        {
+          "chapter": 21,
+          "summary": "Leads loyal Marines through Frostgate and Ironhaven's sea-wall to break Durn's garrison grip and rescue Yuurei."
+        }
+      ]
+    },
+    {
+      "id": "durn",
+      "name": "General Durn",
+      "role": "Coastal Artillery Commander",
+      "faction": "Veyr Dominion",
+      "accentIndex": 7,
+      "x": 46,
+      "y": 8,
+      "unlockChapter": 5,
+      "summary": "Hardline fifty-eight-year-old Veyr general convinced civilian diplomats are weak and planning preemptive northern strikes.",
+      "updates": [
+        {
+          "chapter": 19,
+          "summary": "Seizes Ironhaven's Citadel in an open military coup before Yuuki and Yuusha fracture his hold on the port."
+        },
+        {
+          "chapter": 24,
+          "summary": "Takes flagship Kestrel Crown south with rogue heavy hulls to force a decisive naval confrontation."
+        }
+      ]
+    },
+    {
+      "id": "henrik",
+      "name": "King Henrik III",
+      "role": "Young Sovereign of Veyr",
+      "faction": "Veyr Dominion",
+      "accentIndex": 1,
+      "x": 30,
+      "y": 8,
+      "unlockChapter": 5,
+      "summary": "Earnest twenty-six-year-old northern king who relies on Yuurei's counsel while struggling to rein in Veyr's impatient military generals.",
+      "updates": [
+        {
+          "chapter": 15,
+          "summary": "Grants Yuurei access to Sub-Vault B under the Chancellery, uncovering the buried northern records of Year 397."
+        },
+        {
+          "chapter": 27,
+          "summary": "Presides over Ironhaven's open assembly after the coup fails, backing constitutional accountability."
+        }
+      ]
+    },
+    {
+      "id": "langley",
+      "name": "L.A.N.G.L.E.Y.",
+      "role": "Archivist, Whitecliff Library",
+      "faction": "Neutral Keeper",
+      "accentIndex": 1,
+      "x": 53,
+      "y": 47,
+      "unlockChapter": 7,
+      "summary": "Clockwork mechanical archivist caring for Whitecliff's maritime records. Speaks with calm warmth and recognizes all twelve envoys at first sight despite gaps in her saltwater-worn drums.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "Shares her memory of the Year 397 fire, revealing damaged bronze memory drums holding partial sanctuary secrets."
+        },
+        {
+          "chapter": 22,
+          "summary": "Reunites her chest-vault cipher with the missing three cylinders to restore every record Mara Veylen left behind."
+        },
+        {
+          "chapter": 32,
+          "summary": "Welcomes the twelve sisters back to the rebuilt Beacon Isle Lantern Gallery in peaceful Spring Year 414."
+        }
+      ]
+    },
+    {
+      "id": "falk",
+      "name": "Alderman Falk",
+      "role": "Chief Magistrate, Whitecliff",
+      "faction": "Neutral Free Port",
+      "accentIndex": 6,
+      "x": 44,
+      "y": 34,
+      "unlockChapter": 7,
+      "summary": "Overworked neutral magistrate keeping four armed entourages from tearing Whitecliff apart during peace talks."
+    },
+    {
+      "id": "mina",
+      "name": "Mina of Sora Bay",
+      "role": "Island Fisherwoman & Witness",
+      "faction": "Outer Neutral Isles",
+      "accentIndex": 4,
+      "x": 79,
+      "y": 66,
+      "unlockChapter": 11,
+      "summary": "Sharp-eyed island survivor who hid among Gullsrest's ruins and identified Black Cormorant and Salt Ghost as the unflagged raiders."
+    },
+    {
+      "id": "takeda",
+      "name": "Haruki Takeda",
+      "role": "Late Lord Regent of Amahara",
+      "faction": "Kingdom of Amahara",
+      "accentIndex": 2,
+      "x": 73,
+      "y": 45,
+      "unlockChapter": 12,
+      "summary": "Queen Yuuka's late guardian (died Year 408). Hidden estate notes inside Hoshizora's vaults link his final years to uneasy secrets.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "His Year 406 confession reveals he tried too late to warn Mara Veylen before the raid and locked away one cylinder to spare Amahara from war."
+        }
+      ]
+    },
+    {
+      "id": "aldric",
+      "name": "Emperor Aldric V",
+      "role": "Sovereign of Solvara",
+      "faction": "Solvaran Empire",
+      "accentIndex": 0,
+      "x": 10,
+      "y": 48,
+      "unlockChapter": 13,
+      "summary": "Frail sixty-seven-year-old Solvaran emperor weakened by illness, increasingly shielded by Lord Vane's Privy Council briefings.",
+      "updates": [
+        {
+          "chapter": 27,
+          "summary": "Confronts Vane directly in the Crimson Gallery once forged casualty reports and Yuusei's audits reach his desk."
+        }
+      ]
+    },
+    {
+      "id": "mara",
+      "name": "Mara Veylen",
+      "role": "Founder of Lantern Haven",
+      "faction": "Lantern Haven Sanctuary",
+      "accentIndex": 5,
+      "x": 62,
+      "y": 51,
+      "unlockChapter": 17,
+      "summary": "Former royal cartographer who restored L.A.N.G.L.E.Y., built Beacon Isle's refuge for twelve orphaned girls, and died defending their boats when the observatory burned in Year 397.",
+      "updates": [
+        {
+          "chapter": 22,
+          "summary": "Her united four cylinders uncover the full Free Current Compact she died trying to bring to the world."
+        }
+      ]
     }
   ],
   "relationships": [
@@ -336,21 +1085,39 @@
       "from": "yuuna",
       "to": "yuusei",
       "label": "Close allies balancing fleet readiness vs. safety",
-      "unlockChapter": 2
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 25,
+          "label": "Shared stand: starving rogue warships while Yuuna exposes Vane at sea"
+        }
+      ]
     },
     {
       "id": "rel-yuuna-yuume",
       "from": "yuuna",
       "to": "yuume",
       "label": "Late-night allies uncovering the Batch 412-9 trail",
-      "unlockChapter": 2
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 25,
+          "label": "Yuume risks treason to rush the unredacted dossier straight to Sovereign Sun"
+        }
+      ]
     },
     {
       "id": "rel-yuuna-vane",
       "from": "yuuna",
       "to": "vane",
       "label": "Frosty political tension over pre-signed war orders",
-      "unlockChapter": 2
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 30,
+          "label": "Open defiance: Yuuna cuts across Vane's fleet line to end the standoff"
+        }
+      ]
     },
     {
       "id": "rel-yuuna-holt",
@@ -372,6 +1139,168 @@
       "to": "thorne",
       "label": "High Admiral & flagship captain",
       "unlockChapter": 2
+    },
+    {
+      "id": "rel-yuuka-yuuri",
+      "from": "yuuka",
+      "to": "yuuri",
+      "label": "Queen & quiet palace confidante",
+      "unlockChapter": 3
+    },
+    {
+      "id": "rel-yuuka-yuunagi",
+      "from": "yuuka",
+      "to": "yuunagi",
+      "label": "Crown & warden guarding the Aoi Chain",
+      "unlockChapter": 3
+    },
+    {
+      "id": "rel-yuuka-mori",
+      "from": "yuuka",
+      "to": "mori",
+      "label": "Reform diplomacy vs. Cedar Lords isolationism",
+      "unlockChapter": 3
+    },
+    {
+      "id": "rel-yuumi-yuuko",
+      "from": "yuumi",
+      "to": "yuuko",
+      "label": "First Consul & Foreign Chancellor partners",
+      "unlockChapter": 4
+    },
+    {
+      "id": "rel-yuumi-valen",
+      "from": "yuumi",
+      "to": "valen",
+      "label": "Senate clash over war insurance profiteering",
+      "unlockChapter": 4
+    },
+    {
+      "id": "rel-yuumi-yuura",
+      "from": "yuumi",
+      "to": "yuura",
+      "label": "Consular leadership & fleet commander",
+      "unlockChapter": 4
+    },
+    {
+      "id": "rel-yuuko-corvi",
+      "from": "yuuko",
+      "to": "corvi",
+      "label": "Auditing honest harbor logs together",
+      "unlockChapter": 4
+    },
+    {
+      "id": "rel-yuurei-henrik",
+      "from": "yuurei",
+      "to": "henrik",
+      "label": "Grand Chancellor advising young king",
+      "unlockChapter": 5,
+      "updates": [
+        {
+          "chapter": 27,
+          "label": "Yuurei surrenders her chancellery seal cleanly before Henrik's assembly"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuurei-durn",
+      "from": "yuurei",
+      "to": "durn",
+      "label": "Chancellery diplomacy vs. military pressure",
+      "unlockChapter": 5,
+      "updates": [
+        {
+          "chapter": 19,
+          "label": "Durn breaks civilian law in a military coup targeting Yuurei"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuki-yuusha",
+      "from": "yuuki",
+      "to": "yuusha",
+      "label": "Dry northern fleet admiral & bold Marine marshal",
+      "unlockChapter": 5,
+      "updates": [
+        {
+          "chapter": 19,
+          "label": "United resistance sealing Ironhaven against Durn's coup"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuka-langley",
+      "from": "yuuka",
+      "to": "langley",
+      "label": "Reconnected after fifteen years through Whitecliff's library",
+      "unlockChapter": 8
+    },
+    {
+      "id": "rel-yuura-yuusha",
+      "from": "yuura",
+      "to": "yuusha",
+      "label": "Rival officers turned allies exploring Gullsrest Harbor",
+      "unlockChapter": 11
+    },
+    {
+      "id": "rel-yuuka-takeda",
+      "from": "yuuka",
+      "to": "takeda",
+      "label": "Ward & late Regent whose buried papers haunt Amahara",
+      "unlockChapter": 12
+    },
+    {
+      "id": "rel-yuuna-yuura",
+      "from": "yuuna",
+      "to": "yuura",
+      "label": "Tragic blind clash at Sable Shoals mended by shared truth",
+      "unlockChapter": 16,
+      "updates": [
+        {
+          "chapter": 23,
+          "label": "Childhood sisters reunited off Salt Arch to prevent another war"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuurei-yuuko",
+      "from": "yuurei",
+      "to": "yuuko",
+      "label": "Rational allies fractured by Yuurei's Crossing Seven leak",
+      "unlockChapter": 18,
+      "updates": [
+        {
+          "chapter": 31,
+          "label": "Slow, honest steps toward accountability after the peace"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuurei-yuusha",
+      "from": "yuurei",
+      "to": "yuusha",
+      "label": "Marine marshal rescues the Chancellor on Ironhaven's sea-wall",
+      "unlockChapter": 21
+    },
+    {
+      "id": "rel-mara-langley",
+      "from": "mara",
+      "to": "langley",
+      "label": "Restorer & archivist who hid the first cipher cylinder together",
+      "unlockChapter": 17
+    },
+    {
+      "id": "rel-aldric-vane",
+      "from": "aldric",
+      "to": "vane",
+      "label": "Ailing sovereign misled by Privy Council briefings",
+      "unlockChapter": 13,
+      "updates": [
+        {
+          "chapter": 27,
+          "label": "Aldric revokes Vane's war authority in the Crimson Gallery"
+        }
+      ]
     }
   ],
   "codex": [
@@ -380,7 +1309,13 @@
       "title": "TRV Silver Tern",
       "category": "ship",
       "unlockChapter": 1,
-      "summary": "Thalassian 38-gun fast frigate commanded by Grand Commodore Yuura. Rescued 19 Solvaran sailors from Sable Shoals."
+      "summary": "Thalassian 38-gun fast frigate commanded by Grand Commodore Yuura. Rescued 19 Solvaran sailors from Sable Shoals.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Escapes Sable Shoals battered after rescuing survivors from disabled Bronze Ledger."
+        }
+      ]
     },
     {
       "id": "ship-vanguard-spire",
@@ -427,7 +1362,17 @@
       "title": "HIS Sovereign Sun",
       "category": "ship",
       "unlockChapter": 2,
-      "summary": "Solvara's 74-gun flagship, currently sitting in Port Aurelia Drydock Three while crews replace rusted iron bolts and faulty hull seams."
+      "summary": "Solvara's 74-gun flagship, currently sitting in Port Aurelia Drydock Three while crews replace rusted iron bolts and faulty hull seams.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Joins the blind Sable Shoals clash before High Admiral Yuuna spots Thalassian signals."
+        },
+        {
+          "chapter": 30,
+          "summary": "Sails straight across Vane's fleet line at Beacon Ridge to halt the final bombardment."
+        }
+      ]
     },
     {
       "id": "ship-red-bastion",
@@ -456,6 +1401,209 @@
       "category": "clue",
       "unlockChapter": 2,
       "summary": "Pre-drafted, crimson-sealed war readiness orders stamped before October 1, planning a Cinder Point staging and an October 14 Salt Arch blockade."
+    },
+    {
+      "id": "ship-sea-pine",
+      "title": "KMS Sea Pine",
+      "category": "ship",
+      "unlockChapter": 3,
+      "summary": "Amaharan 28-gun cedar patrol frigate commanded by Maritime Warden Yuunagi. Shallow draft built to ride reef tides around the Aoi Chain."
+    },
+    {
+      "id": "ship-blue-heron",
+      "title": "KMS Blue Heron",
+      "category": "ship",
+      "unlockChapter": 3,
+      "summary": "Swift 16-gun royal diplomatic sloop used by Queen Yuuka for coastal travel and diplomatic voyages."
+    },
+    {
+      "id": "faction-cedar-lords",
+      "title": "The Cedar Lords",
+      "category": "faction",
+      "unlockChapter": 3,
+      "summary": "Conservative coastal nobility in Hoshizora led by Lord Katsuro Mori, pressing Queen Yuuka to chain harbors shut rather than trust foreign powers."
+    },
+    {
+      "id": "ship-velorian-swan",
+      "title": "TRV Velorian Swan",
+      "category": "ship",
+      "unlockChapter": 4,
+      "summary": "24-gun consular packet frigate carrying First Consul Yuumi and Chancellor Yuuko cleanly along diplomatic lanes."
+    },
+    {
+      "id": "faction-patrician-cartel",
+      "title": "House Valen & Patrician Cartel",
+      "category": "faction",
+      "unlockChapter": 4,
+      "summary": "Wealthy Velorian banking, privateer charter, and marine insurance faction benefiting from freight panic and closed shipping routes."
+    },
+    {
+      "id": "clue-insurance-spikes",
+      "title": "Double-Rate War Insurance Writs",
+      "category": "clue",
+      "unlockChapter": 4,
+      "summary": "Velorian ledger books show House Valen syndicates doubling war-risk premiums on central sea cargoes right before Sable Shoals blew apart.",
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "Yuuko proves House Valen paid false-loss claims for raiders attacking neutral vessels near Gullsrest."
+        }
+      ]
+    },
+    {
+      "id": "ship-ironbreaker",
+      "title": "VDN Ironbreaker",
+      "category": "ship",
+      "unlockChapter": 5,
+      "summary": "68-gun dark-hulled northern warship commanded by Yuuki with double-planked bows built for winter ice and strait defense."
+    },
+    {
+      "id": "ship-stormhound",
+      "title": "VDN Stormhound",
+      "category": "ship",
+      "unlockChapter": 5,
+      "summary": "34-gun fast assault frigate fitted with Marine boarding cutters and swivel guns under Marshal Yuusha."
+    },
+    {
+      "id": "term-whitecliff-library",
+      "title": "Whitecliff Maritime Library",
+      "category": "term",
+      "unlockChapter": 7,
+      "summary": "Neutral stone chart archive overlooking Whitecliff harbor, tended quietly by clockwork archivist L.A.N.G.L.E.Y."
+    },
+    {
+      "id": "clue-watch-tokens",
+      "title": "Four-Pointed Brass Compass Tokens",
+      "category": "clue",
+      "unlockChapter": 8,
+      "summary": "Carved pocket watch-tokens carried separately by twelve rival officials since childhood, pointing to one forgotten table fifteen years earlier."
+    },
+    {
+      "id": "clue-grey-ledger",
+      "title": "The Grey Ledger",
+      "category": "clue",
+      "unlockChapter": 10,
+      "summary": "Coded financial book uncovered in Whitecliff tracing disguised shipyard payments, privateer crews, and two unflagged hulls."
+    },
+    {
+      "id": "ship-raider-pair",
+      "title": "Black Cormorant & Salt Ghost",
+      "category": "ship",
+      "unlockChapter": 10,
+      "summary": "Two unmarked 22-gun covert brigantines identified through coded ledger entries and eye-witnesses as false-flag raiders.",
+      "updates": [
+        {
+          "chapter": 11,
+          "summary": "Mina confirms both dark ships sheltered near Gullsrest's burned salt sheds."
+        }
+      ]
+    },
+    {
+      "id": "clue-cylinder-four",
+      "title": "Brass Cipher Cylinders",
+      "category": "clue",
+      "unlockChapter": 11,
+      "summary": "Watertight sealed brass archive tube discovered by Yuura and Yuusha inside Gullsrest Harbor's burned salt storehouse.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "L.A.N.G.L.E.Y. reveals one matching cylinder sits inside her own chest vault while salt damaged her recall drums."
+        },
+        {
+          "chapter": 22,
+          "summary": "All four brass cylinders meet at Salt Arch, restoring Mara Veylen's complete records and proof of the Pact."
+        }
+      ]
+    },
+    {
+      "id": "clue-takeda-ledger",
+      "title": "Takeda's Sealed Year 408 Vault Ledger",
+      "category": "clue",
+      "unlockChapter": 12,
+      "summary": "Private estate transfer record tucked in Hoshizora's vaults showing the late Lord Regent secretly preserved evidence from a Year 397 maritime cover-up.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "Takeda's Year 406 confession inside confirms Lantern Haven burned from a planned raid, not a gale."
+        }
+      ]
+    },
+    {
+      "id": "ship-bronze-ledger",
+      "title": "TRV Bronze Ledger",
+      "category": "ship",
+      "unlockChapter": 14,
+      "summary": "Thalassian 36-gun escort frigate operating alongside Silver Tern in central waters.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Dismasted during the blind storm battle off Sable Shoals with heavy crew casualties."
+        }
+      ]
+    },
+    {
+      "id": "term-pact-four-crowns",
+      "title": "Pact of the Four Crowns",
+      "category": "term",
+      "unlockChapter": 15,
+      "summary": "Whispered Year 397 secret treaty dividing the Pearl Current among the four great powers to crush any neutral island federation.",
+      "updates": [
+        {
+          "chapter": 22,
+          "summary": "Authenticated text restored from the four brass cylinders off Salt Arch, naming Vane and Valen's blockade scheme."
+        },
+        {
+          "chapter": 30,
+          "summary": "Formally repudiated beneath Beacon Ridge when Queen Yuuka opens Amahara's royal copies."
+        }
+      ]
+    },
+    {
+      "id": "clue-crossing-seven",
+      "title": "Crossing Seven Leak",
+      "category": "clue",
+      "unlockChapter": 18,
+      "summary": "Covert dispatch corridor through which Yuurei secretly passes Amaharan and Thalassian sea timings to Solvara to buy northern safety for Veyr."
+    },
+    {
+      "id": "term-free-current-compact",
+      "title": "Free Current Compact",
+      "category": "term",
+      "unlockChapter": 22,
+      "summary": "Mara Veylen's Year 397 treaty draft proposing open harbor accounts, fair sea tolls, and neutral island safety along the Pearl Current."
+    },
+    {
+      "id": "ship-kestrel-crown",
+      "title": "VDN Kestrel Crown",
+      "category": "ship",
+      "unlockChapter": 24,
+      "summary": "Massive 74-gun rogue dreadnought seized as General Durn's flagship during the Black Tide southern advance.",
+      "updates": [
+        {
+          "chapter": 30,
+          "summary": "Boxed onto shallow shoals at Beacon Ridge on the falling winter tide and forced to yield without firing."
+        }
+      ]
+    },
+    {
+      "id": "ship-albatross",
+      "title": "Neutral Packet Albatross",
+      "category": "ship",
+      "unlockChapter": 26,
+      "summary": "Unarmed white-hulled neutral packet anchored off Whitecliff to host the final Charter negotiations under storm lanterns."
+    },
+    {
+      "id": "term-charter-open-current",
+      "title": "Charter of the Open Current",
+      "category": "term",
+      "unlockChapter": 26,
+      "summary": "New maritime accord replacing the secret Pact of the Four Crowns with open shipping protections, neutral courts, and shared lighthouse upkeep.",
+      "updates": [
+        {
+          "chapter": 32,
+          "summary": "Signed and upheld across all four capitals by Spring Year 414 with Beacon Isle lit once more."
+        }
+      ]
     }
   ]
 }

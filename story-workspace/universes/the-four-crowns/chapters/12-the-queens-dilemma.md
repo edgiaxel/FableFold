@@ -2,6 +2,10 @@
 
 ### Morning, Cedar Palace Council Hall, Hoshizora
 
+```fablefold-scene
+{"mood": "interior", "label": "Council at Cedar Palace", "effect": "none"}
+```
+
 November wind blew red maple leaves across the wooden porch of Cedar Palace, carrying kiln smoke and sea salt into the council hall.
 
 Queen Yuuka sat straight at the head of the low table in plain indigo silk, a silver heron pin holding back her dark hair. She had slept only four hours, yet none of her tiredness showed. Right in front of her lay the Thirty-Day Maritime Standstill, held flat by river stones.
@@ -132,6 +136,10 @@ Yuuka set her cup down slowly. For a brief heartbeat she looked just like the si
 
 ### Afternoon, Sora Bay, Aoi Chain
 
+```fablefold-scene
+{"mood": "storm", "label": "November Squall Over Sora Bay", "effect": "none"}
+```
+
 Two days later, gray November rainstorms swept across the outer Aoi Chain, whipping rolling waves into rough white water against black volcanic reefs.
 
 Bare-headed on the wet back deck of KMS *Sea Pine*, Royal Maritime Warden Yuunagi braced one boot against the wooden hatch rim while rain streamed off her waxed rain cloak. Overhead, the twenty-eight-gun frigate's tightly tied upper sails drummed hard in the southwest wind.
@@ -161,6 +169,10 @@ Dead-quiet stillness dropped over Yuunagi's face, stripping away every trace of 
 **Daichi:** "Whose ship is that, Warden? I don't see a flag!"
 
 **Yuunagi:** "No flag, no markings, and fire-pots on deck. Clear for action, Daichi. Untie both sides of cannons and hold fire until my hand drops."
+
+```fablefold-scene
+{"mood": "tension", "label": "Running Goro's Gut Into Bay", "effect": "none"}
+```
 
 **Daichi:** "Yes, Warden! Clear the middle deck! Roll out the twelve-pound cannons!"
 
@@ -242,6 +254,58 @@ Yuunagi raised her brass speaking horn, her voice dead-flat across the water.
 
 On the tangled deck, an officer in a waxed rain coat stared up at *Sea Pine*'s cannons, then slashed his arm down. Cannon doors banged shut. Sailors chopped the fallen mainsail free, raised a small storm sail, and rode the outgoing tide past the surf into the Pearl Current haze.
 
+```fablefold-diagram
+{
+  "title": "Approach Through Goro's Gut",
+  "caption": "Why KMS Sea Pine threaded the narrow reef gap and aimed high rather than sinking the raider.",
+  "kind": "tactical",
+  "nodes": [
+    {
+      "id": "beacon",
+      "label": "Stone Beacon",
+      "x": 16,
+      "y": 78,
+      "detail": "Outer seaward channel that would have given the black raider ten clean minutes to escape."
+    },
+    {
+      "id": "gut",
+      "label": "Goro's Gut",
+      "x": 36,
+      "y": 56,
+      "detail": "Sixty yards wide and sixteen feet deep at half-low tide, giving Sea Pine four feet of keel clearance."
+    },
+    {
+      "id": "seapine",
+      "label": "KMS Sea Pine",
+      "x": 58,
+      "y": 40,
+      "detail": "Twenty-eight-gun cedar frigate holding the windward line and disabling the raider's main beam with chain shot."
+    },
+    {
+      "id": "raider",
+      "label": "Black Raider",
+      "x": 78,
+      "y": 24,
+      "kind": "hazard",
+      "detail": "Unmarked twelve-gun ship firing on fishing boats directly above Sora Bay's herring nets."
+    },
+    {
+      "id": "docks",
+      "label": "Sora Bay Nets",
+      "x": 84,
+      "y": 68,
+      "detail": "Smoking fish dock, oyster poles, and autumn herring nets that burning pitch would destroy."
+    }
+  ],
+  "links": [
+    { "from": "beacon", "to": "raider", "label": "10-min detour", "dashed": true },
+    { "from": "gut", "to": "seapine", "label": "4-ft clearance", "dashed": false },
+    { "from": "seapine", "to": "raider", "label": "Chain shot", "dashed": false },
+    { "from": "raider", "to": "docks", "label": "Nets beneath", "dashed": true }
+  ]
+}
+```
+
 **Daichi:** "Want to run her down outside the reef, Warden? Without her main sail we'll catch her in twenty minutes."
 
 **Yuunagi:** "Not when a second fast boat could be hiding behind Heron Cay. Log her course west-southwest, drop anchor clear of the nets, and lower my rowboat."
@@ -295,6 +359,10 @@ Back on *Sea Pine*'s wet back deck, she handed Daichi the tar-smeared rope and l
 ---
 
 ### Midnight, Sealed Scroll Vaults, Hoshizora
+
+```fablefold-scene
+{"mood": "night", "label": "Midnight in the Scroll Vaults", "effect": "none"}
+```
 
 Cold sea mist drifted over Cedar Palace's roof edges after the midnight bell faded.
 
@@ -361,6 +429,20 @@ Yuuri read the last words through hot, silent tears.
 > I chose silence so Amahara would survive, and so three frightened girls could sleep safely behind cedar walls. My own hands are stained by that silence. Remember this if the four crowns ever raise their war flags again: the fire that destroyed your home was lit by men who still sit behind polished tables.
 >
 > Haruki Takeda.
+
+```fablefold-document
+{
+  "title": "Lord Regent Takeda's Sealed Confession",
+  "subtitle": "Found Inside Cedar Box (Year 397)",
+  "seal": "Cracked Black Pine-Resin Wax",
+  "date": "Autumn, Year 406",
+  "lines": [
+    "Lantern Haven did not burn in a storm. Senior figures in Solmere and Ironhaven signed the raid order, and southern merchant gold outfitted unmarked ships.",
+    "Takeda reached Beacon Isle two hours after the fire started and pulled three children from an eastern reef boat: Yuuka (sixteen), Yuunagi (fifteen), and Yuuri (twelve), alongside one brass cylinder and a snapped watch-cord bearing twelve names.",
+    "To spare small Amahara a siege by seventy-four-gun fleets, he erased Beacon Isle from official logs and locked the truth in the cedar box."
+  ]
+}
+```
 
 The brass oil lamp burned steady beside Yuuri's knee, holding back the volcanic dark.
 

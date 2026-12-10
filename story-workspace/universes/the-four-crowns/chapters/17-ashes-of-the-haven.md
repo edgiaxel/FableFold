@@ -2,6 +2,10 @@
 
 ### Evening, Whitecliff Maritime Library
 
+```fablefold-scene
+{"mood": "interior", "label": "Evening at Whitecliff Library", "effect": "none"}
+```
+
 December rain streaked the tall windows of Whitecliff Maritime Library, blurring the harbor lamps below. Inside, the closed room smelled of beeswax, wet wool, and clockwork oil.
 
 Royal Physician Yuuri sat at the oak map table, her dark blue cloak wet at the hem. Her neutral medical pass lay beside a bag of willow bark, clean linen bandages, and hospital letters from Queen Yuuka.
@@ -81,6 +85,10 @@ L.A.N.G.L.E.Y.'s ear-vanes dipped. She pulled a salt-ringed courtyard sketch wit
 ---
 
 ### Morning, Lantern Haven Courtyard, Spring, Year 397
+
+```fablefold-scene
+{"mood": "day", "label": "Spring Morning at Lantern Haven", "effect": "none"}
+```
 
 Salt wind swept across Beacon Isle's black stone yard, smelling of kelp, thyme, and hot barley loaves from the brick bakehouse. Gulls wheeled around the white lighthouse while twelve pairs of wool stockings snapped on a drying rope.
 
@@ -244,6 +252,10 @@ Yuura laughed first, Yuusha snorted loud enough to scatter a gull, and Yuuri gig
 
 ### Late Night, The Observatory Cave, Late Summer, Year 397
 
+```fablefold-scene
+{"mood": "storm", "label": "Storm Over the Observatory Cave", "effect": "none"}
+```
+
 Three months later, clear skies broke into August storms. Past midnight, rain drummed on the bedroom shutters while thunder rolled across the strait. Unable to sleep, sixteen-year-old Yuuka pulled a shawl over her nightgown and crept downstairs to check the terrace latches.
 
 On the landing, the side door creaked open and fifteen-year-old Yuuna slipped inside, soaked to the collar.
@@ -308,6 +320,10 @@ A faint, aching smile touched Yuuka's mouth as she closed her warm fingers aroun
 
 ### Rainy Night, Port Aurelia Harbor, December 10, Year 412
 
+```fablefold-scene
+{"mood": "night", "label": "Night Cabin at Port Aurelia", "effect": "none"}
+```
+
 Cold rain lashed the back cabin windows of HIS *Sovereign Sun*, streaking Port Aurelia's dock lanterns across rough black water.
 
 High Admiral Yuuna sat alone in her dim cabin, red uniform coat draped over a chair and vest unbuttoned at the collar. Under her forearms lay Captain Owen Thorne's Sable Shoals count beside a smuggled packet from Port Brass: eighteen dead aboard TRV *Bronze Ledger* including Bosun's Mate Rocco, six more crushed when her main mast beam came down, and nineteen-year-old Beppo killed freeing a jammed white truce flag rope on *Silver Tern*.
@@ -340,6 +356,10 @@ A flicker of grim warmth touched Yuuna's mouth. Even fifteen years later, Yuusei
 
 ### Midnight, Whitecliff Maritime Library, December 10, Year 412
 
+```fablefold-scene
+{"mood": "interior", "label": "Two Cylinders in Lamplight", "effect": "none"}
+```
+
 Six hundred miles east across winter waves, rain still tapped on Whitecliff Maritime Library's roof.
 
 Royal Physician Yuuri wrapped Takeda's brass timer cylinder back into oiled wool and tied the twine tight. Beside her stood L.A.N.G.L.E.Y., brass dividers spread over a Nacrean Ocean map pinned at Solmere, Hoshizora, Veloria, and Ironhaven.
@@ -347,6 +367,53 @@ Royal Physician Yuuri wrapped Takeda's brass timer cylinder back into oiled wool
 **Yuuri:** "Two of the four cylinders are safe in our hands, Langley. Yours inside your vault, and Takeda's from Hoshizora."
 
 **LANGLEY:** "Leaving Cylinders Three and Four scattered across open sea. Three ships picked up the other nine girls after that Year 397 gale. Those missing cases sit inside Solvaran, Thalassian, or Veyr strongboxes right now, or buried along the central reefs."
+
+```fablefold-diagram
+{
+  "title": "Status of Mara's Four Brass Cylinders",
+  "caption": "All four seasonal cases must align together so spring-loaded cutting pins do not shred the scrolls.",
+  "kind": "flow",
+  "nodes": [
+    {
+      "id": "cyl-1",
+      "kind": "Secured",
+      "label": "Cylinder One",
+      "x": 14,
+      "y": 50,
+      "detail": "Soot-darkened case kept inside L.A.N.G.L.E.Y.'s steel chest vault at Whitecliff."
+    },
+    {
+      "id": "cyl-2",
+      "kind": "Secured",
+      "label": "Cylinder Two",
+      "x": 38,
+      "y": 50,
+      "detail": "Recovered from Lord Regent Takeda's cedar box in Hoshizora and carried by Royal Physician Yuuri."
+    },
+    {
+      "id": "cyl-3",
+      "kind": "Missing",
+      "label": "Cylinder Three",
+      "x": 62,
+      "y": 50,
+      "detail": "Lost after the Year 397 gale; suspected inside Solvaran, Thalassian, or Veyr vaults or coastal reefs."
+    },
+    {
+      "id": "cyl-4",
+      "kind": "Missing",
+      "label": "Cylinder Four",
+      "x": 86,
+      "y": 50,
+      "detail": "Final key required alongside Cases One through Three to align the star charts safely."
+    }
+  ],
+  "links": [
+    { "from": "cyl-1", "to": "cyl-2", "label": "Matched seams" },
+    { "from": "cyl-2", "to": "cyl-3", "label": "Missing offset" },
+    { "from": "cyl-3", "to": "cyl-4", "label": "Full alignment" }
+  ]
+}
+```
 
 Yuuri stared at the four pins shining in lamplight, thinking of the rumor she had caught on the docks at dusk.
 

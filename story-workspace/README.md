@@ -9,6 +9,7 @@ Fablefold supports multiple independent fictional universes, genres, and charact
 1. **Production Guidelines (`production-guidelines/`):**
    Universal rules for writing, characterization, continuity, revision, and publishing readiness. These apply to every story regardless of genre, cast, or universe.
    - `WRITING_STANDARDS.md`
+   - `IMMERSIVE_COMPONENTS.md`
    - `CHARACTER_DESIGN_GUIDELINES.md`
    - `CONTINUITY_RULES.md`
    - `PUBLISHING_GUIDELINES.md`
@@ -18,7 +19,7 @@ Fablefold supports multiple independent fictional universes, genres, and charact
    - Each canon pack provides `CANON_OVERVIEW.md`, `CHARACTER_ROSTER.md`, `RELATIONSHIPS.md`, and `characters/`.
 
 3. **Story Universes (`universes/`):**
-   Independent production folders for individual stories. Every story owns its own metadata (`STORY_METADATA.md`), story bible, character docs, worldbuilding, timeline, outline, continuity log, and finished chapter Markdown files.
+   Independent production folders for individual stories. Every story owns its own metadata (`STORY_METADATA.md`), story bible, character docs, worldbuilding, timeline, outline, continuity log, optional `COMPANION_DATA.json` Story Guide, and finished chapter Markdown files.
    - Standalone stories keep all original character definitions inside their own universe folder.
    - An original cast designed for reuse across multiple stories may later be promoted into a dedicated folder under `canon-packs/`.
 

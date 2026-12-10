@@ -2,6 +2,10 @@
 
 ### Dusk, Whitecliff Back Streets
 
+```fablefold-scene
+{"mood": "sunset", "label": "Dusk in Whitecliff Alleys", "effect": "none"}
+```
+
 Cold salt mist climbed Whitecliff's stone terraces as dusk settled on November first. Down in the bay, harbor bells rang the evening watch across four anchored fleets, their brass notes muffled by fog.
 
 Three days had passed since the four nations signed the thirty-day Maritime Standstill inside Treaty Hall. Travel trunks already lined the stone halls for tomorrow morning's tide, and Alderman Gregor Falk looked eager to see all twelve leaders sail before midnight.
@@ -58,6 +62,10 @@ She pushed steadily against the swollen side door. The rusted bolt inside had ca
 
 ### Midnight, Foggy Lantern Warehouses
 
+```fablefold-scene
+{"mood": "night", "label": "Midnight at the Rope Warehouse", "effect": "none"}
+```
+
 Inside the closed ship supply warehouse, the air smelled of stale whale oil, wet rope, and cold iron.
 
 Chancellor Yuuko crouched behind tar barrels near the center pillar, dark cloak tucked over her teal lining, pocket pistol steady across her forearm. After two Velorian trade market messages vanished from the Thalassian mission with lifted seals, she had checked Whitecliff's harbor customs records. Six late-night receipts jumped right out, charging fees for "lantern tallow and ballast stone" hauled to a warehouse closed since Year 409.
@@ -79,6 +87,10 @@ Yuuko edged toward the loft stairs, timing her rush. Leather scuffed twelve feet
 She froze and aimed left. Before her finger met the trigger, a second dry *click* echoed from deep shadow under the stairs on her right.
 
 Three loaded pistols in pitch dark, and none belonged to the men upstairs.
+
+```fablefold-scene
+{"mood": "tension", "label": "Three Pistols in the Dark", "effect": "none"}
+```
 
 For three heartbeats, nobody moved. Then a gloved hand beneath the stairs cracked a pocket lantern open half an inch. A thin strip of amber light caught three startled faces at once: Yuuko behind the barrels, Solvara's Intelligence Director Yuume braced wide behind the ropes, and Grand Chancellor Yuurei motionless in slate wool under the beams, aiming a silver-trimmed pistol with chilling calm.
 
@@ -162,6 +174,20 @@ Yuuko picked up a flat gray-bound code pad lined with three-digit columns and a 
 
 **Yuurei:** "Gullsrest hasn't had a customs pier in twenty years. Shallow limestone bars ring the mouth, ideal for hiding fast two-masted ships where deep warships can't follow."
 
+```fablefold-document
+{
+  "title": "Seized Raider Refit Logbook",
+  "subtitle": "Recovered from the rope-yard warehouse courier bag",
+  "seal": "Oiled Pine-Tar Binding",
+  "date": "September 12 to October 21, Year 412",
+  "lines": [
+    "Supply receipts for northern pine masts, 50 rolls of dark sailcloth, sealing tar, and 6 barrels of black paint.",
+    "Refitted two-masted vessels listed as Black Cormorant and Salt Ghost.",
+    "Margin notes give low-tide depths and small-boat landing directions for Gullsrest Harbor, a limestone-ringed central cove."
+  ]
+}
+```
+
 Yuume unwrapped the slate-gray wax tag Yuuna had lent her, laying its raised wax mark, a crossed balance scale over an open ledger book, right beside the code pad. Every charcoal notch on its oiled linen strip matched the pad's printed columns to the exact millimeter.
 
 **Yuuko:** "The same group that threw fire-pots at Queen Yuuka and First Consul Yuumi is lifting seals across all four embassies and fixing up raiders at Gullsrest Harbor."
@@ -183,6 +209,10 @@ Yuurei slipped her pistol calmly inside her coat and looked up toward the limest
 ---
 
 ### Dawn, L.A.N.G.L.E.Y.'s Archival Room
+
+```fablefold-scene
+{"mood": "dawn", "label": "Dawn in L.A.N.G.L.E.Y.'s Archive", "effect": "none"}
+```
 
 Pale November dawn seeped through the arched windows of Whitecliff Maritime Library, mixing with the warm glow of three brass oil lamps.
 
@@ -234,6 +264,22 @@ Yuurei read them slowly, cold weight settling behind her ribs.
 
 **Yuurei:** "Code *SOL-A*: Solmere Navy schedules logged forty-eight hours before sailing. Code *THA-B*: shipping insurance clearances from Veloria's Senate. Code *AMA-C*: customs relays touching Hoshizora's outer posts. Code *VEY-M*: Ironhaven Military Office counts. None of those keys were lifted in Whitecliff. They were entered before the couriers left home."
 
+```fablefold-document
+{
+  "title": "Decoded Dispatch: Shipment 14",
+  "subtitle": "Decoded by L.A.N.G.L.E.Y. with Central Guild brass wheel (spacing 11)",
+  "seal": "The Grey Ledger",
+  "date": "October 26 to November 1, Year 412",
+  "lines": [
+    "Shipment 14: 40 kegs fine gunpowder, 22 rolls dark sailcloth, fake forked war flags. Deliver to Gullsrest Harbor on the low tide. Payment approved under account: The Grey Ledger.",
+    "Routing SOL-A: Solmere Navy schedules logged 48 hours before sailing.",
+    "Routing THA-B: Shipping insurance clearances from Veloria's Senate.",
+    "Routing AMA-C: Customs relays touching Hoshizora's outer posts.",
+    "Routing VEY-M: Ironhaven Military Office counts."
+  ]
+}
+```
+
 **LANGLEY:** "A harbor smuggler can't guess navy code shifts across four rival capitals. Someone holding high desks inside all four governments is feeding the same ring."
 
 Silence settled over the oak planks.
@@ -241,6 +287,53 @@ Silence settled over the oak planks.
 Yuume's shoulders locked rigid around a Solmere name she refused to speak. Yuuko went pale, tracing a banking web straight back to Veloria's Senate benches. And Yuurei needed no brass wheel to recognize *VEY-M*: High General Rurik Durn's Military Office had spent two months hoarding dispatch books outside her Chancellery's reach.
 
 Yet none of them named a domestic traitor. Accusing a Solvaran councilor, a Thalassian magistrate, or a Veyr general in front of foreign rivals without solid proof would hand those rivals a knife to carve open one's own capital.
+
+```fablefold-diagram
+{
+  "title": "From Whitecliff Alleys to The Grey Ledger",
+  "caption": "How three separate intelligence traps uncovered one coordinated supply ring.",
+  "kind": "flow",
+  "nodes": [
+    {
+      "id": "three-traps",
+      "kind": "Step 1",
+      "label": "Three Parallel Traps",
+      "x": 15,
+      "y": 50,
+      "detail": "Yuume tailed clerk Edward Marsh; Yuuko traced forged harbor receipts; Yuurei dusted a decoy Veyr dispatch with iron-gall chalk."
+    },
+    {
+      "id": "warehouse-bag",
+      "kind": "Step 2",
+      "label": "Rope-Yard Courier Bag",
+      "x": 38,
+      "y": 50,
+      "detail": "Recovered lifted seals from all four capitals, a gray code pad, and refit bills for Black Cormorant and Salt Ghost."
+    },
+    {
+      "id": "guild-cipher",
+      "kind": "Step 3",
+      "label": "L.A.N.G.L.E.Y.'s Decode",
+      "x": 62,
+      "y": 50,
+      "detail": "Matched Yuuna's balance-scale wax tag to a Central Guild brass wheel cipher, revealing account The Grey Ledger and four capital leaks."
+    },
+    {
+      "id": "gullsrest-cove",
+      "kind": "Step 4",
+      "label": "Gullsrest Harbor",
+      "x": 85,
+      "y": 50,
+      "detail": "Shipment 14 routes 40 kegs of gunpowder, dark sailcloth, and fake forked war flags to an abandoned central cove at low tide."
+    }
+  ],
+  "links": [
+    { "from": "three-traps", "to": "warehouse-bag", "label": "Converged", "dashed": false },
+    { "from": "warehouse-bag", "to": "guild-cipher", "label": "Wheel 11", "dashed": false },
+    { "from": "guild-cipher", "to": "gullsrest-cove", "label": "Shipment 14", "dashed": false }
+  ]
+}
+```
 
 **LANGLEY:** "Look at you. Proof that one ring is trying to burn four fleets together, and every single one of you is already hiding her own court's dirt up her sleeve."
 

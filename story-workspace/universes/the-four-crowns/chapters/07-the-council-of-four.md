@@ -2,6 +2,10 @@
 
 ### October 16, Aboard KMS Blue Heron
 
+```fablefold-scene
+{"mood": "day", "label": "Blue Heron on Open Water", "effect": "none"}
+```
+
 A cool northeast wind filled the cream sails of KMS *Blue Heron*, pushing the sixteen-gun royal ship across deep blue waves toward the middle of the Nacrean Ocean. On her main mast, a white truce flag snapped above Amahara's dark blue banner.
 
 Two hundred yards off her wind side, the twenty-eight-gun cedar warship KMS *Sea Pine* matched her turn for turn. Wet copper flashed along *Sea Pine*'s hull whenever her nose rose over a wave.
@@ -70,6 +74,10 @@ Yuuka stared down at the names as sunlight tilted across the polished wood.
 
 ### October 18, Aboard HIS Sovereign Sun
 
+```fablefold-scene
+{"mood": "interior", "label": "Sovereign Sun Map Cabin", "effect": "none"}
+```
+
 Sixty miles west of the main trade lane, the seventy-four-gun heavy warship HIS *Sovereign Sun* drove through gray-green autumn waves. Her cannon doors stayed barred shut against flying spray while a white truce flag snapped above Solvara's crimson sunburst banner.
 
 Inside the wide back cabin, hanging brass lamps swung slowly beneath heavy oak beams.
@@ -101,6 +109,20 @@ Yuuna straightened, her jaw tight along her cheek scar.
 Yuume hopped down, heels clicking on bare oak, and laid a folded dock record beside Vane's orders.
 
 **Yuume:** "Port Aurelia dockmaster logs for *Vanguard Spire*'s final tide, September twenty-first. Two lines scraped off with a pocket knife and written over. An outside supply boat tied up beside Mercer's anchor chains after sunset, passing cargo logged only as *Admiralty stores, sealed*."
+
+```fablefold-document
+{
+  "title": "Port Aurelia Dockmaster Log (Altered Entry)",
+  "subtitle": "Final tide of HIS Vanguard Spire before departure",
+  "seal": "Port Aurelia Yard Roll",
+  "date": "September 21, Year 412",
+  "lines": [
+    "Two original ledger lines scraped thin with a pocket knife and written over in fresh ink.",
+    "Revised entry: Outside supply boat tied up beside Captain Mercer's anchor chains after sunset.",
+    "Cargo passed aboard logged only as: Admiralty stores, sealed."
+  ]
+}
+```
 
 Yuuna froze over the scratched page.
 
@@ -143,6 +165,10 @@ Thorne saluted and stepped out. Yuume watched Yuuna with a faint smirk.
 ---
 
 ### October 19, Aboard TRV Velorian Swan
+
+```fablefold-scene
+{"mood": "day", "label": "Sunlit Crossing on Velorian Swan", "effect": "none"}
+```
 
 Clear autumn sun flashed across green water south of the central shallows as the twenty-four-gun consular ship TRV *Velorian Swan* flew north under full upper sails. Clean scrubbed teak gleamed between her white-and-teal side walls beneath a white truce flag.
 
@@ -211,6 +237,10 @@ At Yuura's wave, *Silver Tern*'s front upper sails snapped full, and the warship
 ---
 
 ### October 20, Aboard VDN Stormhound
+
+```fablefold-scene
+{"mood": "storm", "label": "Stormhound in Northern Spray", "effect": "none"}
+```
 
 Cold gray rolling waves pushed south from the Northern Passage, flinging spray across the winter-hardened pine deck of VDN *Stormhound*. The thirty-four-gun Veyr assault warship drove under shortened upper sails, assault rowboats lashed tight down the middle of the deck, a white truce flag whipping above her dark slate banner.
 
@@ -284,6 +314,10 @@ Yuurei laid one calm hand over the black leather.
 
 ### October 22, Whitecliff Neutral Port
 
+```fablefold-scene
+{"mood": "day", "label": "Four Fleets Meet at Whitecliff", "effect": "none"}
+```
+
 Crisp October sunlight lit the pale limestone cliffs of Whitecliff Neutral Port, turning the curved bay bright silver. Red clay roofs rose above the Customs House, the eight-sided Treaty Hall, and the tall arched windows of the Whitecliff Maritime Library.
 
 Down on the stone dock, Alderman Gregor Falk stood under the neutral blue-and-white banner, dabbing sweat from his collar despite the cool sea breeze. Twenty calm years settling herring disputes hadn't prepared him for this morning's horizon.
@@ -291,6 +325,58 @@ Down on the stone dock, Alderman Gregor Falk stood under the neutral blue-and-wh
 Outside the white truce buoys swung two floating fortresses: the crimson seventy-four-gun Solvaran flagship HIS *Sovereign Sun* to the west, and the dark gray sixty-eight-gun Veyr warship VDN *Ironbreaker* to the north. Flanking the eastern and southern lanes rode the cedar warship KMS *Sea Pine* and the teal-and-white frigate TRV *Silver Tern*.
 
 Inside the inner bay, white truce flags snapping above four rival banners, KMS *Blue Heron*, TRV *Velorian Swan*, and VDN *Stormhound* dropped front anchors with roaring chain rattles while *Sovereign Sun*'s crimson boat lowered down her side ropes.
+
+```fablefold-diagram
+{
+  "title": "Four-Crown Convergence at Whitecliff",
+  "caption": "Heavy warships hold outside the white truce buoys while diplomatic vessels anchor inside the bay.",
+  "kind": "tactical",
+  "nodes": [
+    {
+      "id": "ironbreaker",
+      "label": "VDN Ironbreaker (68)",
+      "x": 50,
+      "y": 14,
+      "detail": "Veyr heavy warship anchored on the northern outer truce line."
+    },
+    {
+      "id": "sovereign-sun",
+      "label": "HIS Sovereign Sun (74)",
+      "x": 18,
+      "y": 50,
+      "detail": "Solvaran flagship anchored beyond the western white truce buoys."
+    },
+    {
+      "id": "whitecliff-bay",
+      "label": "Whitecliff Inner Bay",
+      "x": 50,
+      "y": 50,
+      "kind": "landmark",
+      "detail": "Inside the truce markers: KMS Blue Heron, TRV Velorian Swan, VDN Stormhound, and Sovereign Sun's royal boat."
+    },
+    {
+      "id": "sea-pine",
+      "label": "KMS Sea Pine (28)",
+      "x": 82,
+      "y": 50,
+      "detail": "Amaharan cedar patrol warship holding the eastern outer lane."
+    },
+    {
+      "id": "silver-tern",
+      "label": "TRV Silver Tern (38)",
+      "x": 50,
+      "y": 84,
+      "detail": "Thalassian fast frigate guarding the southern approach past the buoys."
+    }
+  ],
+  "links": [
+    { "from": "ironbreaker", "to": "whitecliff-bay", "label": "North buoys", "dashed": true },
+    { "from": "sovereign-sun", "to": "whitecliff-bay", "label": "West buoys", "dashed": true },
+    { "from": "sea-pine", "to": "whitecliff-bay", "label": "East lane", "dashed": true },
+    { "from": "silver-tern", "to": "whitecliff-bay", "label": "South lane", "dashed": true }
+  ]
+}
+```
 
 Beside Falk, young clerk Willem clutched his writing slate, pale as chalk.
 

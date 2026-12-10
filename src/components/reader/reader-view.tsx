@@ -21,7 +21,10 @@ import {
   SparklesIcon,
 } from "@/components/icons";
 import { ChapterContent } from "@/components/reader/chapter-content";
-import { CompanionDrawer } from "@/components/reader/companion-drawer";
+import {
+  CompanionDesktopSidebar,
+  CompanionMobileSheet,
+} from "@/components/reader/companion-drawer";
 import {
   BookmarkDialog,
   ChapterDrawer,
@@ -115,8 +118,10 @@ export function ReaderView({
   const prevLayoutKeyRef = useRef<string | null>(null);
 
   const [activeSheet, setActiveSheet] = useState<
-    "chapters" | "settings" | "bookmark" | "companion" | null
+    "chapters" | "settings" | "bookmark" | null
   >(null);
+  const [guideOpen, setGuideOpen] = useState(false);
+  const [isDesktop, setIsDesktop] = useState(false);
   const [distractionFree, setDistractionFree] = useState(false);
   const [activeMood, setActiveMood] = useState<SceneMood>("default");
   const [activeEffect, setActiveEffect] = useState<SceneEffect>("none");
@@ -138,6 +143,14 @@ export function ReaderView({
   const [highlightedBlockIndex, setHighlightedBlockIndex] = useState<number | null>(null);
   const [announcement, setAnnouncement] = useState("");
 
+  useEffect(() => {
+    const mediaQuery = window.matchMedia("(min-width: 1024px)");
+    const syncDesktop = () => setIsDesktop(mediaQuery.matches);
+    syncDesktop();
+    mediaQuery.addEventListener("change", syncDesktop);
+    return () => mediaQuery.removeEventListener("change", syncDesktop);
+  }, []);
+
   const layoutKey = useMemo(
     () =>
       [
@@ -149,6 +162,7 @@ export function ReaderView({
         preferences.textAlign,
         preferences.readingWidth,
         preferences.readingMode,
+        isDesktop && guideOpen ? "guide-open" : "guide-closed",
       ].join("|"),
     [
       preferences.fontFamily,
@@ -159,6 +173,8 @@ export function ReaderView({
       preferences.textAlign,
       preferences.readingWidth,
       preferences.readingMode,
+      isDesktop,
+      guideOpen,
     ],
   );
 
@@ -431,17 +447,25 @@ export function ReaderView({
     };
   }, [captureCurrentPosition, persistProgress]);
 
-  // Escape exits distraction-free mode when no drawer is open.
+  // Escape exits the desktop Story Guide sidebar or distraction-free mode.
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
-      if (event.key === "Escape" && distractionFree && activeSheet === null) {
+      if (event.key !== "Escape" || activeSheet !== null) {
+        return;
+      }
+      if (isDesktop && guideOpen) {
+        setGuideOpen(false);
+        setAnnouncement("Story Guide hidden.");
+        return;
+      }
+      if (distractionFree) {
         setDistractionFree(false);
         setAnnouncement("Reader controls shown.");
       }
     }
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [distractionFree, activeSheet]);
+  }, [distractionFree, activeSheet, isDesktop, guideOpen]);
 
   function openBookmarkDialog() {
     const pos = captureCurrentPosition();
@@ -568,10 +592,15 @@ export function ReaderView({
 
               {companion ? (
                 <Button
-                  variant="ghost"
+                  variant={guideOpen ? "secondary" : "ghost"}
                   size="compact"
-                  aria-label="Open spoiler-free Story Guide"
-                  onClick={() => setActiveSheet("companion")}
+                  aria-expanded={guideOpen}
+                  aria-label={
+                    guideOpen
+                      ? "Hide spoiler-free Story Guide"
+                      : "Open spoiler-free Story Guide"
+                  }
+                  onClick={() => setGuideOpen((prev) => !prev)}
                 >
                   <CompassIcon className="h-4 w-4" />
                   <span>Guide</span>
@@ -623,10 +652,15 @@ export function ReaderView({
               </span>
               {companion ? (
                 <Button
-                  variant="ghost"
+                  variant={guideOpen ? "secondary" : "ghost"}
                   size="icon"
-                  aria-label="Open spoiler-free Story Guide"
-                  onClick={() => setActiveSheet("companion")}
+                  aria-expanded={guideOpen}
+                  aria-label={
+                    guideOpen
+                      ? "Hide spoiler-free Story Guide"
+                      : "Open spoiler-free Story Guide"
+                  }
+                  onClick={() => setGuideOpen((prev) => !prev)}
                 >
                   <CompassIcon className="h-4 w-4" />
                 </Button>
@@ -662,18 +696,23 @@ export function ReaderView({
             setAnnouncement("Reader controls shown.");
           }}
           aria-label="Exit distraction-free mode"
-          className="fixed right-4 top-4 z-40 inline-flex min-h-[44px] items-center gap-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3.5 text-xs font-medium text-[var(--text-secondary)] shadow-sm hover:text-[var(--text-primary)]"
+          className={`fixed top-4 z-40 inline-flex min-h-[44px] items-center gap-1.5 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-elevated)] px-3.5 text-xs font-medium text-[var(--text-secondary)] shadow-sm hover:text-[var(--text-primary)] ${
+            isDesktop && guideOpen
+              ? "right-4 lg:right-[416px] xl:right-[456px]"
+              : "right-4"
+          }`}
         >
           <FocusFrameIcon className="h-4 w-4" />
           <span>Show controls</span>
         </button>
       )}
 
-      <main
-        id="main-content"
-        tabIndex={-1}
-        className="relative z-10 px-5 pb-28 pt-8 outline-none sm:px-8 md:pb-20 md:pt-12 lg:px-14"
-      >
+      <div className="relative z-10 lg:flex lg:items-start">
+        <main
+          id="main-content"
+          tabIndex={-1}
+          className="min-w-0 flex-1 px-5 pb-28 pt-8 outline-none sm:px-8 md:pb-20 md:pt-12 lg:px-10 xl:px-14"
+        >
         <article
           className={`mx-auto w-full transition-[max-width] duration-200 ${
             isImmersive && activeEffect === "rumble"
@@ -763,6 +802,17 @@ export function ReaderView({
         </article>
       </main>
 
+      {companion ? (
+        <CompanionDesktopSidebar
+          open={guideOpen}
+          onClose={() => setGuideOpen(false)}
+          storyTitle={story.title}
+          companion={companion}
+          distractionFree={distractionFree}
+        />
+      ) : null}
+    </div>
+
       {!distractionFree ? (
         <nav
           aria-label="Reader mobile toolbar"
@@ -840,10 +890,10 @@ export function ReaderView({
         </nav>
       ) : null}
 
-      {companion ? (
-        <CompanionDrawer
-          open={activeSheet === "companion"}
-          onClose={() => setActiveSheet(null)}
+      {companion && !isDesktop ? (
+        <CompanionMobileSheet
+          open={guideOpen}
+          onClose={() => setGuideOpen(false)}
           storyTitle={story.title}
           companion={companion}
         />

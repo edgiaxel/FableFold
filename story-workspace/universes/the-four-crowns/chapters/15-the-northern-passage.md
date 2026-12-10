@@ -2,6 +2,10 @@
 
 ### Dawn, Kestrel Rock & Frostgate Sound
 
+```fablefold-scene
+{"mood": "dawn", "label": "Flares Over Frostgate Sound", "effect": "none"}
+```
+
 Thick salt fog hung over Frostgate Sound when the first signal flare tore the northern dark open.
 
 A dry whistle shot past Kestrel Rock and burst into pale gold fire above the mist, raining bright sparks over black water. Two light cannon shots cracked from out at sea before a second flare burned bright red against the low gray clouds.
@@ -106,6 +110,58 @@ Yuuki studied Ironhaven's dark granite walls rising behind the breakwater.
 
 **Lindholm:** "I'll see to it myself, Commander."
 
+```fablefold-diagram
+{
+  "title": "Defense of Frostgate Sound",
+  "caption": "Why Commander Yuuki refused to pull the heavy warships out past Needle Spit.",
+  "kind": "tactical",
+  "nodes": [
+    {
+      "id": "raider",
+      "label": "Unknown Raider",
+      "x": 16,
+      "y": 26,
+      "kind": "hazard",
+      "detail": "Shallow two-masted hull firing flares under Solvaran flags 1.5 miles west in fog, shadowed by Tern's Wing."
+    },
+    {
+      "id": "kestrel",
+      "label": "Kestrel Rock",
+      "x": 34,
+      "y": 66,
+      "detail": "West Battery cliff guns plus low-tide ledges being reinforced with naval swivel guns and chain shot."
+    },
+    {
+      "id": "needle",
+      "label": "Needle Spit",
+      "x": 58,
+      "y": 36,
+      "detail": "Inner kelp gap covered by 50-gun VDN Frostwatch and low-water swivel-gun barges."
+    },
+    {
+      "id": "ironbreaker",
+      "label": "VDN Ironbreaker",
+      "x": 74,
+      "y": 72,
+      "detail": "Yuuki's 68-gun flagship holding the sandbar, guarding the harbor mouth while watching Ironhaven's piers."
+    },
+    {
+      "id": "ironhaven",
+      "label": "Ironhaven Piers",
+      "x": 84,
+      "y": 28,
+      "detail": "City granite walls and granary wharves behind the stone breakwater."
+    }
+  ],
+  "links": [
+    { "from": "raider", "to": "kestrel", "label": "Bait flares", "dashed": true },
+    { "from": "kestrel", "to": "needle", "label": "Swivel barges", "dashed": false },
+    { "from": "needle", "to": "ironbreaker", "label": "Reef defense", "dashed": false },
+    { "from": "ironbreaker", "to": "ironhaven", "label": "Watches piers", "dashed": true }
+  ]
+}
+```
+
 **Soren:** "Before you call your boat, ma'am, look south of the breakwater."
 
 Soren handed her the telescope. Cutting cleanly through lifting mist under shortened sails came a lean thirty-four-gun assault frigate with extra landing boats lashed across her middle deck and a slate-and-silver flag snapping crisp in the wind.
@@ -121,6 +177,10 @@ A rare flicker of warmth touched Yuuki's dry eyes.
 ---
 
 ### Afternoon, Ironhaven Marine Wharf
+
+```fablefold-scene
+{"mood": "day", "label": "Frost on the Marine Wharf", "effect": "none"}
+```
 
 White frost crusted VDN *Stormhound*'s ropes as her heavy dock line grabbed the iron posts of Ironhaven Marine Wharf.
 
@@ -208,6 +268,20 @@ Yuuki slid the sheet over and read aloud dryly.
 
 **Yuuki:** "'Effective dawn on the twenty-second, three companies of Veyr Naval Marines detach from seaward duty for domestic port security across Municipal Grain Warehouses One through Six, including ration-cart guard lines and wharf crowd-control posts.'"
 
+```fablefold-document
+{
+  "title": "Joint Fortress Command Order",
+  "subtitle": "Preliminary Dispatch to Marshal Yuusha",
+  "seal": "High General Rurik Durn (Crown Seal Pending)",
+  "date": "Receipted 2:15 PM",
+  "lines": [
+    "Effective dawn on the twenty-second, detach three companies of Veyr Naval Marines (Second, Fourth, and Sixth Companies) from seaward duty.",
+    "Deploy for domestic port security across Municipal Grain Warehouses One through Six, including ration-cart guard lines and wharf crowd-control posts.",
+    "Marshal Yuusha's receipt endorsement: Received, unsigned by Crown seal, 2:15 PM."
+  ]
+}
+```
+
 Halvorsen leaned close, jaw hard under his mustache.
 
 **Halvorsen:** "Remember Durn's clerk sniffing for our hometown lists in October, Marshal? Look at the company numbers."
@@ -235,6 +309,10 @@ Yuusha wrapped a bronze cannonball inside the fake flag, tucked Durn's order und
 ---
 
 ### Midnight, November 19, Sub-Vault B, Iron Chancellery
+
+```fablefold-scene
+{"mood": "night", "label": "Beneath the Iron Chancellery", "effect": "none"}
+```
 
 Midnight cold rose through the granite beneath the Iron Chancellery, smelling of damp limestone, candle wax, and old parchment.
 
@@ -270,6 +348,10 @@ Her breath caught for two silent seconds.
 
 **Yuurei:** "Mara's third cylinder."
 
+```fablefold-scene
+{"mood": "tension", "label": "State Chest Four Opened", "effect": "none"}
+```
+
 One drum locked inside L.A.N.G.L.E.Y.'s chest at Whitecliff, one pulled from Gullsrest Harbor by Yuura and Yuusha, and here lay the third, cold in her glove after fifteen years buried beneath Veyr's own Chancellery.
 
 Beside it rested a flat tarred-linen pouch stamped with the cracked red wax crest of Veyr's War Ministry. Inside lay twelve parchment pages, outer corners burned black as if dragged from a hearth grate. Across the center, dark ink stayed sharp.
@@ -289,6 +371,21 @@ A rusted metal pin held a half-burned slip behind the pages, dated early Autumn,
 Along the bottom margin ran Korvath's tidy excuse:
 
 *Four crowns divided survive a century of winter. A fifth power invites forty years of coastal civil war. Better one dark night on a rock than ten thousand dead sailors.*
+
+```fablefold-document
+{
+  "title": "Burned Pact of the Four Crowns",
+  "subtitle": "Recovered From State Chest Four, Sub-Vault B",
+  "seal": "Cracked Veyr War Ministry Red Wax",
+  "date": "April 14 and Early Autumn, Year 397",
+  "lines": [
+    "Confidential Protocol executed off Beacon Isle dividing Pearl Current trade zones among four crowns and authorizing unmarked raids against any fifth sea power.",
+    "Signatures on page six: Lord Cassian Vane (Solvara), Magistrate Pietro Valen (Thalassia), Lord Regent Haruki Takeda (Amahara), and War Minister General Torben Korvath (Veyr).",
+    "Autumn Year 397 pin-slip: Mara Veylen confirmed leaking Pact and sharing Free Current Compact. Joint Solvaran-Veyr raid approved; Thalassian group supplying unmarked twin-masted ships; log Beacon Isle destruction as autumn storm.",
+    "Korvath margin note: Better one dark night on a rock than ten thousand dead sailors."
+  ]
+}
+```
 
 No tears stung Yuurei's eyes. She had broken that habit before sixteen in Ironhaven's cold winter schoolrooms.
 

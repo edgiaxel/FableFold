@@ -2,6 +2,10 @@
 
 ### Morning, Grand Senate Floor, Veloria
 
+```fablefold-scene
+{"mood": "day", "label": "Rain Over the Grand Senate", "effect": "none"}
+```
+
 Cold November rain tapped against the tall glass windows of the Grand Senate. Gray light spilled across a hundred and twenty walnut benches.
 
 First Consul Yuumi sat behind her carved wooden desk, her teal-trimmed white coat buttoned to the throat. Only ten days remained on the thirty-day Maritime Standstill, the sea truce signed at Whitecliff, and Veloria's canals were already straining under winter shipping costs.
@@ -138,6 +142,10 @@ For five years, Yuumi had run the Republic like a clean account book, certain th
 
 ### Afternoon, Maritime Ledger Hall, Veloria
 
+```fablefold-scene
+{"mood": "interior", "label": "Lamps in the Ledger Hall", "effect": "none"}
+```
+
 Oil lamps burned early along the oak worktables of the Maritime Ledger Hall. Outside the tall windows, steady rain blurred the Grand Canal.
 
 Chancellor Yuuko leaned over the boards with ink smudged across her thumb, her teal sash draped over a chair and two spare pens tucked behind her ear. Between her and Master Auditor Lorenzo Bell lay three brittle, half-burned account pages weighted flat under glass strips.
@@ -184,6 +192,21 @@ Bell pushed his glasses higher and tapped four tiny penciled letters tucked agai
 
 **Bell:** "Never saw that filing mark before, Chancellor. *THA-B*. It's no dock code from our market."
 
+```fablefold-document
+{
+  "title": "Audit Match: Vault Four Backup Slips",
+  "subtitle": "Filed Under Banking Act of Year 399",
+  "seal": "Notary Three-Coin Stamp (Margin: THA-B)",
+  "date": "August 4 to September 12, Year 412",
+  "lines": [
+    "August 4: Salvage barge with diving bells and lifting chains hired for the northern shoals via Red Gull Recovery.",
+    "August 19 to 20: Wood repairs and fake-flag dye billed to Gullsrest by Red Gull Recovery (1,412 crowns, 7 groats), cleared by San Marco Factoring (Receipt 717).",
+    "September 11 to 12: Forty powder barrels, tar, and filed bronze shot for Black Cormorant and Salt Ghost via Meridien Marine (2,840 crowns, 3 groats), paid by Salt Quay Credit (Note 4089).",
+    "Reserve guarantee across all four slips: Backed by Vault Four gold and silver under blind trust forty-two. Signed Clerk Ugo Marini."
+  ]
+}
+```
+
 Yuuko stared at the faint pencil mark. Two weeks ago in Whitecliff's library, L.A.N.G.L.E.Y.'s brass code wheels had clicked through the dead smuggler's notepad and revealed four ministry codes belonging to *The Grey Ledger*: *SOL-A*, *THA-B*, *AMA-C*, and *VEY-M*.
 
 Usually, when tangled shipping records snapped into clean proof, Yuuko felt a bright rush of satisfaction. Today the room felt cold. Nearly three hundred Solvaran sailors had burned off Sable Shoals, neutral fishing boats were being torched, and Velorian captains were losing their ships, all financed out of Vault Four by a sitting Thalassian Magistrate.
@@ -207,6 +230,53 @@ Yuuko turned the burned Gullsrest pages and the four notary slips toward them.
 She slid the four slips under the oil lamp.
 
 **Yuuko:** "Backed by House Valen's Vault Four, signed by Valen's chief loan clerk, Ugo Marini. Even the August fourth barge that lifted the old bronze cannonballs came from Vault Four. And look at the top margin: *THA-B*, one of the four *Grey Ledger* codes L.A.N.G.L.E.Y. cracked at Whitecliff."
+
+```fablefold-diagram
+{
+  "title": "Money Trail From Vault Four to Gullsrest",
+  "caption": "How eleven thousand crowns crossed two loan desks and two shell firms.",
+  "kind": "flow",
+  "nodes": [
+    {
+      "id": "vault-four",
+      "kind": "Source",
+      "label": "House Valen Vault Four",
+      "x": 14,
+      "y": 50,
+      "detail": "Blind trust 42 signed by House Valen chief loan clerk Ugo Marini, tagged with Grey Ledger code THA-B."
+    },
+    {
+      "id": "loan-desks",
+      "kind": "Brokers",
+      "label": "Canal Loan Desks",
+      "x": 38,
+      "y": 50,
+      "detail": "Salt Quay Credit and San Marco Factoring paid eleven thousand crowns, triggering Year 399 notary backup slips."
+    },
+    {
+      "id": "shell-firms",
+      "kind": "Shells",
+      "label": "Salvage Shell Firms",
+      "x": 62,
+      "y": 50,
+      "detail": "Bankrupt wreck-clearing firms Red Gull Recovery and Meridien Marine held shoal salvage permits with zero ships afloat."
+    },
+    {
+      "id": "gullsrest",
+      "kind": "Target",
+      "label": "Gullsrest Raiders",
+      "x": 86,
+      "y": 50,
+      "detail": "Hired the August 4 diving barge for Year 391 bronze shot and supplied Black Cormorant and Salt Ghost."
+    }
+  ],
+  "links": [
+    { "from": "vault-four", "to": "loan-desks", "label": "Guarantee slips" },
+    { "from": "loan-desks", "to": "shell-firms", "label": "11,000 crowns" },
+    { "from": "shell-firms", "to": "gullsrest", "label": "Powder & shot" }
+  ]
+}
+```
 
 Corvi planted both heavy palms on the oak table, staring at the slips with quiet fury.
 
@@ -251,6 +321,10 @@ Yuuko swung her cloak over her shoulders and locked her audit notes inside her s
 ---
 
 ### Evening, Port Brass Anchorage
+
+```fablefold-scene
+{"mood": "night", "label": "Mast Lanterns at Port Brass", "effect": "none"}
+```
 
 Salt mist curled over Port Brass's outer naval harbor, turning the anchored squadron's mast lanterns into pale yellow rings against the black tide.
 
@@ -335,6 +409,10 @@ Three brisk knocks rapped the door. Clara Bellini leaned inside, rain gleaming o
 **Clara:** "Fast harbor boat from Veloria, Commodore. Urgent sailing orders under the Senate Maritime Committee seal."
 
 Yuura cracked the wax, read the stiff sheets beneath the lamp, and laid them flat between Yuumi and Yuuko.
+
+```fablefold-scene
+{"mood": "tension", "label": "Delayed Convoy Orders Arrive", "effect": "none"}
+```
 
 **Yuura:** "Dawn on November twentieth. *Silver Tern* and *Bronze Ledger* sail northeast to escort six Amaharan-Thalassian grain-and-iron cargo ships past Sable Shoals."
 

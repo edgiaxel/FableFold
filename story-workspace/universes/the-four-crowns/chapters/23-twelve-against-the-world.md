@@ -2,6 +2,10 @@
 
 ### Morning, January 19, Salt Arch Stone Cave House
 
+```fablefold-scene
+{"mood": "day", "label": "Reckoning in Salt Arch Cave House", "effect": "none"}
+```
+
 Gray morning light slipped through the narrow stone windows of the fishermen's warehouse carved into the cliff above Salt Arch Cove. The cold room smelled of dried sea salt, dead ash, and damp wool.
 
 Outside on the rock ledge, Sergeant Bram Halvorsen stood watch with six Veyr Marines while Patrol Master Daichi Kurosawa's Amaharan scouts held the upper ridge.
@@ -100,6 +104,10 @@ Commander Yuuki exhaled dryly from the corner.
 
 ### Afternoon, January 19, Salt Arch Stone Cave House
 
+```fablefold-scene
+{"mood": "interior", "label": "Council Around the Charcoal Pan", "effect": "none"}
+```
+
 Cold sleet tapped against the barred wooden shutters by afternoon, hissing down the chimney onto a shallow charcoal fire pan. Over the coals sat a dented kettle of roasted barley and bitter chicory.
 
 High Admiral Yuuna leaned both elbows on the plank table beside cooling tin mugs, staring down at the Pact of the Four Crowns. Her ribs still felt tight from facing Yuura that morning, yet the afternoon's fight left no time for brooding.
@@ -190,6 +198,10 @@ From her barrel, Yuusha let out a rough laugh, wincing as her bandaged shoulder 
 
 ### Evening, January 21, Salt Arch Cove
 
+```fablefold-scene
+{"mood": "night", "label": "Four Routes Out of Salt Arch", "effect": "none"}
+```
+
 Two sleepless days of copying scrolls and testing codes left the warehouse smelling of candle wax, damp wool, and dark ink. Outside, winter night lay clear over Salt Arch Cove while muffled rowboats waited on the black pebble beach for the pre-dawn January twenty-second outgoing tide.
 
 Yuurei sat at the foot of the plank table trimming a goose-feather pen, wrists aching from copying Mara's Pact onto oiled parchment. Three feet away stood a mug of water Yuuka had set down without a word. Across the oak, Yuura kept two benches between herself and Yuuna.
@@ -249,6 +261,57 @@ Yuuka lifted her dark gaze to the northern bench where Yuuki, Yuusha, and Yuurei
 Every gaze touched Yuurei, who had no Chancellery left and Durn's death warrant waiting on Ironhaven's piers.
 
 **Yuurei:** "Durn knows forts, not city charters. Half the northern city councilmen bent only because he swore Henrik signed willingly. Put me in Ironhaven's Guild Hall with Mara's Pact notes showing how Korvath and Durn's inner circle helped start this war, and his city regiments will crack."
+
+```fablefold-diagram
+{
+  "title": "Deployment Out of Salt Arch Cove",
+  "caption": "Four separate return routes scheduled on the pre-dawn January 22 tide using L.A.N.G.L.E.Y.'s shared codebooks.",
+  "kind": "tactical",
+  "nodes": [
+    {
+      "id": "salt-arch",
+      "label": "Salt Arch Cove",
+      "x": 50,
+      "y": 48,
+      "detail": "Anchor of the twelve lead-weighted codebooks; verified Pact copies split between Whitecliff, Queen Yuuka's ship, and Yuumi's guild strongbox."
+    },
+    {
+      "id": "frostgate",
+      "label": "Frostgate Sound",
+      "x": 50,
+      "y": 14,
+      "detail": "Yuuki, Yuusha, and Yuurei sail north on Ironbreaker to rejoin Frostwatch inside West Battery's dead zone, rally Ironhaven's Guild Hall, and free King Henrik III."
+    },
+    {
+      "id": "solmere",
+      "label": "Solmere & Aurelia",
+      "x": 20,
+      "y": 48,
+      "detail": "Yuume and Yuusei carry Vane's Larkspur order, Vanguard Spire logs, and supply audits to Emperor Aldric V while Yuuna tracks Holt aboard Sovereign Sun."
+    },
+    {
+      "id": "hoshizora",
+      "label": "Hoshizora & Aoi",
+      "x": 80,
+      "y": 48,
+      "detail": "Queen Yuuka, Yuuri, and Yuunagi hold Amahara's harbors open against Lord Mori, bring islanders including Mina into the charter, and guard the four brass cylinders."
+    },
+    {
+      "id": "veloria",
+      "label": "Veloria & Port Brass",
+      "x": 50,
+      "y": 80,
+      "detail": "Yuumi and Yuuko slip past Matteo Corvi's canal lock to freeze House Valen's credit while Yuura's Silver Tern guards southern grain lanes."
+    }
+  ],
+  "links": [
+    { "from": "salt-arch", "to": "frostgate", "label": "Veyr Wing", "dashed": false },
+    { "from": "salt-arch", "to": "solmere", "label": "Solvara Wing", "dashed": false },
+    { "from": "salt-arch", "to": "hoshizora", "label": "Amahara Wing", "dashed": false },
+    { "from": "salt-arch", "to": "veloria", "label": "Thalassia Wing", "dashed": false }
+  ]
+}
+```
 
 She warmed plain uncolored beeswax over the lamp and pressed her bare thumb into the drop sealing her pouch. No crown, no silver ring, only bare wax.
 

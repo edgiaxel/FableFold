@@ -2,6 +2,10 @@
 
 ### Dawn, Beacon Ridge Battery
 
+```fablefold-scene
+{"mood": "dawn", "label": "Gray Fog on Beacon Ridge", "effect": "none"}
+```
+
 Cold gray fog hung thick over Beacon Ridge as dawn broke across the eastern sea. Twenty yards behind the wet dirt wall stood the burned stone stump of Mara Veylen's lighthouse.
 
 Marshal Yuusha pressed her right hand onto damp black rock and peered into the mist. Ten steps ahead, four small orange sparks bobbed inside the gun pit. Four heavy Veyr thirty-two-pounder cannons sat aimed down into Lantern Strait toward neutral island boats, rogue gunners swinging glowing fire-ropes beside each cannon's back end.
@@ -94,9 +98,17 @@ Panting in the cold wind, Yuusha walked back to the burned lighthouse wall and r
 
 Yuusha touched the glowing coal steady to the paper fuse. With a fierce hiss and white sparks, the bright green signal rocket tore high into the gray February dawn and burst wide above Beacon Ridge.
 
+```fablefold-scene
+{"mood": "tension", "label": "Signal Flare Over the Strait", "effect": "flash"}
+```
+
 ---
 
 ### Morning, Lantern Strait
+
+```fablefold-scene
+{"mood": "day", "label": "Morning Standoff in Lantern Strait", "effect": "none"}
+```
 
 Half a mile west aboard HIS *Sovereign Sun*, High Admiral Yuuna watched the green flare blossom over Beacon Ridge and fade into the mist.
 
@@ -168,9 +180,73 @@ He raised his voice across the middle deck, steady as a calm harbor drill.
 
 Heavy wooden doors clapped shut down both sides of *Sovereign Sun* as the cream-and-gold Imperial Great Seal flag rose beside Solvara's crimson flag. Catching the soft dawn breeze, the seventy-four-gun flagship glided smoothly into the strait, laying her unguarded back deck straight across Holt's loaded front cannons.
 
+```fablefold-diagram
+{
+  "title": "Beacon Ridge and Lantern Strait Standoff",
+  "caption": "Every exit sealed at low tide while HIS Sovereign Sun crosses Red Bastion's front at ninety yards with gun doors latched.",
+  "kind": "tactical",
+  "nodes": [
+    {
+      "id": "ironbreaker",
+      "label": "VDN Ironbreaker",
+      "x": 20,
+      "y": 16,
+      "detail": "Commander Yuuki holds the northern exit with Ironbreaker, Gray Seal, and Northwind."
+    },
+    {
+      "id": "beacon-ridge",
+      "label": "Beacon Ridge",
+      "x": 50,
+      "y": 18,
+      "detail": "Marshal Yuusha's 40 Marines have spiked all four 32-pounders and fired the green signal rocket."
+    },
+    {
+      "id": "sea-pine",
+      "label": "KMS Sea Pine",
+      "x": 80,
+      "y": 20,
+      "detail": "Warden Yuunagi and Kuroshio Wind seal the shallow eastern cross-tide pass."
+    },
+    {
+      "id": "sovereign-sun",
+      "label": "Sovereign Sun",
+      "x": 20,
+      "y": 56,
+      "detail": "High Admiral Yuuna latches lower cannon doors shut and sails across Red Bastion's bow at ninety yards under the Imperial Great Seal."
+    },
+    {
+      "id": "rebel-giants",
+      "label": "Red Bastion & Kestrel",
+      "x": 54,
+      "y": 54,
+      "kind": "hazard",
+      "detail": "Holt's 80-gun and Durn's 74-gun ships fly red battle flags, boxed above the shallow rock bar."
+    },
+    {
+      "id": "silver-tern",
+      "label": "Silver Tern & Vespera",
+      "x": 78,
+      "y": 78,
+      "detail": "Commodore Yuura intercepts Valen's black boat at forty yards while the four hired brigs drift clear under truce."
+    }
+  ],
+  "links": [
+    { "from": "ironbreaker", "to": "rebel-giants", "label": "North sealed", "dashed": false },
+    { "from": "beacon-ridge", "to": "rebel-giants", "label": "Guns spiked", "dashed": true },
+    { "from": "sea-pine", "to": "rebel-giants", "label": "East sealed", "dashed": false },
+    { "from": "sovereign-sun", "to": "rebel-giants", "label": "90-yd crossing", "dashed": false },
+    { "from": "silver-tern", "to": "rebel-giants", "label": "South cut off", "dashed": true }
+  ]
+}
+```
+
 ---
 
 ### The Stand Between Crowns
+
+```fablefold-scene
+{"mood": "tension", "label": "Crossing Under Loaded Cannons", "effect": "none"}
+```
 
 Four hundred yards beside *Sovereign Sun*, water hissed past two swift six-oared rowboats pulling hard from KMS *Blue Heron*.
 
@@ -269,6 +345,10 @@ Five minutes after *Red Bastion*'s surrender, Durn's black flag tumbled off *Kes
 ---
 
 ### Noon, Beacon Isle Stone Pier
+
+```fablefold-scene
+{"mood": "default", "label": "Peace on Beacon Isle Pier", "effect": "none"}
+```
 
 By noon, February haze burned away into crisp blue winter light. Silence rolled across the Nacrean Ocean for the first time in five months, broken only by circling gulls, lapping tidewater, and creaking ropes.
 

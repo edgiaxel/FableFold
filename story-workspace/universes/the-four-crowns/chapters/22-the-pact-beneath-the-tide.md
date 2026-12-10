@@ -2,6 +2,10 @@
 
 ### Evening, Salt Arch Secret Anchorage
 
+```fablefold-scene
+{"mood": "night", "label": "Mist Over Salt Arch Anchorage", "effect": "none"}
+```
+
 On the night of January eighteenth, thick winter mist choked a hidden volcanic cove behind Salt Arch. Two weeks had passed since the musket fire on Ironhaven's sea-wall and the standoff on Veloria's bronze bridge. Tall cliffs of black rock hid the mastless neutral grain ship *Osprey* from every ship in the outer channel.
 
 Swinging brass storm lanterns threw warm yellow pools across the wet oak deck.
@@ -108,6 +112,10 @@ Yuuko pried her stiff fingers open and followed the ticking brass archivist down
 
 ### Midnight, The Chart Cabin
 
+```fablefold-scene
+{"mood": "interior", "label": "Four Cylinders in the Chart Cabin", "effect": "none"}
+```
+
 Two hanging brass lamps lit *Osprey*'s low back chart cabin, swinging in level rings above a scarred oak table. Heavy wool blankets hung nailed over the back windows so no crack of light could leak onto the cove.
 
 L.A.N.G.L.E.Y. unrolled her leather tool kit at the head of the table: brass measuring tools, sharp steel dividers, four thin boxwood wedges, and a lined ivory chart slip.
@@ -164,6 +172,54 @@ Yuurei lowered her gaze to the floor. L.A.N.G.L.E.Y. checked her open collarbone
 
 **LANGLEY:** "Dead on. All four pin slots line up twelve degrees east of the star mark."
 
+```fablefold-diagram
+{
+  "title": "Closed Loop of the Four Brass Cylinders",
+  "caption": "How L.A.N.G.L.E.Y.'s fourth memory drum aligns Mara Veylen's spring-locked tubes.",
+  "kind": "flow",
+  "nodes": [
+    {
+      "id": "cyl-1",
+      "kind": "Whitecliff",
+      "label": "Cylinder One",
+      "x": 20,
+      "y": 24,
+      "detail": "Brought by L.A.N.G.L.E.Y. from Whitecliff. Uses the Beacon Isle spring equinox line (34 degrees, 18 minutes north) to set the sun angle for Cylinder Two."
+    },
+    {
+      "id": "cyl-2",
+      "kind": "Hoshizora",
+      "label": "Cylinder Two",
+      "x": 80,
+      "y": 24,
+      "detail": "Brought by Yuuri from Hoshizora after Lord Regent Takeda's vault opened. Holds the moon shift calibrating Cylinder Three."
+    },
+    {
+      "id": "cyl-3",
+      "kind": "Ironhaven",
+      "label": "Cylinder Three",
+      "x": 80,
+      "y": 76,
+      "detail": "Brought by Yuurei from Ironhaven. Accounts for the 48-minute moon delay, adds 4 minutes for northern air-pressure drop, and halves the remainder for Cylinder Four."
+    },
+    {
+      "id": "cyl-4",
+      "kind": "Gullsrest",
+      "label": "Cylinder Four",
+      "x": 20,
+      "y": 76,
+      "detail": "Recovered at Gullsrest Harbor and brought from Veloria by Yuumi. Loops back to release the final locking ring on Cylinder One at twelve degrees east."
+    }
+  ],
+  "links": [
+    { "from": "cyl-1", "to": "cyl-2", "label": "Sun angle", "dashed": false },
+    { "from": "cyl-2", "to": "cyl-3", "label": "Moon shift", "dashed": false },
+    { "from": "cyl-3", "to": "cyl-4", "label": "Air-pressure shift", "dashed": false },
+    { "from": "cyl-4", "to": "cyl-1", "label": "Frees final ring", "dashed": true }
+  ]
+}
+```
+
 Shutting her hatch, she laid a straight brass ruler flush along all four barrels.
 
 **LANGLEY:** "Four steady hands to hold these flat against the rule while I wedge the springs and turn the rings. Trip one pin, and we lose a quarter of Mara's archive."
@@ -194,6 +250,10 @@ L.A.N.G.L.E.Y.'s blackened-steel fingers rested beside Mara's ink for two quiet 
 
 ### Before Dawn, The Pact Unsealed
 
+```fablefold-scene
+{"mood": "dawn", "label": "The Pact Unsealed Before Dawn", "effect": "glow"}
+```
+
 Yuuka stood beside the oak table as the faded cloth ties came off. For fifteen years she had told herself Beacon Isle burned from storm wind and stray raiders, because an orphan queen of a small island kingdom couldn't afford old ghosts. Now all four rolls lay flat beneath the swinging lamps, held down by brass dividers, Yuusei's tin flask, a salt cup, and Yuusha's empty pistol holster.
 
 Yuuka smoothed the stiff paper from Cylinders One and Two. Official court stamps and four wax seals in crimson, indigo, teal, and slate lined the edge, dated Spring of Year 397, seven months before the November seventeenth fire that burned Lantern Haven. Across the header ran bold clerk's script: **The Pact of the Four Crowns**.
@@ -213,6 +273,20 @@ Yuumi traced a gloved fingertip beneath the four signatures.
 **Yuumi:** "Privy Councilor Cassian Vane for Solvara. General Torben Korvath for Veyr. Magistrate Pietro Valen for Thalassia. And Lord Regent Haruki Takeda for Amahara."
 
 **Yuura:** "Seven months before our home went up in smoke."
+
+```fablefold-document
+{
+  "title": "The Pact of the Four Crowns",
+  "subtitle": "Twelve Secret Clauses Signed Off Beacon Isle",
+  "seal": "Four Crown Seals (Crimson, Indigo, Teal, Slate)",
+  "date": "April 14, Year 397",
+  "lines": [
+    "Clause Three: Splits the Pearl Current into four private trade zones: Solvara west, Veyr north of Sunken Crown, Thalassia south, and Amahara boxed inside its inner reefs.",
+    "Clause Seven: Pledges joint trade bans and armed raids against any central island port that collects its own harbor fees, builds defenses, or forms a fifth sea power.",
+    "Signatories: Privy Councilor Cassian Vane (Solvara), General Torben Korvath (Veyr), Magistrate Pietro Valen (Thalassia), and Lord Regent Haruki Takeda (Amahara)."
+  ]
+}
+```
 
 Yuuko spread the third scroll wide, filled with Mara Veylen's neat notes, copied messages, dock bills, and fisherman statements. Stepping close, Yuume recognized Solmere's secret code marks at once.
 
@@ -291,6 +365,21 @@ Yuuri turned the last sewn page. Beneath the signatures sat a short note in hurr
 Yuuka paused to steady her breath, smoothing the soot-smudged corner of the page.
 
 **Yuuka:** *"Wherever wind and tide scatter your boats tonight, remember that crowns draw lines on paper while ordinary people live on the water. Chance may put you where you can repeat Year 397 behind palace walls, or finish what honest captains signed here. Keep the light. Mara."*
+
+```fablefold-document
+{
+  "title": "The Free Current Compact",
+  "subtitle": "Charter Signed by Twenty-Two Central and Working Ports",
+  "seal": "Mara Veylen Compass Star & Waxed Twine",
+  "date": "Autumn, Year 397",
+  "lines": [
+    "Provisions: Open harbor account books checked every solstice; fair, capped shipping fees across the Pearl Current; shared lighthouse care from Sable Shoals to Sunken Crown; an independent fifth seat for the central island chains.",
+    "Signed by twenty-two working ports including Old Master Davos of Salt Arch, Whitecliff's former town leader, Headman Hideo of Sora Bay's outer islands, and honest captains from Port Brass.",
+    "Margin Note from Mara Veylen: Two dark warships without lights or flags have anchored behind the headland. If I don't clear the pier, never mistake what follows for fate or some grand destiny. I raised twelve stubborn sailors to read the sky honestly, never to be game pieces for any court.",
+    "Wherever wind and tide scatter your boats tonight, remember that crowns draw lines on paper while ordinary people live on the water. Chance may put you where you can repeat Year 397 behind palace walls, or finish what honest captains signed here. Keep the light. Mara."
+  ]
+}
+```
 
 Silence held the cabin for a long minute. Yuuri wiped one quiet tear before it touched the parchment.
 

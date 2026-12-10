@@ -2,6 +2,10 @@
 
 ### Dusk, December 14, Iron Chancellery, Ironhaven
 
+```fablefold-scene
+{"mood": "sunset", "label": "Snowy Dusk Over Ironhaven", "effect": "none"}
+```
+
 Wet snow drifted over Ironhaven's slate roofs. Beyond the arched windows of the Iron Chancellery, slush and sharp ice crept in from Frostgate Sound, narrowing the shipping lane yard by yard. Down below the silent wooden cranes, two small coastal ships unloaded salted herring instead of grain.
 
 Grand Chancellor Yuurei stood by the cold glass, hands clasped behind her slate wool coat. Across her oak desk, held under a brass weight, lay Clerk Anders's December fourteenth grain report.
@@ -82,6 +86,19 @@ Yuurei slit the wax and read Vane's tight handwriting under the lamp.
 
 *In exchange, I want one sheet before tonight's two-o'clock outgoing tide: the secret three-nation watermarked convoy schedules signed at Whitecliff by Queen Yuuka, First Consul Yuumi, and yourself for December sixteenth and seventeenth.*
 
+```fablefold-document
+{
+  "title": "Private Proposal From Lord Cassian Vane",
+  "subtitle": "Delivered by Master Corvin, Iron Chancellery",
+  "seal": "Dark Wax, Three Crossed Spears",
+  "date": "December 14, Year 412",
+  "lines": [
+    "Solvara guarantees an untouched northern grain route for three Veyr winter grain ships clearing Cinder Point, and pulls Rear Admiral Marcus Holt sixty miles south of Kestrel Rock for winter.",
+    "In exchange, deliver before tonight's two-o'clock outgoing tide the secret three-nation watermarked convoy schedules signed at Whitecliff for December sixteenth and seventeenth."
+  ]
+}
+```
+
 Yuurei set the paper beside Durn's decree, her face steady as winter stone.
 
 **Yuurei:** "Why does Solvara's Admiralty Chair want merchant grain routes?"
@@ -105,6 +122,10 @@ He bowed and slipped out the rear door, leaving Lord Vane's passes and Durn's de
 ---
 
 ### Midnight, December 14, Iron Chancellery, Ironhaven
+
+```fablefold-scene
+{"mood": "night", "label": "Midnight Choice in Ironhaven", "effect": "none"}
+```
 
 Twelve muffled strokes from Ironhaven's harbor bell rolled through the snow. Peat coals glowed dim orange under gray ash, leaving the granite walls bitter cold.
 
@@ -152,6 +173,10 @@ He vanished into the blowing snow toward the pier. Out beyond the harbor bar, a 
 
 ### Afternoon, December 17, Maritime Ledger Hall, Veloria
 
+```fablefold-scene
+{"mood": "tension", "label": "Aftermath in Maritime Ledger Hall", "effect": "none"}
+```
+
 Cold rain lashed the tall narrow windows of the Maritime Ledger Hall above Veloria's Grand Canal. Whale-oil lamps burned along the oak tables, smelling of damp wool and ink.
 
 Chancellor Yuuko leaned over two salt-stained folders beside First Consul Yuumi and Master Auditor Lorenzo Bell. Across the table sat Captain Kaito of the Amaharan rice ship *Autumn Gull*, dry white sea salt crusting his coat.
@@ -181,6 +206,20 @@ Yuuko lifted the damp Solvaran Admiralty Prize Interception Notice Bell had pull
 Yuuko leaned closer to the lamp flame.
 
 *Captured as forbidden cargo: grain ships Gilded Grain and Cedar Wind, with escort TRV Pearl Finch sunk resisting search. Intercepted at Ashen Lee Channel Waypoint Three (31° 14' North, 14° 22' East), fourth bell, December sixteenth.*
+
+```fablefold-document
+{
+  "title": "Solvaran Admiralty Prize Interception Notice",
+  "subtitle": "Posted on Veloria Trade Market Board",
+  "seal": "Solvaran Admiralty Printed Sheet",
+  "date": "December 16, Year 412",
+  "lines": [
+    "Captured as forbidden cargo: grain ships Gilded Grain and Cedar Wind.",
+    "Escort vessel TRV Pearl Finch (14 guns) sunk while resisting search.",
+    "Intercepted at Ashen Lee Channel Waypoint Three (31° 14' North, 14° 22' East), fourth bell, December sixteenth."
+  ]
+}
+```
 
 Yuuko's fingertips froze on the wet paper. *14° 22' East.* Color drained from her face.
 
@@ -218,6 +257,53 @@ Yuuko read it aloud, each word colder than the rain.
 
 **Yuuko:** "December fifteenth, incoming tide: three Veyr rye and wheat ships, *Northern Crown*, *Frost Maid*, and *Iron Star*, cleared Cinder Point for Ironhaven under Solvaran safe-passage passes bearing Lord Cassian Vane's private seal. On that same morning tide, Holt's northern scouts pulled sixty miles south of Kestrel Rock, twenty-four hours before *Red Bastion* sat waiting inside the Ashen Lee Channel."
 
+```fablefold-diagram
+{
+  "title": "The Crossing Seven Coordinate Trap",
+  "caption": "How Chancellor Yuuko's Whitecliff Watermark Control Book exposed which copy leaked.",
+  "kind": "flow",
+  "nodes": [
+    {
+      "id": "amahara-copy",
+      "kind": "Control",
+      "label": "Amahara Copy: 14° 19' E",
+      "x": 14,
+      "y": 50,
+      "detail": "Sealed route held by Queen Yuuka and Captain Kaito; two miles west of where Red Bastion waited."
+    },
+    {
+      "id": "thalassia-copy",
+      "kind": "Control",
+      "label": "Thalassia Copy: 14° 20' E",
+      "x": 38,
+      "y": 50,
+      "detail": "Sealed route held by First Consul Yuumi and Chancellor Yuuko in Veloria."
+    },
+    {
+      "id": "veyr-copy",
+      "kind": "Unique Mark",
+      "label": "Veyr Copy: 14° 22' E",
+      "x": 62,
+      "y": 50,
+      "detail": "Two minutes east, inscribed exclusively inside Grand Chancellor Yuurei's Ironhaven sheet."
+    },
+    {
+      "id": "cinder-point",
+      "kind": "Confirmation",
+      "label": "Dec 15-16 Match",
+      "x": 86,
+      "y": 50,
+      "detail": "Three Veyr wheat ships cleared Cinder Point under Lord Vane's seal as Holt pulled south to intercept 14° 22' E."
+    }
+  ],
+  "links": [
+    { "from": "amahara-copy", "to": "veyr-copy", "label": "Control diff" },
+    { "from": "thalassia-copy", "to": "veyr-copy", "label": "Control diff" },
+    { "from": "veyr-copy", "to": "cinder-point", "label": "Holt ambush" }
+  ]
+}
+```
+
 Silence crushed the hall. Yuuko sank onto her stool, staring at her own neat columns. For two months she had trusted clean numbers and honest deals to keep four coasts out of war. Now twelve sailors lay drowned in freezing rough waves because a woman who had shared Mara Veylen's table had traded their sea route for northern wheat.
 
 **Yuumi:** "She sold us out. Yuurei copied our winter convoy onto plain paper, left out Veyr's ships, and handed twelve innocent men to Marcus Holt so Ironhaven could eat."
@@ -241,6 +327,10 @@ Bent over the lamp, Yuuko wrote in fast, fierce strokes: *Your Majesty, burn eve
 ---
 
 ### Late Evening, December 18, Cedar Palace, Hoshizora
+
+```fablefold-scene
+{"mood": "interior", "label": "Rain Over Cedar Palace", "effect": "none"}
+```
 
 Winter rain tapped along the cedar roof edges of Hoshizora's inner palace, misting the paper screens overlooking dark pines. Inside Queen Yuuka's study, a bronze charcoal heater glowed soft orange over white ash, yet chill hung in every corner.
 

@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { LockIcon } from "@/components/icons";
+import { CloseIcon, LockIcon } from "@/components/icons";
 import { Drawer } from "@/components/ui/drawer";
 import type {
   CodexCategory,
@@ -10,11 +10,12 @@ import type {
 } from "@/lib/reader/companion";
 import { cn } from "@/lib/utils";
 
-interface CompanionDrawerProps {
+interface CompanionGuideProps {
   open: boolean;
   onClose: () => void;
   storyTitle: string;
   companion: FilteredCompanionData;
+  distractionFree?: boolean;
 }
 
 type GuideTab = "map" | "characters" | "codex";
@@ -26,12 +27,11 @@ const CATEGORY_LABELS: Record<CodexCategory, string> = {
   term: "Notes",
 };
 
-export function CompanionDrawer({
-  open,
-  onClose,
-  storyTitle,
+function CompanionPanelContent({
   companion,
-}: CompanionDrawerProps) {
+}: {
+  companion: FilteredCompanionData;
+}) {
   const defaultTab: GuideTab = companion.map
     ? "map"
     : companion.characters.length > 0
@@ -40,10 +40,16 @@ export function CompanionDrawer({
 
   const [activeTab, setActiveTab] = useState<GuideTab>(defaultTab);
   const [selectedLocationId, setSelectedLocationId] = useState<string>(
-    companion.map?.locations[0]?.id ?? "",
+    () =>
+      companion.map?.locations.find((loc) => !loc.locked && loc.isNew)?.id ??
+      companion.map?.locations[0]?.id ??
+      "",
   );
   const [selectedCharacterId, setSelectedCharacterId] = useState<string>(
-    companion.characters[0]?.id ?? "",
+    () =>
+      companion.characters.find((ch) => ch.isNew)?.id ??
+      companion.characters[0]?.id ??
+      "",
   );
   const [codexFilter, setCodexFilter] = useState<CodexCategory | "all">("all");
 
@@ -109,15 +115,7 @@ export function CompanionDrawer({
   }, [companion.codex, codexFilter]);
 
   return (
-    <Drawer
-      open={open}
-      onClose={onClose}
-      title="Story Guide"
-      description={`${storyTitle} · Up to Chapter ${companion.currentChapter} (Spoiler-Free)`}
-      side="right"
-      size="wide"
-    >
-      <div className="space-y-5 font-sans">
+    <div className="space-y-5 font-sans">
         <div className="flex flex-wrap items-center justify-between gap-2 rounded-md border border-[var(--border-subtle)] bg-[var(--bg-surface)] px-3.5 py-2.5 text-xs">
           <span className="font-medium text-[var(--text-primary)]">
             Unlocked: {companion.stats.unlockedLocations}/{companion.stats.totalLocations} areas ·{" "}
@@ -162,7 +160,7 @@ export function CompanionDrawer({
               className={cn(
                 "flex min-h-[44px] items-center justify-center rounded-md border px-2 py-2 text-sm font-medium transition-colors",
                 activeTab === "characters"
-                  ? "border-[var(--accent-solid)] bg-[var(--accent-solid)] bg-[var(--accent-solid)] text-[var(--accent-on-solid)]"
+                  ? "border-[var(--accent-solid)] bg-[var(--accent-solid)] text-[var(--accent-on-solid)]"
                   : "border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:bg-[var(--bg-page)]",
               )}
             >
@@ -653,7 +651,86 @@ export function CompanionDrawer({
             </ul>
           </section>
         ) : null}
+    </div>
+  );
+}
+
+/**
+ * Docked desktop sidebar rendered alongside chapter prose so readers can
+ * consult the spoiler-free map, character network, and clues without losing
+ * sight of the current passage.
+ */
+export function CompanionDesktopSidebar({
+  open,
+  onClose,
+  storyTitle,
+  companion,
+  distractionFree = false,
+}: CompanionGuideProps) {
+  if (!open) {
+    return null;
+  }
+
+  return (
+    <aside
+      aria-label="Story Guide"
+      className={cn(
+        "reader-sidebar-enter hidden w-[400px] shrink-0 flex-col border-l border-[var(--border-subtle)] bg-[var(--bg-elevated)] text-[var(--text-primary)] sticky lg:flex xl:w-[440px]",
+        distractionFree ? "top-0 h-dvh" : "top-[61px] h-[calc(100dvh-61px)]",
+      )}
+    >
+      <div className="flex items-start justify-between gap-3 border-b border-[var(--border-subtle)] px-5 py-4">
+        <div className="min-w-0">
+          <h2 className="font-serif text-lg font-medium text-[var(--text-primary)]">
+            Story Guide
+          </h2>
+          <p className="mt-0.5 truncate text-xs text-[var(--text-secondary)]">
+            {storyTitle} · Up to Chapter {companion.currentChapter} (Spoiler-Free)
+          </p>
+        </div>
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="Close Story Guide"
+          className="inline-flex min-h-[44px] min-w-[44px] shrink-0 items-center justify-center rounded-md text-[var(--text-secondary)] hover:bg-[var(--bg-surface)] hover:text-[var(--text-primary)]"
+        >
+          <CloseIcon className="h-5 w-5" />
+        </button>
       </div>
+
+      <div className="flex-1 overflow-y-auto px-5 py-4">
+        <CompanionPanelContent
+          key={companion.currentChapter}
+          companion={companion}
+        />
+      </div>
+    </aside>
+  );
+}
+
+/**
+ * Mobile and tablet bottom-sheet Story Guide wrapper. Should only mount below
+ * the desktop breakpoint so body scroll-lock never interferes with side-by-side
+ * reading.
+ */
+export function CompanionMobileSheet({
+  open,
+  onClose,
+  storyTitle,
+  companion,
+}: CompanionGuideProps) {
+  return (
+    <Drawer
+      open={open}
+      onClose={onClose}
+      title="Story Guide"
+      description={`${storyTitle} · Up to Chapter ${companion.currentChapter} (Spoiler-Free)`}
+      side="bottom"
+    >
+      <CompanionPanelContent
+        key={companion.currentChapter}
+        companion={companion}
+      />
     </Drawer>
   );
 }

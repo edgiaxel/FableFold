@@ -2,6 +2,10 @@
 
 ### Afternoon, Sunken Crown Shoals
 
+```fablefold-scene
+{"mood": "day", "label": "Closing Sunken Crown Shoals", "effect": "none"}
+```
+
 Cold February wind pushed gray clouds across Lantern Strait as the Veyr warship *Ironbreaker* glided toward the northern entrance of Sunken Crown Shoals. All sixty-eight of her cannons stayed tucked quietly behind closed wooden gun doors.
 
 Up on the raised back deck, Commander Yuuki steadied her telescope against the main side ropes. Across a mile of rough winter waves rose Beacon Isle, scarred halfway up its rocky slope by the burned stone stump of Mara Veylen's lighthouse. High above the ruined tower stood Beacon Ridge, where four heavy thirty-two-pounder cannons crouched behind packed yellow dirt walls, coal smoke drifting upward from a brick furnace beside them.
@@ -92,6 +96,10 @@ Across the gray water, a sharp-eyed lookout on *Kestrel Crown* finally spotted t
 
 *BOOM!*
 
+```fablefold-scene
+{"mood": "tension", "label": "Range Shot From Beacon Ridge", "effect": "rumble"}
+```
+
 The thirty-two-pound iron ball howled over the strait and plunged into the waves four hundred yards short of *Ironbreaker*'s front. Nobody on deck even flinched. Soren checked the white splash through his telescope and scribbled on his slate.
 
 **Soren:** "Four hundred yards short, Commander. Even cranked up to full height, those ridge cannons can't touch the northern lip unless Durn drags them down off the dirt wall."
@@ -115,6 +123,10 @@ One crisp green pulse blinked from *Ironbreaker*'s covered back lantern and fade
 ---
 
 ### Dusk, Southern Approaches to Beacon Isle
+
+```fablefold-scene
+{"mood": "sunset", "label": "Violet Dusk Off Beacon Isle", "effect": "none"}
+```
 
 Winter twilight deepened to violet along the southern approaches to Beacon Isle. Two miles clear of Beacon Ridge's cannons, the twenty-four-gun diplomatic warship TRV *Velorian Swan* waited quietly under tied-down upper sails while TRV *Silver Tern* held the wind advantage four hundred yards upwind, bronze front cannons cleared.
 
@@ -196,6 +208,20 @@ Yuuko lifted the brass horn one final time, pitching her voice loud enough for *
 
 **Yuuko:** "Read the fourth sheet, Captain! Immediate pardon and safe passage home to Port Brass for any hired captain who lowers his black flag before dawn and clears the strait! Stay anchored beside Pietro Valen at sunrise, and every port court in four nations hangs your whole crew with no appeal!"
 
+```fablefold-document
+{
+  "title": "Four-Port Credit Freeze and Amnesty Order",
+  "subtitle": "Delivered by guild rowboat onto Gilded Pike, Salt Hawk, Salt Ghost, and Black Cormorant",
+  "seal": "Four Crown Port Seals",
+  "date": "February",
+  "lines": [
+    "Veloria Senate Roll (96 to 11): Emergency Admiralty Act repealed; House Valen Vault Four locked under armed guard; Bond Series 414 through 428 signed by Ugo Marini declared void across Veloria, Solmere, Hoshizora, and Ironhaven; piracy warrant issued for Pietro Valen.",
+    "Four-Port Amnesty Proclamation: Immediate pardon and safe passage to Port Brass for any hired captain who lowers his black flag before dawn and clears Lantern Strait.",
+    "Warning: Any vessel still anchored beside Pietro Valen at sunrise faces summary hanging in all four crown port courts without appeal."
+  ]
+}
+```
+
 No gun fired. Grell eased his pistol hammer down and shoved the weapon into his belt, eyes darting sideways toward *Salt Hawk*.
 
 **Yuuko:** "Back water slowly, lads. Let them do their own math."
@@ -211,6 +237,10 @@ Yuuko sat back on the wet wooden bench and exhaled slowly into the cold violet d
 ---
 
 ### Midnight, Sea Cliffs Beneath Beacon Ridge
+
+```fablefold-scene
+{"mood": "night", "label": "Sea Cliffs Beneath Beacon Ridge", "effect": "none"}
+```
 
 Pitch darkness covered the seaward cliffs of Beacon Isle while cold white surf hammered the black volcanic ledges beneath Beacon Ridge. Thirty yards off the rocks rode four muffled assault boats from VDN *Stormhound*, every long oar wrapped in greased sheepskin so it barely made a hiss.
 
@@ -305,6 +335,66 @@ Last of all, from the southern approaches, two sharp green flashes cut clean thr
 Four proud flags surrounded one burned island rock in quiet unity. Beside Yuusha in the damp heather, Halvorsen exhaled slowly into the freezing air.
 
 **Halvorsen:** "All four lanterns green, Marshal. The tide's running out."
+
+```fablefold-diagram
+{
+  "title": "Four-Fleet Ring at Midnight",
+  "caption": "All four green lanterns confirm every exit around Beacon Cove is sealed as the spring tide begins to drop.",
+  "kind": "tactical",
+  "nodes": [
+    {
+      "id": "ironbreaker",
+      "label": "VDN Ironbreaker",
+      "x": 20,
+      "y": 16,
+      "detail": "Commander Yuuki anchors Ironbreaker, Gray Seal, and Northwind sideways across the northern reef lip."
+    },
+    {
+      "id": "sea-pine",
+      "label": "KMS Sea Pine",
+      "x": 80,
+      "y": 18,
+      "detail": "Warden Yuunagi and Kuroshio Wind drop inside the eastern reef shadow to seal the narrow cross-tide pass."
+    },
+    {
+      "id": "beacon-ridge",
+      "label": "Beacon Ridge",
+      "x": 50,
+      "y": 22,
+      "detail": "Marshal Yuusha and forty Veyr Marines wait flat in wet heather fifty yards below four 32-pounder cliff cannons."
+    },
+    {
+      "id": "sovereign-sun",
+      "label": "Sovereign Sun",
+      "x": 18,
+      "y": 56,
+      "detail": "HIS Sovereign Sun holds the wind advantage four miles west-northwest beside Blue Heron and the neutral island fleet."
+    },
+    {
+      "id": "beacon-cove",
+      "label": "Beacon Cove",
+      "x": 52,
+      "y": 60,
+      "kind": "hazard",
+      "detail": "Red Bastion (23 ft draft), Kestrel Crown (22 ft), and Vespera sit trapped inside as four feet of ebb tide drains toward a 19-foot rock bar."
+    },
+    {
+      "id": "silver-tern",
+      "label": "Silver Tern",
+      "x": 78,
+      "y": 78,
+      "detail": "TRV Silver Tern and Velorian Swan seal the southern approach after serving freeze orders onto Valen's four hired brigs."
+    }
+  ],
+  "links": [
+    { "from": "ironbreaker", "to": "beacon-cove", "label": "North locked", "dashed": false },
+    { "from": "sea-pine", "to": "beacon-cove", "label": "East locked", "dashed": false },
+    { "from": "beacon-ridge", "to": "beacon-cove", "label": "40 Marines above", "dashed": true },
+    { "from": "sovereign-sun", "to": "beacon-cove", "label": "Upwind guard", "dashed": true },
+    { "from": "silver-tern", "to": "beacon-cove", "label": "South locked", "dashed": false }
+  ]
+}
+```
 
 Yuusha snapped her brass pocket watch shut and wrapped her right hand around her sword handle, with six hours left until low water and dawn.
 

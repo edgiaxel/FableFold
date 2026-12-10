@@ -2,6 +2,10 @@
 
 ### Dawn, Port Aurelia Naval Supply Yards
 
+```fablefold-scene
+{"mood": "dawn", "label": "Rain Over Port Aurelia Yards", "effect": "none"}
+```
+
 Cold November rain blew off Red Spire Gulf, turning the stone lanes of Port Aurelia's naval supply yards into dark streams of coal dust and mud.
 
 Naval Logistics Minister Yuusei stood under the roof of Slipway Two in a damp wool coat. She warmed her ink-stained fingers around a tin mug of hot barley-and-chicory. Only three hours of sleep on her office sofa had left her eyes dry and stinging.
@@ -128,6 +132,10 @@ A relieved half-smile crossed Elara's mouth as she tucked the paper inside her c
 
 ### Afternoon, Aboard HIS *Sovereign Sun*
 
+```fablefold-scene
+{"mood": "interior", "label": "Below Decks on Sovereign Sun", "effect": "none"}
+```
+
 Anchored half a mile off Port Aurelia's stone harbor wall, HIS *Sovereign Sun* rolled gently against the gray waves of Red Spire Gulf. Autumn rain made her upper planks slick and dripped in steady silver lines off her tied-up sails.
 
 Two decks below, the lower cannon deck reeked of stale hull water, wet wool, sour oak, and vomit.
@@ -202,6 +210,21 @@ Thorne's jaw tightened as his eyes reached the bottom line.
 
 **Thorne:** "Look at the final clause, Admiral. *Any refusal to stop, or any escort blocking inspection, must be answered with full cannon fire.* A customs sweep with seventy-four guns and forty farmboys throwing up below deck."
 
+```fablefold-document
+{
+  "title": "Privy Council Sailing Order",
+  "subtitle": "To High Admiral Yuuna, HIS Sovereign Sun",
+  "seal": "Crimson Admiralty Wax",
+  "date": "Effective Sunrise, November 28, Year 412",
+  "lines": [
+    "At sunrise on November 28, HIS Sovereign Sun and two escort frigates sail south for an armed customs patrol off Sable Shoals.",
+    "Stop and inspect every Thalassian convoy carrying iron or naval supplies.",
+    "Any refusal to stop, or any escort blocking inspection, must be answered with full cannon fire.",
+    "Countersigned by Lord Cassian Vane and Rear Admiral Marcus Holt."
+  ]
+}
+```
+
 Yuuna walked to the back windows, watching gray water churn beneath the rudder. Cold anger coiled behind her ribs as rain streaked the leaded glass.
 
 **Yuuna:** "Velvet-coated armchair lords forty miles inland sipping warm wine. Pushing wooden pins across a map, ordering me to drop a lit match right into Thalassia's lap the morning the truce ends."
@@ -237,6 +260,10 @@ Thorne laid a clean feather pen beside her arm.
 ---
 
 ### Night, The Slate Wing, Solmere
+
+```fablefold-scene
+{"mood": "night", "label": "Midnight Visitor in Slate Wing", "effect": "none"}
+```
 
 Midnight rain hammered across Solmere's Chancellery roofs, trickling down the cold limestone steps into the Slate Wing.
 
@@ -290,6 +317,10 @@ Vane nodded once and climbed slowly up the steps until the iron gate clanged shu
 
 Yuume waited until the guard's boots resumed overhead. Then she strode into her locked vault office, slid the brass bolt home, and braced both palms against the cold stone workbench, breathing hard.
 
+```fablefold-scene
+{"mood": "tension", "label": "Counter-Ledger in the Vault", "effect": "none"}
+```
+
 Clerk Tobias Finch stepped out from behind the code rack, his glasses crooked.
 
 **Finch:** "Director? The watchman whispered Lord Vane came down. Should I wake the Cinder Point courier?"
@@ -307,6 +338,21 @@ Finch stared at the three crossed spears in dark red wax.
 Within two minutes the vault stood bolted tight. Yuume pressed smooth gray clay onto Vane's unbroken seal, lifting a crisp mold of the crossed spears and crown. Then she slid the warm blade cleanly under the wax rim without cracking an edge.
 
 Inside lay a single sheet covered in Cassian Vane's cramped black handwriting. It named *Larkspur*, ordered the forged Senate war plans, and closed with his personal signature and date: *November 17, Year 412*.
+
+```fablefold-document
+{
+  "title": "Lord Vane's Private Slate Wing Order",
+  "subtitle": "Unsealed Inside Vault Office",
+  "seal": "Three Crossed Spears Beneath Iron Crown",
+  "date": "November 17, Year 412",
+  "lines": [
+    "Quarantined neutral cargo ship Larkspur is held at Cinder Point.",
+    "Plant three forged Thalassian code books and a fabricated Senate attack plan targeting Port Aurelia inside the captain's cabin before November 28.",
+    "Rear Admiral Holt's scout vessel to board Larkspur on November 26 before outside witnesses and carry the chest straight to Emperor Aldric.",
+    "Signed in person by Lord Cassian Vane."
+  ]
+}
+```
 
 Color drained from Finch's face as he read over her shoulder.
 

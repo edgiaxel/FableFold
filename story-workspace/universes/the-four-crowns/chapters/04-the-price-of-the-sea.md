@@ -2,6 +2,10 @@
 
 ### Morning, Veloria Grand Trade Market
 
+```fablefold-scene
+{"mood": "tension", "label": "Veloria Grand Trade Market", "effect": "none"}
+```
+
 By eight o'clock on the morning of October sixth, the shouting inside the Veloria Grand Trade Market sounded like a storm trapped under a marble roof.
 
 First Consul Yuumi stopped at the top of the gallery stairs, one gloved hand resting on the bronze railing. Below her, three hundred traders, cloth merchants, and ship captains crowded the checkered floor under teal-and-bronze banners. Chalk scraped fast across the black slate insurance boards between the arches.
@@ -106,6 +110,10 @@ Inside the tiled front hall, Yuumi paused at the clerks' table to stamp an order
 
 ### Afternoon, Maritime Ledger Hall, Veloria
 
+```fablefold-scene
+{"mood": "interior", "label": "Maritime Ledger Hall, Veloria", "effect": "none"}
+```
+
 Old bronze smelled strange after twenty years underwater.
 
 Chancellor Yuuko leaned over the oak table in the Maritime Ledger Hall, pressing a small brass magnifying glass to her right eye. She rolled the heavy nine-pound cannonball half an inch across its linen pad.
@@ -137,6 +145,20 @@ Bell weighted open a massive leather book with brass bars, ran a dry finger down
 Yuuko planted both palms on the oak as the math locked tight.
 
 **Yuuko:** "Retired twenty years ago, melted down nineteen years ago. Someone pulled this shot off an old wreck, filed the barnacles clean, and fired it into *Vanguard Spire* to plant our foundry mark in the wreckage."
+
+```fablefold-document
+{
+  "title": "Port Brass Arsenal Closing Ledger",
+  "subtitle": "Signed by Chief Founder Marco Sella under the Standardization Act",
+  "seal": "Old Guild Foundry Record",
+  "date": "November 14, Year 392",
+  "lines": [
+    "All Old Guild crescent-over-scales bronze molds smashed and retired from Republic service.",
+    "4,112 nine-pound bronze cannonballs recalled; 4,048 melted down by spring of Year 393.",
+    "Remaining 64 nine-pound balls logged lost aboard two small escort vessels wrecked on the northern reefs in Year 391."
+  ]
+}
+```
 
 *Bell shut the heavy book gently, his face far graver than hers.*
 
@@ -215,6 +237,10 @@ Hale lifted his mug with his steady right hand, took one sip, and looked down at
 ---
 
 ### Evening, Port Brass Docks
+
+```fablefold-scene
+{"mood": "night", "label": "Lanterns at Port Brass Docks", "effect": "none"}
+```
 
 Tar smoke, wet stone, and turning tide hung thick over the Port Brass Docks as lanterns glowed along the piers.
 
@@ -301,6 +327,20 @@ He offered a smooth cedar tube sealed in dark indigo wax stamped with Amahara's 
 *Amahara invites top leaders of Solvara, Thalassia, and Veyr to an emergency Council of Four at Whitecliff Neutral Port within three weeks, under a truce flag, to place all evidence on the open record before a single cannon is fired.*
 
 Beneath the seal sat one unhurried brush signature: *Yuuka, Sovereign of Amahara.*
+
+```fablefold-document
+{
+  "title": "Royal Dispatch from Amahara",
+  "subtitle": "Delivered to Port Brass under white truce flag",
+  "seal": "Indigo Heron-and-Wave Wax",
+  "date": "Received October 6, Year 412",
+  "lines": [
+    "Captain Haruto Ren's neutral log from White Heron has reached Hoshizora. If the Four Crowns trade threats by messenger boat, pride and autumn storms will finish what saboteurs began off Sable Shoals.",
+    "Amahara invites top leaders of Solvara, Thalassia, and Veyr to an emergency Council of Four at Whitecliff Neutral Port within three weeks, under a truce flag, to place all evidence on the open record before a single cannon is fired.",
+    "Signed: Yuuka, Sovereign of Amahara."
+  ]
+}
+```
 
 Yuuko let out a bright breath right beside Yuura's elbow.
 

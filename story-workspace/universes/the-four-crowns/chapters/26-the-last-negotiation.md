@@ -2,6 +2,10 @@
 
 ### Morning, February 13, Aboard the Neutral Ship Albatross, Off Whitecliff
 
+```fablefold-scene
+{"mood": "interior", "label": "Cabin Talks Aboard Albatross", "effect": "none"}
+```
+
 Cold winter waves rolled beneath the neutral three-masted ship *Albatross*. Overhead, whale-oil lamps swung back and forth above a heavy oak table bolted straight into the floorboards.
 
 Half a mile across the gray water stood Whitecliff Neutral Port. Fresh cedar boards patched the burned-out archive wing, while crisp white truce flags snapped at the top of *Albatross*'s tallest mast and at her back railing.
@@ -79,6 +83,10 @@ Wooden benches scraped noisily across the pitching floor. As Yuuka stood up, her
 ---
 
 ### Afternoon, February 16, Main Cabin of Albatross
+
+```fablefold-scene
+{"mood": "tension", "label": "Sleet and Deadlock Off Whitecliff", "effect": "none"}
+```
 
 Four days of rolling at anchor, freezing sleet tapping the roof, and dry ship bread had scraped every scrap of royal politeness out of *Albatross*'s cabin.
 
@@ -234,9 +242,29 @@ Nobody cheered or shook hands across the oak table. Every person in the room was
 
 Yet as Falk sealed the temporary Charter of the Open Current inside its brass tube, Yuumi felt a quiet certainty settle inside her. After fifteen years of dark deals, four crowns had finally put an honest bargain onto paper in broad daylight.
 
+```fablefold-document
+{
+  "title": "Temporary Charter of the Open Current",
+  "subtitle": "Initialed aboard the neutral ship Albatross, pending open capital ratification",
+  "seal": "Mara Veylen's Four-Pointed Star",
+  "date": "February 16",
+  "lines": [
+    "Article One: Establish a permanent Fifth Seat on the Maritime Council for the Central Island Council on a rebuilt Beacon Isle, holding equal standing and full veto power over central-channel fees and patrol rules in neutral waters.",
+    "Articles Two and Six: Establish a public shipping-insurance registry audited every solstice by clerks from all four crowns and the islands, with a nine-percent wartime and winter cap on grain, rice, salted fish, timber, and medicine.",
+    "Article Three: Guarantee a protected Winter Grain Corridor from November through March; any ship stopping a grain carrier forfeits its vessel on the spot.",
+    "Article Four: Institute shared light patrols below thirty-two cannons rotating command every three months with mixed observers and local reef guides.",
+    "Reparations and Initials: Shipyard fines dropped; restitution drawn strictly from seized estates and frozen vaults of Vane, Valen, and Durn. Initialed by Yuumi, Venier, Yuuko, Elara Vance, Holm, Yuuka, Hori (under formal Cedar Lord protest), Falk, and Mina of Sora Bay, verified by L.A.N.G.L.E.Y."
+  ]
+}
+```
+
 ---
 
 ### Evening, February 16, Wet Back Deck of Albatross
+
+```fablefold-scene
+{"mood": "sunset", "label": "Cold Dusk Off Whitecliff", "effect": "none"}
+```
 
 Cold dusk settled over Whitecliff's anchorage, flinging fine sea spray across *Albatross*'s slick back planks. Down below the side boarding rail, the last small boats rowed out toward *Velorian Swan* and the northern ship *Gray Gull*.
 

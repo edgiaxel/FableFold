@@ -2,6 +2,10 @@
 
 ### Dawn, Lantern Strait Approaches
 
+```fablefold-scene
+{"mood": "dawn", "label": "Dawn Off Lantern Strait", "effect": "none"}
+```
+
 Cold February rain whipped across the raised back deck of HIS *Sovereign Sun*. Her red war flag snapped stiff against low gray clouds.
 
 High Admiral Yuuna braced one boot against a short cannon's wooden frame and wiped rainwater from her brass telescope. Two miles east, where Beacon Isle's dark cliffs pinched Lantern Strait, eighteen matte-black warships waited in battle formation.
@@ -53,6 +57,75 @@ Yuuna looked down at the sanded middle deck. Barefoot farmboys drafted into the 
 **Yuuna:** "High for their ropes and crossbeams. Keep *Gilded Stag* tucked tight behind our back right side."
 
 **Thorne:** "Pin the center while the flanks bite. Understood, ma'am."
+
+```fablefold-diagram
+{
+  "title": "Opening Line at Lantern Strait",
+  "caption": "Four allied squadrons answering the Salt Arch code opposite eighteen tar-black hulls at Beacon Isle.",
+  "kind": "tactical",
+  "nodes": [
+    {
+      "id": "ironbreaker",
+      "label": "Veyr Crescent",
+      "x": 24,
+      "y": 16,
+      "detail": "Commander Yuuki's Ironbreaker (68 guns), Gray Seal, and Northwind anchored across the northern reef channel."
+    },
+    {
+      "id": "kestrel-crown",
+      "label": "Kestrel Crown",
+      "x": 60,
+      "y": 16,
+      "kind": "hazard",
+      "detail": "Stolen 74-gun northern warship and two black gunboats aiming to force the northern passage behind Yuuna's flank."
+    },
+    {
+      "id": "beacon-ridge",
+      "label": "Beacon Ridge",
+      "x": 84,
+      "y": 28,
+      "kind": "hazard",
+      "detail": "Fresh earthworks with coastal iron cannons overlooking Lantern Strait from Beacon Isle's cliffs."
+    },
+    {
+      "id": "sovereign-sun",
+      "label": "Sovereign Sun",
+      "x": 20,
+      "y": 46,
+      "detail": "High Admiral Yuuna's 74-gun flagship with HIS Gilded Stag (64 guns) tucked behind her back right side to pin the strait center."
+    },
+    {
+      "id": "red-bastion",
+      "label": "Red Bastion",
+      "x": 56,
+      "y": 46,
+      "kind": "hazard",
+      "detail": "Rear Admiral Holt's tar-blackened 80-gun flagship with three frigates and four pine-tar fire ships floating upwind at the strait's throat."
+    },
+    {
+      "id": "silver-tern",
+      "label": "Silver Tern",
+      "x": 24,
+      "y": 76,
+      "detail": "Commodore Yuura's 38-gun frigate flashing teal-and-white along the southern rainstorm."
+    },
+    {
+      "id": "sea-pine",
+      "label": "KMS Sea Pine",
+      "x": 78,
+      "y": 72,
+      "detail": "Warden Yuunagi's shallow-draft 28-gun cruiser creeping near the eastern reefs."
+    }
+  ],
+  "links": [
+    { "from": "ironbreaker", "to": "kestrel-crown", "label": "Northern gap", "dashed": true },
+    { "from": "sovereign-sun", "to": "red-bastion", "label": "Center line", "dashed": false },
+    { "from": "silver-tern", "to": "red-bastion", "label": "Southern flank", "dashed": true },
+    { "from": "sea-pine", "to": "red-bastion", "label": "Eastern reefs", "dashed": true },
+    { "from": "beacon-ridge", "to": "red-bastion", "label": "Cliff cover", "dashed": false }
+  ]
+}
+```
 
 **Yuuna:** "Sound battle stations."
 
@@ -119,6 +192,10 @@ Ten minutes later, *Kestrel Crown* turned clumsily in the swirling current and l
 ---
 
 ### Midday, Southern Squall Line
+
+```fablefold-scene
+{"mood": "storm", "label": "Squall Line and Sulfur Smoke", "effect": "none"}
+```
 
 Rain lashed TRV *Silver Tern*'s teal-and-white rails as she leaned hard into a southern gust. Grand Commodore Yuura leaned far over the wind-side railing, loose hair whipping across her eyes.
 
@@ -218,6 +295,10 @@ Four blazing wooden hulks were driving straight downwind into the crowded channe
 
 ### Mid-Afternoon, The Fire Ships
 
+```fablefold-scene
+{"mood": "tension", "label": "Fire Ships Down the Channel", "effect": "flash"}
+```
+
 Flames roared fifty feet up the bare masts of the four fire ships, fed by three hundred barrels of Cinder Point pine tar and resin-soaked rope. Iron hooks dangled from every crossbeam to snag ropes and lock a warship to a floating furnace.
 
 Aboard VDN *Ironbreaker*, Commander Yuuki felt dry oven heat hit her cheeks across two hundred yards of cold spray. Black ash hissed down onto frosty pine decks.
@@ -258,6 +339,10 @@ With a sickening crack of iron and oak, the fourth fire ship slammed nose-first 
 
 ### Late Afternoon, Aboard Sovereign Sun
 
+```fablefold-scene
+{"mood": "tension", "label": "Impact on HIS Gilded Stag", "effect": "rumble"}
+```
+
 The roar of burning tar drowned even the cannons. From *Sovereign Sun*'s raised back deck, Yuuna stared in horror as flaming iron hooks locked into *Gilded Stag*'s back ropes.
 
 Tar fire raced up *Gilded Stag*'s back mast, turning the rear of the ship into an orange torch while sailors swung axes at burning lines and bucket crews passed leather pails hand to hand. Dark silhouettes jumped from the high back platform into freezing waves.
@@ -295,6 +380,19 @@ Yuuna spun to the railing. Slipping boldly past a startled Black Tide raider cam
 Yuuna sliced the waxed string with her knife and shook out two damp packets sealed with Slate Wing audit wax.
 
 She knew Lord Cassian Vane's jagged signature at once. The top sheet held his word-for-word November directive ordering forged Thalassian papers planted aboard the neutral ship *Larkspur* at Cinder Point. Beneath it sat Clerk Tobias Finch's cargo records proving HIS *Vanguard Spire*'s two fatal gunpowder barrels came straight from a contractor paid by Vane's secret fund.
+
+```fablefold-document
+{
+  "title": "Slate Wing Treason Evidence Packet",
+  "subtitle": "Delivered to HIS Sovereign Sun by Director Yuume's Courier",
+  "seal": "Slate Wing Audit Wax",
+  "date": "November, Year 412",
+  "lines": [
+    "November Directive: Signed in Lord Cassian Vane's jagged hand ordering forged Thalassian papers planted aboard the neutral grain ship Larkspur at Cinder Point.",
+    "Cargo Audit (Compiled by Clerk Tobias Finch): Verified supply records proving HIS Vanguard Spire's two fatal gunpowder barrels came directly from a contractor paid by Vane's secret fund."
+  ]
+}
+```
 
 *Yuuna stood motionless while cold wind snapped the heavy paper against her knuckles.*
 
@@ -335,6 +433,10 @@ Covered by Durn's newly mounted shore cannons, *Red Bastion*, battered *Kestrel 
 ---
 
 ### Dusk, The Smoking Strait
+
+```fablefold-scene
+{"mood": "night", "label": "Night Over the Smoking Strait", "effect": "none"}
+```
 
 Cold February night settled over Lantern Strait, turning the water black as oiled iron.
 

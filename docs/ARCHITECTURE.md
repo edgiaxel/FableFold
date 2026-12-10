@@ -52,7 +52,7 @@ src/
     icons/                             # Cohesive editorial SVG icons
     layout/                            # LibraryShell header & mobile bottom nav
     library/                           # StoryCover, ContinueReadingHero, LibraryBrowser
-    reader/                            # ChapterContent, ReaderView, Chapter/Controls/Bookmark drawers
+    reader/                            # ChapterContent, ReaderView, Chapter/Controls/Bookmark drawers & Story Guide sidebar/sheet
     bookmarks/                         # BookmarkList with jump, inline edit, delete
     settings/                          # Shared PreferencesControls & SettingsPanel
     story/                             # ChapterList
@@ -85,6 +85,8 @@ Chapter Markdown is parsed with `unified`, `remark-parse`, and `remark-gfm` in `
 
 - Optional `public.story_companions` JSONB records store map regions, character nodes, relationship edges, and codex entries tagged with `unlockChapter` and progressive `updates`.
 - `src/lib/reader/companion.ts` filters companion payloads strictly on the server in `src/app/stories/[slug]/chapters/[chapterNumber]/page.tsx` so future chapters are excluded and locked map locations expose only anonymous coordinates (`{ id, x, y, locked: true, lockedLabel }`).
+- `src/components/reader/companion-drawer.tsx` renders shared `CompanionPanelContent` inside a docked side-by-side `CompanionDesktopSidebar` on desktop (`>= 1024px`, toggled without locking body scroll) and mounts `CompanionMobileSheet` only when `!isDesktop` (`matchMedia("(min-width: 1024px)")`).
+- `src/components/reader/reader-view.tsx` includes desktop Story Guide open/closed state in `layoutKey` so toggling the sidebar reflows the reading column without losing the reader's `(blockIndex, positionOffset)` scroll anchor.
 
 ---
 

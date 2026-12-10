@@ -2,6 +2,10 @@
 
 ### Morning Storm, Sable Shoals
 
+```fablefold-scene
+{"mood": "storm", "label": "Squall Line Over Sable Shoals", "effect": "none"}
+```
+
 November twenty-eighth broke cold and gray over Sable Shoals.
 
 Rain drove sideways on a shifting wind out of the north-northwest, turning sea and sky into one wet sheet of gray. Eight hours earlier, at midnight, the thirty-day Whitecliff Standstill had expired. No order extending the truce had reached the Solvaran fleet.
@@ -62,6 +66,10 @@ Less than half a mile off *Sovereign Sun*'s front right side, a thick wall of st
 
 **Yuuna:** "Hold steady. Give the Thalassians a minute to read our flags."
 
+```fablefold-scene
+{"mood": "tension", "label": "Shots Out of the Mist", "effect": "flash"}
+```
+
 *BOOM.*
 
 A sharp cannon crack snapped out of the upwind mist. Three heartbeats later, a nine-pound iron ball screamed across *Sovereign Sun*'s nose, ripping pale splinters from her long front pole, snapping a sail rope, and throwing cold foam over the front deck.
@@ -107,6 +115,10 @@ Bosun's whistles shrieked as seventy-four heavy cannon doors thumped open along 
 ---
 
 ### Midday, The Battle
+
+```fablefold-scene
+{"mood": "tension", "label": "Closing Ranges in the Rain", "effect": "none"}
+```
 
 Less than half a mile downwind, chaos hit the back deck of TRV *Silver Tern* like cold surf.
 
@@ -206,6 +218,10 @@ Wind pressed at Yuuna's back, driving Solvaran smoke straight into the enemy's e
 
 **Yuuna:** "Fire!"
 
+```fablefold-scene
+{"mood": "tension", "label": "Full Double-Loaded Broadside", "effect": "rumble"}
+```
+
 Thirty-seven iron cannons roared in a rolling wall of orange fire from front to back. Recoil shoved the flagship three feet sideways as double-loaded guns slammed against Hargrave's patched stop-ropes with a violent groan of straining rope.
 
 A massive cloud of sour white smoke rolled downwind, blinding everything past the middle deck.
@@ -296,6 +312,10 @@ Yuura gently drew her crimson palms back from Beppo's shoulder, shaking once bef
 
 ### Afternoon Calm, Smoking Water
 
+```fablefold-scene
+{"mood": "default", "label": "Calm Over Smoking Shoals", "effect": "none"}
+```
+
 Less than half a mile east along Sable Shoals, the cedar-hulled frigate KMS *Sea Pine* rode lightly over the dying waves. Behind her, safe in four fathoms of shallow water, barely twenty-four feet deep where Solvara's deep hulls dared not follow, the six grain-and-iron cargo ships dropped their sails clear of the guns.
 
 Patrol Master Daichi Kurosawa lowered his brass telescope from the western mist beside Royal Maritime Warden Yuunagi.
@@ -383,6 +403,66 @@ Aboard *Sea Pine* between them, Yuunagi watched both women in aching silence, he
 **Daichi:** "And *Sovereign Sun*, Warden? Should I signal them about the black ship?"
 
 **Yuunagi:** "Not now. Let High Admiral Yuuna decide if she wants to sail away from what her orders just bought."
+
+```fablefold-diagram
+{
+  "title": "The Standoff Off Sable Shoals",
+  "caption": "Ship positions when the smoke cleared and KMS Sea Pine cut across the sixty-yard gap.",
+  "kind": "tactical",
+  "nodes": [
+    {
+      "id": "black-cormorant",
+      "label": "Black Cormorant",
+      "x": 14,
+      "y": 20,
+      "kind": "hazard",
+      "detail": "Flat-black raider fleeing west after firing two timed bait shots from the storm cloud."
+    },
+    {
+      "id": "sovereign-sun",
+      "label": "Sovereign Sun",
+      "x": 34,
+      "y": 42,
+      "detail": "Solvaran 74-gun flagship halted with gun doors shut after delivering a double-loaded broadside."
+    },
+    {
+      "id": "escorts",
+      "label": "Solvaran Escorts",
+      "x": 20,
+      "y": 76,
+      "detail": "Crimson Lance and Halberd signaled to break off and reform behind the flagship."
+    },
+    {
+      "id": "sea-pine",
+      "label": "KMS Sea Pine",
+      "x": 58,
+      "y": 42,
+      "detail": "Amaharan 28-gun cedar frigate parked across Sovereign Sun's nose under twin white truce flags."
+    },
+    {
+      "id": "thalassians",
+      "label": "Thalassian Cruisers",
+      "x": 74,
+      "y": 74,
+      "detail": "Silver Tern passing a tow rope to crippled Bronze Ledger under a white truce cloth."
+    },
+    {
+      "id": "convoy",
+      "label": "6 Grain Freighters",
+      "x": 82,
+      "y": 24,
+      "detail": "Unarmed cargo ships anchored safely inside the four-fathom shallow reef shelf."
+    }
+  ],
+  "links": [
+    { "from": "black-cormorant", "to": "sovereign-sun", "label": "Bait shots", "dashed": true },
+    { "from": "sovereign-sun", "to": "sea-pine", "label": "60-yd gap", "dashed": false },
+    { "from": "escorts", "to": "sovereign-sun", "label": "Recalled", "dashed": true },
+    { "from": "sea-pine", "to": "thalassians", "label": "Shielded line", "dashed": false },
+    { "from": "sea-pine", "to": "convoy", "label": "4-fathom reef", "dashed": true }
+  ]
+}
+```
 
 *Silver Tern*'s deckhands tossed a thick tow rope onto *Bronze Ledger*'s front pole. Only the clank of water pumps and the wet slap of waves against floating wood broke the quiet.
 

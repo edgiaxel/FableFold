@@ -2,6 +2,10 @@
 
 ### March 6, Port Aurelia Drydocks, Solvara
 
+```fablefold-scene
+{"mood": "day", "label": "Port Aurelia Drydocks", "effect": "none"}
+```
+
 The sharp smell of fresh pine sap and burned oak hung over Graving Dock Two. Inside the drained stone basin, shipbuilders swung heavy hand axes against the stripped hull of HIS *Gilded Stag*.
 
 Three weeks after the fire ships of Lantern Strait, the sixty-four-gun warship sat propped on greased wooden blocks. Her blackened back-mast timbers lay stacked along the stone steps, while thirty-eight burned crewmen still recovered inside the sail-loft burn ward across the yard.
@@ -116,6 +120,10 @@ Below, shipbuilders lifted a pale oak beam against the back of *Gilded Stag*. Yu
 
 ### March 11, Veloria Grand Canal and Port Brass, Thalassia
 
+```fablefold-scene
+{"mood": "interior", "label": "Veloria Maritime High Tribunal", "effect": "none"}
+```
+
 Cold morning light slanted across the black marble floor of Veloria's Maritime High Tribunal.
 
 From the Consular bench, First Consul Yuumi watched court guards lift the red velvet Senate collar off Magistrate Pietro Valen's shoulders. Valen kept his chin high and his mouth pale and tight. Beside him stood his chief clerk, Factor Ugo Marini, staring at the floor tiles as the Chief Magistrate closed his record book.
@@ -156,6 +164,10 @@ He nodded once and strolled back into the gallery. Yuuko frowned as she stepped 
 
 **Yuumi:** "Then let them campaign on thirty-percent insurance fees and unmarked raider ships. Let's see how the docks vote."
 
+```fablefold-scene
+{"mood": "default", "label": "Seawall Marker at Port Brass", "effect": "none"}
+```
+
 Two hours later, sharp winter wind off the Southern Pearl Current carried sea spray over Port Brass's gray harbor wall.
 
 Thirty yards back from the surf stood a fresh pale-stone marker at the cemetery edge. Under *November 28, Year 412*, nineteen names were carved into the stone: *Bosun's Mate Rocco*, *Topman Beppo*, and seventeen others from TRV *Bronze Ledger* and TRV *Silver Tern*. Dried orange peel and a single brass button rested along the stone base.
@@ -190,6 +202,10 @@ Yuura looked back once at the two green sprigs trembling beside the stone, then 
 
 ### March 15, Ironhaven Archive Wing, Veyr
 
+```fablefold-scene
+{"mood": "interior", "label": "Ironhaven Archive Wing", "effect": "none"}
+```
+
 Melting snow dripped past the tall narrow stone windows of Ironhaven's eastern archive wing, ticking against the granite sill.
 
 Down in Frostgate Sound, harbor ice had cracked around three foreign relief ships sitting low at the timber docks: one flying Solvara's red flag, two flying Amahara's dark blue heron. Dockworkers stacked rye sacks onto carts without a single armed garrison soldier on the pier.
@@ -209,6 +225,20 @@ Clerk Anders knocked softly and placed a rolled parchment tied with blue-and-iro
 Yuurei slit the gray wax and read through the sheet. The Assembly had placed both halves of her winter on the permanent record: her December fourteenth leak of Crossing Seven, fourteen degrees twenty-two minutes east, and the twelve sailors drowned aboard TRV *Pearl Finch*; beside it, her open surrender of the Iron Seal, Korvath's Year 397 Pact minutes, and King Henrik III's intervention.
 
 She was spared prison, yet permanently barred from holding the Chancellery seal, any Crown ministry, or an Assembly seat. Instead, she was permitted to stay in Ironhaven's quiet eastern archive wing as a private historical advisor.
+
+```fablefold-document
+{
+  "title": "Ironhaven Assembly Verdict",
+  "subtitle": "Delivered under royal hand by King Henrik III",
+  "seal": "Blue-and-Iron Assembly Ribbons",
+  "date": "March 15",
+  "lines": [
+    "Record of December Fourteenth: Entered in full regarding the Crossing Seven convoy leak at fourteen degrees twenty-two minutes east and the twelve sailors drowned aboard TRV Pearl Finch.",
+    "Record of Restoration: Entered alongside Yuurei's open surrender of the Iron Seal, War Minister Korvath's Year 397 Pact minutes, and the restoration of civilian rule.",
+    "Judgment: Spared prison; permanently barred from holding the Chancellery seal, any Crown ministry, or an Assembly seat. Permitted to remain in Ironhaven's eastern archive wing as a private historical advisor."
+  ]
+}
+```
 
 Yuurei weighted the folded roll under a dark basalt stone.
 
@@ -267,6 +297,10 @@ When the oak door latched behind them, Yuurei sat beside her cooling cup and the
 ---
 
 ### March 20, Cedar Palace, Hoshizora, Amahara
+
+```fablefold-scene
+{"mood": "dawn", "label": "Cedar Palace and Sun Hall", "effect": "none"}
+```
 
 Spring rain washed Hoshizora's cedar eaves before dawn, leaving the hillside sharp with pine sap and sea salt.
 
@@ -339,5 +373,21 @@ Beside Yuuri and Yuunagi, Yuuka signed Amahara's name above the fourth line, mel
 Mina took the pen between scarred fingers, met L.A.N.G.L.E.Y.'s crisp nod, and wrote across the fifth line: *Mina of Sora Bay, for the Central Island Council*.
 
 L.A.N.G.L.E.Y. set Mara Veylen's bronze four-pointed star stamp beside warm amber wax. Mina pressed it straight down and lifted it, leaving the four-pointed star gleaming beside Solvara's crimson, Thalassia's teal, Veyr's slate-gray, and Amahara's indigo in one open row.
+
+```fablefold-document
+{
+  "title": "Charter of the Open Current (Ratified)",
+  "subtitle": "Formal Whitecliff parchment verified against Mara Veylen's Free Current Compact",
+  "seal": "Five Crown and Island Wax Seals",
+  "date": "March 20",
+  "lines": [
+    "Seal One (Crimson Sun): Solvara, signed by Emperor Aldric V, Lady Elara Vance, and Logistics Minister Yuusei.",
+    "Seal Two (Teal Ship): Thalassia, signed by First Consul Yuumi and Chancellor Yuuko.",
+    "Seal Three (Slate-Gray Anchor): Veyr, signed by King Henrik III.",
+    "Seal Four (Deep Indigo Heron): Amahara, signed by Queen Yuuka alongside Archivist Yuuri and Warden Yuunagi.",
+    "Seal Five (Amber Four-Pointed Star): Central Island Council, signed by Mina of Sora Bay, sealing one equal fifth seat at rebuilt Beacon Isle, open solstice tax books, and channel protection under thirty-two guns."
+  ]
+}
+```
 
 Outside the shutters, Hoshizora's harbor bell struck twelve iron notes across the bay. Below on sunlit water, a trade ship dropped her front sail to catch the spring tide and glided out toward the open sea.

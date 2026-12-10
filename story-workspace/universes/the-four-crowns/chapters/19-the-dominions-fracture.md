@@ -2,6 +2,10 @@
 
 ### Dawn, Ironhaven Citadel
 
+```fablefold-scene
+{"mood": "dawn", "label": "Before Sunrise at Ironhaven Citadel", "effect": "none"}
+```
+
 Before sunrise, two of the three Solvaran-cleared grain ships lay tied against Ironhaven's lower pier. Their brown sails hung stiff with freezing rain from the night run past Cinder Point.
 
 From the tall narrow window of the Iron Chancellery, Grand Chancellor Yuurei watched dock lanterns sway beside open cargo holds. Wooden cranes lifted sacks of winter rye onto wet planks.
@@ -31,6 +35,18 @@ Yuurei crossed to her desk in three calm strides and turned the tiny brass key i
 Anders laid the wet sheet across her desk pad. Thick dark print sat under the stamped crest of Joint Fortress Command.
 
 *PROCLAMATION OF EMERGENCY MARTIAL LAW. Following foreign pressure, the southern sea crisis, and civilian treason with rival ports, High General Rurik Durn assumes temporary command of Ironhaven Citadel, city grain stores, and coastal harbors under Crown protection. Assembly meetings are suspended.*
+
+```fablefold-document
+{
+  "title": "Proclamation of Emergency Martial Law",
+  "subtitle": "Printed Broadsheet from Citadel Courtyard",
+  "seal": "Joint Fortress Command Crest",
+  "lines": [
+    "Following foreign pressure, the southern sea crisis, and civilian treason with rival ports, High General Rurik Durn assumes temporary command of Ironhaven Citadel, city grain stores, and coastal harbors under Crown protection.",
+    "Assembly meetings are suspended."
+  ]
+}
+```
 
 Yuurei read the notice once. Cold settled behind her ribs.
 
@@ -111,6 +127,10 @@ She had broken faith with sisters who trusted her, believing cold math would kee
 ---
 
 ### Midday, Frostgate Sound and Inner Harbor Bar
+
+```fablefold-scene
+{"mood": "storm", "label": "Sleet Over Frostgate Sound", "effect": "none"}
+```
 
 By noon, sleet slanted across Frostgate Sound, blurring Ironhaven's eighty-foot granite cliffs into dark wet stone.
 
@@ -240,9 +260,66 @@ Soren climbed back aboard, sleet crusted across his eyebrows.
 
 **Yuuki:** "Row a fast boat to Marshal Yuusha's barracks before dark. Tell her the harbor is ours, and ask how her Marines feel about bayonets."
 
+```fablefold-diagram
+{
+  "title": "Frostgate Sound Harbor Standoff",
+  "caption": "Commander Yuuki's northern squadron anchored inside the inner sandbar under West Battery's guns.",
+  "kind": "tactical",
+  "nodes": [
+    {
+      "id": "west-battery",
+      "label": "West Battery (80 ft)",
+      "x": 20,
+      "y": 18,
+      "kind": "hazard",
+      "detail": "Forty-two 24-pounder cliff cannons locked above their steepest downward angle; shells overshoot into the Sound or hit Ironhaven's own rye piers."
+    },
+    {
+      "id": "grain-piers",
+      "label": "Grain Piers",
+      "x": 22,
+      "y": 54,
+      "detail": "Municipal rye docks and customhouse road barely 140 yards off Ironbreaker's upper 12-pounder cannons."
+    },
+    {
+      "id": "ironbreaker-line",
+      "label": "Ironbreaker Line",
+      "x": 52,
+      "y": 46,
+      "detail": "VDN Ironbreaker, Gray Seal, Northwind, and Skerry anchored front and back along the 4-fathom inner sandbar inside West Battery's dead zone."
+    },
+    {
+      "id": "frostwatch",
+      "label": "VDN Frostwatch",
+      "x": 82,
+      "y": 26,
+      "detail": "Reclaimed 50-gun warship under Captain Lindholm guarding the outer harbor mouth past Kestrel Rock."
+    },
+    {
+      "id": "skerry-hawk",
+      "label": "Skerry Hawk",
+      "x": 78,
+      "y": 74,
+      "kind": "hazard",
+      "detail": "18-gun garrison warship pushed back behind the stone harbor wall after delivering Durn's transfer order."
+    }
+  ],
+  "links": [
+    { "from": "west-battery", "to": "ironbreaker-line", "label": "Overshoots", "dashed": true },
+    { "from": "ironbreaker-line", "to": "grain-piers", "label": "140 yd cover", "dashed": false },
+    { "from": "ironbreaker-line", "to": "frostwatch", "label": "Harbor mouth", "dashed": false },
+    { "from": "skerry-hawk", "to": "ironbreaker-line", "label": "Behind wall", "dashed": true }
+  ]
+}
+```
+
 ---
 
 ### Evening, Ironhaven Municipal Grain Docks
+
+```fablefold-scene
+{"mood": "night", "label": "Standoff at Municipal Grain Docks", "effect": "none"}
+```
 
 Four nights later, wind howled off Frostgate Sound and drove dry snow sideways across Ironhaven's Municipal Grain Docks.
 

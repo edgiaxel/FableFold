@@ -2,6 +2,10 @@
 
 ### Morning, Cedar Palace Council Hall
 
+```fablefold-scene
+{"mood": "interior", "label": "Cedar Palace Council Hall", "effect": "none"}
+```
+
 Gray rain fell in steady lines over Hoshizora's dark blue roof tiles, carrying wet cedar and sea salt into the council hall.
 
 At the head of the low wooden table, Queen Yuuka folded her hands over her sleeves, wearing only a plain silver heron pin in her dark hair. Before her lay a sea map weighted with four river stones, right beside a stiff parchment stamped with the red wax lion of Solvara's royal council.
@@ -56,6 +60,20 @@ Yuuka turned the second page toward the lords, pointing to Haruto's neat ink ske
 
 **Yuuka:** "The blast came from inside, not outside. And look at Solmere's second lie. They swear three hundred men died without mercy, yet Haruto watched the Thalassian warship *Silver Tern* lower every rescue boat she carried to pull nineteen Solvaran sailors from the fire, while *White Heron* brought four more to our dock."
 
+```fablefold-document
+{
+  "title": "Ship's Log of the White Heron",
+  "subtitle": "Kept by Captain Haruto Ren; witnessed by Taro and Dario",
+  "seal": "Hoshizora Harbor Record",
+  "date": "September 28, Year 412",
+  "lines": [
+    "Observed from two miles upwind west of Sable Shoals at dusk.",
+    "Two unmarked dark two-masted ships hid behind the black rocks with bare flagpoles until HIS Vanguard Spire neared, then raised retired Thalassian swallowtail flags (teal and bronze), fired light 6- or 9-pound deck guns, and released sulfur smoke pots.",
+    "Explosion erupted from inside Vanguard Spire's front hull before she split just behind the front mast. TRV Silver Tern launched every boat and pulled 19 Solvaran sailors from the oil; White Heron rescued 4 more."
+  ]
+}
+```
+
 Mori's gray brows drew down over the red wax seal.
 
 **Mori:** "Nineteen men saved by a Thalassian warship? Then why is Solmere swearing the Republic left them all to drown?"
@@ -103,6 +121,10 @@ When the cedar doors slid shut, Yuuka stayed alone at the low table. Her eyes li
 ---
 
 ### Afternoon, Palace Infirmary and Scroll Vaults
+
+```fablefold-scene
+{"mood": "interior", "label": "Cedar Palace Inner Infirmary", "effect": "none"}
+```
 
 The Inner Infirmary smelled of steeped willow bark, boiled linen, vinegar, and pine sap. Rain tapped softly against oiled-paper windows as Yuuri knelt beside a cotton bed, unwrapping a stained bandage from a young sailor's forearm with slow, gentle fingers.
 
@@ -160,6 +182,10 @@ Callum rubbed a soot-stained thumb across his brow, looking ten years older, the
 
 Twenty minutes later, with all four sailors' matching signed marks witnessed by Old Mei and sealed inside her sleeve, Yuuri carried the harbor office's duplicate Sable Shoals log down the stone steps beneath the eastern wing.
 
+```fablefold-scene
+{"mood": "night", "label": "Sealed Scroll Vaults Below", "effect": "none"}
+```
+
 The Sealed Scroll Vaults lay two stories below the gardens, carved into dry volcanic stone lined with cedar shelves. Lighting a brass oil lamp at the iron gate, Yuuri stepped into cool quiet smelling of camphor, cedar, and dry ink. Paper never shouted, and unlike palace nobles, old ink rarely lied twice in the same hand.
 
 She slid Haruto Ren's copy into the Year 412 ship-loss bay beside winter reef wrecks. Turning to trim her wick, yellow light brushed a dark back corner where plain cedar boxes sat beneath a brass label: *Estate Transfers, Lord Regent Haruki Takeda, Year 408*.
@@ -191,6 +217,10 @@ Locking the iron gate behind her, she hurried up into the gray rain with the sai
 ---
 
 ### Sunset, Kuroshio Watch
+
+```fablefold-scene
+{"mood": "sunset", "label": "Sunset at Kuroshio Watch", "effect": "none"}
+```
 
 The autumn cross-tide foamed white over Kuroshio Reef as KMS *Sea Pine* sliced through the narrow stone channel. Bare-headed on the raised cedar back deck, Royal Maritime Warden Yuunagi braced one weathered palm against the back mast ropes while sea wind tugged loose hair across her collar. Sitting barely twelve feet deep in the water, her copper-bottomed twenty-eight-gun warship turned like a seabird where deep Solvaran hulls tore their bottoms open.
 

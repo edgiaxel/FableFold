@@ -2,6 +2,10 @@
 
 ### Morning, Ironhaven Citadel and Assembly Hall, Veyr
 
+```fablefold-scene
+{"mood": "tension", "label": "Standoff at Citadel Gate", "effect": "none"}
+```
+
 Wet February slush dripped across Ironhaven's steep Citadel road as the morning bell struck eight.
 
 Down in Frostgate Sound, Captain Lindholm held VDN *Frostwatch* and VDN *Skerry* inside West Battery's blind spot, cannon doors wide open toward the hill. High General Rurik Durn was gone, having sailed away on the rebel seventy-four-gun warship VDN *Kestrel Crown*. That left Colonel Varek holding the gate with unpaid soldiers and a hungry crowd marching uphill.
@@ -25,6 +29,10 @@ Old Halvor raised his iron boat hook. Yuurei lifted one open palm to hold the cr
 **Yuurei:** "Look past the harbor wall, Colonel, before you hand young boys a murder."
 
 Out on Frostgate Sound, *Frostwatch* raised a red signal flag and fired one blank twelve-pound cannon shot. Wet snow shook down off the pine trees.
+
+```fablefold-scene
+{"mood": "tension", "label": "Warning Shot From Frostwatch", "effect": "rumble"}
+```
 
 **Varek:** "A blank shot means nothing! Raise your muskets and aim!"
 
@@ -57,6 +65,10 @@ Henrik squared his shoulders while a steward clasped his cloak.
 *Yuurei stood still on the stone floor and bowed her head once.*
 
 **Yuurei:** "I'll walk down beside Your Majesty. After that, I can't stand at your left shoulder. Let the Assembly hear the truth once, in daylight."
+
+```fablefold-scene
+{"mood": "interior", "label": "Inside Ironhaven Assembly Hall", "effect": "none"}
+```
 
 Ten minutes later, Ironhaven's Assembly Hall was packed wall to wall with forty deputies, Old Halvor, twelve Dock Guild elders, and Marines along the stone pillars. King Henrik took the carved head chair and placed both palms flat on the oak table.
 
@@ -121,6 +133,10 @@ Roaring cheers shook the high stone ceiling as deputies and dockworkers rose aro
 ---
 
 ### Afternoon, The Crimson Gallery, Imperial Palace, Solmere
+
+```fablefold-scene
+{"mood": "interior", "label": "The Crimson Gallery, Solmere", "effect": "none"}
+```
 
 Two days later, pale February sunlight slanted into Solmere's red-draped throne gallery, warming beeswax and steamed eucalyptus leaves prepared for Emperor Aldric's chest.
 
@@ -214,6 +230,20 @@ He held the second warrant out to Yuume and Yuusei.
 
 **Aldric:** "Rear Admiral Marcus Holt is stripped of all imperial authority. HIS *Red Bastion* is declared rogue, and High Admiral Yuuna of HIS *Sovereign Sun* holds full imperial authority to arrest Holt and take back my flagship. Captain of the Guard, escort Lord Vane to his wing with dignity, and allow no letter or visitor past his door."
 
+```fablefold-document
+{
+  "title": "Imperial Great Seal Warrants",
+  "subtitle": "Issued in the Crimson Gallery by Emperor Aldric V",
+  "seal": "Imperial Red Great Seal",
+  "date": "February",
+  "lines": [
+    "Warrant I: Lord Cassian Vane is stripped of his Privy Council seat, Admiralty Chair, and every imperial office, and held under guard in his west wing until formal inquiry.",
+    "Warrant II: Rear Admiral Marcus Holt is stripped of all imperial authority. HIS Red Bastion is declared rogue for sailing under black tar without Crown orders.",
+    "High Admiral Yuuna aboard HIS Sovereign Sun holds full imperial authority to arrest Rear Admiral Holt and retake the flagship."
+  ]
+}
+```
+
 Vane waved the guards aside and rose on his silver cane alone, red velvet loose over wasted shoulders. At the doorway he glanced back once.
 
 **Vane:** "I genuinely hope your four crowns hold the sea longer than my lungs hold air, Aldric."
@@ -231,6 +261,10 @@ Yuume tucked the warm red-sealed warrant inside her coat, catching Yuusei's tire
 ---
 
 ### Evening, Grand Senate and Consular Palace, Veloria
+
+```fablefold-scene
+{"mood": "sunset", "label": "Copper Dusk Over Veloria", "effect": "none"}
+```
 
 Copper February dusk lay over Veloria's Grand Canal two days later as neighborhood bells rang up from the docks.
 
@@ -257,6 +291,20 @@ Lorenzo Bell adjusted his wire glasses beside leather-bound originals from St. J
 A sharp gasp swept the middle benches.
 
 **Bell:** "Receipt seven-seventeen, through *Red Gull Recovery*, pays nine hundred eighty silver crowns for retired raider flags and a salvage barge lifting antique Old Guild bronze cannonballs off the shallow rocks. The exact shot pulled from *Vanguard Spire*."
+
+```fablefold-document
+{
+  "title": "Vault Four Audit Testimony",
+  "subtitle": "Read under oath by Master Auditor Lorenzo Bell",
+  "seal": "Trade House Witness Wax",
+  "date": "February",
+  "lines": [
+    "Account: House Valen Blind Trust Forty-Two, Vault Four, signed by House Valen agent Ugo Marini.",
+    "Payment Order 4089: Four thousand two hundred silver crowns disbursed through Meridien Marine and Salt Quay Credit for black paint, gunpowder, and repairs at Gullsrest Harbor for Black Cormorant and Salt Ghost (marked THA-B).",
+    "Receipt 717: Nine hundred eighty silver crowns paid through Red Gull Recovery for retired raider flags and a salvage barge lifting antique Old Guild bronze cannonballs matching the shot recovered from HIS Vanguard Spire."
+  ]
+}
+```
 
 Piero Rinaldi slammed a heavy guild debt book onto the wooden stand.
 

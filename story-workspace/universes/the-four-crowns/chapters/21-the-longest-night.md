@@ -2,6 +2,10 @@
 
 ### Midnight, Ironhaven Citadel Sea-Wall
 
+```fablefold-scene
+{"mood": "night", "label": "Ironhaven Sea-Wall at Midnight", "effect": "none"}
+```
+
 Freezing sleet lashed across Frostgate Sound on January fourth, Year 413.
 
 Forty feet above the dark waves, the northern sea-tower of Ironhaven Citadel rose slick with winter ice. Half a mile out, a white lantern blinked over a red one from VDN *Ironbreaker*, where Commander Yuuki kept West Battery's cannons pinned in place. Closer in, Marshal Yuusha's frigate, VDN *Stormhound*, waited steady in the dark.
@@ -58,6 +62,10 @@ They pushed out onto the rain-slick outer stone stairs. Halfway up, yellow lante
 
 Iron alarm bells clanged wildly across the citadel roof.
 
+```fablefold-scene
+{"mood": "tension", "label": "Alarm on the Citadel Stairs", "effect": "flash"}
+```
+
 **Yuusha:** "Up the wall and down the ropes! Erik, Kasper, hold this landing!"
 
 A ragged musket volley chipped wet stone past Yuusha's ear. Bracing her elbow on the rail, she fired her pistol straight through the officer's lantern, plunging the yard into shouting dark.
@@ -111,6 +119,10 @@ Yuusha slumped half-conscious against Halvorsen as *Stormhound* loomed out of th
 ---
 
 ### Same Night, Veloria Grand Bridge
+
+```fablefold-scene
+{"mood": "tension", "label": "Standoff on Veloria Grand Bridge", "effect": "none"}
+```
 
 Seven hundred miles south, bright torchlight blazed across the bronze arches of Veloria's Grand Bridge.
 
@@ -194,6 +206,10 @@ Only when Yuumi turned to Rinaldi and Corvi did she hide her trembling hands ins
 
 ### Same Night, Port Aurelia Powder Wharves
 
+```fablefold-scene
+{"mood": "night", "label": "Port Aurelia Powder Wharves", "effect": "none"}
+```
+
 Past two in the morning, sleet rattled the wooden cranes along Port Aurelia's stone gunpowder wharves.
 
 In her loft above Slipway Two, Naval Logistics Minister Yuusei hunched over ship cargo lists by a flickering candle, thirty hours without sleep stinging her eyes. She swallowed the cold, bitter dregs of roasted barley and chicory from her tin mug as heavy boots pounded up her stairs.
@@ -213,6 +229,20 @@ At Pier Six beside the drydock lock basin, frightened dockhands slid marked pine
 Hollow iron firebomb shells packed with burning tar were built to burn wooden coastal towns from beyond reef range. Catching a shivering clerk's sleeve, Yuusei angled Gareth's lantern over Rear Admiral Holt's waxed order slip: sixty firebomb shells and forty dry gunpowder barrels bound for *Red Bastion* on the four-o'clock outgoing tide for a dawn raid against Sora Bay and the outer Aoi coves.
 
 No signature from High Admiral Yuuna. No royal warrant from Emperor Aldric V.
+
+```fablefold-document
+{
+  "title": "Pier Six Ordnance Transfer Slip",
+  "subtitle": "Cargo Stencil: Ten-Inch Incendiary Carcass Shells",
+  "seal": "Lord Vane Private Pass",
+  "date": "Pre-Dawn Tide, Year 413",
+  "lines": [
+    "Destination: HIS Red Bastion via Barge Seven from Magazine House B.",
+    "Cargo: Sixty ten-inch incendiary carcass shells (pitch, sulfur, and saltpeter, short-fuse) and forty dry gunpowder barrels for a dawn raid against Sora Bay and outer Aoi coves.",
+    "Order issued by Rear Admiral Marcus Holt under Lord Vane's private pass. Missing: High Admiral Yuuna counter-signature and royal warrant from Emperor Aldric V."
+  ]
+}
+```
 
 **Gareth:** "Yuusei, stopping a weapons barge during war readiness is high treason under Admiralty law. They'll hang you from Solmere Tower."
 
@@ -275,6 +305,10 @@ She turned calmly up the wet lane beside Gareth, leaning one shoulder for two se
 ---
 
 ### Dawn, Sora Bay Infirmary Shed, Aoi Chain
+
+```fablefold-scene
+{"mood": "dawn", "label": "Dawn at Sora Bay Infirmary", "effect": "none"}
+```
 
 Cold gray dawn slipped through the cedar shutters of the fish-curing shed above Sora Bay's pebble beach on January fifth, smelling of woodsmoke, boiled pine water, and hot rice broth.
 

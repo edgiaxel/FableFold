@@ -2,6 +2,14 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [0.2.1] - 2026-12-10
+
+### Changed
+- Replaced the desktop full-screen Story Guide modal overlay with a docked side-by-side right sidebar (`CompanionDesktopSidebar`) on viewports `>= 1024px` (`lg:400px` / `xl:440px`), shifting the reading column smoothly via `layoutKey` anchor preservation while allowing simultaneous reading and scrolling, and keeping distraction-free controls clear of the sidebar.
+- Kept phones and tablets (`< 1024px`) on a compact bottom-sheet Story Guide (`CompanionMobileSheet`, `75dvh` max height, softer backdrop, subtle mobile drag handle) mounted only below the `lg` breakpoint so desktop scroll is never locked.
+- Updated global production guidelines (`story-workspace/production-guidelines/WRITING_STANDARDS.md`, `PUBLISHING_GUIDELINES.md`, and `story-workspace/README.md`) to standardize `IMMERSIVE_COMPONENTS.md` and `COMPANION_DATA.json` across future stories.
+- Expanded spoiler-gated `COMPANION_DATA.json` (`17` locations, `15` routes, `30` characters, `28` relationships, `31` codex entries) and rolled out verified Tier 3 interactive Markdown directives (`134` scene moods, `38` document cards, `19` interactive diagrams) across all 32 chapters of `the-four-crowns` in Supabase.
+
 ## [0.2.0] - 2026-12-10
 
 ### Added

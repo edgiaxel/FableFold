@@ -2,6 +2,10 @@
 
 ### Morning, Frostgate Sound
 
+```fablefold-scene
+{"mood": "day", "label": "Mist Over Frostgate Sound", "effect": "rumble"}
+```
+
 A loud blank cannon blast rolled down from the stone cliff fort above Frostgate Sound. The boom shook white frost off the pine trees and sent hundreds of seabirds wheeling into the gray mist.
 
 Commander Yuuki stood at the right-side railing of the Veyr warship *Ironbreaker*, resting her chin on a gloved knuckle. Beneath her boots, sixty-eight heavy iron cannons sat quiet behind dark-gray, double-layered wooden walls. She wore her thick wool coat buttoned to the chin, dark hair tucked under a salt-stained cap.
@@ -88,6 +92,59 @@ She walked her brass divider to a gravel bank three hundred yards southeast of t
 
 **Yuuki:** "Say the current dragged our anchor. Durn's clerks never check depth lines."
 
+```fablefold-diagram
+{
+  "title": "Frostgate Sound Low-Tide Defense",
+  "caption": "Commander Yuuki's anchor shift covers the cliff blind spot inside Needle Spit.",
+  "kind": "tactical",
+  "nodes": [
+    {
+      "id": "west-battery",
+      "label": "West Battery",
+      "x": 20,
+      "y": 24,
+      "kind": "landmark",
+      "detail": "42 heavy 24-pound cliff guns perched 80 feet high; cannot tilt low enough to hit hulls inside 200 yards."
+    },
+    {
+      "id": "needle-spit",
+      "label": "Needle Spit Gap",
+      "x": 24,
+      "y": 72,
+      "kind": "hazard",
+      "detail": "18-foot low-tide shelf 70 yards beneath the cliff wall where shallow raiders could slip past undetected."
+    },
+    {
+      "id": "lookout-boat",
+      "label": "Hidden Lookout",
+      "x": 52,
+      "y": 24,
+      "detail": "Small boat tucked behind the rocks carrying covered red signal lanterns."
+    },
+    {
+      "id": "ironbreaker",
+      "label": "VDN Ironbreaker",
+      "x": 80,
+      "y": 38,
+      "detail": "68-gun flagship shifted 400 yards east on an angled anchor line to sweep the shallow shelf."
+    },
+    {
+      "id": "frostwatch",
+      "label": "VDN Frostwatch",
+      "x": 68,
+      "y": 76,
+      "detail": "50-gun warship pulled south behind the inner shallow bank to seal the channel."
+    }
+  ],
+  "links": [
+    { "from": "west-battery", "to": "needle-spit", "label": "Blind spot", "dashed": true },
+    { "from": "ironbreaker", "to": "needle-spit", "label": "Broadside sweep", "dashed": false },
+    { "from": "frostwatch", "to": "needle-spit", "label": "Inner bank", "dashed": false },
+    { "from": "lookout-boat", "to": "ironbreaker", "label": "Red lantern", "dashed": true }
+  ]
+}
+```
+
 She turned briskly to Oskar.
 
 **Yuuki:** "Skip blank charges. Tie two tarred herring barrels across that gap at three hundred yards and run quiet aiming drills with chalk marks on the wooden wedges."
@@ -109,6 +166,10 @@ Yuuki watched gray smoke still trailing off West Battery's wall. For years she h
 ---
 
 ### Afternoon, Ironhaven Harbor Barracks
+
+```fablefold-scene
+{"mood": "storm", "label": "Rain at Ironhaven Barracks", "effect": "none"}
+```
 
 Cold rain slanted off the cliffs by two o'clock, turning the pine deck of the Veyr warship *Stormhound* slick as grease.
 
@@ -176,6 +237,10 @@ Yuusha pushed her bench aside and stepped under the dripping roof edge, Halvorse
 
 Dockworkers paused beside coiled dock ropes as the gray column splashed past, pulling caps low. Beside the stone arches of the Municipal Grain Warehouses, a garrison captain barked a halt. Half the front company peeled off, planting armed guards across the granary doors and the alley facing the Dockworkers' Guild Hall.
 
+```fablefold-scene
+{"mood": "tension", "label": "Bayonets at the Grain Stores", "effect": "none"}
+```
+
 Yuusha's warmth vanished, eyes fixed on steel bayonets guarding Ironhaven's winter flour.
 
 **Yuusha:** "Bram."
@@ -207,6 +272,10 @@ Yuusha watched the last wagon disappear into the harbor mist, her hand resting o
 ---
 
 ### Night, Iron Chancellery
+
+```fablefold-scene
+{"mood": "night", "label": "Iron Chancellery at Night", "effect": "none"}
+```
 
 Rain hammered the tall narrow windows of the Iron Chancellery, smearing Ironhaven's harbor lights across dark glass.
 
@@ -329,6 +398,20 @@ Memory hit in sharp flashes: hot cedar tar and wet wool beside a stone fireplace
 Yuurei let her breath out silently. Along the torn bottom edge ran a neat line written in fresh dark pencil:
 
 *State Chest Four, Sub-Vault B. Year 397. Before you sail to Whitecliff, ask what your predecessors signed in the dark.*
+
+```fablefold-document
+{
+  "title": "Unsealed Sailcloth Packet",
+  "subtitle": "Torn sea chart fragment pinned with a tarnished four-pointed brass compass star",
+  "seal": "No Wax Seal",
+  "date": "Chart Dated Year 397",
+  "lines": [
+    "Chart section: Central straits of the Nacrean Ocean, Sunken Crown Shoals, and Beacon Isle.",
+    "Faded brown ink beneath the brass pin: Mara Veylen, Lantern Haven.",
+    "Fresh dark pencil along the torn edge: State Chest Four, Sub-Vault B. Year 397. Before you sail to Whitecliff, ask what your predecessors signed in the dark."
+  ]
+}
+```
 
 She stared at the penciled letters while the lamp flame shivered in a draft. Far below the cliffs, the harbor foghorn blew one long, hollow note out into the rain.
 

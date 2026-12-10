@@ -112,13 +112,14 @@ export function Drawer({
     side === "center"
       ? "w-full max-w-lg rounded-lg border border-[var(--border-subtle)] max-h-[85dvh]"
       : side === "bottom"
-        ? "w-full max-w-xl rounded-t-xl md:rounded-lg border border-[var(--border-subtle)] max-h-[85dvh]"
+        ? "w-full max-w-xl rounded-t-xl md:rounded-lg border border-[var(--border-subtle)] max-h-[75dvh]"
         : `w-full ${rightWidthClass} rounded-t-xl md:rounded-none md:rounded-l-xl border-t md:border-l border-[var(--border-subtle)] max-h-[85dvh] md:max-h-dvh md:h-dvh`;
 
   return (
     <div
       className={cn(
-        "fixed inset-0 z-50 flex bg-black/45",
+        "fixed inset-0 z-50 flex",
+        side === "bottom" ? "bg-black/30" : "bg-black/45",
         containerClasses,
       )}
       onClick={(event) => {
@@ -139,6 +140,12 @@ export function Drawer({
           panelClasses,
         )}
       >
+        {side === "bottom" ? (
+          <div
+            aria-hidden="true"
+            className="mx-auto mt-2.5 h-1 w-9 shrink-0 rounded-full bg-[var(--border-strong)]/60 sm:hidden"
+          />
+        ) : null}
         <div className="flex items-start justify-between gap-4 border-b border-[var(--border-subtle)] px-5 py-4">
           <div>
             <h2

@@ -2,6 +2,10 @@
 
 ### Night, February 25, Deck of VDN Stormhound
 
+```fablefold-scene
+{"mood": "night", "label": "Muffled Boats in Cold Mist", "effect": "none"}
+```
+
 Cold mist clung to VDN *Stormhound*'s ropes as the warship glided south under shortened upper sails, her middle-deck lamps turned off. A few hundred yards to the right, VDN *Ironbreaker* moved through the dark rolling waves like a floating cliff.
 
 Marshal Yuusha sat on a spare mast pole beside the sheltered walkway, turning an oak climbing peg in her hands. Under her salt-stained Marine jacket, a tight linen brace held her left shoulder snug against her ribs.
@@ -104,6 +108,10 @@ Muffled oars dipped silently into the dark waves. Yuusha finished her tea, buckl
 
 ### Pre-Dawn, February 26, Alongside TRV Silver Tern
 
+```fablefold-scene
+{"mood": "tension", "label": "Pre-Dawn Fog Off Silver Tern", "effect": "none"}
+```
+
 Three hours before sunrise, flat dark waves rolled beneath a low sheet of silver fog south of Lantern Strait. A short distance behind, HIS *Sovereign Sun* glided silently under shortened upper sails, her cannon doors shut tight and her back lamps completely dark.
 
 High Admiral Yuuna pulled evenly on muffled oars across the black water. She had left Flag Captain Owen Thorne in command of *Sovereign Sun*'s deck with strict orders to hold course until she returned. Without her red uniform coat or gold trim, she wore only a plain dark wool sailor coat buttoned all the way to her chin.
@@ -137,6 +145,19 @@ Yuuna reached inside her dark wool coat, drew out a folded square of plain waxed
 Nineteen lines stood written in blunt dark ink, copied in Yuuna's own sharp, upright handwriting straight from the front page of *Sovereign Sun*'s cabin logbook. First on the page: *Beppo, mast sailor, TRV Silver Tern, age nineteen.* Second: *Rocco, Bosun's Mate, TRV Bronze Ledger.* Seventeen more names of gunners, carpenters' helpers, and young deckhands from Port Brass and Veloria filled the waxed page down to the bottom margin.
 
 Yuura's fingers went stiff on the corners of the paper. Her breath caught once as her eyes tracked slowly down every single line.
+
+```fablefold-document
+{
+  "title": "Nineteen Names From Sable Shoals",
+  "subtitle": "Hand-copied from the front page of HIS Sovereign Sun's cabin logbook",
+  "date": "Pre-Dawn, February 26",
+  "lines": [
+    "1. Beppo, mast sailor, TRV Silver Tern, age nineteen.",
+    "2. Rocco, Bosun's Mate, TRV Bronze Ledger.",
+    "3 through 19: Seventeen gunners, carpenters' helpers, and young deckhands from Port Brass and Veloria, written out in High Admiral Yuuna's upright hand."
+  ]
+}
+```
 
 **Yuuna:** "I didn't row across here to blame *Black Cormorant* for firing out of the storm squall, Yuura. And I'm not here to hide behind Lord Vane's orders."
 
@@ -183,6 +204,10 @@ No handshake passed between them, and no fake smile tried to paint over nineteen
 ---
 
 ### Night, February 26, Cabin of KMS Blue Heron
+
+```fablefold-scene
+{"mood": "interior", "label": "Cedar Cabin Aboard Blue Heron", "effect": "none"}
+```
 
 By midnight, all four fleets held a silent half-circle along the misty outer mouth of Lantern Strait. Behind the dark warships glided KMS *Blue Heron*, trailed by neutral island fishing boats stacked high with waxed-cloth bundles of freshly printed news sheets.
 
@@ -241,6 +266,10 @@ L.A.N.G.L.E.Y.'s mainspring kept slow, steady time while *Blue Heron* rocked gen
 ---
 
 ### Autumn, Year 397, Lantern Haven, Beacon Isle
+
+```fablefold-scene
+{"mood": "storm", "label": "Year 397, Storm Over Lantern Haven", "effect": "rumble"}
+```
 
 Driving storm rain hammered Lantern Haven's wooden dormitory shutters while heavy surf boomed against the cliffs below. Twelve-year-old Yuuri woke up choking as thick wood smoke poured through the roof beams and the bronze harbor bell clanged a wild alarm outside.
 
@@ -303,6 +332,10 @@ Two endless hours later, their boat drifted half-filled with seawater past the o
 ---
 
 ### First Light, February 27, Deck of KMS Blue Heron
+
+```fablefold-scene
+{"mood": "dawn", "label": "First Light Over Beacon Isle", "effect": "glow"}
+```
 
 Pale gray morning light crept across *Blue Heron*'s back windows, making the oil lamps look dim while the steady ticking held inside L.A.N.G.L.E.Y.'s chest. Nobody spoke for several heartbeats. Yuuri wiped one warm tear from her cheek and leaned forward to blow out the nearer flame as Queen Yuuka stood up with the lacquered box tucked firmly under her arm.
 

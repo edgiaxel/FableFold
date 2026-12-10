@@ -2,6 +2,10 @@
 
 ### Morning, Grand Senate Chamber, Veloria
 
+```fablefold-scene
+{"mood": "interior", "label": "Morning Roll Call in Veloria", "effect": "none"}
+```
+
 Cold rain beat against the tall glass windows of the Grand Senate on December twenty-seventh, throwing gray light over a hundred and twenty dark walnut benches.
 
 Up in the banking rows, wealthy merchants huddled in thick wool coats. They passed damp printed news sheets down the aisles, staring at the death toll from the southern convoy ambush.
@@ -130,6 +134,10 @@ Corvi pulled his coat collar up and ran down the wet stone steps.
 
 ### Afternoon, Trade Market Square and Printers' Alley, Veloria
 
+```fablefold-scene
+{"mood": "tension", "label": "Printers' Alley and the Guilds", "effect": "none"}
+```
+
 Cold drizzle hung over Trade Market Square while fifty wet dockworkers pressed against the locked gate of a closed flour warehouse.
 
 Upstairs inside the Maritime Ledger Hall, Chancellor Yuuko stood by the narrow window, dark ink smudged on her thumb. Heavy boots hammered up the stairs outside.
@@ -234,6 +242,21 @@ Within twenty minutes, all three shops thumped with heavy oak press screws and t
 
 Within two hours, boys poured out of Printers' Alley hauling overflowing baskets, and damp news sheets flooded the Grand Canal bridges. A coal carrier caught one off a bridge wall and read the Vault Four numbers aloud beneath a street lamp. Dockworkers, ship repairmen, and women holding empty flour baskets swarmed Trade Market Square, grabbing wet sheets out of the air.
 
+```fablefold-document
+{
+  "title": "HOUSE VALEN PAID THE RAIDERS",
+  "subtitle": "Printed Broadsheet from Printers' Alley",
+  "seal": "Master Auditor Lorenzo Bell",
+  "date": "December 27",
+  "lines": [
+    "VAULT FOUR BOUGHT THE SHOT. THIRTY PERCENT INSURANCE ON THALASSIAN BLOOD.",
+    "Payment Order 4089 (Meridien Marine and Salt Quay Credit): gunpowder, pitch, and filed-down bronze shot for Black Cormorant and Salt Ghost.",
+    "Payment Slip 717 (Red Gull Recovery and San Marco Factoring): fake-flag dye, ship repairs, and August 4 salvage barge lifting Old Guild shot.",
+    "Every receipt stub signed: Backed by Vault Four gold under blind trust forty-two. Factor Ugo Marini. Marked: THA-B."
+  ]
+}
+```
+
 **Dockworker:** "Ugo Marini! Valen's own chief clerk! Vault Four bought the shot that killed our sailors!"
 
 **Woman:** "Thirty percent grain insurance while *Pearl Finch*'s boys drowned!"
@@ -255,6 +278,10 @@ Yuuko watched the roaring square and the damp sheets pasted across every dock po
 ---
 
 ### Evening, Outer Lagoon Sandbar, Port Brass
+
+```fablefold-scene
+{"mood": "sunset", "label": "Winter Dusk Off Port Brass", "effect": "none"}
+```
 
 Winter dusk settled dark and cold over Port Brass's outer lagoon sandbar.
 
@@ -316,6 +343,10 @@ Foscari backed stiffly toward the ladder, pale with rage.
 
 The harbor boat pulled away, Foscari flashing a red lantern toward the circling privateers. Yuura turned back to her deck.
 
+```fablefold-scene
+{"mood": "tension", "label": "Drums Beat Outside the Chain", "effect": "none"}
+```
+
 **Yuura:** "Nino, pull down the harbor flag and raise my Grand Commodore command flag. Light every battle lantern. Clara, cut loose the anchor rope, drop the upper sails, and beat the battle drums. Roll out the left-side eighteen-pound cannons, loaded with two iron balls each, firing cords lit."
 
 A fierce, quiet smile touched Clara's mouth as she shifted her bandaged arm clear of the compass box.
@@ -353,6 +384,58 @@ Inside the basin, an amber-over-teal lamp flashed three sharp strokes from the C
 **Yuura:** "Keep the left-side cannons rolled out until the last Amaharan ship clears the towers, Clara!"
 
 *Silver Tern* glided smoothly between the torchlit towers, guiding all three unarmed Amaharan grain ships past the lowered chain into the Captains' Guild's protected inner harbor. Cheering dockworkers caught the thick docking ropes while *Silver Tern* turned into the wind and dropped anchor sideways across the mouth, sealing the dock behind thirty-eight cannons.
+
+```fablefold-diagram
+{
+  "title": "Port Brass Sandbar Approach",
+  "caption": "How Silver Tern cut off Valen's privateers and brought the Amaharan rice ships inside the harbor chain.",
+  "kind": "tactical",
+  "nodes": [
+    {
+      "id": "privateers",
+      "label": "Valen Privateers",
+      "x": 20,
+      "y": 20,
+      "kind": "hazard",
+      "detail": "Gilded Pike and Salt Hawk waiting half a mile upwind with War Board seizure orders and boarding crews."
+    },
+    {
+      "id": "grain-ships",
+      "label": "Amaharan Grain Ships",
+      "x": 20,
+      "y": 74,
+      "detail": "Autumn Reed, Koto Breeze, and Crane's Wing holding outside the sandbar until Silver Tern took the wind between them and the raiders."
+    },
+    {
+      "id": "silver-tern",
+      "label": "TRV Silver Tern",
+      "x": 44,
+      "y": 46,
+      "detail": "Yuura's 38-gun frigate interposing with nineteen lit 18-pounders before anchoring sideways across the entrance mouth."
+    },
+    {
+      "id": "chain-towers",
+      "label": "Harbor Chain Towers",
+      "x": 68,
+      "y": 28,
+      "detail": "Twin stone towers guarding Port Brass's narrow mouth, where Guild dockworkers forced the chain down into the dark channel."
+    },
+    {
+      "id": "guild-piers",
+      "label": "Captains' Guild Piers",
+      "x": 84,
+      "y": 68,
+      "detail": "Inner basin Piers One through Three glowing green to receive the winter rice under Silver Tern's guns."
+    }
+  ],
+  "links": [
+    { "from": "privateers", "to": "silver-tern", "label": "Blocked upwind", "dashed": true },
+    { "from": "grain-ships", "to": "silver-tern", "label": "Escorted", "dashed": false },
+    { "from": "silver-tern", "to": "chain-towers", "label": "Chain lowered", "dashed": false },
+    { "from": "chain-towers", "to": "guild-piers", "label": "Piers 1 to 3", "dashed": false }
+  ]
+}
+```
 
 Yuura lowered her speaking horn into the freezing dusk. Beside her, Clara rested her right hand on the back railing, looking north toward Veloria.
 
