@@ -6,6 +6,7 @@ import { requireAuthenticatedUser } from "@/lib/auth/session";
 import { getUserPreferences } from "@/lib/data/preferences";
 import { getChapterForReading } from "@/lib/data/stories";
 import { parseChapterMarkdown } from "@/lib/reader/blocks";
+import { filterCompanionForChapter } from "@/lib/reader/companion";
 import { clamp01 } from "@/lib/reader/position";
 
 export const dynamic = "force-dynamic";
@@ -67,6 +68,10 @@ export default async function ReaderPage({ params, searchParams }: ReaderPagePro
   }
 
   const blocks = parseChapterMarkdown(data.chapter.content_markdown);
+  const companion = filterCompanionForChapter(
+    data.rawCompanionData,
+    data.chapter.chapter_number,
+  );
   const parsedBlock =
     query.block !== undefined && /^\d+$/.test(query.block)
       ? Number(query.block)
@@ -98,6 +103,7 @@ export default async function ReaderPage({ params, searchParams }: ReaderPagePro
         initialBookmarks={data.chapterBookmarks}
         initialTargetBlock={parsedBlock}
         initialTargetOffset={parsedOffset}
+        companion={companion}
       />
     </ReaderPreferencesProvider>
   );

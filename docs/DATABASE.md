@@ -12,7 +12,8 @@ Schema changes are managed strictly via SQL migrations under `supabase/migration
 2. `chapters`: Ordered chapter Markdown content belonging to a story.
 3. `reading_progress`: One persistent reading-location record per `(user_id, story_id)` storing `chapter_id`, `block_index`, proportional `position_offset`, and `chapter_progress`.
 4. `bookmarks`: Saved passage bookmarks per `(user_id, story_id, chapter_id)` with `block_index`, `position_offset`, `excerpt`, and optional personal `note`.
-5. `reader_preferences`: Persistent per-user typography and theme settings.
+5. `reader_preferences`: Persistent per-user typography, width, reading mode (`classic` / `immersive`), and theme settings.
+6. `story_companions`: Optional per-story structured JSON (`map`, `characters`, `relationships`, `codex`) with chapter unlock gates for the spoiler-free Story Guide.
 
 Internal story outlines, character bibles, or AI production artifacts are never stored in these reader-facing tables.
 
@@ -102,6 +103,15 @@ Additional constraint:
 | `letter_spacing` | `numeric(4,3)` | `NOT NULL DEFAULT 0 CHECK (between -0.02 and 0.12)` | Letter spacing in em |
 | `text_align` | `text` | `NOT NULL DEFAULT 'left' CHECK (in ('left','justify'))` | Text alignment |
 | `reading_width` | `text` | `NOT NULL DEFAULT 'normal' CHECK (in ('narrow','normal','wide','full'))` | Reading column width |
+| `reading_mode` | `text` | `NOT NULL DEFAULT 'classic' CHECK (in ('classic','immersive'))` | Classic vs. Immersive scroll mode |
+| `updated_at` | `timestamptz` | `NOT NULL DEFAULT now()` | Maintained by `set_updated_at()` trigger |
+
+### `public.story_companions`
+
+| Column | Type | Constraints | Notes |
+|---|---|---|---|
+| `story_id` | `uuid` | `PRIMARY KEY REFERENCES public.stories(id) ON DELETE CASCADE` | Parent story |
+| `data` | `jsonb` | `NOT NULL DEFAULT '{}'::jsonb` | Interactive map, cast graph, and codex gated by `unlockChapter` |
 | `updated_at` | `timestamptz` | `NOT NULL DEFAULT now()` | Maintained by `set_updated_at()` trigger |
 
 ---
@@ -115,8 +125,9 @@ RLS is enabled on all five tables, with zero policies granted to `anon`:
 - `reading_progress`: `authenticated` users may `SELECT`, `INSERT`, `UPDATE`, `DELETE` only rows where `(select auth.uid()) = user_id` (using PostgreSQL `InitPlan` optimization), and writes additionally verify the target `(story_id, chapter_id)` belongs to a published chapter of a published story.
 - `bookmarks`: `authenticated` users may `SELECT`, `INSERT`, `UPDATE`, `DELETE` only rows where `(select auth.uid()) = user_id`, and writes verify the target chapter is published.
 - `reader_preferences`: `authenticated` users may `SELECT`, `INSERT`, `UPDATE`, `DELETE` only rows where `(select auth.uid()) = user_id`.
+- `story_companions`: `authenticated` users may `SELECT` only rows belonging to a story where `publication_status = 'published'`.
 
-Writes into `stories` and `chapters` happen out-of-band via an external publishing pipeline using server-side credentials (outside this web application).
+Writes into `stories`, `chapters`, and `story_companions` happen out-of-band via an external publishing pipeline using server-side credentials (outside this web application).
 
 ---
 

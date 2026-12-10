@@ -12,6 +12,12 @@ import type {
   Root,
   RootContent,
 } from "mdast";
+import {
+  type SceneEffect,
+  type SceneMood,
+  VALID_SCENE_EFFECTS,
+  VALID_SCENE_MOODS,
+} from "@/lib/reader/immersive";
 
 export type InlineNode =
   | { type: "text"; value: string }
@@ -22,6 +28,22 @@ export type InlineNode =
   | { type: "break" }
   | { type: "link"; url: string; children: InlineNode[] }
   | { type: "image"; url: string; alt: string };
+
+export interface DiagramNode {
+  id: string;
+  label: string;
+  x: number;
+  y: number;
+  kind?: string;
+  detail?: string;
+}
+
+export interface DiagramLink {
+  from: string;
+  to: string;
+  label?: string;
+  dashed?: boolean;
+}
 
 export type ReaderBlock =
   | {
@@ -66,6 +88,31 @@ export type ReaderBlock =
       index: number;
       type: "code";
       value: string;
+    }
+  | {
+      index: number;
+      type: "scene";
+      mood: SceneMood;
+      label?: string;
+      effect: SceneEffect;
+    }
+  | {
+      index: number;
+      type: "document";
+      title: string;
+      subtitle?: string;
+      seal?: string;
+      date?: string;
+      lines: string[];
+    }
+  | {
+      index: number;
+      type: "diagram";
+      title: string;
+      caption?: string;
+      kind: "tactical" | "timeline" | "flow";
+      nodes: DiagramNode[];
+      links: DiagramLink[];
     };
 
 const markdownParser = unified().use(remarkParse).use(remarkGfm);
@@ -333,10 +380,142 @@ function convertList(node: List, index: number): ReaderBlock | null {
   };
 }
 
+function clampPercent(value: unknown, fallback = 50): number {
+  const n = typeof value === "number" ? value : Number(value);
+  if (!Number.isFinite(n)) {
+    return fallback;
+  }
+  return Math.min(96, Math.max(4, n));
+}
+
+function asOptionalString(value: unknown): string | undefined {
+  return typeof value === "string" && value.trim() ? value.trim() : undefined;
+}
+
+function parseDirectiveJson(rawValue: string): Record<string, unknown> | null {
+  try {
+    const parsed = JSON.parse(rawValue);
+    if (!parsed || typeof parsed !== "object" || Array.isArray(parsed)) {
+      return null;
+    }
+    return parsed as Record<string, unknown>;
+  } catch {
+    return null;
+  }
+}
+
+function convertSceneDirective(rawValue: string, index: number): ReaderBlock | null {
+  const obj = parseDirectiveJson(rawValue);
+  if (!obj) {
+    return null;
+  }
+  const moodCandidate = typeof obj.mood === "string" ? (obj.mood.trim() as SceneMood) : "default";
+  const effectCandidate =
+    typeof obj.effect === "string" ? (obj.effect.trim() as SceneEffect) : "none";
+
+  return {
+    index,
+    type: "scene",
+    mood: VALID_SCENE_MOODS.has(moodCandidate) ? moodCandidate : "default",
+    label: asOptionalString(obj.label),
+    effect: VALID_SCENE_EFFECTS.has(effectCandidate) ? effectCandidate : "none",
+  };
+}
+
+function convertDocumentDirective(rawValue: string, index: number): ReaderBlock | null {
+  const obj = parseDirectiveJson(rawValue);
+  if (!obj) {
+    return null;
+  }
+  const title = asOptionalString(obj.title);
+  const rawLines = Array.isArray(obj.lines)
+    ? obj.lines
+        .filter((item): item is string => typeof item === "string" && item.trim().length > 0)
+        .map((item) => item.trim())
+    : [];
+
+  if (!title || rawLines.length === 0) {
+    return null;
+  }
+
+  return {
+    index,
+    type: "document",
+    title,
+    subtitle: asOptionalString(obj.subtitle),
+    seal: asOptionalString(obj.seal),
+    date: asOptionalString(obj.date),
+    lines: rawLines,
+  };
+}
+
+function convertDiagramDirective(rawValue: string, index: number): ReaderBlock | null {
+  const obj = parseDirectiveJson(rawValue);
+  if (!obj) {
+    return null;
+  }
+  const title = asOptionalString(obj.title);
+  const rawKind = typeof obj.kind === "string" ? obj.kind.trim() : "tactical";
+  const kind: "tactical" | "timeline" | "flow" =
+    rawKind === "timeline" || rawKind === "flow" ? rawKind : "tactical";
+
+  const nodes: DiagramNode[] = Array.isArray(obj.nodes)
+    ? obj.nodes
+        .filter((n): n is Record<string, unknown> => Boolean(n && typeof n === "object"))
+        .map((n, idx) => ({
+          id: asOptionalString(n.id) ?? `node-${idx}`,
+          label: asOptionalString(n.label) ?? `Point ${idx + 1}`,
+          x: clampPercent(n.x, 20 + ((idx * 20) % 70)),
+          y: clampPercent(n.y, 50),
+          kind: asOptionalString(n.kind),
+          detail: asOptionalString(n.detail),
+        }))
+    : [];
+
+  if (!title || nodes.length === 0) {
+    return null;
+  }
+
+  const nodeIdSet = new Set(nodes.map((n) => n.id));
+  const links: DiagramLink[] = Array.isArray(obj.links)
+    ? obj.links
+        .filter((l): l is Record<string, unknown> => Boolean(l && typeof l === "object"))
+        .map((l) => ({
+          from: asOptionalString(l.from) ?? "",
+          to: asOptionalString(l.to) ?? "",
+          label: asOptionalString(l.label),
+          dashed: Boolean(l.dashed),
+        }))
+        .filter((l) => nodeIdSet.has(l.from) && nodeIdSet.has(l.to))
+    : [];
+
+  return {
+    index,
+    type: "diagram",
+    title,
+    caption: asOptionalString(obj.caption),
+    kind,
+    nodes,
+    links,
+  };
+}
+
 function convertCode(node: Code, index: number): ReaderBlock | null {
   if (!node.value.trim()) {
     return null;
   }
+
+  const lang = node.lang?.trim().toLowerCase();
+  if (lang === "fablefold-scene") {
+    return convertSceneDirective(node.value, index);
+  }
+  if (lang === "fablefold-document") {
+    return convertDocumentDirective(node.value, index);
+  }
+  if (lang === "fablefold-diagram") {
+    return convertDiagramDirective(node.value, index);
+  }
+
   return {
     index,
     type: "code",
@@ -433,6 +612,15 @@ export function extractBlockExcerpt(block: ReaderBlock | undefined, maxLength = 
       break;
     case "code":
       text = block.value;
+      break;
+    case "scene":
+      text = block.label ?? "Scene transition";
+      break;
+    case "document":
+      text = block.lines[0] ? `${block.title}: ${block.lines[0]}` : block.title;
+      break;
+    case "diagram":
+      text = block.caption ? `${block.title}: ${block.caption}` : block.title;
       break;
     case "break":
       return "Scene break";

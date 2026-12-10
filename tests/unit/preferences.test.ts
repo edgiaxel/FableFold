@@ -21,6 +21,7 @@ describe("reader preferences validation and CSS vars", () => {
       letter_spacing: -1,
       text_align: "justify",
       reading_width: "wide",
+      reading_mode: "immersive",
     });
 
     expect(parsed).toEqual({
@@ -32,6 +33,7 @@ describe("reader preferences validation and CSS vars", () => {
       letterSpacing: -0.02,
       textAlign: "justify",
       readingWidth: "wide",
+      readingMode: "immersive",
     });
   });
 
@@ -45,6 +47,7 @@ describe("reader preferences validation and CSS vars", () => {
       letterSpacing: 0.04,
       textAlign: "left",
       readingWidth: "narrow",
+      readingMode: "classic",
     }) as Record<string, string>;
 
     expect(vars["--reader-font-size"]).toBe("20px");
@@ -53,6 +56,12 @@ describe("reader preferences validation and CSS vars", () => {
     expect(vars["--reader-letter-spacing"]).toBe("0.04em");
     expect(vars["--reader-max-width"]).toBe("58ch");
     expect(vars["--reader-font-family"]).toContain("--font-literary-sans");
+  });
+
+  it("defaults readingMode to classic for missing or unknown values", () => {
+    expect(parseReaderPreferences({}).readingMode).toBe("classic");
+    expect(parseReaderPreferences({ reading_mode: "unknown" }).readingMode).toBe("classic");
+    expect(parseReaderPreferences({ reading_mode: "immersive" }).readingMode).toBe("immersive");
   });
 
   it("supports wide and full desktop reading widths", () => {

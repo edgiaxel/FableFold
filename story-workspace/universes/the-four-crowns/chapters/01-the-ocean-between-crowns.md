@@ -2,6 +2,10 @@
 
 ### Late Afternoon, Out on the Pearl Current
 
+```fablefold-scene
+{"mood": "day", "effect": "none"}
+```
+
 The Pearl Current ran deep dark blue beneath the trade ship *White Heron*. A warm autumn wind filled her wide sails and pushed her steadily south.
 
 On the raised back deck, Captain Haruto Ren stood barefoot on the warm wood. He held a small brass measuring tool up to his eye, checking how high the afternoon sun hung above the western haze. He jotted the reading into his waxed notebook and checked the small sand timer beside the ship's wheel.
@@ -100,6 +104,10 @@ Far behind the two dark ships, a fourth sail caught the last copper gleam of day
 
 ### Sunset, Aboard the Thalassian Warship *Silver Tern*
 
+```fablefold-scene
+{"mood": "sunset", "label": "Sunset Over the Eastern Drift", "effect": "none"}
+```
+
 The sea wind pulled the ribbon right out of Grand Commodore Yuura's dark hair as her ship, *Silver Tern*, smashed her nose into a tall green wave.
 
 Cold sea spray exploded across the front deck, shining on the teal-and-white wood and the long bronze cannons pointing forward. Yuura stood comfortably with one boot hooked into the side ropes, feeling thirty-eight guns of lean Thalassian warship hum beneath her feet. Her dark teal uniform coat hung unbuttoned at the collar, her bronze shoulder badges dulled by salt, and her telescope swung freely from a strap around her wrist.
@@ -182,9 +190,57 @@ A thin, quick sailor with a wooden signal lantern strapped to his chest ran up t
 
 No drum beat aboard *Silver Tern*. Bare feet slapped softly across the clean wooden deck, cannon ropes clacked loose, and heavy sand buckets thudded along the middle deck as the warship leaned hard into the wind and raced into the dark.
 
+```fablefold-diagram
+{
+  "title": "Sable Shoals at Nightfall",
+  "caption": "Four groups converging as darkness falls. Click any marker to see what each ship knows right now.",
+  "kind": "tactical",
+  "nodes": [
+    {
+      "id": "white-heron",
+      "label": "White Heron",
+      "x": 16,
+      "y": 54,
+      "detail": "Amaharan trade ship pulling away two miles west to watch and stay clear of trouble."
+    },
+    {
+      "id": "silver-tern",
+      "label": "Silver Tern",
+      "x": 38,
+      "y": 66,
+      "detail": "Yuura's fast 38-gun frigate racing across the wind, flashing green-white-green recognition lights."
+    },
+    {
+      "id": "vanguard-spire",
+      "label": "Vanguard Spire",
+      "x": 62,
+      "y": 40,
+      "detail": "Solvaran 44-gun warship sailing far outside her usual patrol route."
+    },
+    {
+      "id": "dark-boats",
+      "label": "Two Dark Ships",
+      "x": 82,
+      "y": 30,
+      "kind": "hazard",
+      "detail": "Unmarked two-masted ships slipping out from behind Sable Shoals flying retired Thalassian flags."
+    }
+  ],
+  "links": [
+    { "from": "white-heron", "to": "vanguard-spire", "label": "Watching 2 mi", "dashed": true },
+    { "from": "silver-tern", "to": "vanguard-spire", "label": "Warning lights", "dashed": true },
+    { "from": "dark-boats", "to": "vanguard-spire", "label": "Closing fast", "dashed": false }
+  ]
+}
+```
+
 ---
 
 ### Night, Off Sable Shoals
+
+```fablefold-scene
+{"mood": "night", "label": "Night Falls Off Sable Shoals", "effect": "none"}
+```
 
 Night settled thick and heavy over Sable Shoals. A thin crescent moon slipped in and out behind broken clouds.
 
@@ -217,6 +273,10 @@ Then *Vanguard Spire* lit up from the inside.
 Deep inside her lower hull, behind the dark rows of cannon doors, blinding white-orange fire blasted straight up out of her center hatch. For half a heartbeat, the whole warship glowed like a paper lantern from within, every thick wooden rib showing black against the glare.
 
 Then her main gunpowder room exploded.
+
+```fablefold-scene
+{"mood": "tension", "effect": "rumble"}
+```
 
 A giant pillar of orange fire and black smoke tore higher than the ship's tallest mast. Furnace heat rolled across half a mile of dark water, followed by a massive blast wave that slapped *Silver Tern*'s sails flat against her masts and rattled the iron pins in her railings.
 

@@ -47,6 +47,7 @@ export async function upsertUserPreferences(
         letter_spacing: validated.letterSpacing,
         text_align: validated.textAlign,
         reading_width: validated.readingWidth,
+        reading_mode: validated.readingMode,
       },
       { onConflict: "user_id" },
     )

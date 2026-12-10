@@ -10,6 +10,7 @@ interface DrawerProps {
   title: string;
   description?: string;
   side?: "right" | "bottom" | "center";
+  size?: "default" | "wide";
   children: React.ReactNode;
 }
 
@@ -22,6 +23,7 @@ export function Drawer({
   title,
   description,
   side = "right",
+  size = "default",
   children,
 }: DrawerProps) {
   const panelRef = useRef<HTMLDivElement>(null);
@@ -104,12 +106,14 @@ export function Drawer({
         ? "items-end justify-center md:items-center md:p-4"
         : "items-end justify-center md:items-stretch md:justify-end";
 
+  const rightWidthClass = size === "wide" ? "md:max-w-xl" : "md:max-w-md";
+
   const panelClasses =
     side === "center"
       ? "w-full max-w-lg rounded-lg border border-[var(--border-subtle)] max-h-[85dvh]"
       : side === "bottom"
         ? "w-full max-w-xl rounded-t-xl md:rounded-lg border border-[var(--border-subtle)] max-h-[85dvh]"
-        : "w-full md:max-w-md rounded-t-xl md:rounded-none md:rounded-l-xl border-t md:border-l border-[var(--border-subtle)] max-h-[85dvh] md:max-h-dvh md:h-dvh";
+        : `w-full ${rightWidthClass} rounded-t-xl md:rounded-none md:rounded-l-xl border-t md:border-l border-[var(--border-subtle)] max-h-[85dvh] md:max-h-dvh md:h-dvh`;
 
   return (
     <div

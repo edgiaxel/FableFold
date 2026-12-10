@@ -13,12 +13,15 @@ import {
   BookmarkIcon,
   ChevronLeftIcon,
   ChevronRightIcon,
+  CompassIcon,
   ExpandWidthIcon,
   FocusFrameIcon,
   ListIcon,
   SlidersIcon,
+  SparklesIcon,
 } from "@/components/icons";
 import { ChapterContent } from "@/components/reader/chapter-content";
+import { CompanionDrawer } from "@/components/reader/companion-drawer";
 import {
   BookmarkDialog,
   ChapterDrawer,
@@ -34,6 +37,8 @@ import {
   extractBlockExcerpt,
   type ReaderBlock,
 } from "@/lib/reader/blocks";
+import type { FilteredCompanionData } from "@/lib/reader/companion";
+import type { SceneEffect, SceneMood } from "@/lib/reader/immersive";
 import {
   computeBlockOffset,
   computeChapterProgress,
@@ -75,6 +80,7 @@ interface ReaderViewProps {
   initialBookmarks: ChapterBookmarkItem[];
   initialTargetBlock: number | null;
   initialTargetOffset: number;
+  companion: FilteredCompanionData | null;
 }
 
 function getReadingAnchorY(): number {
@@ -95,6 +101,7 @@ export function ReaderView({
   initialBookmarks,
   initialTargetBlock,
   initialTargetOffset,
+  companion,
 }: ReaderViewProps) {
   const { preferences, updatePreferences } = useReaderPreferences();
 
@@ -107,10 +114,13 @@ export function ReaderView({
   const debounceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const prevLayoutKeyRef = useRef<string | null>(null);
 
-  const [activeSheet, setActiveSheet] = useState<"chapters" | "settings" | "bookmark" | null>(
-    null,
-  );
+  const [activeSheet, setActiveSheet] = useState<
+    "chapters" | "settings" | "bookmark" | "companion" | null
+  >(null);
   const [distractionFree, setDistractionFree] = useState(false);
+  const [activeMood, setActiveMood] = useState<SceneMood>("default");
+  const [activeEffect, setActiveEffect] = useState<SceneEffect>("none");
+  const effectTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const [progressPct, setProgressPct] = useState(() =>
     savedProgress ? Math.round(savedProgress.chapterProgress * 100) : 0,
   );
@@ -138,6 +148,7 @@ export function ReaderView({
         preferences.letterSpacing,
         preferences.textAlign,
         preferences.readingWidth,
+        preferences.readingMode,
       ].join("|"),
     [
       preferences.fontFamily,
@@ -147,8 +158,38 @@ export function ReaderView({
       preferences.letterSpacing,
       preferences.textAlign,
       preferences.readingWidth,
+      preferences.readingMode,
     ],
   );
+
+  const speakerAccentMap = useMemo(() => {
+    const map: Record<string, number> = {};
+    for (const ch of companion?.characters ?? []) {
+      map[ch.name.trim().toLowerCase()] = ch.accentIndex;
+    }
+    return map;
+  }, [companion]);
+
+  const handleTriggerEffect = useCallback((effect: SceneEffect) => {
+    if (effect === "none") {
+      return;
+    }
+    setActiveEffect(effect);
+    if (effectTimerRef.current) {
+      clearTimeout(effectTimerRef.current);
+    }
+    effectTimerRef.current = setTimeout(() => {
+      setActiveEffect("none");
+    }, 520);
+  }, []);
+
+  useEffect(() => {
+    return () => {
+      if (effectTimerRef.current) {
+        clearTimeout(effectTimerRef.current);
+      }
+    };
+  }, []);
 
   const captureCurrentPosition = useCallback((): ReadingPosition => {
     const container = contentRef.current;
@@ -419,6 +460,7 @@ export function ReaderView({
   }
 
   const readingMinutes = estimateReadingMinutes(chapter.word_count);
+  const isImmersive = preferences.readingMode === "immersive";
   const columnWidth = READING_WIDTH_MAP[preferences.readingWidth];
   const headerWidthClass =
     preferences.readingWidth === "full"
@@ -434,6 +476,14 @@ export function ReaderView({
     updatePreferences({ readingWidth: nextWidth });
     setAnnouncement(`Reading width set to ${WIDTH_LABELS[nextWidth]}.`);
   }
+
+  function toggleReadingMode() {
+    const nextMode = isImmersive ? "classic" : "immersive";
+    updatePreferences({ readingMode: nextMode });
+    setAnnouncement(
+      nextMode === "immersive" ? "Immersive reading mode enabled." : "Classic reading mode enabled.",
+    );
+  }
   const prevHref = previousChapterNumber
     ? `/stories/${story.slug}/chapters/${previousChapterNumber}`
     : null;
@@ -442,7 +492,11 @@ export function ReaderView({
     : null;
 
   return (
-    <div className="min-h-dvh bg-[var(--bg-page)] text-[var(--text-primary)]">
+    <div
+      data-scene-mood={isImmersive ? activeMood : undefined}
+      className="relative min-h-dvh bg-[var(--bg-page)] text-[var(--text-primary)]"
+    >
+      {isImmersive ? <div className="reader-ambient-wash" aria-hidden="true" /> : null}
       <div aria-live="polite" className="sr-only">
         {announcement}
       </div>
@@ -502,6 +556,35 @@ export function ReaderView({
               </Button>
 
               <Button
+                variant={isImmersive ? "secondary" : "ghost"}
+                size="compact"
+                aria-pressed={isImmersive}
+                aria-label={isImmersive ? "Switch to Classic mode" : "Switch to Immersive mode"}
+                onClick={toggleReadingMode}
+              >
+                <SparklesIcon className="h-4 w-4" />
+                <span>{isImmersive ? "Immersive" : "Classic"}</span>
+              </Button>
+
+              {companion ? (
+                <Button
+                  variant="ghost"
+                  size="compact"
+                  aria-label="Open spoiler-free Story Guide"
+                  onClick={() => setActiveSheet("companion")}
+                >
+                  <CompassIcon className="h-4 w-4" />
+                  <span>Guide</span>
+                  {companion.stats.newCountInChapter > 0 ? (
+                    <span
+                      aria-hidden="true"
+                      className="h-1.5 w-1.5 rounded-full bg-[var(--accent-solid)]"
+                    />
+                  ) : null}
+                </Button>
+              ) : null}
+
+              <Button
                 variant="ghost"
                 size="compact"
                 className="hidden lg:inline-flex"
@@ -538,6 +621,25 @@ export function ReaderView({
               <span className="px-1.5 text-xs font-medium text-[var(--text-muted)]">
                 {progressPct}%
               </span>
+              {companion ? (
+                <Button
+                  variant="ghost"
+                  size="icon"
+                  aria-label="Open spoiler-free Story Guide"
+                  onClick={() => setActiveSheet("companion")}
+                >
+                  <CompassIcon className="h-4 w-4" />
+                </Button>
+              ) : null}
+              <Button
+                variant={isImmersive ? "secondary" : "ghost"}
+                size="icon"
+                aria-pressed={isImmersive}
+                aria-label={isImmersive ? "Switch to Classic mode" : "Switch to Immersive mode"}
+                onClick={toggleReadingMode}
+              >
+                <SparklesIcon className="h-4 w-4" />
+              </Button>
               <Button
                 variant="ghost"
                 size="icon"
@@ -570,9 +672,18 @@ export function ReaderView({
       <main
         id="main-content"
         tabIndex={-1}
-        className="px-5 pb-28 pt-8 outline-none sm:px-8 md:pb-20 md:pt-12 lg:px-14"
+        className="relative z-10 px-5 pb-28 pt-8 outline-none sm:px-8 md:pb-20 md:pt-12 lg:px-14"
       >
-        <article className="mx-auto w-full transition-[max-width] duration-200" style={{ maxWidth: columnWidth }}>
+        <article
+          className={`mx-auto w-full transition-[max-width] duration-200 ${
+            isImmersive && activeEffect === "rumble"
+              ? "reader-effect-rumble"
+              : isImmersive && activeEffect === "flash"
+                ? "reader-effect-flash"
+                : ""
+          }`}
+          style={{ maxWidth: columnWidth }}
+        >
           <header className="border-b border-[var(--border-subtle)] pb-6">
             <p className="text-xs font-semibold uppercase tracking-widest text-[var(--accent-text)]">
               Chapter {chapter.chapter_number} · {readingMinutes} min read
@@ -598,6 +709,10 @@ export function ReaderView({
               <ChapterContent
                 blocks={blocks}
                 highlightedBlockIndex={highlightedBlockIndex}
+                readingMode={preferences.readingMode}
+                speakerAccentMap={speakerAccentMap}
+                onActiveMoodChange={setActiveMood}
+                onTriggerEffect={handleTriggerEffect}
               />
             )}
           </div>
@@ -723,6 +838,15 @@ export function ReaderView({
             )}
           </div>
         </nav>
+      ) : null}
+
+      {companion ? (
+        <CompanionDrawer
+          open={activeSheet === "companion"}
+          onClose={() => setActiveSheet(null)}
+          storyTitle={story.title}
+          companion={companion}
+        />
       ) : null}
 
       <ChapterDrawer

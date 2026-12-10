@@ -3,6 +3,7 @@ import type {
   FontFamilyChoice,
   FontWeightChoice,
   LineHeightChoice,
+  ReadingModeChoice,
   ReadingWidthChoice,
   TextAlignChoice,
   ThemeMode,
@@ -17,6 +18,7 @@ export interface ReaderPreferences {
   letterSpacing: number;
   textAlign: TextAlignChoice;
   readingWidth: ReadingWidthChoice;
+  readingMode: ReadingModeChoice;
 }
 
 export const PREFERENCES_STORAGE_KEY = "fablefold:preferences";
@@ -35,6 +37,7 @@ export const DEFAULT_READER_PREFERENCES: ReaderPreferences = {
   letterSpacing: 0,
   textAlign: "left",
   readingWidth: "normal",
+  readingMode: "classic",
 };
 
 export const FONT_FAMILY_MAP: Record<FontFamilyChoice, string> = {
@@ -73,6 +76,7 @@ const VALID_FONTS = new Set<FontFamilyChoice>(["serif", "sans", "dyslexic"]);
 const VALID_WEIGHTS = new Set<FontWeightChoice>(["regular", "medium"]);
 const VALID_LINE_HEIGHTS = new Set<LineHeightChoice>(["compact", "comfortable", "relaxed"]);
 const VALID_ALIGN = new Set<TextAlignChoice>(["left", "justify"]);
+const VALID_MODES = new Set<ReadingModeChoice>(["classic", "immersive"]);
 const VALID_WIDTHS = new Set<ReadingWidthChoice>(READING_WIDTH_ORDER);
 
 function clampNumber(value: unknown, min: number, max: number, fallback: number): number {
@@ -96,6 +100,7 @@ export function parseReaderPreferences(input: unknown): ReaderPreferences {
   const letterSpacingCandidate = raw.letterSpacing ?? raw.letter_spacing;
   const textAlignCandidate = (raw.textAlign ?? raw.text_align) as TextAlignChoice;
   const readingWidthCandidate = (raw.readingWidth ?? raw.reading_width) as ReadingWidthChoice;
+  const readingModeCandidate = (raw.readingMode ?? raw.reading_mode) as ReadingModeChoice;
   const themeCandidate = raw.theme as ThemeMode;
 
   const roundedLetterSpacing =
@@ -134,6 +139,9 @@ export function parseReaderPreferences(input: unknown): ReaderPreferences {
     readingWidth: VALID_WIDTHS.has(readingWidthCandidate)
       ? readingWidthCandidate
       : DEFAULT_READER_PREFERENCES.readingWidth,
+    readingMode: VALID_MODES.has(readingModeCandidate)
+      ? readingModeCandidate
+      : DEFAULT_READER_PREFERENCES.readingMode,
   };
 }
 
@@ -158,6 +166,7 @@ export function arePreferencesEqual(a: ReaderPreferences, b: ReaderPreferences):
     a.lineHeight === b.lineHeight &&
     a.letterSpacing === b.letterSpacing &&
     a.textAlign === b.textAlign &&
-    a.readingWidth === b.readingWidth
+    a.readingWidth === b.readingWidth &&
+    a.readingMode === b.readingMode
   );
 }

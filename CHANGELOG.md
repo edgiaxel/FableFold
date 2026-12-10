@@ -2,6 +2,14 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [0.2.0] - 2026-12-10
+
+### Added
+- Reusable 3-Tier **Immersive Reading Mode** toggle (`Classic` / `Immersive`) persisted per user via `reader_preferences.reading_mode` (`supabase/migrations/20261210000002_immersive_reader_and_companions.sql`), featuring scroll-triggered block reveals, deterministic WCAG AA per-speaker dialogue accent borders, ambient scene moods, and optional one-shot visual cues honoring `prefers-reduced-motion: reduce`.
+- Server-gated, zero-spoiler **Story Guide** drawer (`Map`, `Characters`, and `Clues & Notes` tabs) powered generically by `public.story_companions` and `src/lib/reader/companion.ts`, stripping future-chapter metadata and showing locked fog-of-war regions without spoilers.
+- Safe author-directed Markdown directives (`fablefold-scene`, `fablefold-document`, `fablefold-diagram`) in `src/lib/reader/blocks.ts` with clean Classic Mode fallbacks and interactive Immersive dispatch cards / tactical & timeline diagrams.
+- Authoring guide (`story-workspace/production-guidelines/IMMERSIVE_COMPONENTS.md`) and live Chapters 1 and 2 trial companion data + interactive directives for `the-four-crowns`.
+
 ## [0.1.1] - 2026-12-10
 
 ### Added

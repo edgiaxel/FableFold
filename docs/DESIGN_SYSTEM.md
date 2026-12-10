@@ -12,7 +12,7 @@ Reading this as: private digital story library and immersive novel reader for a 
 - **Wordmark:** Typographic `Fablefold` set in `Newsreader` (no decorative icon or generated graphic).
 - **Color restraint:** Warm paper, deep ink, muted earth neutrals, and one burgundy bookmark accent (`#8C2D36` / `#832930` / `#9F3540`) used only at primary actions, active navigation markers, and progress bars.
 - **Layout rhythm:** Featured "Continue Reading" editorial shelf at the top when active progress exists, quieter recent rows, and a 1 -> 2 -> 3 column responsive library catalog. The reader hides all library chrome so prose owns the viewport.
-- **Motion restraint:** Functional hover, focus, drawer, and progress-bar transitions only (`MOTION 1`), with all motion suppressed under `prefers-reduced-motion: reduce`.
+- **Motion restraint:** Functional hover, focus, drawer, and progress-bar transitions stay crisp by default; optional Immersive Mode adds calm scroll-triggered reveals (`260ms` fade/lift), low-opacity ambient scene tints, curated WCAG AA speaker accent borders (`--speaker-accent-0` through `--speaker-accent-7`), and rare one-shot scene cues, with all motion suppressed under `prefers-reduced-motion: reduce`.
 
 ---
 

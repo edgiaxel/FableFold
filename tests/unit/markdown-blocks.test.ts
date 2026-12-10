@@ -95,4 +95,42 @@ describe("parseChapterMarkdown", () => {
     expect(sanitizeSafeUrl("//evil.example.com/x")).toBeNull();
     expect(sanitizeSafeUrl("/stories/slug")).toBe("/stories/slug");
   });
+
+  it("parses fablefold-scene, fablefold-document, and fablefold-diagram directives and ignores malformed JSON", () => {
+    const markdown = [
+      '```fablefold-scene\n{"mood": "night", "label": "Night Watch", "effect": "rumble"}\n```',
+      "",
+      '```fablefold-document\n{"title": "Harbor Dispatch", "seal": "Black Wax", "date": "Sept 30", "lines": ["Line one.", "Line two."]}\n```',
+      "",
+      '```fablefold-diagram\n{"title": "Ship Positions", "kind": "tactical", "nodes": [{"id": "a", "label": "Alpha", "x": 120, "y": 40}], "links": [{"from": "a", "to": "missing"}]}\n```',
+      "",
+      "```fablefold-scene\n{not-valid-json}\n```",
+    ].join("\n");
+
+    const blocks = parseChapterMarkdown(markdown);
+    expect(blocks).toHaveLength(3);
+    expect(blocks[0]).toMatchObject({
+      type: "scene",
+      mood: "night",
+      label: "Night Watch",
+      effect: "rumble",
+    });
+    expect(blocks[1]).toMatchObject({
+      type: "document",
+      title: "Harbor Dispatch",
+      seal: "Black Wax",
+      date: "Sept 30",
+      lines: ["Line one.", "Line two."],
+    });
+    expect(blocks[2]).toMatchObject({
+      type: "diagram",
+      title: "Ship Positions",
+      kind: "tactical",
+    });
+    if (blocks[2]?.type === "diagram") {
+      expect(blocks[2].nodes[0].x).toBe(96);
+      expect(blocks[2].links).toHaveLength(0);
+    }
+    expect(extractBlockExcerpt(blocks[1])).toBe("Harbor Dispatch: Line one.");
+  });
 });

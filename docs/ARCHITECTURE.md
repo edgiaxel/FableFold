@@ -79,10 +79,16 @@ Chapter Markdown is parsed with `unified`, `remark-parse`, and `remark-gfm` in `
   - Paragraphs beginning with bold speaker notation (`**Name:** ...` or `**Name**: ...`) are parsed dynamically into `dialogue` blocks without any hardcoded character list.
   - Paragraphs consisting solely of italic emphasis (`*...*`) are classified as `action` beats.
   - Remaining paragraphs render as `narration`, alongside `blockquote`, `list`, `code`, and `thematicBreak` blocks.
+  - Special fenced code directives (`fablefold-scene`, `fablefold-document`, `fablefold-diagram`) are parsed into structured data blocks (no raw HTML) that degrade cleanly to quiet text in Classic Mode and upgrade into subtle scene moods, tactile document cards, and interactive diagrams in Immersive Mode.
+
+## 5. Server-Gated Spoiler-Free Story Guide
+
+- Optional `public.story_companions` JSONB records store map regions, character nodes, relationship edges, and codex entries tagged with `unlockChapter` and progressive `updates`.
+- `src/lib/reader/companion.ts` filters companion payloads strictly on the server in `src/app/stories/[slug]/chapters/[chapterNumber]/page.tsx` so future chapters are excluded and locked map locations expose only anonymous coordinates (`{ id, x, y, locked: true, lockedLabel }`).
 
 ---
 
-## 5. Reading Progress & Position Stability
+## 6. Reading Progress & Position Stability
 
 - Every block element renders with a deterministic `data-block-index` attribute.
 - During reading, `src/components/reader/reader-view.tsx` tracks the block intersecting a comfortable top sightline (`min(180px, 25vh)`) and computes a normalized `positionOffset` (`0..1`) within that block (`src/lib/reader/position.ts`).

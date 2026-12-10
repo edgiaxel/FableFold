@@ -1,0 +1,461 @@
+{
+  "map": {
+    "title": "The Nacrean Ocean",
+    "subtitle": "Unlocked ports and sea lanes up to your current chapter.",
+    "terrainPaths": [
+      {
+        "d": "M 8 18 Q 22 14 34 25 L 36 42 Q 20 48 8 42 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 40 62 Q 52 58 64 65 L 62 84 Q 44 86 38 78 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 70 18 Q 84 14 93 26 L 90 48 Q 76 46 68 32 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 22 50 C 35 66 56 64 74 44 C 82 35 64 22 44 26",
+        "kind": "current"
+      }
+    ],
+    "locations": [
+      {
+        "id": "pearl-current",
+        "name": "Pearl Current",
+        "x": 54,
+        "y": 46,
+        "unlockChapter": 1,
+        "kind": "sea",
+        "faction": "Open Trade Route",
+        "summary": "The warm clockwise ocean highway connecting the maritime powers. Trade ships normally greet each other here, though tensions have stopped friendly hails."
+      },
+      {
+        "id": "sable-shoals",
+        "name": "Sable Shoals",
+        "x": 62,
+        "y": 53,
+        "unlockChapter": 1,
+        "kind": "reef",
+        "faction": "Hazard Zone",
+        "summary": "A jagged line of black rocks and narrow water gaps along the eastern edge of the Pearl Current. Site of the September 28 disaster aboard HIS Vanguard Spire.",
+        "updates": [
+          {
+            "chapter": 2,
+            "summary": "Solvaran patrol boats from Cinder Point searched these rocks on September 30 and recovered burned oak planks holding antique bronze shot."
+          }
+        ]
+      },
+      {
+        "id": "salt-arch",
+        "name": "Salt Arch",
+        "x": 53,
+        "y": 66,
+        "unlockChapter": 1,
+        "kind": "port",
+        "faction": "Thalassian Outpost",
+        "summary": "A busy Thalassian sea gateway south of Sable Shoals. Haruto planned to stop here for repairs and leave a witness log.",
+        "updates": [
+          {
+            "chapter": 2,
+            "summary": "Named in Solvara's secret Contingency Order Forty-Seven as the target for a possible October blockade staging from Cinder Point."
+          }
+        ]
+      },
+      {
+        "id": "port-brass",
+        "name": "Port Brass",
+        "x": 45,
+        "y": 76,
+        "unlockChapter": 1,
+        "kind": "port",
+        "faction": "Thalassian Republic",
+        "summary": "Thalassia's naval port and old foundry town. Home base for Silver Tern and First Consul Yuumi's naval leadership."
+      },
+      {
+        "id": "port-aurelia",
+        "name": "Port Aurelia",
+        "x": 24,
+        "y": 33,
+        "unlockChapter": 2,
+        "kind": "port",
+        "faction": "Solvaran Empire",
+        "summary": "Solvara's main walled drydocks on Red Spire Gulf. Where Sovereign Sun is under repair and Minister Yuusei tracks naval timber, rope, and gunpowder supplies."
+      },
+      {
+        "id": "solmere",
+        "name": "Solmere",
+        "x": 16,
+        "y": 24,
+        "unlockChapter": 2,
+        "kind": "capital",
+        "faction": "Solvaran Empire",
+        "summary": "White limestone imperial capital overlooking Red Spire Gulf. Seat of Emperor Aldric V, Lord Cassian Vane's Privy Council, and the underground Slate Wing."
+      },
+      {
+        "id": "cinder-point",
+        "name": "Cinder Point",
+        "x": 38,
+        "y": 46,
+        "unlockChapter": 2,
+        "kind": "port",
+        "faction": "Solvaran Empire",
+        "summary": "Forward Solvaran naval station between Port Aurelia and the open ocean. Sent the urgent October dispatch claiming Thalassia attacked Vanguard Spire."
+      },
+      {
+        "id": "uncharted-east",
+        "name": "Eastern Island Realm",
+        "x": 81,
+        "y": 33,
+        "unlockChapter": 3,
+        "kind": "capital",
+        "summary": "Details unlock once you reach Chapter 3.",
+        "lockedLabel": "Uncharted Eastern Isles"
+      },
+      {
+        "id": "uncharted-south",
+        "name": "Southern Republic Capital",
+        "x": 54,
+        "y": 81,
+        "unlockChapter": 4,
+        "kind": "capital",
+        "summary": "Details unlock once you reach Chapter 4.",
+        "lockedLabel": "Uncharted Southern Capital"
+      },
+      {
+        "id": "uncharted-north",
+        "name": "Northern Iron Coast",
+        "x": 47,
+        "y": 14,
+        "unlockChapter": 5,
+        "kind": "capital",
+        "summary": "Details unlock once you reach Chapter 5.",
+        "lockedLabel": "Uncharted Northern Coast"
+      },
+      {
+        "id": "uncharted-neutral",
+        "name": "Central Neutral Cove",
+        "x": 49,
+        "y": 36,
+        "unlockChapter": 7,
+        "kind": "landmark",
+        "summary": "Details unlock once you reach Chapter 7.",
+        "lockedLabel": "Uncharted Central Strait"
+      }
+    ],
+    "routes": [
+      {
+        "id": "route-current",
+        "from": "sable-shoals",
+        "to": "salt-arch",
+        "label": "Trade Lane",
+        "dashed": true,
+        "unlockChapter": 1
+      },
+      {
+        "id": "route-brass",
+        "from": "salt-arch",
+        "to": "port-brass",
+        "label": "Coastal Run",
+        "dashed": false,
+        "unlockChapter": 1
+      },
+      {
+        "id": "route-gulf",
+        "from": "solmere",
+        "to": "port-aurelia",
+        "label": "Red Spire Gulf",
+        "dashed": false,
+        "unlockChapter": 2
+      },
+      {
+        "id": "route-cinder",
+        "from": "port-aurelia",
+        "to": "cinder-point",
+        "label": "Forward Staging",
+        "dashed": true,
+        "unlockChapter": 2
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "yuura",
+      "name": "Yuura",
+      "role": "Grand Commodore, Thalassian Navy",
+      "faction": "Thalassian Republic",
+      "accentIndex": 5,
+      "x": 66,
+      "y": 34,
+      "unlockChapter": 1,
+      "summary": "Twenty-seven-year-old commander of the fast frigate Silver Tern. Quick, bold, and protective of her crew, she risked chasing the ambushers so she could pull twenty-three Solvaran sailors from the sea."
+    },
+    {
+      "id": "clara",
+      "name": "Clara",
+      "role": "First Lieutenant, Silver Tern",
+      "faction": "Thalassian Republic",
+      "accentIndex": 2,
+      "x": 82,
+      "y": 24,
+      "unlockChapter": 1,
+      "summary": "Yuura's disciplined twenty-six-year-old second-in-command. Always neat and cautious, she recognized the retired Port Brass Arsenal stamp on the bronze cannonball."
+    },
+    {
+      "id": "vico",
+      "name": "Vico",
+      "role": "Bosun, Silver Tern",
+      "faction": "Thalassian Republic",
+      "accentIndex": 7,
+      "x": 83,
+      "y": 54,
+      "unlockChapter": 1,
+      "summary": "Broad-shouldered deck boss on Silver Tern who keeps young sailors like Beppo in line and retrieved the burned oak plank holding the antique bronze shot."
+    },
+    {
+      "id": "haruto",
+      "name": "Haruto",
+      "role": "Captain, Trade Ship White Heron",
+      "faction": "Amahara Merchant Fleet",
+      "accentIndex": 6,
+      "x": 45,
+      "y": 22,
+      "unlockChapter": 1,
+      "summary": "Experienced Amaharan merchant captain carrying silk. Witnessed the two dark ships wait behind Sable Shoals with bare flagpoles before the blast, and rescued six Solvaran sailors."
+    },
+    {
+      "id": "hale",
+      "name": "Hale",
+      "role": "Midshipman, HIS Vanguard Spire",
+      "faction": "Solvaran Empire",
+      "accentIndex": 4,
+      "x": 58,
+      "y": 64,
+      "unlockChapter": 1,
+      "summary": "Twenty-year-old Solvaran survivor pulled from the water with burn injuries. Confirmed the blast shot straight up from the locked front gunpowder room inside his ship."
+    },
+    {
+      "id": "yuuna",
+      "name": "Yuuna",
+      "role": "High Admiral, Solvaran Navy",
+      "faction": "Solvaran Empire",
+      "accentIndex": 0,
+      "x": 22,
+      "y": 32,
+      "unlockChapter": 2,
+      "summary": "Thirty-year-old commander of the 74-gun flagship Sovereign Sun. Tough, impatient with drydocks, and fiercely loyal to ordinary sailors, she refuses to be rushed into a crooked war."
+    },
+    {
+      "id": "yuusei",
+      "name": "Yuusei",
+      "role": "Naval Logistics Minister",
+      "faction": "Solvaran Empire",
+      "accentIndex": 1,
+      "x": 19,
+      "y": 62,
+      "unlockChapter": 2,
+      "summary": "Twenty-nine-year-old supply chief in Port Aurelia who runs on roasted barley brew and refuses to let crooked contractors put bad rope or wet oak onto warships."
+    },
+    {
+      "id": "yuume",
+      "name": "Yuume",
+      "role": "Imperial Intelligence Director",
+      "faction": "Solvaran Empire",
+      "accentIndex": 3,
+      "x": 38,
+      "y": 78,
+      "unlockChapter": 2,
+      "summary": "Twenty-eight-year-old head of the cold underground Slate Wing in Solmere. Sharp-tongued and practical, she traced the Cinder Point bronze shot back to an inside setup."
+    },
+    {
+      "id": "vane",
+      "name": "Lord Vane",
+      "role": "Privy Council Leader",
+      "faction": "Solvaran Empire",
+      "accentIndex": 7,
+      "x": 14,
+      "y": 14,
+      "unlockChapter": 2,
+      "summary": "Frail, calculating sixty-four-year-old Solvaran statesman pushing wartime mobilization and pre-sealed Contingency Order Forty-Seven before Solmere even heard of the wreck."
+    },
+    {
+      "id": "holt",
+      "name": "Holt",
+      "role": "Rear Admiral, HIS Red Bastion",
+      "faction": "Solvaran Empire",
+      "accentIndex": 4,
+      "x": 36,
+      "y": 16,
+      "unlockChapter": 2,
+      "summary": "Eager Solvaran commander who withdrew 500 gunpowder barrels on September 27, one day before Vanguard Spire blew apart, and wants to trap Thalassia at Salt Arch."
+    },
+    {
+      "id": "thorne",
+      "name": "Thorne",
+      "role": "Flag Captain, HIS Sovereign Sun",
+      "faction": "Solvaran Empire",
+      "accentIndex": 6,
+      "x": 35,
+      "y": 44,
+      "unlockChapter": 2,
+      "summary": "Forty-two-year-old veteran captain under Yuuna who helps oversee hull repairs and gunnery readiness on Sovereign Sun."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-yuura-clara",
+      "from": "yuura",
+      "to": "clara",
+      "label": "Captain & loyal first officer",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuura-haruto",
+      "from": "yuura",
+      "to": "haruto",
+      "label": "Rescue allies at Sable Shoals",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuura-hale",
+      "from": "yuura",
+      "to": "hale",
+      "label": "Rescued Solvaran survivor & key witness",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuura-vico",
+      "from": "yuura",
+      "to": "vico",
+      "label": "Commander & veteran bosun",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuuna-yuusei",
+      "from": "yuuna",
+      "to": "yuusei",
+      "label": "Close allies balancing fleet readiness vs. safety",
+      "unlockChapter": 2
+    },
+    {
+      "id": "rel-yuuna-yuume",
+      "from": "yuuna",
+      "to": "yuume",
+      "label": "Late-night allies uncovering the Batch 412-9 trail",
+      "unlockChapter": 2
+    },
+    {
+      "id": "rel-yuuna-vane",
+      "from": "yuuna",
+      "to": "vane",
+      "label": "Frosty political tension over pre-signed war orders",
+      "unlockChapter": 2
+    },
+    {
+      "id": "rel-yuuna-holt",
+      "from": "yuuna",
+      "to": "holt",
+      "label": "Sharp naval rivalry",
+      "unlockChapter": 2
+    },
+    {
+      "id": "rel-vane-holt",
+      "from": "vane",
+      "to": "holt",
+      "label": "Early gunpowder & blockade alignment",
+      "unlockChapter": 2
+    },
+    {
+      "id": "rel-yuuna-thorne",
+      "from": "yuuna",
+      "to": "thorne",
+      "label": "High Admiral & flagship captain",
+      "unlockChapter": 2
+    }
+  ],
+  "codex": [
+    {
+      "id": "ship-silver-tern",
+      "title": "TRV Silver Tern",
+      "category": "ship",
+      "unlockChapter": 1,
+      "summary": "Thalassian 38-gun fast frigate commanded by Grand Commodore Yuura. Rescued 19 Solvaran sailors from Sable Shoals."
+    },
+    {
+      "id": "ship-vanguard-spire",
+      "title": "HIS Vanguard Spire",
+      "category": "ship",
+      "unlockChapter": 1,
+      "summary": "Solvaran 44-gun heavy frigate under Captain Mercer. Normally patrolled the Western Reach, but exploded from inside off Sable Shoals on September 28 with roughly 277 killed.",
+      "updates": [
+        {
+          "chapter": 2,
+          "summary": "Yuume questioned why Mercer was quietly sent 300 miles east without High Admiral Yuuna knowing."
+        }
+      ]
+    },
+    {
+      "id": "ship-white-heron",
+      "title": "White Heron",
+      "category": "ship",
+      "unlockChapter": 1,
+      "summary": "Amaharan merchant ship carrying indigo silk under Captain Haruto Ren. Logged the ambush from two miles west and rescued 4 sailors from the flames."
+    },
+    {
+      "id": "clue-retired-flags",
+      "title": "Retired Thalassian Split-Tail Flags",
+      "category": "clue",
+      "unlockChapter": 1,
+      "summary": "The Grand Senate retired split-tail bronze-anchor flags twelve years ago, yet the two dark ambush ships hoisted them right as Vanguard Spire approached."
+    },
+    {
+      "id": "clue-bronze-shot",
+      "title": "Old Guild Bronze Cannonball",
+      "category": "clue",
+      "unlockChapter": 1,
+      "summary": "A 9-pound bronze ball with the Port Brass Arsenal mark (melted down twenty years ago). Fresh scrape marks show someone filed off old barnacles before loading it.",
+      "updates": [
+        {
+          "chapter": 2,
+          "summary": "Cinder Point patrol boats found matching bronze shot on September 30 and sold a broken piece to Yuume's Slate Wing agent."
+        }
+      ]
+    },
+    {
+      "id": "ship-sovereign-sun",
+      "title": "HIS Sovereign Sun",
+      "category": "ship",
+      "unlockChapter": 2,
+      "summary": "Solvara's 74-gun flagship, currently sitting in Port Aurelia Drydock Three while crews replace rusted iron bolts and faulty hull seams."
+    },
+    {
+      "id": "ship-red-bastion",
+      "title": "HIS Red Bastion",
+      "category": "ship",
+      "unlockChapter": 2,
+      "summary": "Rear Admiral Marcus Holt's heavy warship, secretly topped up with 500 gunpowder barrels the day before Vanguard Spire exploded."
+    },
+    {
+      "id": "clue-gunpowder-draw",
+      "title": "September 27 Gunpowder Draw",
+      "category": "clue",
+      "unlockChapter": 2,
+      "summary": "Holt pulled 500 barrels of gunpowder from Port Aurelia's storehouse on Lord Vane's signed order one day before Vanguard Spire sank."
+    },
+    {
+      "id": "clue-supply-barges",
+      "title": "September 30 Private Barge Leases",
+      "category": "clue",
+      "unlockChapter": 2,
+      "summary": "Syndicates tied to Lord Vane quietly rented twelve coastal supply barges at double rates three days before Solmere officially knew Vanguard Spire was gone."
+    },
+    {
+      "id": "clue-order-47",
+      "title": "Contingency Order Forty-Seven (Batch 412-9)",
+      "category": "clue",
+      "unlockChapter": 2,
+      "summary": "Pre-drafted, crimson-sealed war readiness orders stamped before October 1, planning a Cinder Point staging and an October 14 Salt Arch blockade."
+    }
+  ]
+}

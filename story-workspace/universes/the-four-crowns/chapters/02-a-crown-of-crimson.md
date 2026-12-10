@@ -2,6 +2,10 @@
 
 ### Dawn, Port Aurelia Drydocks
 
+```fablefold-scene
+{"mood": "dawn", "effect": "none"}
+```
+
 Cold salt fog rolled off Red Spire Gulf at dawn, wrapping Port Aurelia's stone drydocks in gray mist and boiling tar smoke.
 
 High Admiral Yuuna walked the wet wooden walkway beside Drydock Three in her buttoned crimson greatcoat. Far below her boots, ship workers swung heavy mallets, hammering tarred rope stuffing into the seams of HIS *Sovereign Sun*. The massive seventy-four-gun warship sat dry on heavy timber blocks, her golden sunburst figurehead wrapped in plain canvas.
@@ -54,7 +58,19 @@ All the dockyard noise faded behind thick glass. Two winters ago, Yuuna had shar
 
 Yuuna snapped the twine and read Cinder Point's neat slanted summary.
 
-*September 28, off Sable Shoals. HIS Vanguard Spire attacked after dusk by two fast two-masted ships flying Thalassian privateer flags. Explosion in the front gunpowder room sank the warship in twenty minutes. Roughly 277 lost, including Captain Mercer. Nineteen survivors taken aboard the Thalassian frigate Silver Tern, and four aboard the Amaharan trade ship White Heron. A Cinder Point patrol boat searched the wreckage on September 30 and pulled out burned oak planks holding Thalassian bronze cannon shot.*
+```fablefold-document
+{
+  "title": "Urgent Dispatch from Cinder Point",
+  "subtitle": "Delivered by HIS Aurelia's Arrow",
+  "seal": "Double Black Wax",
+  "date": "September 30, Year 412",
+  "lines": [
+    "September 28, off Sable Shoals. HIS Vanguard Spire attacked after dusk by two fast two-masted ships flying Thalassian privateer flags.",
+    "Explosion in the front gunpowder room sank the warship in twenty minutes. Roughly 277 lost, including Captain Mercer. Nineteen survivors taken aboard the Thalassian frigate Silver Tern, and four aboard the Amaharan trade ship White Heron.",
+    "A Cinder Point patrol boat searched the wreckage on September 30 and pulled out burned oak planks holding Thalassian bronze cannon shot."
+  ]
+}
+```
 
 A cold knot tightened behind Yuuna's ribs.
 
@@ -75,6 +91,10 @@ She tucked the dispatch inside her greatcoat and turned toward the brick supply 
 ---
 
 ### Midday, Port Aurelia Naval Supply Yards
+
+```fablefold-scene
+{"mood": "day", "effect": "none"}
+```
 
 The accounting loft above Port Aurelia's naval supply yards smelled of salt-water barrels, wet ink, oak sap, and a bitter roasted barley drink steaming inside a chipped tin mug.
 
@@ -174,6 +194,10 @@ A crooked half-smile crossed Yuuna's mouth.
 
 ### Evening, The Privy Council Chamber, Solmere
 
+```fablefold-scene
+{"mood": "interior", "label": "Privy Council Chamber, Solmere", "effect": "none"}
+```
+
 Two hours in a fast Navy boat across Red Spire Gulf brought Yuuna beneath Solmere's white limestone terraces, where crimson flags snapped in the evening wind.
 
 Inside the Privy Council Chamber, forty beeswax candles warmed tall glass windows overlooking the bay, filling the airless room with lemon wax and lavender polish. Emperor Aldric V's gold chair stood empty beneath a purple robe; doctors had ordered the frail emperor to stay in bed with a lung chill two days earlier.
@@ -231,6 +255,10 @@ She marched out as the tall oak doors closed softly over Vane's polite cough.
 ---
 
 ### Late Night, The Slate Wing, Solmere
+
+```fablefold-scene
+{"mood": "night", "label": "Beneath the Chancellery", "effect": "none"}
+```
 
 Two flights of cold limestone steps beneath the Chancellery, the Slate Wing smelled of damp stone, melted sealing wax, and candle smoke.
 
@@ -310,6 +338,20 @@ She flipped to the second sheet, knuckles turning pale against the parchment edg
 
 **Yuuna:** "Forward staging at Cinder Point. Three mortar ships, four marine companies, and twelve chartered supply lighters under Holt by October fourteenth to blockade Salt Arch."
 
+```fablefold-document
+{
+  "title": "Contingency Order Forty-Seven",
+  "subtitle": "Registry Stamp: Batch 412-9",
+  "seal": "Crimson Admiralty Wax",
+  "date": "Sealed Prior to October 1, Year 412",
+  "lines": [
+    "Cancel winter hull repairs for HIS Sovereign Sun, HIS Gilded Stag, and First Battle Squadron escorts effective immediately.",
+    "Authorize naval conscription across Port Aurelia harbor districts within ten days.",
+    "Stage three mortar vessels, four marine companies, and twelve private supply lighters at Cinder Point under Rear Admiral Marcus Holt by October 14 for Salt Arch blockade operations."
+  ]
+}
+```
+
 *Yuume's breath caught softly.*
 
 **Yuume:** "Twelve supply lighters? Yuusei's clerks haven't even posted public bids for supply barges yet."
@@ -325,6 +367,41 @@ Yuuna stared down at the neat black ink. Hot anger drained from her face, leavin
 **Yuuna:** "Vane told the Council we were just preparing for a storm."
 
 **Yuume:** "He didn't wait for a storm. He built the harbor and stacked the firewood in advance."
+
+```fablefold-diagram
+{
+  "title": "The Timeline Trail in Batch 412-9",
+  "caption": "Dates Yuuna and Yuume just matched in the Slate Wing.",
+  "kind": "timeline",
+  "nodes": [
+    {
+      "id": "sept-27",
+      "kind": "Sept 27",
+      "label": "500 Barrels Pulled",
+      "detail": "Rear Admiral Holt drew 500 gunpowder barrels from Port Aurelia onto Red Bastion one day before any attack."
+    },
+    {
+      "id": "sept-28",
+      "kind": "Sept 28",
+      "label": "Vanguard Spire Lost",
+      "detail": "Captain Mercer's 44-gun frigate exploded off Sable Shoals while two dark ships fired antique bronze shot."
+    },
+    {
+      "id": "sept-30",
+      "kind": "Sept 30",
+      "label": "12 Barges Rented",
+      "detail": "Syndicates tied to Lord Vane privately leased 12 supply barges three days before the news ship reached Port Aurelia."
+    },
+    {
+      "id": "oct-1",
+      "kind": "Before Oct 1",
+      "label": "Order 47 Sealed",
+      "detail": "Contingency Order Forty-Seven (Batch 412-9) was already inked and stamped while Solmere still believed Mercer was safe."
+    }
+  ],
+  "links": []
+}
+```
 
 Yuuna folded the parchment once along its crease, her eyes shifting from the crimson wax to the pitted chunk of antique bronze on oiled cloth.
 

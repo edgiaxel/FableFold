@@ -14,6 +14,7 @@ export type FontWeightChoice = "regular" | "medium";
 export type LineHeightChoice = "compact" | "comfortable" | "relaxed";
 export type TextAlignChoice = "left" | "justify";
 export type ReadingWidthChoice = "narrow" | "normal" | "wide" | "full";
+export type ReadingModeChoice = "classic" | "immersive";
 
 export type Database = {
   __InternalSupabase: {
@@ -125,6 +126,7 @@ export type Database = {
           font_weight: string;
           letter_spacing: number;
           line_height: string;
+          reading_mode: string;
           reading_width: string;
           text_align: string;
           theme: string;
@@ -138,6 +140,7 @@ export type Database = {
           font_weight?: string;
           letter_spacing?: number;
           line_height?: string;
+          reading_mode?: string;
           reading_width?: string;
           text_align?: string;
           theme?: string;
@@ -150,6 +153,7 @@ export type Database = {
           font_weight?: string;
           letter_spacing?: number;
           line_height?: string;
+          reading_mode?: string;
           reading_width?: string;
           text_align?: string;
           theme?: string;
@@ -253,6 +257,33 @@ export type Database = {
         };
         Relationships: [];
       };
+      story_companions: {
+        Row: {
+          data: Json;
+          story_id: string;
+          updated_at: string;
+        };
+        ComputedFields: never;
+        Insert: {
+          data?: Json;
+          story_id: string;
+          updated_at?: string;
+        };
+        Update: {
+          data?: Json;
+          story_id?: string;
+          updated_at?: string;
+        };
+        Relationships: [
+          {
+            foreignKeyName: "story_companions_story_id_fkey";
+            columns: ["story_id"];
+            isOneToOne: true;
+            referencedRelation: "stories";
+            referencedColumns: ["id"];
+          },
+        ];
+      };
     };
     Views: {
       [_ in never]: never;
@@ -274,3 +305,4 @@ export type ChapterRow = Database["public"]["Tables"]["chapters"]["Row"];
 export type ReadingProgressRow = Database["public"]["Tables"]["reading_progress"]["Row"];
 export type BookmarkRow = Database["public"]["Tables"]["bookmarks"]["Row"];
 export type ReaderPreferencesRow = Database["public"]["Tables"]["reader_preferences"]["Row"];
+export type StoryCompanionRow = Database["public"]["Tables"]["story_companions"]["Row"];

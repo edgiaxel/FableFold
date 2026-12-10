@@ -1,5 +1,5 @@
 import type { SupabaseClient } from "@supabase/supabase-js";
-import type { BookmarkRow, ChapterRow, Database, StoryRow } from "@/lib/types/database";
+import type { BookmarkRow, ChapterRow, Database, Json, StoryRow } from "@/lib/types/database";
 
 export interface ChapterSummary {
   id: string;
@@ -68,6 +68,7 @@ export interface ChapterReadingData {
     BookmarkRow,
     "id" | "block_index" | "position_offset" | "excerpt" | "note" | "created_at"
   >[];
+  rawCompanionData: Json | null;
 }
 
 export async function getLibraryOverview(
@@ -275,7 +276,7 @@ export async function getChapterForReading(
     return null;
   }
 
-  const [chaptersRes, currentChapterRes, progressRes] = await Promise.all([
+  const [chaptersRes, currentChapterRes, progressRes, companionRes] = await Promise.all([
     supabase
       .from("chapters")
       .select("id, story_id, chapter_number, title, word_count, published_at")
@@ -293,6 +294,11 @@ export async function getChapterForReading(
       .from("reading_progress")
       .select("chapter_id, block_index, position_offset, chapter_progress")
       .eq("user_id", userId)
+      .eq("story_id", story.id)
+      .maybeSingle(),
+    supabase
+      .from("story_companions")
+      .select("data")
       .eq("story_id", story.id)
       .maybeSingle(),
   ]);
@@ -348,5 +354,6 @@ export async function getChapterForReading(
           }
         : null,
     chapterBookmarks: chapterBookmarks ?? [],
+    rawCompanionData: companionRes.error ? null : (companionRes.data?.data ?? null),
   };
 }
