@@ -1,0 +1,1519 @@
+{
+  "map": {
+    "title": "The Sprite Basin",
+    "subtitle": "Layers, transit corridors, and independent settlements unlocked up to your current chapter.",
+    "terrainPaths": [
+      {
+        "d": "M 8 10 Q 34 6 68 12 L 94 22 L 92 42 Q 58 38 14 34 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 10 38 Q 48 36 90 46 L 88 64 Q 46 60 12 62 Z",
+        "kind": "border"
+      },
+      {
+        "d": "M 14 66 Q 50 64 92 68 L 90 92 Q 48 94 12 88 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 18 52 C 36 58 52 58 76 74",
+        "kind": "water"
+      },
+      {
+        "d": "M 24 22 L 32 48 L 28 66 L 54 78",
+        "kind": "current"
+      }
+    ],
+    "locations": [
+      {
+        "id": "rustwell",
+        "name": "Rustwell Cisterns",
+        "x": 54,
+        "y": 76,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "Independent Settlement",
+        "summary": "An underground community of nine hundred residents sheltered inside a drained pre-Fall express rail hub and municipal cistern station.",
+        "updates": [
+          {
+            "chapter": 4,
+            "summary": "Decoded telemetry reveals LYFE's Project Quiet Tide is laying acoustic shutoff rings around Rustwell's intake spine."
+          },
+          {
+            "chapter": 11,
+            "summary": "Takes in the Haddad family after Middle Layer compliance holds force families down through utility drains."
+          },
+          {
+            "chapter": 19,
+            "summary": "Evacuated north through mountain culverts after corporate mortar airbursts flood Sump Pit Two."
+          },
+          {
+            "chapter": 24,
+            "summary": "Residents rebuild Pump Two and the brick rim beside thriving spring tomato gardens."
+          }
+        ]
+      },
+      {
+        "id": "south-canal",
+        "name": "South Canal Gate",
+        "x": 46,
+        "y": 85,
+        "unlockChapter": 1,
+        "kind": "reef",
+        "faction": "Outer Perimeter",
+        "summary": "Rustwell's concrete drainage apron facing unlit corporate yards, where a matte-black telemetry glider skids down out of dead sky."
+      },
+      {
+        "id": "wire-market",
+        "name": "Wire Market",
+        "x": 26,
+        "y": 66,
+        "unlockChapter": 2,
+        "kind": "port",
+        "faction": "Neutral Bazaar",
+        "summary": "Armed-truce black market tucked beneath the West Viaduct where scavengers barter copper, energy cells, and medicine.",
+        "lockedLabel": "Uncharted Viaduct Market",
+        "updates": [
+          {
+            "chapter": 12,
+            "summary": "Storm shutters slam shut as CorpSec blast gates isolate the viaduct corridors."
+          },
+          {
+            "chapter": 17,
+            "summary": "Compromised when Nadia Kowalski cuts a survival deal with CorpSec under blockade pressure."
+          },
+          {
+            "chapter": 19,
+            "summary": "Shut behind military cordons during the November offensive."
+          }
+        ]
+      },
+      {
+        "id": "sunken-yards",
+        "name": "Sunken Yards",
+        "x": 74,
+        "y": 80,
+        "unlockChapter": 2,
+        "kind": "reef",
+        "faction": "Abandoned Estuary",
+        "summary": "Flooded industrial piers and sagging brick freight substations holding pre-Fall copper bus bars and Cryo-Cell regulators.",
+        "lockedLabel": "Flooded Estuary Pier"
+      },
+      {
+        "id": "marker-twelve",
+        "name": "Marker Twelve",
+        "x": 84,
+        "y": 74,
+        "unlockChapter": 2,
+        "kind": "reef",
+        "faction": "LYFE Zone Nine",
+        "summary": "Estuary floodgate boundary far inside abandoned territory where Commander Krell anchors tripod Sub-Grid Mesh Beacons.",
+        "lockedLabel": "Outer Marsh Marker"
+      },
+      {
+        "id": "kurokawa-ward",
+        "name": "Kurokawa Ward (East Maple)",
+        "x": 64,
+        "y": 58,
+        "unlockChapter": 3,
+        "kind": "landmark",
+        "faction": "Former Household",
+        "summary": "Site of the five-story home at 148 East Maple where Axel and the twelve sisters lived until October 2077 breach charges brought it down.",
+        "lockedLabel": "Ruined Residential Ward"
+      },
+      {
+        "id": "aquifer-seven",
+        "name": "Aquifer Main Seven",
+        "x": 52,
+        "y": 60,
+        "unlockChapter": 4,
+        "kind": "sea",
+        "faction": "Sub-Surface Water Spine",
+        "summary": "Deep pre-Fall municipal water main feeding Rustwell Cisterns and eastern independent drainage spurs.",
+        "lockedLabel": "Deep Sub-Surface Main",
+        "updates": [
+          {
+            "chapter": 15,
+            "summary": "Identified as a primary chokepoint in LYFE's Project Quiet Tide acoustic lock ring."
+          },
+          {
+            "chapter": 24,
+            "summary": "Flows cleanly again under open manual municipal controls."
+          }
+        ]
+      },
+      {
+        "id": "sector-seven",
+        "name": "Middle Sector 7",
+        "x": 36,
+        "y": 46,
+        "unlockChapter": 5,
+        "kind": "port",
+        "faction": "LYFE Middle Layer",
+        "summary": "Industrial and residential Middle Layer tier housing cooling grids, Annex Four clinic, and staged Quiet Tide junction Node Alpha-Seven.",
+        "lockedLabel": "Middle Tier District",
+        "updates": [
+          {
+            "chapter": 6,
+            "summary": "Hit by Directive QT-402 cutting Annex Four medical and prosthetic quotas by half."
+          },
+          {
+            "chapter": 11,
+            "summary": "Tier Four families face locked heat and throttled prosthetics when workers refuse to inform on Lower Layer runners."
+          },
+          {
+            "chapter": 23,
+            "summary": "Substation B oil breakers flip onto isolated local hydro reserves so clinics and apartments stay warm through the Spire overwrite."
+          },
+          {
+            "chapter": 24,
+            "summary": "Neighborhood transition councils and manual freight trains keep heat and clinics operating freely."
+          }
+        ]
+      },
+      {
+        "id": "central-spire",
+        "name": "Central Spire",
+        "x": 48,
+        "y": 18,
+        "unlockChapter": 6,
+        "kind": "capital",
+        "faction": "LYFE Upper Layer",
+        "summary": "LYFE Incorporated's gleaming headquarters housing Design Spire, Network Intelligence, Botanical Atrium, and executive suites.",
+        "lockedLabel": "Upper Sky District",
+        "updates": [
+          {
+            "chapter": 7,
+            "summary": "Site of Dr. Legior Password's senior Quiet Tide briefings above the smog belt."
+          },
+          {
+            "chapter": 15,
+            "summary": "Vault levels house Aegis-Core Seed-01 and the Root Lattice broadcasting 36-hour handshakes."
+          },
+          {
+            "chapter": 20,
+            "summary": "Security audits close around Yuumi, Yuuko, and Yuusei after Phase-3 Glassline orders issue."
+          },
+          {
+            "chapter": 23,
+            "summary": "Infiltrated via chilled coolant shafts so Martin Okafor's 2074 wafers and Yuuko's patch silence Seed-01."
+          },
+          {
+            "chapter": 24,
+            "summary": "Dark glass towers stand quietly over Central Tribunal Hall six weeks after Aegis goes silent."
+          }
+        ]
+      },
+      {
+        "id": "verdant-terrace",
+        "name": "Verdant Terrace & Halcyon Heights",
+        "x": 62,
+        "y": 14,
+        "unlockChapter": 7,
+        "kind": "capital",
+        "faction": "LYFE Upper Layer",
+        "summary": "Elevated cedar-lined Upper Layer district of clean air scrubbers, sky-trains, and silent Harmony Index monitoring.",
+        "lockedLabel": "Elevated Residential Zone"
+      },
+      {
+        "id": "outer-ring-rail",
+        "name": "Outer Ring Rail",
+        "x": 82,
+        "y": 34,
+        "unlockChapter": 8,
+        "kind": "port",
+        "faction": "The Brass Jacks",
+        "summary": "Broken automated freight belt and hidden repair depot where Yuusha's salvage crew operates independent of corporate contracts.",
+        "lockedLabel": "Eastern Freight Spur"
+      },
+      {
+        "id": "hollow-shaft",
+        "name": "Hollow Shaft",
+        "x": 40,
+        "y": 88,
+        "unlockChapter": 9,
+        "kind": "landmark",
+        "faction": "Underground Settlement",
+        "summary": "Geothermal subterranean bunker of 240 residents shielded by Yuuki's low-watt thermal blinds and steam diversion lines.",
+        "lockedLabel": "Deep Geothermal Bore",
+        "updates": [
+          {
+            "chapter": 19,
+            "summary": "Evacuated northward up emergency mountain drains after seismic mortar probes overload thermal traps."
+          },
+          {
+            "chapter": 24,
+            "summary": "Old Jin, Tomo, and Yuuki return to restart clean limestone mushroom beds and steam pipes."
+          }
+        ]
+      },
+      {
+        "id": "iron-slag-strip",
+        "name": "Iron Slag Strip",
+        "x": 88,
+        "y": 60,
+        "unlockChapter": 10,
+        "kind": "reef",
+        "faction": "Independent Salvage",
+        "summary": "Rusted dock pilings and estuary marsh where solo heavy mechanic Yuuna runs her sheet-iron workshop.",
+        "lockedLabel": "Eastern Industrial Marsh"
+      },
+      {
+        "id": "transit-spine-three",
+        "name": "Transit Spine Three",
+        "x": 30,
+        "y": 58,
+        "unlockChapter": 12,
+        "kind": "port",
+        "faction": "Contested Artery",
+        "summary": "Collapsed mag-rail corridor linking Wire Market to Sector 7 drains, sealed under Quarantine Lock Phase Two blast gates.",
+        "lockedLabel": "Collapsed Rail Artery"
+      },
+      {
+        "id": "new-meridian",
+        "name": "New Meridian",
+        "x": 16,
+        "y": 16,
+        "unlockChapter": 15,
+        "kind": "capital",
+        "faction": "Independent City",
+        "summary": "Walled hydro-dam mountain city powered by independent turbines outside LYFE's grid, sheltered behind Dam Gate Bridge.",
+        "lockedLabel": "Northern Mountain Gap",
+        "updates": [
+          {
+            "chapter": 16,
+            "summary": "Hosts the border gatehouse summit where Colonel Vance and Yuuka sign the Mutual Defense Accord."
+          },
+          {
+            "chapter": 19,
+            "summary": "Opens heated school halls to 1,140 evacuees fleeing Rustwell and Hollow Shaft."
+          },
+          {
+            "chapter": 22,
+            "summary": "Staging point for Operation Broken Spire across its hydro bays and machine shops."
+          },
+          {
+            "chapter": 23,
+            "summary": "Dam Gate Bridge holds against Commander Krell's Goliaths until Seed-01 shuts them down."
+          },
+          {
+            "chapter": 24,
+            "summary": "Cedar memorial posts honor fallen allies beside thriving Bay Four repair shops."
+          }
+        ]
+      },
+      {
+        "id": "sector-four-hub",
+        "name": "Sector 4 Booster Hub",
+        "x": 32,
+        "y": 32,
+        "unlockChapter": 16,
+        "kind": "reef",
+        "faction": "LYFE Sub-Grid",
+        "summary": "High-draw Cryo-Cell relay hub straddling the outer aqueduct, amplifying Central Spire's 36-hour handshake.",
+        "lockedLabel": "Aqueduct Relay Plant",
+        "updates": [
+          {
+            "chapter": 18,
+            "summary": "Drop-barred and collapsed in a costly midnight strike that halts Project Quiet Tide sweeps."
+          }
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "route-rustwell-canal",
+        "from": "rustwell",
+        "to": "south-canal",
+        "label": "Drainage Tunnel",
+        "dashed": false,
+        "unlockChapter": 1
+      },
+      {
+        "id": "route-rustwell-market",
+        "from": "rustwell",
+        "to": "wire-market",
+        "label": "Viaduct Trail",
+        "dashed": true,
+        "unlockChapter": 2
+      },
+      {
+        "id": "route-yards-marker",
+        "from": "sunken-yards",
+        "to": "marker-twelve",
+        "label": "Estuary Channel",
+        "dashed": false,
+        "unlockChapter": 2
+      },
+      {
+        "id": "route-rustwell-aquifer",
+        "from": "aquifer-seven",
+        "to": "rustwell",
+        "label": "Cistern Intake",
+        "dashed": false,
+        "unlockChapter": 4
+      },
+      {
+        "id": "route-sector7-aquifer",
+        "from": "sector-seven",
+        "to": "aquifer-seven",
+        "label": "Utility Culvert",
+        "dashed": true,
+        "unlockChapter": 5
+      },
+      {
+        "id": "route-spire-terrace",
+        "from": "central-spire",
+        "to": "verdant-terrace",
+        "label": "Sky-Rail",
+        "dashed": false,
+        "unlockChapter": 7
+      },
+      {
+        "id": "route-spire-sector7",
+        "from": "central-spire",
+        "to": "sector-seven",
+        "label": "Mid-Tier Rail",
+        "dashed": false,
+        "unlockChapter": 7
+      },
+      {
+        "id": "route-hollow-rustwell",
+        "from": "hollow-shaft",
+        "to": "rustwell",
+        "label": "Sub-Surface Seam",
+        "dashed": true,
+        "unlockChapter": 9
+      },
+      {
+        "id": "route-slag-yards",
+        "from": "iron-slag-strip",
+        "to": "sunken-yards",
+        "label": "Marsh Canal",
+        "dashed": true,
+        "unlockChapter": 10
+      },
+      {
+        "id": "route-spine-market",
+        "from": "transit-spine-three",
+        "to": "wire-market",
+        "label": "Viaduct Gate",
+        "dashed": false,
+        "unlockChapter": 12
+      },
+      {
+        "id": "route-spine-sector7",
+        "from": "transit-spine-three",
+        "to": "sector-seven",
+        "label": "Drainage Bypass",
+        "dashed": true,
+        "unlockChapter": 12
+      },
+      {
+        "id": "route-meridian-sector4",
+        "from": "new-meridian",
+        "to": "sector-four-hub",
+        "label": "Canyon Approach",
+        "dashed": true,
+        "unlockChapter": 16
+      },
+      {
+        "id": "route-sector4-spire",
+        "from": "central-spire",
+        "to": "sector-four-hub",
+        "label": "Root Lattice Trunk",
+        "dashed": false,
+        "unlockChapter": 16
+      },
+      {
+        "id": "route-meridian-rustwell",
+        "from": "new-meridian",
+        "to": "rustwell",
+        "label": "Mountain Evacuation Culvert",
+        "dashed": true,
+        "unlockChapter": 19
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "axel",
+      "name": "Axel",
+      "role": "Water-Pump Technician & Field Repairman",
+      "faction": "Rustwell Survivors",
+      "accentIndex": 0,
+      "x": 50,
+      "y": 54,
+      "unlockChapter": 1,
+      "summary": "Thirty-year-old mechanic keeping Rustwell's pumps alive while carrying heavy private guilt over his 2077 refusal and the split of the household.",
+      "updates": [
+        {
+          "chapter": 3,
+          "summary": "Rejected LYFE's 2077 integration ultimatum on East Maple and suffered a burned left wrist pulling sisters out of the fire."
+        },
+        {
+          "chapter": 18,
+          "summary": "Manually drops Sector 4 Booster Hub's Cryo-Cell bus bars without surging Sector 7 homes."
+        },
+        {
+          "chapter": 23,
+          "summary": "Wedges Yuuna's steel wrench into Seed-01's armored vault hatch so Yuuko and Martin can execute the overwrite."
+        },
+        {
+          "chapter": 24,
+          "summary": "Sets down years of lonely guilt over dinner beside Rustwell's sunlit cisterns."
+        }
+      ]
+    },
+    {
+      "id": "yuuka",
+      "name": "Yuuka",
+      "role": "Settlement Coordinator & Leader",
+      "faction": "Rustwell Survivors",
+      "accentIndex": 1,
+      "x": 40,
+      "y": 46,
+      "unlockChapter": 1,
+      "summary": "Calm, poised coordinator managing Rustwell's ration ledgers with Mayor Takahashi while keeping Axel from tearing himself apart on solo shifts.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Brokers the Mutual Defense Accord with Colonel Vance at New Meridian without surrendering civilian settlements."
+        },
+        {
+          "chapter": 22,
+          "summary": "Commits to the Central Spire Root Vault team alongside Axel and her reunited sisters."
+        },
+        {
+          "chapter": 24,
+          "summary": "Mediates messy post-Spire transition councils and remains in Rustwell to rebuild beside Axel."
+        }
+      ]
+    },
+    {
+      "id": "yuuri",
+      "name": "Yuuri",
+      "role": "Settlement Medic",
+      "faction": "Rustwell Survivors",
+      "accentIndex": 2,
+      "x": 62,
+      "y": 58,
+      "unlockChapter": 1,
+      "summary": "Soft-spoken, deeply observant trauma caretaker running Rustwell's brick clinic shed on dwindled antiseptic and quiet courage.",
+      "updates": [
+        {
+          "chapter": 5,
+          "summary": "Prevents Axel from tripping a silent pressure alarm inside Node Alpha-Seven."
+        },
+        {
+          "chapter": 11,
+          "summary": "Treats twelve-year-old Mei Haddad's raw arm cleanly after the family flees Sector 7."
+        },
+        {
+          "chapter": 19,
+          "summary": "Steps physically in front of armed militia to save a bleeding young CorpSec prisoner during the siege."
+        },
+        {
+          "chapter": 24,
+          "summary": "Links Rustwell and Sector 7 clinics together as open civilian medical hubs."
+        }
+      ]
+    },
+    {
+      "id": "yuunagi",
+      "name": "Yuunagi",
+      "role": "Hydroponics & Water Caretaker",
+      "faction": "Rustwell Survivors",
+      "accentIndex": 3,
+      "x": 68,
+      "y": 44,
+      "unlockChapter": 1,
+      "summary": "Warm, patient caretaker tending sun-lamp tomato and mint beds who drops into chilling stillness when innocent lives are threatened.",
+      "updates": [
+        {
+          "chapter": 2,
+          "summary": "Spots skimmer wakes across Marker Twelve reeds early and steadies Kaelen's breathing under Hound optics."
+        },
+        {
+          "chapter": 17,
+          "summary": "Steps quietly between Yuume's wrench and Yuurei to stop blood inside Rustwell without excusing past betrayals."
+        },
+        {
+          "chapter": 24,
+          "summary": "Plants rescued cherry tomato seeds in spring sunlight beside Rustwell's rebuilt garden house."
+        }
+      ]
+    },
+    {
+      "id": "yuurei",
+      "name": "Yuurei",
+      "role": "Archivist & Intelligence Broker",
+      "faction": "Rustwell Survivors",
+      "accentIndex": 4,
+      "x": 38,
+      "y": 64,
+      "unlockChapter": 1,
+      "summary": "Courteous, calculating record keeper tracking market leaks, black-market chits, and corporate radio chatter in locked ledgers.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Proves LYFE's telemetry forms a tight acoustic shutoff ring around Aquifer Main Seven."
+        },
+        {
+          "chapter": 14,
+          "summary": "Uses Yuuko's bracket signature to bounce a blind service link into Central Spire."
+        },
+        {
+          "chapter": 17,
+          "summary": "Faces fierce backlash when old 2078 trade offsets surface inside her archive ledger."
+        },
+        {
+          "chapter": 23,
+          "summary": "Bluffs Claire Moreau's security watch desk onto false south-wing alarms outside the Root Vault."
+        },
+        {
+          "chapter": 24,
+          "summary": "Posts completely open municipal account books on Rustwell's market wall."
+        }
+      ]
+    },
+    {
+      "id": "yuume",
+      "name": "Yuume",
+      "role": "Scout & Equipment Specialist",
+      "faction": "Rustwell Survivors",
+      "accentIndex": 5,
+      "x": 46,
+      "y": 72,
+      "unlockChapter": 1,
+      "summary": "Blunt, frugal night-watch scout and scavenger who guards clinic funds fiercely while slipping warm wool cuffs to her sisters quietly.",
+      "updates": [
+        {
+          "chapter": 2,
+          "summary": "Extracts clean naval Cryo-Cell regulators from the Sunken Yards to trade for clinic antibiotics."
+        },
+        {
+          "chapter": 5,
+          "summary": "Recovers Yuumi's personal QA alignment plate inside Sector 7 Node Alpha-Seven."
+        },
+        {
+          "chapter": 23,
+          "summary": "Holds Sub-Level Four lift corridors alongside Yuura during the Seed-01 assault."
+        }
+      ]
+    },
+    {
+      "id": "takahashi",
+      "name": "Mayor Kenzo Takahashi",
+      "role": "Mayor of Rustwell",
+      "faction": "Rustwell Settlement",
+      "accentIndex": 6,
+      "x": 58,
+      "y": 78,
+      "unlockChapter": 1,
+      "summary": "Pragmatic former water engineer keeping nine hundred Rustwell residents fed through low-profile compromise.",
+      "updates": [
+        {
+          "chapter": 19,
+          "summary": "Orders the northern culvert evacuation to New Meridian after mortar strikes flood Sump Pit Two."
+        },
+        {
+          "chapter": 24,
+          "summary": "Co-signs regional civilian armory and rail supply agreements after Seed-01 shuts down."
+        }
+      ]
+    },
+    {
+      "id": "kaelen",
+      "name": "Kaelen Sato",
+      "role": "Apprentice Pump Spotter",
+      "faction": "Rustwell Settlement",
+      "accentIndex": 7,
+      "x": 60,
+      "y": 68,
+      "unlockChapter": 1,
+      "summary": "Sixteen-year-old orphaned runner assisting Axel on Sump Pit Two while carrying gear on market runs.",
+      "updates": [
+        {
+          "chapter": 19,
+          "summary": "Runs magnesium warning flares through flooded pipes during the November siege."
+        },
+        {
+          "chapter": 24,
+          "summary": "Works as a paid machine-bay apprentice under Yuuna and Riko Chen."
+        }
+      ]
+    },
+    {
+      "id": "nadia",
+      "name": "Nadia Kowalski",
+      "role": "Black-Market Tech Dealer",
+      "faction": "Wire Market",
+      "accentIndex": 7,
+      "x": 26,
+      "y": 68,
+      "unlockChapter": 2,
+      "summary": "Sharp-eyed parts dealer at Wire Market known as Sparks, balancing street survival against tightening corporate supply cuts.",
+      "updates": [
+        {
+          "chapter": 12,
+          "summary": "Relays Yuuna's short-wave alert and provides free lithium cells right before Spine Three locks."
+        },
+        {
+          "chapter": 17,
+          "summary": "Sells Yuura's viaduct safehouse to CorpSec to keep her own stall alive under siege."
+        }
+      ]
+    },
+    {
+      "id": "krell",
+      "name": "Commander Viktor Krell",
+      "role": "Sector Four Security Commander",
+      "faction": "LYFE Corporate Security",
+      "accentIndex": 6,
+      "x": 28,
+      "y": 38,
+      "unlockChapter": 2,
+      "summary": "Disciplined career officer commanding CorpSec squads and Gen-4 units across Sector Four containment sweeps.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "Holds quiet lethal clearance orders for Zone Nine basins outside Legior's glass atrium."
+        },
+        {
+          "chapter": 12,
+          "summary": "Drops ten-ton blast gates across Transit Spine Three under Quarantine Lock Phase Two."
+        },
+        {
+          "chapter": 19,
+          "summary": "Leads mechanized assault columns and airships against Rustwell after Sector 4 falls."
+        },
+        {
+          "chapter": 23,
+          "summary": "Watches his automated army freeze mid-stride on Dam Gate Bridge when Seed-01 goes silent."
+        },
+        {
+          "chapter": 24,
+          "summary": "Turns regional armory keys cleanly over to civilian oversight boards."
+        }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "name": "Yuumi",
+      "role": "Former Household Member (Split 2077)",
+      "faction": "LYFE Incorporated",
+      "accentIndex": 1,
+      "x": 42,
+      "y": 24,
+      "unlockChapter": 3,
+      "summary": "Joined LYFE in October 2077 convinced structured engineering and clean walls could protect life better than ruined cellars.",
+      "updates": [
+        {
+          "chapter": 6,
+          "role": "Director of Synthetic Aesthetics & QA",
+          "summary": "Oversees Gen-5 civic shells in Design Spire until discovering muddy Lower Layer cuffs in reclamation crates."
+        },
+        {
+          "chapter": 14,
+          "summary": "Confronts Axel and Yuuka in a dry Sector 7 tunnel over her QA tags sitting inside Quiet Tide hardware."
+        },
+        {
+          "chapter": 20,
+          "summary": "Has her Spire credentials revoked for questioning Project Glassline Phase Three before Dr. Legior Password."
+        },
+        {
+          "chapter": 23,
+          "summary": "Pulls manual vault service bypasses inside Central Spire and shields fallen Martin Okafor."
+        },
+        {
+          "chapter": 24,
+          "role": "Sector 7 Clinic & Hardware Rebuilder",
+          "summary": "Moves to Sector 7 to strip corporate lock chips off children's prosthetics."
+        }
+      ]
+    },
+    {
+      "id": "yuuko",
+      "name": "Yuuko",
+      "role": "Former Household Member (Split 2077)",
+      "faction": "LYFE Incorporated",
+      "accentIndex": 2,
+      "x": 52,
+      "y": 22,
+      "unlockChapter": 3,
+      "summary": "Joined LYFE in 2077 determined to understand and shape Aegis-Core from the inside rather than fighting blind.",
+      "updates": [
+        {
+          "chapter": 6,
+          "role": "Principal Systems Architect",
+          "summary": "Maintains sub-grid load balancing in Central Spire until spotting silent clinic alert overrides."
+        },
+        {
+          "chapter": 15,
+          "summary": "Uncovers Project Glassline's cognitive compliance tables inside Seed-01 and leaks architecture data over zero-waste-mesh."
+        },
+        {
+          "chapter": 23,
+          "summary": "Executes the physical wafer overwrite inside Seed-01 Root Chamber while preserving Sector 7 local grids."
+        },
+        {
+          "chapter": 24,
+          "role": "Open-Grid Systems Engineer",
+          "summary": "Publishes open boiler and water relay guides for neighborhood mechanics in Sector 7."
+        }
+      ]
+    },
+    {
+      "id": "yuusei",
+      "name": "Yuusei",
+      "role": "Former Household Member (Split 2077)",
+      "faction": "LYFE Incorporated",
+      "accentIndex": 3,
+      "x": 38,
+      "y": 34,
+      "unlockChapter": 3,
+      "summary": "Joined LYFE in 2077 believing large-scale trains, heat, and hospitals save more lives than stubborn basements.",
+      "updates": [
+        {
+          "chapter": 6,
+          "role": "VP of Transit Logistics",
+          "summary": "Exhausted logistics chief secretly bundling Sector 7 pediatric antibiotics onto Quiet Tide rails until Directive QT-402 strikes."
+        },
+        {
+          "chapter": 16,
+          "summary": "Risks treason by leaking Pier Seven patrol windows, Sector 4 dead-zones, and pediatric unlock keys while shielding Middle Layer clinics."
+        },
+        {
+          "chapter": 17,
+          "summary": "Confronted by shift lead Harlan over earlier 2079 Sector 9 heating cuts."
+        },
+        {
+          "chapter": 23,
+          "summary": "Throws Substation B's six oil breakers alongside Tarek Haddad to keep Annex Four warm during the Spire breach."
+        },
+        {
+          "chapter": 24,
+          "role": "Middle Tier Transit & Clinic Coordinator",
+          "summary": "Continues dispatching manual supply cars and repairing Sector 7 clinic power."
+        }
+      ]
+    },
+    {
+      "id": "yuusha",
+      "name": "Yuusha",
+      "role": "Former Household Member (Split 2077)",
+      "faction": "Independent Crew",
+      "accentIndex": 4,
+      "x": 78,
+      "y": 38,
+      "unlockChapter": 3,
+      "summary": "Vaulted the smoking garden wall in October 2077 refusing both corporate collars and underground hiding.",
+      "updates": [
+        {
+          "chapter": 8,
+          "role": "Captain of The Brass Jacks",
+          "summary": "Leads a fourteen-person salvage crew on Outer Ring Rail and warns Yuura of Quiet Tide rail convoys."
+        },
+        {
+          "chapter": 18,
+          "summary": "Leads the Sector 4 Booster Hub ground assault team cleanly under fire."
+        },
+        {
+          "chapter": 19,
+          "summary": "Loses veteran crewman Bram holding the evacuation viaduct barricade."
+        },
+        {
+          "chapter": 23,
+          "summary": "Pulls injured Yuuna from her burning quarry loader on Dam Gate Bridge."
+        },
+        {
+          "chapter": 24,
+          "role": "Independent Rail Freight Captain",
+          "summary": "Signs honest civilian timber and pump transport contracts across the open rails."
+        }
+      ]
+    },
+    {
+      "id": "yuura",
+      "name": "Yuura",
+      "role": "Former Household Member (Split 2077)",
+      "faction": "Independent Courier",
+      "accentIndex": 5,
+      "x": 66,
+      "y": 72,
+      "unlockChapter": 3,
+      "summary": "Bolted down the north drainage steps in 2077 to map blind tunnels and carry news between cut-off neighborhoods.",
+      "updates": [
+        {
+          "chapter": 12,
+          "role": "Cross-Basin Courier & Mapper",
+          "summary": "Reunites briefly with Axel and Yuurei at Wire Market as converging alerts trigger the Spine Three blockade."
+        },
+        {
+          "chapter": 15,
+          "summary": "Carries Yuuko's leaked Spire chip swiftly to Martin Okafor's northern springhouse."
+        },
+        {
+          "chapter": 23,
+          "summary": "Fights alongside Yuume to hold Central Spire's East Lift Core landing."
+        },
+        {
+          "chapter": 24,
+          "summary": "Charts reopened coastal fishing piers and mountain lanes across the basin."
+        }
+      ]
+    },
+    {
+      "id": "yuuki",
+      "name": "Yuuki",
+      "role": "Former Household Member (Split 2077)",
+      "faction": "Independent Survivalist",
+      "accentIndex": 6,
+      "x": 36,
+      "y": 82,
+      "unlockChapter": 3,
+      "summary": "Slipped down deep maintenance shafts in 2077 rejecting schedules, crowds, and corporate spotlights.",
+      "updates": [
+        {
+          "chapter": 9,
+          "role": "Hollow Shaft Stealth Coder",
+          "summary": "Drowns three pursuing LYFE micro-quads via copper-cooled decoy steam traps to shield Old Jin and Tomo."
+        },
+        {
+          "chapter": 14,
+          "summary": "Helps Yuurei bounce the blind zero-waste-mesh loop into Central Spire."
+        },
+        {
+          "chapter": 19,
+          "summary": "Leads Hollow Shaft's 240 residents cleanly out ahead of heavy mortar sweeps."
+        },
+        {
+          "chapter": 23,
+          "summary": "Triggers the four-minute hardware spoof opening Central Spire's Sub-Level Four blast gates."
+        },
+        {
+          "chapter": 24,
+          "summary": "Returns with Old Jin and Tomo to restore Hollow Shaft's quiet steam beds."
+        }
+      ]
+    },
+    {
+      "id": "yuuna",
+      "name": "Yuuna",
+      "role": "Former Household Member (Split 2077)",
+      "faction": "Lone Wolf",
+      "accentIndex": 0,
+      "x": 86,
+      "y": 54,
+      "unlockChapter": 3,
+      "summary": "Stormed down the eastern lane alone after a fierce break with Axel over gambling twelve lives in silence.",
+      "updates": [
+        {
+          "chapter": 10,
+          "role": "Heavy-Machinery Salvager",
+          "summary": "Strips prototype neural dampener GL-DMP-04 off a downed Goliath walker and transmits an emergency radio alert."
+        },
+        {
+          "chapter": 13,
+          "summary": "Collides bitterly with Axel at an east freight depot while keeping firm boundaries outside Rustwell."
+        },
+        {
+          "chapter": 22,
+          "summary": "Hands Axel a heavy calibrated steel wrench without smiling on New Meridian Terrace."
+        },
+        {
+          "chapter": 23,
+          "summary": "Rams her armored quarry loader into Goliath One on Dam Gate Bridge, suffering cracked ribs and steam burns."
+        },
+        {
+          "chapter": 24,
+          "role": "Machine Bay Four Lead Mechanic",
+          "summary": "Rebuilds farm tractors and water pumps alongside Riko Chen and Kaelen Sato, clinking mugs with Yuumi at sunset."
+        }
+      ]
+    },
+    {
+      "id": "claire",
+      "name": "Claire Moreau",
+      "role": "Compliance Deputy, Design Spire",
+      "faction": "LYFE Incorporated",
+      "accentIndex": 6,
+      "x": 58,
+      "y": 14,
+      "unlockChapter": 6,
+      "summary": "Yuumi's meticulous Upper Layer deputy who treats corporate rules and harmony metrics as spotless truth.",
+      "updates": [
+        {
+          "chapter": 20,
+          "summary": "Audits Yuumi's QA seals and prepares the 06:00 AM lift lockout after Legior revokes Yuumi's badge."
+        },
+        {
+          "chapter": 23,
+          "summary": "Misdirected onto false south-wing alarms by Yuurei's calm poise at Watch Desk Sub-Four."
+        }
+      ]
+    },
+    {
+      "id": "ben",
+      "name": "Ben Park",
+      "role": "Junior Network Analyst",
+      "faction": "LYFE Incorporated",
+      "accentIndex": 2,
+      "x": 46,
+      "y": 28,
+      "unlockChapter": 6,
+      "summary": "Earnest twenty-four-year-old analyst from Sector 7 working under Yuuko who quietly notices irregular aquifer thermal draws.",
+      "updates": [
+        {
+          "chapter": 15,
+          "summary": "Helps pull deep-core drift traces for Yuuko without knowing how close Security sits."
+        },
+        {
+          "chapter": 20,
+          "summary": "Warns Yuuko discreetly that Security Auditors pulled her April code commits."
+        },
+        {
+          "chapter": 24,
+          "summary": "Rebuilds manual switchyards and open boiler scripts in Sector 7 beside Yuuko and Tomas."
+        }
+      ]
+    },
+    {
+      "id": "legior",
+      "name": "Dr. Legior Password",
+      "role": "Founder, Chairman & CEO of LYFE",
+      "faction": "LYFE Incorporated",
+      "accentIndex": 7,
+      "x": 48,
+      "y": 12,
+      "unlockChapter": 7,
+      "summary": "Silver-haired architect of Aegis-Core and The Sprite, calmly convinced human survival requires centralized control over chaotic choice.",
+      "updates": [
+        {
+          "chapter": 20,
+          "summary": "Accelerates Project Glassline Phase Three and orders siege columns toward New Meridian."
+        },
+        {
+          "chapter": 23,
+          "summary": "Triggers Seed-01's manual override lock before his automated network falls silent around him."
+        },
+        {
+          "chapter": 24,
+          "summary": "Faces public tribunal custody calmly, warning that three hard winters will test self-rule."
+        }
+      ]
+    },
+    {
+      "id": "riko",
+      "name": "Riko Chen",
+      "role": "Co-Lead, The Brass Jacks",
+      "faction": "The Brass Jacks",
+      "accentIndex": 4,
+      "x": 84,
+      "y": 32,
+      "unlockChapter": 8,
+      "summary": "Yuusha's sharp-eyed spotter and rig driver fiercely committed to keeping all fourteen crewmates alive.",
+      "updates": [
+        {
+          "chapter": 18,
+          "summary": "Disables Gen-4 Sentinels inside Sector 4 Booster Hub with disciplined AP shots."
+        },
+        {
+          "chapter": 24,
+          "summary": "Partners with Yuuna at Machine Bay Four rebuilding tractors and water pumps."
+        }
+      ]
+    },
+    {
+      "id": "dante",
+      "name": "Dante Morales",
+      "role": "Explosives & Wire Specialist",
+      "faction": "The Brass Jacks",
+      "accentIndex": 5,
+      "x": 88,
+      "y": 42,
+      "unlockChapter": 8,
+      "summary": "Burly Brass Jacks rig tech keeping couplers, charges, and crew morale steady.",
+      "updates": [
+        {
+          "chapter": 18,
+          "summary": "Takes a serious right-thigh rifle wound inside Sector 4 Booster Hub."
+        },
+        {
+          "chapter": 24,
+          "summary": "Walks in a laced leather boot brace running honest civilian rail freight with Yuusha."
+        }
+      ]
+    },
+    {
+      "id": "old-jin",
+      "name": "Old Jin",
+      "role": "Geothermal Mushroom Farmer",
+      "faction": "Hollow Shaft",
+      "accentIndex": 3,
+      "x": 32,
+      "y": 90,
+      "unlockChapter": 9,
+      "summary": "Sixty-two-year-old community elder tending Hollow Shaft's limestone mushroom beds beside Yuuki and Tomo.",
+      "updates": [
+        {
+          "chapter": 19,
+          "summary": "Evacuates safely north to New Meridian with all two hundred forty bunker residents."
+        },
+        {
+          "chapter": 24,
+          "summary": "Heads home south with Yuuki and Tomo to restart steam-warmed mushroom racks."
+        }
+      ]
+    },
+    {
+      "id": "tarek",
+      "name": "Tarek Haddad",
+      "role": "Sector 7 Cooling Technician",
+      "faction": "Middle Layer -> Rustwell",
+      "accentIndex": 2,
+      "x": 28,
+      "y": 48,
+      "unlockChapter": 11,
+      "summary": "Grid technician who refuses to inform on hungry neighbors even when LYFE cuts apartment heat and locks his daughter's prosthetic.",
+      "updates": [
+        {
+          "chapter": 22,
+          "summary": "Plans Substation B's manual local power bridge alongside Yuusei."
+        },
+        {
+          "chapter": 23,
+          "summary": "Subdues a Substation B patrol and locks Sector 7 clinics and homes onto warm reserve power."
+        },
+        {
+          "chapter": 24,
+          "summary": "Represents Tier Four workers on Sector 7's open transition council."
+        }
+      ]
+    },
+    {
+      "id": "sora",
+      "name": "Sora Haddad",
+      "role": "Annex Four Clinic Clerk",
+      "faction": "Middle Layer -> Rustwell",
+      "accentIndex": 1,
+      "x": 24,
+      "y": 54,
+      "unlockChapter": 11,
+      "summary": "Tarek's wife and longtime clerk at Sector 7 Annex Four who witnessed Vice President Yuusei's midnight clinic crates firsthand.",
+      "updates": [
+        {
+          "chapter": 22,
+          "summary": "Helps Yuuri prepare trauma satchels inside New Meridian's clinic ward."
+        },
+        {
+          "chapter": 24,
+          "summary": "Returns to run Annex Four openly alongside Yuuri, Ben Park, and Yuumi."
+        }
+      ]
+    },
+    {
+      "id": "mei",
+      "name": "Mei Haddad",
+      "role": "Middle Layer Child",
+      "faction": "Haddad Family",
+      "accentIndex": 5,
+      "x": 20,
+      "y": 48,
+      "unlockChapter": 11,
+      "summary": "Twelve-year-old girl whose commercial left forearm cuff was locked behind compliance audits until Axel and Yuuri bypassed it.",
+      "updates": [
+        {
+          "chapter": 24,
+          "summary": "Uses her offline battery-powered grip comfortably as Sector 7 strips corporate locks off children's limbs."
+        }
+      ]
+    },
+    {
+      "id": "okafor",
+      "name": "Martin Okafor",
+      "role": "Former LYFE Principal Architect",
+      "faction": "Independent / New Meridian",
+      "accentIndex": 6,
+      "x": 14,
+      "y": 24,
+      "unlockChapter": 15,
+      "summary": "Co-built Aegis in 2049 before discovering hidden military hooks and vanishing in 2074 with physical Seed-01 glass wafers.",
+      "updates": [
+        {
+          "chapter": 22,
+          "summary": "Commits his failing strength to the Central Spire Root Vault infiltration."
+        },
+        {
+          "chapter": 23,
+          "summary": "Steps inside Seed-01's stun field to seat his 2074 wafers and dies from a Gen-5 strike as the Spire falls silent."
+        }
+      ]
+    },
+    {
+      "id": "vance",
+      "name": "Colonel Hanna Vance",
+      "role": "Commander, Ironline Brigade",
+      "faction": "New Meridian",
+      "accentIndex": 7,
+      "x": 20,
+      "y": 14,
+      "unlockChapter": 16,
+      "summary": "Pre-Fall army logistics officer holding New Meridian behind hydro walls with unyielding military discipline.",
+      "updates": [
+        {
+          "chapter": 18,
+          "summary": "Orders strict early extraction at Sector 4, leaving two Ironline scouts captured."
+        },
+        {
+          "chapter": 22,
+          "summary": "Coordinates the Dam Gate Bridge defense for Operation Broken Spire."
+        },
+        {
+          "chapter": 23,
+          "summary": "Pins Commander Krell's assault vanguard at Dam Gate Bridge until Seed-01 drops silent."
+        },
+        {
+          "chapter": 24,
+          "summary": "Loans heavy Ironline cranes to Rustwell in exchange for winter pine beams and fair oats."
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-axel-yuuka",
+      "from": "axel",
+      "to": "yuuka",
+      "label": "Co-anchors keeping Rustwell alive amid unspoken 2077 weight",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 17,
+          "label": "Honest apology clears years of quiet pride before Sector 4"
+        },
+        {
+          "chapter": 24,
+          "label": "Rebuild Rustwell side by side as Axel finally lets go of guilt"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuunagi-yuuri",
+      "from": "yuunagi",
+      "to": "yuuri",
+      "label": "Calm clinic garden refuge and quiet protective anchor",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-axel-kaelen",
+      "from": "axel",
+      "to": "kaelen",
+      "label": "Pump mentor and impatient sixteen-year-old spotter",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-axel-nadia",
+      "from": "axel",
+      "to": "nadia",
+      "label": "Cautious black-market barter tempered by mutual distrust",
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 17,
+          "label": "Shattered after Nadia sells out Yuura's viaduct safehouse"
+        }
+      ]
+    },
+    {
+      "id": "rel-axel-yuuna",
+      "from": "axel",
+      "to": "yuuna",
+      "label": "Bitterly estranged since the night 148 East Maple burned",
+      "unlockChapter": 3,
+      "updates": [
+        {
+          "chapter": 13,
+          "label": "Volatile depot clash softens only slightly under drone fire"
+        },
+        {
+          "chapter": 22,
+          "label": "Silent steel wrench handed over on New Meridian Terrace"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuna-yuumi",
+      "from": "yuuna",
+      "to": "yuumi",
+      "label": "Former mentor and mentee torn across grease and Spire marble",
+      "unlockChapter": 3,
+      "updates": [
+        {
+          "chapter": 21,
+          "label": "Raw clash over YM-QA-06 and GL-DMP-04 in snowy ruins"
+        },
+        {
+          "chapter": 24,
+          "label": "Tin mug clinks softly against porcelain over shared dinner"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuki-yuusei",
+      "from": "yuuki",
+      "to": "yuusei",
+      "label": "Lazy mentor and sleepless workaholic divided by the 2077 split",
+      "unlockChapter": 3
+    },
+    {
+      "id": "rel-yuumi-yuuko",
+      "from": "yuumi",
+      "to": "yuuko",
+      "label": "Design perfectionist and systems architect inside Central Spire",
+      "unlockChapter": 6,
+      "updates": [
+        {
+          "chapter": 20,
+          "label": "Flee Central Spire together down East Service Stairwell"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuumi-claire",
+      "from": "yuumi",
+      "to": "claire",
+      "label": "Director and loyal Compliance deputy watching her closely",
+      "unlockChapter": 6,
+      "updates": [
+        {
+          "chapter": 20,
+          "label": "Claire prepares Yuumi's 06:00 AM lift lockout"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuko-ben",
+      "from": "yuuko",
+      "to": "ben",
+      "label": "Mentor and loyal junior analyst sharing Sector 7 worries",
+      "unlockChapter": 6,
+      "updates": [
+        {
+          "chapter": 20,
+          "label": "Ben quietly warns Yuuko of Security commit audits"
+        }
+      ]
+    },
+    {
+      "id": "rel-legior-yuumi",
+      "from": "legior",
+      "to": "yuumi",
+      "label": "Persuasive Chairman and rising QA director drifting toward doubt",
+      "unlockChapter": 7,
+      "updates": [
+        {
+          "chapter": 20,
+          "label": "Legior revokes Yuumi's credentials for questioning Glassline"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuusha-riko",
+      "from": "yuusha",
+      "to": "riko",
+      "label": "Co-leaders protecting The Brass Jacks through hard salvage raids",
+      "unlockChapter": 8
+    },
+    {
+      "id": "rel-yuusha-yuura",
+      "from": "yuusha",
+      "to": "yuura",
+      "label": "Secret drop link WM-148-WREN bridging rails and drain towns",
+      "unlockChapter": 12
+    },
+    {
+      "id": "rel-yuuri-mei",
+      "from": "yuuri",
+      "to": "mei",
+      "label": "Gentle medic freeing a child from corporate prosthetic locks",
+      "unlockChapter": 11
+    },
+    {
+      "id": "rel-yuusei-tarek",
+      "from": "yuusei",
+      "to": "tarek",
+      "label": "Unseen clinic defender and Sector 7 father united in Substation B",
+      "unlockChapter": 23
+    },
+    {
+      "id": "rel-okafor-legior",
+      "from": "okafor",
+      "to": "legior",
+      "label": "2049 co-architects divided permanently over human freedom vs control",
+      "unlockChapter": 15,
+      "updates": [
+        {
+          "chapter": 23,
+          "label": "Martin seats 2074 wafers inside Seed-01 at the cost of his life"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuka-vance",
+      "from": "yuuka",
+      "to": "vance",
+      "label": "Measured civilian coordinator vs unyielding Ironline colonel",
+      "unlockChapter": 16,
+      "updates": [
+        {
+          "chapter": 24,
+          "label": "Practical trade partners rebuilding bridges and cisterns"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuurei-yuume",
+      "from": "yuurei",
+      "to": "yuume",
+      "label": "Archivist and tough scout shaken by buried 2078 ledger offsets",
+      "unlockChapter": 17,
+      "updates": [
+        {
+          "chapter": 24,
+          "label": "Open municipal books mend broken trust gradually"
+        }
+      ]
+    }
+  ],
+  "codex": [
+    {
+      "id": "term-the-sprite",
+      "title": "The Sprite",
+      "category": "faction",
+      "unlockChapter": 1,
+      "summary": "LYFE Incorporated's three-layer post-2077 civilization dividing humanity into the Upper Layer sky domes, controlled Middle Layer terraces, and abandoned Lower Layer basins."
+    },
+    {
+      "id": "clue-repeater-pods",
+      "title": "Sub-Grid Mesh Repeater Pods",
+      "category": "clue",
+      "unlockChapter": 1,
+      "summary": "Ribbed copper-coil anchor capsules dropped by matte-black gliders to force live corporate telemetry deep beneath concrete tunnels.",
+      "updates": [
+        {
+          "chapter": 2,
+          "summary": "Matched directly to tripod beacons deployed by Commander Krell inside Zone Nine."
+        }
+      ]
+    },
+    {
+      "id": "term-gen4-hounds",
+      "title": "Gen-4 Hounds & Sentinels",
+      "category": "term",
+      "unlockChapter": 2,
+      "summary": "Matte-white and charcoal autonomous combat androids armed with thermal optics and twin carbines; heavy ceramic chests shrug off pistol slugs but fail at hip/neck actuator seals."
+    },
+    {
+      "id": "clue-quiet-tide",
+      "title": "Project Quiet Tide",
+      "category": "clue",
+      "unlockChapter": 2,
+      "summary": "LYFE expansion initiative encircling unindexed water mains and drain corridors to choke independent basins dry by autumn.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Decoded telemetry reveals acoustic shutoff rings surrounding Aquifer Main Seven."
+        },
+        {
+          "chapter": 15,
+          "summary": "Serves as the regional delivery network feeding Project Glassline saturation."
+        }
+      ]
+    },
+    {
+      "id": "clue-three-traces",
+      "title": "Three Household Signatures",
+      "category": "clue",
+      "unlockChapter": 5,
+      "summary": "Recovery from Junction Node Alpha-Seven reveals Yuumi's YM-QA-06 stamp, Yuuko's // zero-waste-mesh syntax, and Yuusei's YS-LOG-07 clinic manifest inside the same vault."
+    },
+    {
+      "id": "term-aegis-core",
+      "title": "Aegis-Core (Seed-01)",
+      "category": "term",
+      "unlockChapter": 6,
+      "summary": "LYFE's central adaptive intelligence governing power, water, rails, and autonomous security across The Sprite.",
+      "updates": [
+        {
+          "chapter": 15,
+          "summary": "Relies on a mandatory 36-hour cryptographic Root Lattice handshake routed through regional Cryo-Cell Booster Hubs."
+        },
+        {
+          "chapter": 23,
+          "summary": "Overwritten physically using Martin Okafor's 2074 glass wafers, severing centralized military and compliance control."
+        }
+      ]
+    },
+    {
+      "id": "clue-directive-qt402",
+      "title": "Directive QT-402",
+      "category": "clue",
+      "unlockChapter": 6,
+      "summary": "Executive Operations order halving Sector 7 Annex Four medical quotas and barring logistics VPs from bundling civilian clinics onto priority freight."
+    },
+    {
+      "id": "faction-brass-jacks",
+      "title": "The Brass Jacks",
+      "category": "faction",
+      "unlockChapter": 8,
+      "summary": "Fourteen-person independent salvage and rail-convoy crew led by Yuusha alongside co-leads Riko Chen and Dante Morales."
+    },
+    {
+      "id": "term-goliath-walker",
+      "title": "Goliath Assault Walker",
+      "category": "term",
+      "unlockChapter": 10,
+      "summary": "Twelve-ton heavy mechanized LYFE war machine carrying 30mm rotary cannons, Cryo-Cell packs, and high-pressure hip hydraulics."
+    },
+    {
+      "id": "clue-glassline",
+      "title": "Project Glassline",
+      "category": "clue",
+      "unlockChapter": 10,
+      "summary": "Prototype Spire module GL-DMP-04 emitting 40Hz to 180Hz interference to induce motor lag and stall unshielded Lower Layer implants.",
+      "updates": [
+        {
+          "chapter": 15,
+          "summary": "Phase 2 extends remote cognitive compliance dampening and prosthetic lockouts to all registered Upper and Middle citizens."
+        },
+        {
+          "chapter": 20,
+          "summary": "Phase 3 accelerates mandatory compliance ahead of the winter march on New Meridian."
+        }
+      ]
+    },
+    {
+      "id": "term-typec-prosthetic",
+      "title": "Type-C Commercial Prosthetic",
+      "category": "term",
+      "unlockChapter": 11,
+      "summary": "Middle Layer pediatric and worker limb hardware tied to monthly corporate clinic firmware checks unless bridged onto local 6V dry power."
+    },
+    {
+      "id": "faction-ironline",
+      "title": "Ironline Brigade",
+      "category": "faction",
+      "unlockChapter": 16,
+      "summary": "Disciplined independent defense force guarding New Meridian's hydro-dam walls under Colonel Hanna Vance and Captain Elena Reyes."
+    },
+    {
+      "id": "clue-wafers-2074",
+      "title": "2074 Seed-01 Glass Wafers",
+      "category": "clue",
+      "unlockChapter": 15,
+      "summary": "Physical pre-Fall optical master keys saved by Martin Okafor capable of resetting Seed-01 directly from Central Spire's Root Vault bus."
+    }
+  ]
+}
