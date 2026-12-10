@@ -1,0 +1,855 @@
+{
+  "map": {
+    "title": "Yuu Household & Neighborhood",
+    "subtitle": "Spaces across the five-story home and December neighborhood stops.",
+    "terrainPaths": [
+      {
+        "d": "M 10 14 L 54 14 L 54 86 L 10 86 Z",
+        "kind": "border"
+      },
+      {
+        "d": "M 16 40 Q 28 38 36 52 L 34 72 Q 18 74 16 58 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 54 48 C 66 44 76 40 88 30",
+        "kind": "current"
+      },
+      {
+        "d": "M 54 56 C 68 62 76 68 88 76",
+        "kind": "current"
+      }
+    ],
+    "locations": [
+      {
+        "id": "living-kitchen",
+        "name": "Living Room & Kitchen",
+        "x": 42,
+        "y": 46,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "Floor 1",
+        "summary": "The social heart of the house with a twelve-seat dining table, twin fridges, L-shaped sofa, and Yve's woven floor mat.",
+        "updates": [
+          {
+            "chapter": 4,
+            "summary": "Lit by the two-meter ivory-and-gold Christmas tree, grounded window outlet, and stair garlands."
+          },
+          {
+            "chapter": 24,
+            "summary": "Hosted the Christmas Eve dinner, acoustic carols, twelve-way secret gift exchange, and 2026 Memory Ledger reveal."
+          },
+          {
+            "chapter": 31,
+            "summary": "Served as Yve's calm, curtain-drawn indoor safe zone during midnight fireworks."
+          }
+        ]
+      },
+      {
+        "id": "garden-patio",
+        "name": "Garden Patio & Greenhouse",
+        "x": 24,
+        "y": 60,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "Ground Yard",
+        "summary": "Shaded outdoor patio, ferns, frangipani trees, and Yuunagi's greenhouse of orchids and bonsai.",
+        "updates": [
+          {
+            "chapter": 17,
+            "summary": "Decorated naturally with elevated crimson poinsettias, dried orange slices, and six solar mason jars."
+          },
+          {
+            "chapter": 31,
+            "summary": "Hosted the New Year's Eve charcoal brazier for sweet corn and chicken skewers."
+          }
+        ]
+      },
+      {
+        "id": "jalan-kenanga",
+        "name": "Jalan Kenanga",
+        "x": 58,
+        "y": 54,
+        "unlockChapter": 1,
+        "kind": "sea",
+        "faction": "Neighborhood",
+        "summary": "Quiet tree-lined residential street outside the carport gate, shaded by mango trees.",
+        "updates": [
+          {
+            "chapter": 22,
+            "summary": "Heavy monsoon downpour flooded the street curb, bringing neighbor Ibu Ratna and courier Mbak Sari indoors for warm tea."
+          },
+          {
+            "chapter": 32,
+            "summary": "Quiet sunrise and morning birds greet the household on January 1, 2027."
+          }
+        ]
+      },
+      {
+        "id": "basement-storage",
+        "name": "Basement B1 & Workshop",
+        "x": 25,
+        "y": 78,
+        "unlockChapter": 2,
+        "kind": "landmark",
+        "faction": "Floor B1",
+        "summary": "Yuuna's carpentry and electronics workshop alongside Yuume's labeled plastic storage tubs and dehumidifier.",
+        "lockedLabel": "Lower Level Space",
+        "updates": [
+          {
+            "chapter": 5,
+            "summary": "Where Yuuna and Yuusha built their fast-spinning wooden ornament stand before the dimmer failed."
+          },
+          {
+            "chapter": 15,
+            "summary": "Yuuna fixed the stand with a calm 12V gearmotor and secretly crafted an oak bedside gift under a blue shop cloth."
+          }
+        ]
+      },
+      {
+        "id": "fifth-attic",
+        "name": "5th Floor Terrace & Attic",
+        "x": 22,
+        "y": 24,
+        "unlockChapter": 2,
+        "kind": "landmark",
+        "faction": "Floor 5",
+        "summary": "High open-air covered laundry clothesline terrace and dry attic storage shelves.",
+        "lockedLabel": "Upper Floor Space",
+        "updates": [
+          {
+            "chapter": 10,
+            "summary": "Yuura and Yuuri rescued drying laundry sheets just ahead of a 4 PM tropical storm squall."
+          },
+          {
+            "chapter": 20,
+            "summary": "Stacked high with wrapped Christmas gifts labeled Spare Curtains."
+          },
+          {
+            "chapter": 31,
+            "summary": "Eight sisters lit handheld sparklers here at midnight to welcome 2027."
+          }
+        ]
+      },
+      {
+        "id": "jaya-hardware",
+        "name": "Jaya Hardware & Lighting",
+        "x": 70,
+        "y": 38,
+        "unlockChapter": 3,
+        "kind": "port",
+        "faction": "Jalan Melati",
+        "summary": "Local lighting and tools shop where Yuume bargained down warm-white copper LED spools and surge strips.",
+        "lockedLabel": "Hardware Street Stop"
+      },
+      {
+        "id": "grand-atrium",
+        "name": "Grand Atrium Mall",
+        "x": 86,
+        "y": 26,
+        "unlockChapter": 3,
+        "kind": "capital",
+        "faction": "Shopping District",
+        "summary": "Air-conditioned multi-story mall featuring a four-story spruce display, seasonal booths, and craft kiosks.",
+        "lockedLabel": "City Shopping Stop",
+        "updates": [
+          {
+            "chapter": 14,
+            "summary": "Split gift-hunting destination where sisters dodged each other across escalators and shops."
+          },
+          {
+            "chapter": 19,
+            "summary": "Evening light-arch stop ahead of Taman Senja Night Market."
+          }
+        ]
+      },
+      {
+        "id": "floor-three",
+        "name": "Floor 3 Server & 2nd Gen Wing",
+        "x": 45,
+        "y": 26,
+        "unlockChapter": 9,
+        "kind": "landmark",
+        "faction": "Floor 3",
+        "summary": "Bedrooms for Yuumi, Yuusei, Yuuko, Yuume, and Yuusha alongside the five-story Wi-Fi mesh server hub.",
+        "lockedLabel": "Middle Floor Rooms",
+        "updates": [
+          {
+            "chapter": 9,
+            "summary": "Control hub for Yuuko's dusk-to-midnight smart Christmas light schedules."
+          },
+          {
+            "chapter": 27,
+            "summary": "Where Yuuko keeps her emerald moss desk terrarium beside her monitors."
+          }
+        ]
+      },
+      {
+        "id": "pasar-segar",
+        "name": "Pasar Segar Market",
+        "x": 72,
+        "y": 68,
+        "unlockChapter": 11,
+        "kind": "port",
+        "faction": "Morning Market",
+        "summary": "Lively open market stalls known for morning poultry, fresh herbs, craft fabric alleys, and sweet corn.",
+        "lockedLabel": "Morning Market Stop",
+        "updates": [
+          {
+            "chapter": 21,
+            "summary": "Supplied fresh local chickens, spices, and green beans for Christmas Eve."
+          },
+          {
+            "chapter": 29,
+            "summary": "Where Yuume bargained seventeen ears of sweet corn plus charcoal for New Year's Eve."
+          }
+        ]
+      },
+      {
+        "id": "floor-four",
+        "name": "Floor 4 Study & Music Loft",
+        "x": 34,
+        "y": 16,
+        "unlockChapter": 16,
+        "kind": "landmark",
+        "faction": "Floor 4",
+        "summary": "Quiet upper wing housing Yuurei's study, Yuunagi's room, and the open acoustic music loft.",
+        "lockedLabel": "Fourth Floor Wing",
+        "updates": [
+          {
+            "chapter": 16,
+            "summary": "Yuurei kept her locked desk drawer here while collecting sealed December envelopes."
+          },
+          {
+            "chapter": 24,
+            "summary": "Source of the bound 2026 Household Memory Ledger presented on Christmas Eve."
+          }
+        ]
+      },
+      {
+        "id": "taman-senja",
+        "name": "Taman Senja Night Market",
+        "x": 85,
+        "y": 76,
+        "unlockChapter": 19,
+        "kind": "landmark",
+        "faction": "City Park",
+        "summary": "Lantern-lit outdoor night market under banyan trees with martabak stalls, craft pottery, and live street music.",
+        "lockedLabel": "Outdoor Night Venue"
+      }
+    ],
+    "routes": [
+      {
+        "id": "r-house-garden",
+        "from": "living-kitchen",
+        "to": "garden-patio",
+        "label": "Sliding Glass Patio",
+        "unlockChapter": 1
+      },
+      {
+        "id": "r-house-street",
+        "from": "living-kitchen",
+        "to": "jalan-kenanga",
+        "label": "Carport Gate",
+        "unlockChapter": 1
+      },
+      {
+        "id": "r-house-basement",
+        "from": "living-kitchen",
+        "to": "basement-storage",
+        "label": "Concrete Stairs",
+        "unlockChapter": 2
+      },
+      {
+        "id": "r-house-attic",
+        "from": "living-kitchen",
+        "to": "fifth-attic",
+        "label": "Stairwell Ascent",
+        "unlockChapter": 2
+      },
+      {
+        "id": "r-street-hardware",
+        "from": "jalan-kenanga",
+        "to": "jaya-hardware",
+        "label": "MPV Run",
+        "unlockChapter": 3
+      },
+      {
+        "id": "r-hardware-mall",
+        "from": "jaya-hardware",
+        "to": "grand-atrium",
+        "label": "Avenue Route",
+        "unlockChapter": 3
+      },
+      {
+        "id": "r-house-floor3",
+        "from": "living-kitchen",
+        "to": "floor-three",
+        "label": "Wi-Fi & Stairs",
+        "dashed": true,
+        "unlockChapter": 9
+      },
+      {
+        "id": "r-street-market",
+        "from": "jalan-kenanga",
+        "to": "pasar-segar",
+        "label": "Early 06:00 Drive",
+        "unlockChapter": 11
+      },
+      {
+        "id": "r-floor3-floor4",
+        "from": "floor-three",
+        "to": "floor-four",
+        "label": "Upper Landing",
+        "unlockChapter": 16
+      },
+      {
+        "id": "r-mall-taman",
+        "from": "grand-atrium",
+        "to": "taman-senja",
+        "label": "Saturday Night Loop",
+        "dashed": true,
+        "unlockChapter": 19
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "yuuna",
+      "name": "Yuuna",
+      "role": "1st Gen | Workshop & Repairs Lead",
+      "faction": "First Generation",
+      "accentIndex": 0,
+      "x": 18,
+      "y": 32,
+      "unlockChapter": 1,
+      "summary": "Blunt, dependable mechanic who runs Basement B1 repairs, fixes worn electrical sockets, and fiercely protects her sisters.",
+      "updates": [
+        {
+          "chapter": 15,
+          "summary": "Rebuilt the broken rotating display motor cleanly at 12V and secretly shaped a sanded wooden workshop gift under a blue shop cloth."
+        },
+        {
+          "chapter": 24,
+          "summary": "Received Yuumi's heavy matte-black leather tool roll while watching Yuuri tear up over her custom oak bedside caddy."
+        }
+      ]
+    },
+    {
+      "id": "yuuri",
+      "name": "Yuuri",
+      "role": "1st Gen | Cleaning, Pantry & Baking",
+      "faction": "First Generation",
+      "accentIndex": 4,
+      "x": 36,
+      "y": 40,
+      "unlockChapter": 1,
+      "summary": "Gentle, attentive organizer who tracks grocery lists, protects good mugs, and notices quiet emotional shifts around the house.",
+      "updates": [
+        {
+          "chapter": 12,
+          "summary": "Led the Saturday holiday baking session alongside Yuumi, including safe oat-liver biscuits for Yve."
+        },
+        {
+          "chapter": 18,
+          "summary": "Sang a clear, steady acoustic carol harmony with Yuunagi in the living room."
+        },
+        {
+          "chapter": 24,
+          "summary": "Crafted an embroidered waterproof gardening apron for Yuunagi and received Yuuna's bedside caddy."
+        }
+      ]
+    },
+    {
+      "id": "yuuka",
+      "name": "Yuuka",
+      "role": "1st Gen | Household Coordinator",
+      "faction": "First Generation",
+      "accentIndex": 2,
+      "x": 28,
+      "y": 20,
+      "unlockChapter": 1,
+      "summary": "Poised, warm household pillar managing monthly bills, meal schedules, and overall harmony.",
+      "updates": [
+        {
+          "chapter": 23,
+          "summary": "Carried quiet December fatigue until her sisters stepped in to handle the final pre-Christmas errands."
+        },
+        {
+          "chapter": 32,
+          "summary": "Hung the crisp 2027 wall calendar after a peaceful New Year's morning breakfast."
+        }
+      ]
+    },
+    {
+      "id": "yuuki",
+      "name": "Yuuki",
+      "role": "1st Gen | Automation & Blanket Strategist",
+      "faction": "First Generation",
+      "accentIndex": 6,
+      "x": 14,
+      "y": 54,
+      "unlockChapter": 1,
+      "summary": "Deadpan, sleep-loving coder who turned 20 on November 30 and maintains vehicle checks plus garden sprinkler Python scripts.",
+      "updates": [
+        {
+          "chapter": 24,
+          "summary": "Gifted Yuuka a custom chore-helper script and chocolate, and happily claimed Yuusei's giant weighted blanket."
+        }
+      ]
+    },
+    {
+      "id": "yuura",
+      "name": "Yuura",
+      "role": "1st Gen | Daily Cook & Morale Spark",
+      "faction": "First Generation",
+      "accentIndex": 1,
+      "x": 50,
+      "y": 30,
+      "unlockChapter": 1,
+      "summary": "Fast-talking, warm-hearted sister managing main household cooking, fifth-floor laundry lines, and infectious holiday spirit.",
+      "updates": [
+        {
+          "chapter": 24,
+          "summary": "Helped roast two golden herb chickens, gifted Yuumi glazed ceramic saucers, and immediately wore Yuume's neon knit headband."
+        }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "name": "Yuumi",
+      "role": "2nd Gen | Interior Aesthetic Director",
+      "faction": "Second Generation",
+      "accentIndex": 5,
+      "x": 64,
+      "y": 24,
+      "unlockChapter": 1,
+      "summary": "Regal perfectionist who enforces warm ivory, matte gold, and forest-green taste across five floors.",
+      "updates": [
+        {
+          "chapter": 30,
+          "summary": "Shared an honest quiet moment with Yuuna during year-end cleaning, admitting she guards house grace out of love."
+        }
+      ]
+    },
+    {
+      "id": "yuusei",
+      "name": "Yuusei",
+      "role": "2nd Gen | Logistics & Courier Driver",
+      "faction": "Second Generation",
+      "accentIndex": 3,
+      "x": 46,
+      "y": 52,
+      "unlockChapter": 1,
+      "summary": "Coffee-fueled, practical errand runner who drives the family MPV, sorts deliveries, and struggles to slow down.",
+      "updates": [
+        {
+          "chapter": 25,
+          "summary": "Slept over ten hours on Christmas morning using Yuuka's sleep pass and treasured her new insulated coffee flask."
+        }
+      ]
+    },
+    {
+      "id": "yuume",
+      "name": "Yuume",
+      "role": "2nd Gen | Budget Enforcer & Night Watch",
+      "faction": "Second Generation",
+      "accentIndex": 7,
+      "x": 68,
+      "y": 46,
+      "unlockChapter": 1,
+      "summary": "Fierce coupon and discount guardian in platform boots who patrols midnight-to-six while hiding a tender, generous heart.",
+      "updates": [
+        {
+          "chapter": 24,
+          "summary": "Delighted Yuura with midnight-knitted grip socks and loved Yuuko's pocket price-per-gram barcode scanner."
+        },
+        {
+          "chapter": 29,
+          "summary": "Closed December's shared Rp 4,500,000 pool cleanly with Rp 160,000 unspent surplus."
+        }
+      ]
+    },
+    {
+      "id": "yuusha",
+      "name": "Yuusha",
+      "role": "2nd Gen | Bassist & Morale Manager",
+      "faction": "Second Generation",
+      "accentIndex": 0,
+      "x": 78,
+      "y": 64,
+      "unlockChapter": 1,
+      "summary": "Tall, expressive bassist carrying her battered bass Onikoro who handles heavy furniture lifting and house music nights.",
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "Walked past tempting liquor windows completely sober, choosing honest tea-shop gift shopping with busking cash."
+        },
+        {
+          "chapter": 24,
+          "summary": "Received a braided leather bass strap and cleared 15,000 Yen of old debt by staying steady through Christmas."
+        }
+      ]
+    },
+    {
+      "id": "yuurei",
+      "name": "Yuurei",
+      "role": "3rd Gen | Archivist & Long-Range Planner",
+      "faction": "Third Generation",
+      "accentIndex": 2,
+      "x": 58,
+      "y": 72,
+      "unlockChapter": 1,
+      "summary": "Composed vintage-styled archivist maintaining household records and the feared Black Book with polite precision.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Quietly launched a mysterious private envelope collection and took discreet hardware measurements."
+        },
+        {
+          "chapter": 24,
+          "summary": "Unveiled the hand-bound 2026 Household Memory Ledger alongside official gifts for Yve and Member 13 L.A.N.G.L.E.Y."
+        }
+      ]
+    },
+    {
+      "id": "yuunagi",
+      "name": "Yuunagi",
+      "role": "3rd Gen | Gardener & Peacekeeper",
+      "faction": "Third Generation",
+      "accentIndex": 4,
+      "x": 30,
+      "y": 74,
+      "unlockChapter": 1,
+      "summary": "Warm botanical caretaker who tends the garden and greenhouse while holding silent, chilling authority whenever fights escalate.",
+      "updates": [
+        {
+          "chapter": 5,
+          "summary": "Shut down a loud living-room shouting spiral in one whisper to protect Yve and house calm."
+        },
+        {
+          "chapter": 17,
+          "summary": "Designed living poinsettia, dried citrus, and solar jar patio decor without harming house plants."
+        }
+      ]
+    },
+    {
+      "id": "langley",
+      "name": "L.A.N.G.L.E.Y.",
+      "role": "Companion Entity | Household Monitoring Droid",
+      "faction": "Companion Entity",
+      "accentIndex": 6,
+      "x": 86,
+      "y": 36,
+      "unlockChapter": 1,
+      "summary": "Floating female cat-eared systems monitor delivering dry telemetry roasts and expressive screen side-eyes.",
+      "updates": [
+        {
+          "chapter": 24,
+          "role": "Member 13 | Household Monitoring Droid",
+          "summary": "Formally indexed as Member 13 in the 2026 Memory Ledger and gifted a sleek matte-gold ear rim accent."
+        }
+      ]
+    },
+    {
+      "id": "yve",
+      "name": "Yve Saint Laurent",
+      "role": "Household Pet | 8-Month German Shepherd",
+      "faction": "Household Companion",
+      "accentIndex": 1,
+      "x": 46,
+      "y": 82,
+      "unlockChapter": 1,
+      "summary": "Calm, polite eight-month-old male German Shepherd who waits cleanly at room thresholds and stays gentle around holiday clutter.",
+      "updates": [
+        {
+          "chapter": 24,
+          "summary": "Received his braided cotton tug rope, liver treats, and engraved silver collar nameplate."
+        },
+        {
+          "chapter": 31,
+          "summary": "Rode out midnight street fireworks calmly indoors beneath Yuuki's weighted blanket beside Yuuri and Yuusha."
+        }
+      ]
+    },
+    {
+      "id": "yuuko",
+      "name": "Yuuko",
+      "role": "2nd Gen | Network & Smart Systems",
+      "faction": "Second Generation",
+      "accentIndex": 3,
+      "x": 58,
+      "y": 40,
+      "unlockChapter": 2,
+      "summary": "Analytical, enthusiastic tech mind managing the five-story Wi-Fi mesh, smart plugs, and appliance diagnostics.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Wired smart Christmas lighting timers and learned storm-surge protection after a thunder brownout."
+        },
+        {
+          "chapter": 27,
+          "summary": "Shared an honest mentor talk with Yuuri beside her new emerald glass moss terrarium."
+        }
+      ]
+    },
+    {
+      "id": "ibu-ratna",
+      "name": "Ibu Ratna",
+      "role": "Neighbor | Two Doors Down",
+      "faction": "Neighborhood Guest",
+      "accentIndex": 5,
+      "x": 88,
+      "y": 82,
+      "unlockChapter": 22,
+      "summary": "Kind retired neighbor on Jalan Kenanga who stopped by in a torrential Tuesday storm carrying homemade pineapple nastar tarts."
+    },
+    {
+      "id": "mbak-sari",
+      "name": "Mbak Sari",
+      "role": "Neighborhood Bakery Courier",
+      "faction": "Neighborhood Guest",
+      "accentIndex": 7,
+      "x": 80,
+      "y": 88,
+      "unlockChapter": 22,
+      "summary": "Friendly corner bakery courier who hand-delivered the household's cinnamon spice loaf dry through flooded rain."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-yuuna-yuumi",
+      "from": "yuuna",
+      "to": "yuumi",
+      "label": "Mentor & mentee: utility vs. elegance clash softened by mutual respect",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 30,
+          "label": "Mentor & mentee: honest Floor 2 landing truce built on mutual care for the home"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuki-yuusei",
+      "from": "yuuki",
+      "to": "yuusei",
+      "label": "Mentor & mentee: sleepy minimal-effort idol vs. overcaffeinated courier",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuuka-yuume",
+      "from": "yuuka",
+      "to": "yuume",
+      "label": "Finance mentor & fiercely loyal discount deputy",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuuka-yuusha",
+      "from": "yuuka",
+      "to": "yuusha",
+      "label": "Strict budget accountability vs. affectionate chaotic bassist",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuumi-yuume",
+      "from": "yuumi",
+      "to": "yuume",
+      "label": "Aesthetic ivory-and-gold luxury vs. bargain-bin practicality",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuuna-yuunagi",
+      "from": "yuuna",
+      "to": "yuunagi",
+      "label": "Loud workshop energy instantly quieted by Yuunagi's calm gaze",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuuna-yuuko",
+      "from": "yuuna",
+      "to": "yuuko",
+      "label": "Hardware/software repair pair (soldering meets diagnostics)",
+      "unlockChapter": 2
+    },
+    {
+      "id": "rel-yuuri-yuuko",
+      "from": "yuuri",
+      "to": "yuuko",
+      "label": "Mentor & mentee: gentle reassurance grounding analytical worry",
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 27,
+          "label": "Mentor & mentee: two-tap sleeve agreement over warm milk tea"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuri-yuumi",
+      "from": "yuuri",
+      "to": "yuumi",
+      "label": "Co-bakers sharing steady hands and quiet pride",
+      "unlockChapter": 12
+    },
+    {
+      "id": "rel-yuuri-yuunagi",
+      "from": "yuuri",
+      "to": "yuunagi",
+      "label": "Garden sanctuary companions and soft carol duet partners",
+      "unlockChapter": 17
+    },
+    {
+      "id": "rel-yuurei-yuusha",
+      "from": "yuurei",
+      "to": "yuusha",
+      "label": "Archivist debt ledger vs. honest sober busking turnaround",
+      "unlockChapter": 7,
+      "updates": [
+        {
+          "chapter": 24,
+          "label": "Matched holiday exchange honoring Yuusha's clean December turnaround"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuurei-langley",
+      "from": "yuurei",
+      "to": "langley",
+      "label": "Mutual dry precision around Yuurei's mysterious December measurements",
+      "unlockChapter": 16,
+      "updates": [
+        {
+          "chapter": 24,
+          "label": "Honored Member 13 with a dedicated family page and matte-gold ear clip"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuka-ibu-ratna",
+      "from": "yuuka",
+      "to": "ibu-ratna",
+      "label": "Warm Jalan Kenanga neighbors sharing tea and holiday tarts",
+      "unlockChapter": 22
+    },
+    {
+      "id": "rel-yve-yuuri",
+      "from": "yve",
+      "to": "yuuri",
+      "label": "Gentle morning check-ins, safe dog biscuits, and calm fireworks comfort",
+      "unlockChapter": 1
+    }
+  ],
+  "codex": [
+    {
+      "id": "household-structure",
+      "title": "The Five-Story Yuu Household",
+      "category": "faction",
+      "unlockChapter": 1,
+      "summary": "Independent self-governed household of twelve sisters grouped into three cohorts alongside monitoring droid L.A.N.G.L.E.Y. and eight-month-old shepherd Yve Saint Laurent."
+    },
+    {
+      "id": "tropical-december",
+      "title": "Jalan Kenanga Tropical December",
+      "category": "term",
+      "unlockChapter": 1,
+      "summary": "Warm, humid suburban Indonesia weather ranging from sunny 32 C mornings to roaring afternoon monsoon squalls and starlit dry evenings."
+    },
+    {
+      "id": "rotating-stand",
+      "title": "Salvaged Oak Display Stand",
+      "category": "term",
+      "unlockChapter": 5,
+      "summary": "Plywood-and-oak carousel built by Yuuna and Yuusha; spun out of control on Dec 5 when an old fan dimmer failed, leaving the oak frame stored downstairs.",
+      "updates": [
+        {
+          "chapter": 15,
+          "summary": "Rebuilt safely by Yuuna and Yuuko with a 12V gear-reduction motor spinning calmly beside the living-room tree."
+        }
+      ]
+    },
+    {
+      "id": "december-budget",
+      "title": "Shared Holiday Budget (Rp 4,500,000)",
+      "category": "term",
+      "unlockChapter": 7,
+      "summary": "Strict December cap tracked in Yuume's yellow folder covering decor, baking, the Christmas Eve feast, and New Year's Eve grill supplies.",
+      "updates": [
+        {
+          "chapter": 26,
+          "summary": "Christmas phase closed at Rp 3,420,000 total, leaving Rp 1,080,000 cleanly for New Year's Eve."
+        },
+        {
+          "chapter": 29,
+          "summary": "Final December market and sparkler spend closed at Rp 4,340,000 total, finishing Rp 160,000 under budget."
+        }
+      ]
+    },
+    {
+      "id": "secret-draw",
+      "title": "Porcelain Bowl Secret Gift Draw",
+      "category": "clue",
+      "unlockChapter": 8,
+      "summary": "Twelve sisters drew private recipient slips under L.A.N.G.L.E.Y.'s surveillance; packages hide under Spare Curtains labels until Dec 24.",
+      "updates": [
+        {
+          "chapter": 24,
+          "summary": "All twelve secret gifts and Yve's group stocking opened peacefully around the Christmas tree on December 24."
+        }
+      ]
+    },
+    {
+      "id": "smart-lighting",
+      "title": "Smart Christmas Mesh & Relay Setup",
+      "category": "term",
+      "unlockChapter": 9,
+      "summary": "Yuuko's automated Floor 1 to 3 lighting network; suffered an 11-second lightning brownout strobe before Yuuna added inline surge buffering.",
+      "updates": [
+        {
+          "chapter": 23,
+          "summary": "Passed final dusk automation test at 17:45 with zero flicker or drops."
+        }
+      ]
+    },
+    {
+      "id": "holiday-baking",
+      "title": "Sealed Cookie Tins & Yve's Biscuit Jar",
+      "category": "term",
+      "unlockChapter": 12,
+      "summary": "Golden butter spritz cookies and spiced ginger stars baked by Yuuri and Yuumi, plus safe unsweetened oat-and-liver heart biscuits for Yve."
+    },
+    {
+      "id": "yuurei-initiative",
+      "title": "Yuurei's Sealed Cream Envelopes",
+      "category": "clue",
+      "unlockChapter": 16,
+      "summary": "Confidential year-end cards collected by Yuurei alongside discreet measurements of Yve's collar and L.A.N.G.L.E.Y.'s rear ear frame.",
+      "updates": [
+        {
+          "chapter": 24,
+          "summary": "Revealed as the stitched 2026 Household Memory Ledger honoring all twelve sisters, Yve's silver collar tag, and Member 13 L.A.N.G.L.E.Y.'s gold clip."
+        }
+      ]
+    },
+    {
+      "id": "nastar-jar",
+      "title": "Ibu Ratna's Nastar Pineapple Tarts",
+      "category": "term",
+      "unlockChapter": 22,
+      "summary": "Homemade golden pineapple tarts gifted during Tuesday's monsoon downpour and enjoyed across Christmas Eve through Dec 29."
+    },
+    {
+      "id": "yve-midnight-plan",
+      "title": "Midnight Fireworks Indoor Comfort Plan",
+      "category": "term",
+      "unlockChapter": 28,
+      "summary": "New Year's Eve precaution keeping patio curtains drawn and calm acoustic music playing around Yve inside while street fireworks crackle outside.",
+      "updates": [
+        {
+          "chapter": 31,
+          "summary": "Worked smoothly: Yve rested serenely beneath Yuuki's weighted blanket with Yuuri, Yuunagi, and Yuusha while eight sisters lit sparklers on Floor 5."
+        }
+      ]
+    }
+  ]
+}

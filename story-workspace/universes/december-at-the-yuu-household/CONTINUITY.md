@@ -1,0 +1,51 @@
+# Continuity Ledger: December at the Yuu Household
+
+Updated after each completed writing batch so physical state, decorations, finances, gifts, leftovers, weather, and character knowledge remain consistent across all 32 chapters.
+
+---
+
+## Baseline State (Start of Chapter 1 - Tuesday, Dec 1, 2026)
+
+- **Calendar:** Tuesday, December 1, 2026. Yuuki turned 20 on Monday, Nov 30, 2026 (small leftover cake slice remains in Fridge #1).
+- **Weather:** Warm, humid tropical morning (~30 C) with afternoon breeze.
+- **Decorations Installed:** None yet (storage tubs still down in Basement B1 and 5th-floor attic).
+- **Kitchen & Leftovers:** Standard groceries, one remaining slice of Yuuki's Nov 30 cake, rice, eggs, miso, curry ingredients, espresso beans.
+- **Finances:** November utility bills pending audit by Yuuka and Yuusei; December holiday pool not yet set; Yuusha still owes ~50,000 Yen equivalent on Yuurei's old Black Book tally.
+- **Ongoing Projects / Broken Items:** None yet.
+- **Yve Saint Laurent:** 8 months old, calm and polite, naps on his ground-floor woven mat near the garden sliding doors.
+- **Character Knowledge & Secrets:** No gift draw has occurred yet; Yuurei has not started her Chapter 16 initiative.
+
+---
+
+## Post-Batch Continuity Updates (To Be Populated During Drafting)
+
+- **Batch 1 (Ch 01–04):** Complete (`Dec 1–4, 2026`).
+  - *State:* Yuuki's Nov 30 birthday cake finished. Old broken lights discarded; two old warm-white LED strings kept alongside four new 10m copper-wire LED spools and two surge strips from Jaya Hardware (`Rp 620,000`), plus brushed gold brass topper, matte gold ribbon, 50 S-hooks, 3 tubes of shatterproof cream/green balls, and Yve's cotton red-green bandana from Grand Atrium Mall (`Rp 720,000`). Total Ch 03 spend: `Rp 1,340,000`, receipts clipped in Yuume's yellow folder.
+  - *Decor Placed:* Living room 2m tree stood by corner glass (lower meter dog-safe shatterproof balls, brass star on top, red velvet skirt), Yuuna fixed/grounded Outlet B3, pine garlands on Floor 1–2 stair railing, rebuilt wreath on front door, second warm-white string on Floor 2 landing.
+  - *Hook:* Yuusha teased a "rotating display stand" at the end of Ch 04; Yuuna is suspicious.
+- **Batch 2 (Ch 05–08):** Complete (`Dec 5–8, 2026`).
+  - *State:* Ch 05 rotating stand motor burnt out (shatterproof ornaments undamaged; oak frame salvaged in Basement B1; Yuuna plans to replace motor later). Rainy Sunday rest in Ch 06; Yuume secretly began knitting neon-yellow yarn under blankets. Ch 07 locked shared December holiday budget (`Rp 4,500,000` total cap, `Rp 1,340,000` spent Dec 3, `Rp 3,160,000` remaining). Yuusha promised sober busking at market plaza to avoid borrowing from house cash and chip away at her Black Book balance. Ch 08 held 12-slip Secret Gift Draw (pairings secret until Ch 24; hiding spot convention `Spare Curtains` + color dot).
+- **Batch 3 (Ch 09–12):** Complete (`Dec 9–12, 2026`).
+  - *State:* Yuuko wired Floor 1–3 smart lighting plugs (`17:45` dusk start, `22:00` dim, `00:00` shutoff); hid white zip-ties under black cloth after Yuumi objected; storm voltage dip caused 11-second tree strobe before Yuuna added an inline surge buffer. Ch 10 survived AC drain maintenance, parcel runs, 5th-floor clothesline storm rescue, and Yve stopping clean before the living room carpet. Ch 11 locked Dec 24 menu (`~Rp 1,580,000` est.) + baking list (`~Rp 405,000`). Ch 12 baked 4 sealed tins of spritz/ginger cookies (stored high in pantry for Dec 24), 6 dark caramel reject cookies eaten by Yuuki & Yuusha, and 1 safe jar of oat-liver dog biscuits for Yve.
+- **Batch 4 (Ch 13–16):** Complete (`Dec 13–16, 2026`).
+  - *State:* Ch 13 rainy Sunday 3-movie marathon (spicy garlic crackers, barley tea, zero spills). Ch 14 split gift-hunting runs to Pasar Segar craft alleys & Grand Atrium Mall (Yuuri bought olive waterproof canvas/fern thread; Yuumi bought matte-black/red buffalo leather tool roll; Yuusha resisted liquor window completely using busking money at tea/bookshop; bags hidden upstairs). Ch 15 Yuuna replaced Ch 05 stand motor with slow 12V gear-reduction unit (working calmly beside living room tree), helped Yuume glue broken foyer shoe-rack slat, and quietly finished sanding her secret bedside caddy under a blue cloth. Ch 16 Yuurei launched confidential Year-End Initiative (handed out cream cards/envelopes due Dec 21; quietly measured Yve's collar at 38 cm and L.A.N.G.L.E.Y.'s rear chassis frame; sisters puzzled downstairs).
+- **Batch 5 (Ch 17–20):** Complete (`Dec 17–20, 2026`).
+  - *State:* Ch 17 Yuunagi & Yuuri added elevated red poinsettias (safe height above Yve), dried citrus garlands, and 6 solar patio mason jars; Yuuki tuned Zone 3 sprinkler scripts off until Jan 2. Ch 18 Yuusha ran a sober living-room carol/karaoke night (Yuusei sang a joyful flat duet with Yuura; Yuuri & Yuunagi sang soft acoustic harmony). Ch 19 ten sisters visited Taman Senja Night Market & Atrium Plaza (Yuuna & Yuunagi stayed home with Yve); Yuura bought ceramic saucers; Yuusha jammed cleanly on a spare bass and earned `Rp 180,000` honest tip cash to buy Yuurei's gift; Yuuka admitted holiday fatigue to Yuusei. Ch 20 wrapped gifts stacked under *Spare Curtains* tags in 5th-floor attic; Yve chased a red ribbon harmlessly; all 12 sealed envelopes delivered to Yuurei's locked Floor 4 drawer ahead of Dec 21.
+- **Batch 6 (Ch 21–24):** Complete (`Dec 21–24, 2026`).
+  - *State:* Ch 21 early Pasar Segar/mart feast prep (`Rp 1,490,000`); two chickens herb-brined in Fridge #1; Yuusei nearly brewed coffee with poultry brine before Yuuri caught it. Ch 22 heavy monsoon flood stranded neighbor Ibu Ratna (gifted homemade *nastar* pineapple tarts) & Mbak Sari (delivered spiced cinnamon loaf) warmly in living room with barley tea and spare cookies before clearing dusk. Ch 23 Yuuki bumped a cobalt glass bauble (swept cleanly); Yuusei & Yuume ran `Rp 185,000` last-minute mart run (heavy cream, roasting foil, AA batteries, glue); Yuunagi/sisters forced stressed Yuuka to rest; smart lighting test passed 100% cleanly at 17:45. Ch 24 Christmas Eve feast, music, full 12-way secret gift exchange completed cleanly (`Yuuna->Yuuri` bedside caddy, `Yuuri->Yuunagi` fern gardening apron, `Yuuka->Yuusei` flask+sleep pass, `Yuusei->Yuuki` weighted blanket+Sunday pass, `Yuuki->Yuuka` chore script+chocolate+shawl, `Yuume->Yuura` neon knit headband+socks, `Yuura->Yuumi` ceramic saucer+napkins, `Yuumi->Yuuna` leather tool roll, `Yuuko->Yuume` barcode receipt scanner, `Yuunagi->Yuuko` glass moss terrarium, `Yuusha->Yuurei` brass bookmark+matcha, `Yuurei->Yuusha` leather bass strap+15k debt slip), Yve's braided tug rope & silver nameplate collar tag, and Yuurei's 2026 Household Memory Ledger + matte-gold ear clip for Member 13 L.A.N.G.L.E.Y.
+- **Batch 7 (Ch 25–28):** Complete (`Dec 25–28, 2026`).
+  - *State:* Ch 25 slow Christmas morning (Yuusei slept 10+ hours with sleep mask; sisters tested all Ch 24 gifts across floors; Yve wore his silver nameplate collar tag and carried braided rope; L.A.N.G.L.E.Y. wore her gold ear clip). Ch 26 sorted recyclable kraft paper & ironed ribbons; Yuura cooked pulled-chicken noodle soup & potato cakes from leftovers; final post-Christmas spend confirmed at `Rp 3,420,000` (`Rp 1,080,000` remaining for New Year). Ch 27 quiet Sunday solo hobbies; Yuuri reassured Yuuko warmly beside her desk moss terrarium. Ch 28 New Year planning (charcoal patio corn & skewers 19:00–22:00, indoor curtain comfort zone for Yve at 23:30, 5th-floor terrace midnight viewing, quiet nod toward Yuuko's Jan 20 birthday ahead).
+- **Batch 8 (Ch 29–32):** Complete (`Dec 29, 2026 – Jan 1, 2027`).
+  - *State:* Ch 29 final shopping run at Pasar Segar & wholesale mart (`Rp 890,000` food/cider/noodles + `Rp 30,000` sparklers/cones = `Rp 920,000`), closing the `Rp 4,500,000` shared December pool with `Rp 160,000` surplus under cap! Ch 30 full-house year-end *osoji* cleanup; Yuumi & Yuuna shared warm honest mentor/mentee moment on Floor 2 landing; Yuuki cleared desk mugs & chip bags ahead of inspection; tree left up through Jan 1. Ch 31 NYE charcoal corn & chicken skewers in garden (18:30), warm soba noodles (21:30), Yve kept calm indoors under charcoal blanket & soft acoustic bass at 23:15, eight sisters lit sparklers on 5th-floor terrace at midnight synced with L.A.N.G.L.E.Y. Ch 32 quiet Jan 1 sunrise breakfast (miso soup, tamagoyaki, mango), *2026 Memory Ledger* shelved in living room, L.A.N.G.L.E.Y. opens *2027_JANUARY* folder, Yuuka hangs 2027 wall calendar while Yuuko points ahead to Jan 20.
+
+---
+
+## Continuity Handoff Notes for Future January 2027 Installment
+
+- **Tree & Holiday Pack-Up:** Scheduled for the afternoon of **Saturday, January 2, 2027** (Yuuna & Yuumi agreed in Ch 32 to coil LEDs neatly, wrap the 9 remaining glass baubles after cobalt bauble #10 broke Dec 23, and pack Tubs 1–4 cleanly back into Basement B1).
+- **House Finances:** Shared December pool closed `Rp 160,000` under cap; Yuusha stayed completely sober from Dec 7 onward, cleared 15,000 Yen off her Black Book debt on Dec 24, and kept her clean busking momentum.
+- **Persistent Objects & Gifts in Active Use:**
+  - Yuuri's oak bedside caddy (pale pink lining) beside her bed; Yuuna's black/red leather tool roll in Basement B1; Yuuko's emerald desk moss terrarium on Floor 3; Yuume's pocket barcode scanner; Yuura's neon-yellow knit headband & grip socks; Yuumi's glazed ceramic tea saucer & napkins; Yuusei's insulated stainless coffee flask & sleep mask; Yuuki's heavy charcoal weighted blanket; Yuusha's braided leather bass strap & brass picks; Yuurei's brass crane bookmark, Uji matcha, and the bound *Yuu Household - 2026* Memory Ledger on the living-room shelf; Yuunagi's waterproof fern-embroidered gardening apron; L.A.N.G.L.E.Y.'s subtle matte-gold ear rim accent + *Member 13* ledger page; Yve's braided cotton tug rope, liver treats, red-green bandana, and engraved silver collar nameplate.
+- **Upcoming Calendar Hooks:**
+  - **Jan 2, 2027:** Sprinkler script Zone 3 resumes normal timer unless adjusted; tree pack-up day.
+  - **Wednesday, January 20, 2027:** Yuuko's 22nd birthday (explicitly spotted on the new wall calendar in Ch 32).
