@@ -1,0 +1,1718 @@
+{
+  "map": {
+    "title": "Alderwick, Hogsmeade & Hogwarts Grounds",
+    "subtitle": "Homes, village shops, classrooms, and castle grounds visited up to your current chapter.",
+    "terrainPaths": [
+      {
+        "d": "M 4 72 L 96 72",
+        "kind": "border"
+      },
+      {
+        "d": "M 8 6 Q 28 3 58 6 L 74 12 L 74 44 Q 44 47 8 44 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 77 5 Q 89 4 95 10 L 95 28 Q 82 28 77 18 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 62 38 Q 78 34 94 42 Q 95 54 76 54 Q 62 51 62 38 Z",
+        "kind": "water"
+      },
+      {
+        "d": "M 6 76 L 94 76 L 94 92 L 6 92 Z",
+        "kind": "border"
+      },
+      {
+        "d": "M 14 84 L 33 84 L 54 84 C 68 84 77 84 86 84",
+        "kind": "current"
+      }
+    ],
+    "locations": [
+      {
+        "id": "alderwick-house",
+        "name": "Alderwick House",
+        "x": 14,
+        "y": 84,
+        "unlockChapter": 1,
+        "kind": "port",
+        "faction": "Dorset Coast",
+        "summary": "Five-story coastal house where Cinder drops a wet Daily Prophet bearing Sirius Black's mugshot and Mrs Pritchard brings thirteen trustee-stamped Hogsmeade slips.",
+        "updates": [
+          {
+            "chapter": 8,
+            "summary": "Receives a blue shortbread cake tin and thirteen ribbon-tied letters from Hogwarts over Christmas while all thirteen sisters stay safe at school."
+          },
+          {
+            "chapter": 18,
+            "summary": "Thirteen fourteen-year-old sisters cheer World Cup wireless broadcasts before blackened Daily Prophet extras and fourth-year dress-robe lists arrive by sea wind."
+          }
+        ]
+      },
+      {
+        "id": "diagon-alley",
+        "name": "Diagon Alley",
+        "x": 33,
+        "y": 84,
+        "unlockChapter": 1,
+        "kind": "port",
+        "faction": "Wizarding London",
+        "summary": "Patrolled by plum-cloaked Aurors as Yuumi inspects decent second-hand heavy wool robes with Yuume and five girls wrestle snapping Monster Books of Monsters.",
+        "updates": [
+          {
+            "chapter": 18,
+            "summary": "Quiet half-latched shutters greet the girls on August 28 as they gather fourth-year scales and quires after World Cup attacks shake the street."
+          }
+        ]
+      },
+      {
+        "id": "kings-cross",
+        "name": "King's Cross Station",
+        "x": 54,
+        "y": 84,
+        "unlockChapter": 1,
+        "kind": "port",
+        "faction": "London Terminal",
+        "summary": "Rain-swept brick barrier where thirteen taller third-years heave strapped trunks and belted Monster Books onto the scarlet Express.",
+        "updates": [
+          {
+            "chapter": 17,
+            "summary": "Sunny June 17 exit where thirteen steadier girls step past London crowds ready for coastal summer."
+          }
+        ]
+      },
+      {
+        "id": "hogsmeade-station",
+        "name": "Hogsmeade Station",
+        "x": 86,
+        "y": 84,
+        "unlockChapter": 1,
+        "kind": "port",
+        "faction": "Highland Line",
+        "summary": "Storm-lashed Highland platform where drenched carriages rattle uphill past two tall hooded Dementors guarding the wrought-iron gates.",
+        "updates": [
+          {
+            "chapter": 14,
+            "summary": "Rainy morning departure route as Professor Lupin carries his scarred trunk calmly down the lane after resigning."
+          },
+          {
+            "chapter": 17,
+            "summary": "Soft summer rain specks the platform glass as classmates trade farewells, puzzle magazines, and autumn broom wagers."
+          }
+        ]
+      },
+      {
+        "id": "great-hall",
+        "name": "The Great Hall",
+        "x": 42,
+        "y": 34,
+        "unlockChapter": 2,
+        "kind": "capital",
+        "faction": "Hogwarts Castle",
+        "lockedLabel": "Candlelit High Hall",
+        "summary": "Frog-choir rafters greet shaken students as Dumbledore warns nobody may fool the Dementors stationed around castle walls and welcomes Lupin and Hagrid.",
+        "updates": [
+          {
+            "chapter": 6,
+            "summary": "Cleared of benches on Halloween night to hold hundreds of purple sleeping bags across all four Houses while Dumbledore and Snape patrol."
+          },
+          {
+            "chapter": 14,
+            "summary": "Tuesday breakfast benches erupt into shock whispers when news spreads that Professor Lupin is a werewolf."
+          },
+          {
+            "chapter": 15,
+            "summary": "Six barn owls drop Harry Potter's sleek red-wrapped Firebolt across the Gryffindor table during sunlit Sunday lunch."
+          },
+          {
+            "chapter": 16,
+            "summary": "Cheerful Leaving Feast closes a frightening school year under golden house banners."
+          }
+        ]
+      },
+      {
+        "id": "hufflepuff-basement",
+        "name": "Hufflepuff Basement",
+        "x": 16,
+        "y": 38,
+        "unlockChapter": 2,
+        "kind": "landmark",
+        "faction": "Hufflepuff House",
+        "lockedLabel": "Kitchen Barrel Cellar",
+        "summary": "Warm honey-lit cellar where chamomile mugs and Bea Holloway's quiet drum beats soothe shaken nerves after Express frost.",
+        "updates": [
+          {
+            "chapter": 3,
+            "summary": "Yuuri, Tamsin, and Yuunagi celebrate Yuuri facing down her wardrobe fear with dancing daisies."
+          },
+          {
+            "chapter": 12,
+            "summary": "Garden steps chill by twenty degrees at five-thirty on June 6 beneath a pale rising full moon."
+          }
+        ]
+      },
+      {
+        "id": "slytherin-dungeons",
+        "name": "Slytherin Dungeons",
+        "x": 64,
+        "y": 52,
+        "unlockChapter": 2,
+        "kind": "landmark",
+        "faction": "Slytherin House",
+        "lockedLabel": "Deep Lake Chambers",
+        "summary": "Cold green-lit underwater hall where Caspian and Yuuki drop dry humor beneath damp chill after the train halt.",
+        "updates": [
+          {
+            "chapter": 3,
+            "summary": "Sisters celebrate Yuurei turning fourteen on September 9 with ledger straps, emerald cloth wrap, and a carved wooden piggy button."
+          },
+          {
+            "chapter": 11,
+            "summary": "Caspian sets a dark oak chess pawn beside Yuumi's birch runes while Imogen nods civilly across the rug."
+          },
+          {
+            "chapter": 13,
+            "summary": "Heavy lake-surface frost dims underwater leaded glass as hundreds of Dementors sweep outside on June 6."
+          }
+        ]
+      },
+      {
+        "id": "dada-classroom",
+        "name": "Defense Classroom",
+        "x": 54,
+        "y": 24,
+        "unlockChapter": 3,
+        "kind": "landmark",
+        "faction": "Hogwarts Castle",
+        "lockedLabel": "Upper Stone Classroom",
+        "summary": "Cleared of wooden desks so Professor Lupin can teach Riddikulus beside a spinning brass jazz gramophone and rattling wardrobe.",
+        "updates": [
+          {
+            "chapter": 9,
+            "summary": "Outside his office door, Yuuri leaves an unsigned brown paper bag of six spiced ginger biscuits atop Lupin's wooden marking tray."
+          },
+          {
+            "chapter": 14,
+            "summary": "Lupin neatly folds that empty February paper bag beside his teapot while buckling his scarred trunk on June 7."
+          }
+        ]
+      },
+      {
+        "id": "forest-paddock",
+        "name": "Forest Edge Paddock",
+        "x": 34,
+        "y": 56,
+        "unlockChapter": 4,
+        "kind": "landmark",
+        "faction": "Castle Grounds",
+        "lockedLabel": "Forest Edge Field",
+        "summary": "Meadow beside Hagrid's chimney where five girls stroke furry textbooks, admire Buckbeak flying with Harry, and watch Draco Malfoy break paddock rules.",
+        "updates": [
+          {
+            "chapter": 10,
+            "summary": "Yuunagi, Yuuri, and Oliver weed bitter nettles quietly beside Hagrid's pumpkins after the execution verdict arrives."
+          },
+          {
+            "chapter": 12,
+            "summary": "Seen from high castle windows at 5:00 PM on June 6 as Fudge, Dumbledore, and Macnair walk toward Hagrid's pumpkins and one dull axe thud echoes uphill."
+          },
+          {
+            "chapter": 15,
+            "summary": "Hagrid whistles merrily again around June 11 amid baffling rumors that Buckbeak slipped clean off his chain alive."
+          }
+        ]
+      },
+      {
+        "id": "north-tower-attic",
+        "name": "North Tower Attic",
+        "x": 24,
+        "y": 12,
+        "unlockChapter": 4,
+        "kind": "landmark",
+        "faction": "Hogwarts Castle",
+        "lockedLabel": "Incense High Tower",
+        "summary": "Steam-choked velvet Divination room where Yuuki claims a warm pouf, Yuura sees crooked dogs, and Yuuko pulls out graph paper to audit tea leaves.",
+        "updates": [
+          {
+            "chapter": 15,
+            "summary": "Yuuko survives June finals and vows firmly to drop tea-leaf guesswork in fourth year."
+          }
+        ]
+      },
+      {
+        "id": "arithmancy-runes-wing",
+        "name": "Arithmancy & Runes Wing",
+        "x": 68,
+        "y": 18,
+        "unlockChapter": 4,
+        "kind": "landmark",
+        "faction": "Hogwarts Castle",
+        "lockedLabel": "Third-Floor Study Wing",
+        "summary": "Sunlit third-floor classrooms where Professor Vector and Professor Babbling reward crisp numerical charts and tidy rune translations.",
+        "updates": [
+          {
+            "chapter": 9,
+            "summary": "Yuusei pushes extra study margins here until Yuuka and Priya intervene with strict sleep limits."
+          },
+          {
+            "chapter": 15,
+            "summary": "All six Arithmancy sisters and five Runes sisters finish June third-year examinations cleanly."
+          }
+        ]
+      },
+      {
+        "id": "hogsmeade-village",
+        "name": "Hogsmeade High Street",
+        "x": 84,
+        "y": 14,
+        "unlockChapter": 5,
+        "kind": "port",
+        "faction": "Wizarding Village",
+        "lockedLabel": "Snowy Market Street",
+        "summary": "First crisp Hogsmeade outing across Honeydukes, Zonko's percussion gourds, and warm spiced tea inside Madam Rosmerta's Three Broomsticks.",
+        "updates": [
+          {
+            "chapter": 8,
+            "summary": "Snowball duels erupt behind Honeydukes while Langley drops cynical armor with Alistair and Priya before stepping aside for Minister Fudge outside the pub porch."
+          }
+        ]
+      },
+      {
+        "id": "shrieking-shack-hill",
+        "name": "Shrieking Shack Fence",
+        "x": 92,
+        "y": 8,
+        "unlockChapter": 5,
+        "kind": "reef",
+        "faction": "Hogsmeade Edge",
+        "lockedLabel": "Boarded Hilltop House",
+        "summary": "Frost-rimed wooden fence overlooking a dark boarded cottage and crooked attic shutter high above Hogsmeade's snow-covered lanes."
+      },
+      {
+        "id": "gryffindor-landing",
+        "name": "Gryffindor Landing",
+        "x": 38,
+        "y": 14,
+        "unlockChapter": 6,
+        "kind": "landmark",
+        "faction": "Gryffindor House",
+        "lockedLabel": "Seventh-Floor Portrait Hall",
+        "summary": "Seventh-floor alcove where jagged Halloween claw slashes empty the Fat Lady frame before noisy Sir Cadogan swings in on Monday morning.",
+        "updates": [
+          {
+            "chapter": 11,
+            "summary": "Sir Cadogan is sacked after an alleged intruder breach and towering security trolls guard the restored Fat Lady portrait."
+          }
+        ]
+      },
+      {
+        "id": "quidditch-pitch",
+        "name": "Quidditch Pitch & Willow",
+        "x": 15,
+        "y": 58,
+        "unlockChapter": 7,
+        "kind": "landmark",
+        "faction": "Castle Grounds",
+        "lockedLabel": "Storm-Swept Stadium",
+        "summary": "Gale-torn stands where Dementors plunge from black thunderclouds, Dumbledore catches Harry with Arresto Momentum, and the Whomping Willow shatters his Nimbus.",
+        "updates": [
+          {
+            "chapter": 11,
+            "summary": "Outside the broom shed in April drizzle, fourth-year Slytherin Rowan Fawley teases Yuume's mended gloves and hands her his beeswax tin."
+          },
+          {
+            "chapter": 15,
+            "summary": "Sunny June grass welcomes Harry's breathtaking first test flight aboard his sleek new Firebolt."
+          }
+        ]
+      },
+      {
+        "id": "ravenclaw-tower",
+        "name": "Ravenclaw Tower",
+        "x": 14,
+        "y": 18,
+        "unlockChapter": 8,
+        "kind": "landmark",
+        "faction": "Ravenclaw House",
+        "lockedLabel": "West Turret Quarters",
+        "summary": "Warm blue-and-bronze hearth where all thirteen sisters tie holiday notes onto Cinder for Dorset on Christmas Eve.",
+        "updates": [
+          {
+            "chapter": 9,
+            "summary": "Yuuka and Priya confiscate Yuusei's midnight flashcards and pull N.E.W.T. Patronus notes over tea."
+          },
+          {
+            "chapter": 13,
+            "summary": "From the west parapet on June 6, Langley grips Alistair's sleeve while hundreds of Dementors swarm the lake before blinding silver light bursts below."
+          },
+          {
+            "chapter": 15,
+            "summary": "Yuuko draws and abandons a broken June 6 timeline diagram beside Yuurei's closed ledger."
+          }
+        ]
+      },
+      {
+        "id": "clock-tower-courtyard",
+        "name": "Clock Tower Courtyard",
+        "x": 52,
+        "y": 40,
+        "unlockChapter": 10,
+        "kind": "landmark",
+        "faction": "Hogwarts Castle",
+        "lockedLabel": "Fountain Stone Yard",
+        "summary": "Fountain steps where Yuunagi stops Yuuna's fists and silences Draco Malfoy's smug boasts with ice-cold calm.",
+        "updates": [
+          {
+            "chapter": 11,
+            "summary": "Beneath the heavy brass pendulum, Yuurei logs shifting troll-guard rumors like rain gauges inside her black ledger."
+          },
+          {
+            "chapter": 12,
+            "summary": "High arched corridor windows above the yard give horrified Hufflepuffs an unobstructed view down toward the standing stones at five o'clock."
+          }
+        ]
+      },
+      {
+        "id": "black-lake-shore",
+        "name": "Black Lake Shore",
+        "x": 84,
+        "y": 46,
+        "unlockChapter": 13,
+        "kind": "sea",
+        "faction": "Castle Grounds",
+        "lockedLabel": "Dark Lakeshore Bank",
+        "summary": "Midnight ice rimmed the dark bank on June 6 as hundreds of Dementors descended before an unseen dazzling Patronus flash scattered them skyward.",
+        "updates": [
+          {
+            "chapter": 16,
+            "summary": "Bright June 15 clover and willow shade host all thirteen sisters on two Alderwick quilts with strawberries and Bea's maple lute."
+          }
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "route-alderwick-diagon",
+        "from": "alderwick-house",
+        "to": "diagon-alley",
+        "label": "August Supply Trip",
+        "dashed": true,
+        "unlockChapter": 1
+      },
+      {
+        "id": "route-diagon-kings",
+        "from": "diagon-alley",
+        "to": "kings-cross",
+        "label": "Morning Coach",
+        "dashed": true,
+        "unlockChapter": 1
+      },
+      {
+        "id": "route-express",
+        "from": "kings-cross",
+        "to": "hogsmeade-station",
+        "label": "Hogwarts Express",
+        "dashed": false,
+        "unlockChapter": 1
+      },
+      {
+        "id": "route-carriages",
+        "from": "hogsmeade-station",
+        "to": "great-hall",
+        "label": "Rainy Carriages",
+        "dashed": true,
+        "unlockChapter": 2
+      },
+      {
+        "id": "route-hufflepuff",
+        "from": "great-hall",
+        "to": "hufflepuff-basement",
+        "label": "Kitchen Steps",
+        "dashed": true,
+        "unlockChapter": 2
+      },
+      {
+        "id": "route-slytherin",
+        "from": "great-hall",
+        "to": "slytherin-dungeons",
+        "label": "Dungeon Descent",
+        "dashed": true,
+        "unlockChapter": 2
+      },
+      {
+        "id": "route-dada",
+        "from": "great-hall",
+        "to": "dada-classroom",
+        "label": "Defense Corridor",
+        "dashed": true,
+        "unlockChapter": 3
+      },
+      {
+        "id": "route-paddock",
+        "from": "hufflepuff-basement",
+        "to": "forest-paddock",
+        "label": "Slope Path",
+        "dashed": false,
+        "unlockChapter": 4
+      },
+      {
+        "id": "route-north-tower",
+        "from": "great-hall",
+        "to": "north-tower-attic",
+        "label": "Silver Ladder",
+        "dashed": true,
+        "unlockChapter": 4
+      },
+      {
+        "id": "route-arithmancy",
+        "from": "dada-classroom",
+        "to": "arithmancy-runes-wing",
+        "label": "Elective Wing",
+        "dashed": false,
+        "unlockChapter": 4
+      },
+      {
+        "id": "route-hogsmeade-lane",
+        "from": "arithmancy-runes-wing",
+        "to": "hogsmeade-village",
+        "label": "Signed Gate Lane",
+        "dashed": false,
+        "unlockChapter": 5
+      },
+      {
+        "id": "route-shrieking-shack",
+        "from": "hogsmeade-village",
+        "to": "shrieking-shack-hill",
+        "label": "Snowy Hill",
+        "dashed": true,
+        "unlockChapter": 5
+      },
+      {
+        "id": "route-gryffindor",
+        "from": "great-hall",
+        "to": "gryffindor-landing",
+        "label": "Seventh Floor",
+        "dashed": true,
+        "unlockChapter": 6
+      },
+      {
+        "id": "route-pitch",
+        "from": "hufflepuff-basement",
+        "to": "quidditch-pitch",
+        "label": "Storm Walk",
+        "dashed": false,
+        "unlockChapter": 7
+      },
+      {
+        "id": "route-ravenclaw",
+        "from": "gryffindor-landing",
+        "to": "ravenclaw-tower",
+        "label": "West Stairs",
+        "dashed": true,
+        "unlockChapter": 8
+      },
+      {
+        "id": "route-clock-courtyard",
+        "from": "great-hall",
+        "to": "clock-tower-courtyard",
+        "label": "Covered Passage",
+        "dashed": false,
+        "unlockChapter": 10
+      },
+      {
+        "id": "route-black-lake",
+        "from": "slytherin-dungeons",
+        "to": "black-lake-shore",
+        "label": "Shoreline Mist",
+        "dashed": true,
+        "unlockChapter": 13
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "yuuka",
+      "name": "Yuuka",
+      "role": "Ravenclaw Third-Year",
+      "faction": "Ravenclaw",
+      "accentIndex": 4,
+      "x": 66,
+      "y": 10,
+      "unlockChapter": 1,
+      "summary": "Organized thirteen-year-old anchor tracking Sirius Black headlines, shared second-hand wool coats, and Arithmancy/Ancient Runes study pairs.",
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "Turns fourteen on October 24 and pulls her Halloween sleeping bag directly beside anxious Yuuri on the Great Hall flagstones."
+        },
+        {
+          "chapter": 9,
+          "summary": "Researches N.E.W.T. Patronus books for curiosity while rescuing Yuusei from midnight flashcard exhaustion."
+        },
+        {
+          "chapter": 14,
+          "summary": "Steadies Yuuna and Yuusei calmly on the entrance steps as Lupin walks down toward Hogsmeade Station."
+        },
+        {
+          "chapter": 18,
+          "summary": "Folds the blackened World Cup Daily Prophet beneath her new fourth-year supply parchment listing formal dress robes."
+        }
+      ]
+    },
+    {
+      "id": "yuuri",
+      "name": "Yuuri",
+      "role": "Hufflepuff Third-Year",
+      "faction": "Hufflepuff",
+      "accentIndex": 2,
+      "x": 22,
+      "y": 46,
+      "unlockChapter": 1,
+      "summary": "Gentle thirteen-year-old carrying her yellow ribbon, rosemary notebook, and Oliver's pressed harebell into Care of Magical Creatures.",
+      "updates": [
+        {
+          "chapter": 2,
+          "summary": "Shaken deeply by Dementor cold on the Express until Yuunagi's four-count breathing steadies her hands."
+        },
+        {
+          "chapter": 3,
+          "summary": "Turns an empty dark room Boggart into sunlit dancing yellow daisies with quiet courage."
+        },
+        {
+          "chapter": 9,
+          "summary": "Secretly bakes and leaves six spiced ginger biscuits in an unsigned brown paper bag atop tired Professor Lupin's marking tray."
+        },
+        {
+          "chapter": 12,
+          "summary": "Turns fourteen on May 8, weeps against Yuunagi's shoulder at the 5:00 PM axe thud, and speaks up calmly for Yuura by June."
+        },
+        {
+          "chapter": 17,
+          "summary": "Smiles easily trading Devon summer mailing slips with Oliver Finch on the return train."
+        }
+      ]
+    },
+    {
+      "id": "yuuna",
+      "name": "Yuuna",
+      "role": "Gryffindor Third-Year",
+      "faction": "Gryffindor",
+      "accentIndex": 0,
+      "x": 10,
+      "y": 10,
+      "unlockChapter": 1,
+      "summary": "Blunt, loyal thirteen-year-old enrolled in Care of Magical Creatures and Muggle Studies, nursing a cuff bite from a snapping Monster Book.",
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "Stands near the slashed Fat Lady portrait, trades Honeydukes fudge across sleeping-bag rows, and clashes loudly with Sir Cadogan."
+        },
+        {
+          "chapter": 10,
+          "summary": "Turns fourteen on March 12 and learns beside the fountain that Yuunagi's quiet steadiness hits harder than swinging fists."
+        },
+        {
+          "chapter": 14,
+          "summary": "Accepts Lupin's quiet counsel against fear without shouting and brings his gratitude straight back to Yuuri."
+        },
+        {
+          "chapter": 18,
+          "summary": "Waves Maeve's clover flag through World Cup broadcasts before sobering beside the Dark Mark front page."
+        }
+      ]
+    },
+    {
+      "id": "yuura",
+      "name": "Yuura",
+      "role": "Gryffindor Third-Year",
+      "faction": "Gryffindor",
+      "accentIndex": 1,
+      "x": 22,
+      "y": 10,
+      "unlockChapter": 1,
+      "summary": "Energetic thirteen-year-old taking Care of Magical Creatures and Divination alongside Maeve and Cal.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Finds scruffy terrier dogs in her wet Divination tea leaves and watches Buckbeak soar above the paddock."
+        },
+        {
+          "chapter": 8,
+          "summary": "Leads snowball ambushes behind Honeydukes while dodging Sir Cadogan's nonsense passwords."
+        },
+        {
+          "chapter": 16,
+          "summary": "Turns fourteen on June 1, spreads Alderwick blankets beside the willow, and passes Divination on lucky rabbit guesses."
+        }
+      ]
+    },
+    {
+      "id": "yuusei",
+      "name": "Yuusei",
+      "role": "Ravenclaw Third-Year",
+      "faction": "Ravenclaw",
+      "accentIndex": 5,
+      "x": 79,
+      "y": 10,
+      "unlockChapter": 1,
+      "summary": "Driven thirteen-year-old keeping her blue leather flashcard sleeve ready for Arithmancy and Ancient Runes.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "Wraps notebooks in kitchen oilcloth and keeps steady watch through freezing storm rain at Quidditch."
+        },
+        {
+          "chapter": 9,
+          "summary": "Overloads her January 5:45 AM timetable until Yuuka and Priya pull her flashcards away for rest."
+        },
+        {
+          "chapter": 14,
+          "summary": "Turns fourteen on March 21, paces June exams sensibly without burning out, and steadies Yuuna on the stone stairs."
+        }
+      ]
+    },
+    {
+      "id": "yuuko",
+      "name": "Yuuko",
+      "role": "Ravenclaw Third-Year",
+      "faction": "Ravenclaw",
+      "accentIndex": 3,
+      "x": 66,
+      "y": 22,
+      "unlockChapter": 1,
+      "summary": "Analytical thirteen-year-old joining Arithmancy alongside Divination specifically to test tea-leaf prophecy against math.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Pulls Alistair's stitched notebook and 36-square graph paper out inside Trelawney's incense attic for a statistical audit."
+        },
+        {
+          "chapter": 9,
+          "summary": "Turns fourteen on January 20 and explores seventh-year Patronus charm theory with Yuuka over library tea."
+        },
+        {
+          "chapter": 15,
+          "summary": "Builds a broken June 6 timeline diagram and learns calmly with Yuurei that logic cannot unlock every adult secret, vowing to drop Divination."
+        }
+      ]
+    },
+    {
+      "id": "langley",
+      "name": "Langley Verina",
+      "role": "Ravenclaw Third-Year",
+      "faction": "Ravenclaw",
+      "accentIndex": 7,
+      "x": 91,
+      "y": 10,
+      "unlockChapter": 1,
+      "summary": "Deadpan thirteen-year-old carrying Alistair's brass book clips into Arithmancy and Ancient Runes.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Turns fourteen on November 14 and drops every sarcastic bracket for an entire warm afternoon with Alistair and Priya over Hogsmeade cider."
+        },
+        {
+          "chapter": 13,
+          "summary": "Grips Alistair's sleeve openly in fear as midnight Dementors darken the Black Lake below Ravenclaw's parapet."
+        },
+        {
+          "chapter": 16,
+          "summary": "Sits comfortably inside the lakeside quilt circle alongside her sisters instead of watching from two paces out."
+        }
+      ]
+    },
+    {
+      "id": "yuusha",
+      "name": "Yuusha",
+      "role": "Hufflepuff Third-Year",
+      "faction": "Hufflepuff",
+      "accentIndex": 2,
+      "x": 34,
+      "y": 46,
+      "unlockChapter": 1,
+      "summary": "Newly thirteen since July 23 over Tamsin's plain raspberry jam sponge recipe, hauling a belted Monster Book and eager for Tuesday cellar music.",
+      "updates": [
+        {
+          "chapter": 5,
+          "summary": "Tests absurd brass-spring Singing Rattle-Gourds inside Zonko's with Bea Holloway."
+        },
+        {
+          "chapter": 12,
+          "summary": "Stands stunned without a joke left as Macnair's axe falls at 5:00 PM."
+        },
+        {
+          "chapter": 16,
+          "summary": "Plays warm dusk chords on Bea's borrowed maple lute under the willow, shedding September's hidden knot."
+        },
+        {
+          "chapter": 18,
+          "summary": "Turns fourteen on July 23, bringing all thirteen girls to age fourteen together ahead of World Cup drums and Dark Mark shock."
+        }
+      ]
+    },
+    {
+      "id": "yuunagi",
+      "name": "Yuunagi",
+      "role": "Hufflepuff Third-Year",
+      "faction": "Hufflepuff",
+      "accentIndex": 6,
+      "x": 10,
+      "y": 46,
+      "unlockChapter": 1,
+      "summary": "Warm, calm thirteen-year-old enrolled in Care of Magical Creatures who anchors Yuuri's panic with steady four-count breaths.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "Shields shivering younger Hufflepuffs across iced Quidditch stairs during the November storm."
+        },
+        {
+          "chapter": 10,
+          "summary": "Halts Yuuna's fists with two fingers and drives Draco Malfoy backward down the courtyard with chillingly quiet words."
+        },
+        {
+          "chapter": 11,
+          "summary": "Turns fourteen on April 22 over chipped rosemary tea and Alistair's cotton herb sheets before May and June shadows gather."
+        }
+      ]
+    },
+    {
+      "id": "yuuki",
+      "name": "Yuuki",
+      "role": "Slytherin Third-Year",
+      "faction": "Slytherin",
+      "accentIndex": 7,
+      "x": 66,
+      "y": 60,
+      "unlockChapter": 1,
+      "summary": "Sleepy thirteen-year-old entering Divination purely for crimson velvet poufs far from damp dungeons.",
+      "updates": [
+        {
+          "chapter": 2,
+          "summary": "Shares silent express frost terror tucked beneath Caspian's heavy wool outer cloak."
+        },
+        {
+          "chapter": 13,
+          "summary": "Turns fourteen on November 30 and keeps watch in winter wool beside frosted underwater dungeon panes on June 6."
+        },
+        {
+          "chapter": 17,
+          "summary": "Receives a 200-grid Muggle puzzle book from Caspian for August afternoons."
+        }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "name": "Yuumi",
+      "role": "Slytherin Third-Year",
+      "faction": "Slytherin",
+      "accentIndex": 3,
+      "x": 79,
+      "y": 46,
+      "unlockChapter": 1,
+      "summary": "Perfectionist thirteen-year-old keeping her June promise by choosing clean heavy second-hand wool robes beside Yuume.",
+      "updates": [
+        {
+          "chapter": 5,
+          "summary": "Turns fourteen on September 23 and shares cinnamon tea beside frosted Three Broomsticks glass with Yuurei and Imogen."
+        },
+        {
+          "chapter": 11,
+          "summary": "Snaps over an imperfect birch rune strip until Caspian's oak chess pawn and Imogen's nod remind her nobody grades margins during a lockdown."
+        },
+        {
+          "chapter": 17,
+          "summary": "Watches Yuume fire back at Rowan Fawley with a quiet amused smirk on the Express."
+        }
+      ]
+    },
+    {
+      "id": "yuume",
+      "name": "Yuume",
+      "role": "Slytherin Third-Year",
+      "faction": "Slytherin",
+      "accentIndex": 0,
+      "x": 91,
+      "y": 46,
+      "unlockChapter": 1,
+      "summary": "Frugal thirteen-year-old strapping five snapping Monster Books with recycled trunk belts and starting Muggle Studies.",
+      "updates": [
+        {
+          "chapter": 3,
+          "summary": "Transforms a sneering Alderwick debt-collector Boggart into a bouncing bright-pink porcelain piggy bank."
+        },
+        {
+          "chapter": 5,
+          "summary": "Audits Honeydukes candy per ounce and slips two peppermints secretly up to Harry Potter."
+        },
+        {
+          "chapter": 11,
+          "summary": "Celebrates turning fourteen on Tuesday March 1 and clashes flusteredly with fourth-year Rowan Fawley over her green-stitched gloves and his saddle beeswax tin."
+        },
+        {
+          "chapter": 17,
+          "summary": "Laughs openly on June grass without tough armor and matches Rowan's autumn broom challenge grin for grin."
+        }
+      ]
+    },
+    {
+      "id": "yuurei",
+      "name": "Yuurei",
+      "role": "Slytherin Third-Year",
+      "faction": "Slytherin",
+      "accentIndex": 5,
+      "x": 66,
+      "y": 46,
+      "unlockChapter": 1,
+      "summary": "Poised thirteen-year-old guarding thirteen stamped Hogsmeade slips inside her slim waxed folder.",
+      "updates": [
+        {
+          "chapter": 3,
+          "summary": "Turns fourteen first on September 9, fitting Yuume's carved wooden piggy button cleanly over her black ledger clasp."
+        },
+        {
+          "chapter": 11,
+          "summary": "Tracks shifting spring troll-guard rumors like rain gauges while warning Yuumi of June's looming deadline."
+        },
+        {
+          "chapter": 15,
+          "summary": "Helps Yuuko accept unanswered adult secrets without mockery and closes the year beside sunlit cheering."
+        }
+      ]
+    },
+    {
+      "id": "mrs-pritchard",
+      "name": "Mrs Pritchard",
+      "role": "Alderwick Caretaker",
+      "faction": "Dorset Coast",
+      "accentIndex": 1,
+      "x": 14,
+      "y": 88,
+      "unlockChapter": 1,
+      "summary": "Reliable Dorset neighbor delivering trustee-stamped Hogsmeade slips, fresh oatcakes, and Muggle radio news of Sirius Black.",
+      "updates": [
+        {
+          "chapter": 18,
+          "summary": "Rattles her brass wireless for World Cup scores before remembering dark rumors of 1979 over the blackened Prophet."
+        }
+      ]
+    },
+    {
+      "id": "cinder",
+      "name": "Cinder",
+      "role": "Household Barn Owl",
+      "faction": "Yuu Household",
+      "accentIndex": 4,
+      "x": 28,
+      "y": 88,
+      "unlockChapter": 1,
+      "summary": "Cranky barn owl delivering wet newspapers, biting red-scarfed commuters, and flying back south for Christmas shortbread.",
+      "updates": [
+        {
+          "chapter": 18,
+          "summary": "Drops soot-smelling Dark Mark specials and later carries thirteen fourth-year dress-robe notices through sunset wind."
+        }
+      ]
+    },
+    {
+      "id": "sirius-black",
+      "name": "Sirius Black",
+      "role": "Escaped Azkaban Prisoner",
+      "faction": "Wanted Fugitive",
+      "accentIndex": 4,
+      "x": 50,
+      "y": 86,
+      "unlockChapter": 1,
+      "summary": "Gaunt screaming wizard pictured on August Daily Prophet front pages as Britain's first known prisoner to escape Azkaban.",
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "Believed to have slashed the Fat Lady portrait on Halloween night, forcing all four Houses onto the Great Hall floor."
+        },
+        {
+          "chapter": 15,
+          "summary": "Vanishes mysteriously from Flitwick's locked seventh-floor room on June 6, baffling student rumors and prompting Dementor recall."
+        }
+      ]
+    },
+    {
+      "id": "harry-potter",
+      "name": "Harry Potter",
+      "role": "Gryffindor Third-Year",
+      "faction": "Gryffindor",
+      "accentIndex": 0,
+      "x": 33,
+      "y": 14,
+      "unlockChapter": 1,
+      "summary": "Classmate whose fainting fit on the Express and missing Hogsmeade signature set hallway whispers swirling all autumn.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Bows cleanly to Buckbeak and rides out across the sunlit Black Lake in Hagrid's first lesson."
+        },
+        {
+          "chapter": 7,
+          "summary": "Plummets through storm clouds until Dumbledore catches him midair while his Nimbus 2000 splinters inside the Whomping Willow."
+        },
+        {
+          "chapter": 15,
+          "summary": "Receives a gleaming red-wrapped Firebolt by barn-owl post at Sunday lunch and soars above the sunny lawn."
+        }
+      ]
+    },
+    {
+      "id": "ron-weasley",
+      "name": "Ron Weasley",
+      "role": "Gryffindor Third-Year",
+      "faction": "Gryffindor",
+      "accentIndex": 2,
+      "x": 33,
+      "y": 24,
+      "unlockChapter": 4,
+      "summary": "Third-year Gryffindor friend of Harry whose shredded spring bed-curtains trigger Sir Cadogan's dismissal.",
+      "updates": [
+        {
+          "chapter": 11,
+          "summary": "Tells half of Gryffindor Tower he woke to find a ragged stranger standing over his curtains with a knife."
+        }
+      ]
+    },
+    {
+      "id": "hermione-granger",
+      "name": "Hermione Granger",
+      "role": "Gryffindor Third-Year",
+      "faction": "Gryffindor",
+      "accentIndex": 2,
+      "x": 43,
+      "y": 24,
+      "unlockChapter": 4,
+      "summary": "Studious Gryffindor turning up impossibly in back-to-back electives and later walking beside the stones at dusk on June 6."
+    },
+    {
+      "id": "neville-longbottom",
+      "name": "Neville Longbottom",
+      "role": "Gryffindor Third-Year",
+      "faction": "Gryffindor",
+      "accentIndex": 5,
+      "x": 38,
+      "y": 32,
+      "unlockChapter": 3,
+      "summary": "Earns cheers across the school for forcing a Snape Boggart into his grandmother's green dress, handbag, and vulture hat."
+    },
+    {
+      "id": "draco-malfoy",
+      "name": "Draco Malfoy",
+      "role": "Slytherin Third-Year",
+      "faction": "Slytherin",
+      "accentIndex": 4,
+      "x": 68,
+      "y": 74,
+      "unlockChapter": 4,
+      "summary": "Gets his right arm slashed after insulting Buckbeak and wears an exaggerated sling for weeks to milk sympathy.",
+      "updates": [
+        {
+          "chapter": 10,
+          "summary": "Boasts over Buckbeak's execution date by the fountain until Yuunagi's ice-cold quiet warning sends him stumbling backward."
+        }
+      ]
+    },
+    {
+      "id": "cal-mercer",
+      "name": "Calloway Mercer",
+      "role": "Gryffindor Third-Year",
+      "faction": "Gryffindor",
+      "accentIndex": 3,
+      "x": 10,
+      "y": 22,
+      "unlockChapter": 3,
+      "summary": "Good-humored Gryffindor sparring mate who shares Boggart gossip, snowy Shrieking Shack dares, and loyalty to Professor Lupin."
+    },
+    {
+      "id": "maeve-osullivan",
+      "name": "Maeve O'Sullivan",
+      "role": "Gryffindor Third-Year",
+      "faction": "Gryffindor",
+      "accentIndex": 6,
+      "x": 22,
+      "y": 22,
+      "unlockChapter": 3,
+      "summary": "Lively Gryffindor friend teaming up with Yuura in snowballs, elderflower picnic bottles, and Firebolt lawn cheers."
+    },
+    {
+      "id": "tamsin-abbott-crane",
+      "name": "Tamsin Abbott-Crane",
+      "role": "Hufflepuff Third-Year",
+      "faction": "Hufflepuff",
+      "accentIndex": 1,
+      "x": 22,
+      "y": 60,
+      "unlockChapter": 2,
+      "summary": "Kind baker friend supplying lemon shortbread, spiced ginger biscuit recipes, and lakeside strawberries."
+    },
+    {
+      "id": "oliver-finch",
+      "name": "Oliver Finch",
+      "role": "Hufflepuff Third-Year",
+      "faction": "Hufflepuff",
+      "accentIndex": 1,
+      "x": 10,
+      "y": 60,
+      "unlockChapter": 2,
+      "summary": "Gentle charcoal sketcher drawing Buckbeak's wing feathers, weeding Hagrid's thistles beside Yuuri, and sending a pressed dandelion leaf.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "Swaps sealed Devon summer mailing slips with a smiling Yuuri on the June 17 train."
+        }
+      ]
+    },
+    {
+      "id": "bea-holloway",
+      "name": "Beatrice Holloway",
+      "role": "Hufflepuff Third-Year",
+      "faction": "Hufflepuff",
+      "accentIndex": 5,
+      "x": 34,
+      "y": 60,
+      "unlockChapter": 2,
+      "summary": "Percussionist friend leading Tuesday cellar drum sessions and lending Yuusha her cloth-wrapped maple lute on June 15."
+    },
+    {
+      "id": "priya-patel-choudhury",
+      "name": "Priya Patel-Choudhury",
+      "role": "Ravenclaw Third-Year",
+      "faction": "Ravenclaw",
+      "accentIndex": 0,
+      "x": 79,
+      "y": 22,
+      "unlockChapter": 2,
+      "summary": "Grounded Ravenclaw roommate laughing with Langley over cider and protecting Yuusei's 10:30 PM sleep limit."
+    },
+    {
+      "id": "alistair-vance",
+      "name": "Alistair Vance",
+      "role": "Ravenclaw Third-Year",
+      "faction": "Ravenclaw",
+      "accentIndex": 7,
+      "x": 91,
+      "y": 22,
+      "unlockChapter": 4,
+      "summary": "York bookbinder's son sharing goat-glue family stories, herb-pressing sheets, and steady shoulder support with Langley on June 6.",
+      "updates": [
+        {
+          "chapter": 13,
+          "summary": "Steadies Langley's white knuckles on Ravenclaw's turret parapet during the midnight Dementor swarm."
+        }
+      ]
+    },
+    {
+      "id": "caspian-flint-vane",
+      "name": "Caspian Flint-Vane",
+      "role": "Slytherin Third-Year",
+      "faction": "Slytherin",
+      "accentIndex": 7,
+      "x": 79,
+      "y": 60,
+      "unlockChapter": 2,
+      "summary": "Calm half-blood Slytherin sharing heavy cloaks in Express frost, oak chess pawns beside Yuumi's runes, and summer puzzle magazines for Yuuki."
+    },
+    {
+      "id": "imogen-ashby",
+      "name": "Imogen Ashby",
+      "role": "Slytherin Third-Year",
+      "faction": "Slytherin",
+      "accentIndex": 6,
+      "x": 91,
+      "y": 60,
+      "unlockChapter": 2,
+      "summary": "Composed Slytherin roommate whose Year 2 truce settles into dry Three Broomsticks honey-cake respect and honest June farewells."
+    },
+    {
+      "id": "rowan-fawley",
+      "name": "Rowan Fawley",
+      "role": "Slytherin Fourth-Year",
+      "faction": "Slytherin",
+      "accentIndex": 2,
+      "x": 85,
+      "y": 74,
+      "unlockChapter": 11,
+      "summary": "Dry-humored fourth-year reserve Seeker and Potions student who teases Yuume's green-stitched gloves and hands her his saddle beeswax tin.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "Stops by Yuume's June train door to toss a cheeky broom-speed challenge ahead of autumn tryouts."
+        }
+      ]
+    },
+    {
+      "id": "professor-lupin",
+      "name": "Professor Lupin",
+      "role": "Defense Against the Dark Arts Professor",
+      "faction": "Hogwarts Staff",
+      "accentIndex": 5,
+      "x": 54,
+      "y": 24,
+      "unlockChapter": 2,
+      "summary": "Shabby tweed professor who drives off the Express Dementor, shares chocolate, and runs practical Boggart lessons with music.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Vanishes for pale three-day stretches and receives Yuuri's unsigned paper bag of spiced ginger biscuits."
+        },
+        {
+          "chapter": 14,
+          "summary": "Resigns with quiet dignity after his werewolf secret spreads, telling Yuuna never to let fear drive her before walking down to the train."
+        }
+      ]
+    },
+    {
+      "id": "dumbledore",
+      "name": "Albus Dumbledore",
+      "role": "Headmaster",
+      "faction": "Hogwarts Staff",
+      "accentIndex": 2,
+      "x": 48,
+      "y": 11,
+      "unlockChapter": 2,
+      "summary": "Warns students about Dementors at the Welcome Feast and catches Harry midair with Arresto Momentum during November's gale."
+    },
+    {
+      "id": "mcgonagall",
+      "name": "Professor McGonagall",
+      "role": "Deputy Headmistress",
+      "faction": "Hogwarts Staff",
+      "accentIndex": 4,
+      "x": 44,
+      "y": 23,
+      "unlockChapter": 2,
+      "summary": "Verifies guardian Hogsmeade slips, checks corridor safety, and slips into The Three Broomsticks with Fudge in December snow."
+    },
+    {
+      "id": "snape",
+      "name": "Professor Snape",
+      "role": "Head of Slytherin",
+      "faction": "Hogwarts Staff",
+      "accentIndex": 4,
+      "x": 56,
+      "y": 46,
+      "unlockChapter": 6,
+      "summary": "Patrols the Great Hall on Halloween night, assigns cold werewolf essays while substituting in February, and exposes Lupin's secret in June."
+    },
+    {
+      "id": "hagrid",
+      "name": "Rubeus Hagrid",
+      "role": "Care of Magical Creatures Professor",
+      "faction": "Hogwarts Staff",
+      "accentIndex": 2,
+      "x": 44,
+      "y": 46,
+      "unlockChapter": 2,
+      "summary": "Proudly launches Care of Magical Creatures with furry biting books and majestic Buckbeak before Ministry prejudice shatters spring calm.",
+      "updates": [
+        {
+          "chapter": 15,
+          "summary": "Returns cheerfully to whistling by his hut after Buckbeak vanishes alive off his chain."
+        }
+      ]
+    },
+    {
+      "id": "professor-trelawney",
+      "name": "Professor Trelawney",
+      "role": "Divination Professor",
+      "faction": "Hogwarts Staff",
+      "accentIndex": 6,
+      "x": 38,
+      "y": 60,
+      "unlockChapter": 4,
+      "summary": "Shawl-draped North Tower seer exasperated by Yuuko's statistical tea-leaf grid while gasping over the Grim in Harry's cup."
+    },
+    {
+      "id": "professor-vector",
+      "name": "Professor Vector",
+      "role": "Arithmancy Professor",
+      "faction": "Hogwarts Staff",
+      "accentIndex": 3,
+      "x": 56,
+      "y": 14,
+      "unlockChapter": 4,
+      "summary": "Brisk, fair Arithmancy teacher who rewards clean working steps and practical logic across House lines."
+    },
+    {
+      "id": "professor-babbling",
+      "name": "Professor Babbling",
+      "role": "Ancient Runes Professor",
+      "faction": "Hogwarts Staff",
+      "accentIndex": 1,
+      "x": 56,
+      "y": 34,
+      "unlockChapter": 4,
+      "summary": "Patient scholar guiding Yuuka, Yuusei, Yuumi, Langley, and Yuurei through elder glyph translations."
+    },
+    {
+      "id": "madam-rosmerta",
+      "name": "Madam Rosmerta",
+      "role": "Landlady of The Three Broomsticks",
+      "faction": "Hogsmeade Village",
+      "accentIndex": 0,
+      "x": 74,
+      "y": 28,
+      "unlockChapter": 5,
+      "summary": "Warm Hogsmeade innkeeper serving cinnamon tea, butterbeer, and spiced cider before joining Fudge's urgent December meeting."
+    },
+    {
+      "id": "cedric-diggory",
+      "name": "Cedric Diggory",
+      "role": "Hufflepuff Seeker & Captain",
+      "faction": "Hufflepuff",
+      "accentIndex": 1,
+      "x": 14,
+      "y": 72,
+      "unlockChapter": 7,
+      "summary": "Fair-minded older Hufflepuff captain who catches the Snitch during November's Dementor storm and immediately offers Gryffindor a rematch."
+    },
+    {
+      "id": "sir-cadogan",
+      "name": "Sir Cadogan",
+      "role": "Temporary Portrait Guardian",
+      "faction": "Castle Portraits",
+      "accentIndex": 5,
+      "x": 42,
+      "y": 72,
+      "unlockChapter": 6,
+      "summary": "Tiny blustering knight on a fat gray pony replacing the slashed Fat Lady with daily absurd passwords until spring's security scare gets him sacked."
+    },
+    {
+      "id": "buckbeak",
+      "name": "Buckbeak",
+      "role": "Gray Hippogriff",
+      "faction": "Castle Grounds",
+      "accentIndex": 3,
+      "x": 48,
+      "y": 58,
+      "unlockChapter": 4,
+      "summary": "Proud gray Hippogriff sentenced by Lucius Malfoy's Ministry complaint after Draco breaks rules, then rumored vanished alive on June 6."
+    },
+    {
+      "id": "cornelius-fudge",
+      "name": "Cornelius Fudge",
+      "role": "Minister for Magic",
+      "faction": "Ministry of Magic",
+      "accentIndex": 7,
+      "x": 62,
+      "y": 86,
+      "unlockChapter": 8,
+      "summary": "Lime-green-bowler Minister glimpsed entering Hogsmeade's pub in winter snow and walking past the standing stones with Macnair on June 6."
+    },
+    {
+      "id": "walden-macnair",
+      "name": "Walden Macnair",
+      "role": "Ministry Executioner",
+      "faction": "Ministry of Magic",
+      "accentIndex": 4,
+      "x": 74,
+      "y": 86,
+      "unlockChapter": 12,
+      "summary": "Hooded official carrying a heavy axe down past the standing stones to Hagrid's garden at 5:00 PM on June 6."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-yuuri-yuunagi",
+      "from": "yuuri",
+      "to": "yuunagi",
+      "label": "Four-count breathing anchor through Express frost and Boggart fear",
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 12,
+          "label": "Steadfast Hufflepuff sisters leaning together through five-o'clock grief"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuki-caspian",
+      "from": "yuuki",
+      "to": "caspian-flint-vane",
+      "label": "Shares heavy wool outer cloak and quiet trust through Express cold",
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 17,
+          "label": "Trades summer puzzle magazines and safe oak chess pawns for autumn"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuri-oliver",
+      "from": "yuuri",
+      "to": "oliver-finch",
+      "label": "Quiet Hufflepuff friends trading sketches, pressed leaves, and tea breaks",
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 12,
+          "label": "Shares a pressed green dandelion leaf and shared sorrow on June 6"
+        },
+        {
+          "chapter": 17,
+          "label": "Exchanges summer Devon addresses openly with easy smiles"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuusha-bea",
+      "from": "yuusha",
+      "to": "bea-holloway",
+      "label": "Tuesday cellar drum rhythm and Zonko's rattle-gourd duo",
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 16,
+          "label": "Maple-wood lute loan sealing a summer Donegal reel promise"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuume-yuurei",
+      "from": "yuume",
+      "to": "yuurei",
+      "label": "Green cloth wrap and carved wooden piggy button sealing Yuurei's ledger",
+      "unlockChapter": 3
+    },
+    {
+      "id": "rel-yuuri-lupin",
+      "from": "yuuri",
+      "to": "professor-lupin",
+      "label": "Quiet gratitude expressed through an unsigned bag of six spiced ginger biscuits",
+      "unlockChapter": 9,
+      "updates": [
+        {
+          "chapter": 14,
+          "label": "Lupin leaves her neatly folded bag beside his teapot with warm thanks"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuko-alistair",
+      "from": "yuuko",
+      "to": "alistair-vance",
+      "label": "Graph-paper Divination auditing and stitched notebooks",
+      "unlockChapter": 4
+    },
+    {
+      "id": "rel-yuumi-imogen",
+      "from": "yuumi",
+      "to": "imogen-ashby",
+      "label": "Year 2 truce settling into dry Three Broomsticks honey-cake civility",
+      "unlockChapter": 5,
+      "updates": [
+        {
+          "chapter": 17,
+          "label": "Respectful summer farewell praising Yuumi's birch Runes work"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuume-imogen",
+      "from": "yuume",
+      "to": "imogen-ashby",
+      "label": "Quiet common-room courtesy over second-hand wool and stitched leather",
+      "unlockChapter": 5
+    },
+    {
+      "id": "rel-yuuna-cal",
+      "from": "yuuna",
+      "to": "cal-mercer",
+      "label": "Gryffindor sparring allies united in loyalty to Lupin",
+      "unlockChapter": 3
+    },
+    {
+      "id": "rel-yuura-maeve",
+      "from": "yuura",
+      "to": "maeve-osullivan",
+      "label": "Shrieking Shack fence explorers and snowy snowball partners",
+      "unlockChapter": 5
+    },
+    {
+      "id": "rel-langley-alistair",
+      "from": "langley",
+      "to": "alistair-vance",
+      "label": "Warm Ravenclaw trust built over brass clips and cider",
+      "unlockChapter": 8,
+      "updates": [
+        {
+          "chapter": 13,
+          "label": "Anchors Langley's trembling hands on the turret edge during midnight Dementor terror"
+        }
+      ]
+    },
+    {
+      "id": "rel-langley-priya",
+      "from": "langley",
+      "to": "priya-patel-choudhury",
+      "label": "Easy friendship melting Langley's cynical bracketed armor",
+      "unlockChapter": 8
+    },
+    {
+      "id": "rel-yuuka-yuusei",
+      "from": "yuuka",
+      "to": "yuusei",
+      "label": "Eldest sister enforcing sleep breaks when study timetables slip past midnight",
+      "unlockChapter": 9
+    },
+    {
+      "id": "rel-yuunagi-yuuna",
+      "from": "yuunagi",
+      "to": "yuuna",
+      "label": "Two calm fingers halting angry fists beside the courtyard fountain",
+      "unlockChapter": 10
+    },
+    {
+      "id": "rel-yuunagi-draco",
+      "from": "yuunagi",
+      "to": "draco-malfoy",
+      "label": "Ice-cold quiet courtyard warning forcing Draco backward without a spell",
+      "unlockChapter": 10
+    },
+    {
+      "id": "rel-yuume-rowan",
+      "from": "yuume",
+      "to": "rowan-fawley",
+      "label": "Teasing broom-shed truce sealed with dark saddle beeswax",
+      "unlockChapter": 11,
+      "updates": [
+        {
+          "chapter": 17,
+          "label": "Blushing autumn flying challenge traded outside the Express compartment"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuumi-caspian",
+      "from": "yuumi",
+      "to": "caspian-flint-vane",
+      "label": "Oak chess pawn grounding Yuumi when rune margins turn imperfect",
+      "unlockChapter": 11
+    },
+    {
+      "id": "rel-yuuna-lupin",
+      "from": "yuuna",
+      "to": "professor-lupin",
+      "label": "Final farewell counsel teaching Yuuna never to let noisy fear rule her",
+      "unlockChapter": 14
+    },
+    {
+      "id": "rel-yuuko-yuurei",
+      "from": "yuuko",
+      "to": "yuurei",
+      "label": "Shared quiet acceptance beside broken timelines and closed adult doors",
+      "unlockChapter": 15
+    },
+    {
+      "id": "rel-yuuna-yuuri",
+      "from": "yuuna",
+      "to": "yuuri",
+      "label": "Gentle sister calmly pausing loud chatter while fierce sister grins back",
+      "unlockChapter": 16
+    },
+    {
+      "id": "rel-yuusha-tamsin",
+      "from": "yuusha",
+      "to": "tamsin-abbott-crane",
+      "label": "Plain raspberry jam sponge tradition for July 23",
+      "unlockChapter": 2
+    }
+  ],
+  "codex": [
+    {
+      "id": "yuu-household-year-3",
+      "title": "The Thirteen of Alderwick (Year Three)",
+      "category": "faction",
+      "unlockChapter": 1,
+      "summary": "All thirteen girls step onto King's Cross aged thirteen together after Yuusha's July 23 birthday, growing into distinct House circles and electives.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "All thirteen choose to remain together at Hogwarts for Christmas while Cinder carries letters south."
+        },
+        {
+          "chapter": 18,
+          "summary": "By July 23, 1994 all thirteen girls stand fourteen years old together facing a darker fourth-year autumn."
+        }
+      ]
+    },
+    {
+      "id": "sirius-black-manhunt",
+      "title": "The Azkaban Escape & Mugshot",
+      "category": "clue",
+      "unlockChapter": 1,
+      "summary": "Rain-soaked Daily Prophet editions report Sirius Black as the first fugitive ever to escape Azkaban fortress, prompting Ministry warnings across Britain.",
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "Jagged slashes across Gryffindor's empty Fat Lady frame on Halloween trigger a full-castle lockdown."
+        },
+        {
+          "chapter": 15,
+          "summary": "Black vanishes mysteriously out of a locked seventh-floor room on June 6, baffling student timelines."
+        }
+      ]
+    },
+    {
+      "id": "hogsmeade-trustee-slips",
+      "title": "Thirteen Stamped Village Slips",
+      "category": "term",
+      "unlockChapter": 1,
+      "summary": "Alderwick trustees stamp all thirteen third-year village consent forms cleanly in July, safeguarded in Yuurei's waxed folder."
+    },
+    {
+      "id": "monster-book-of-monsters",
+      "title": "The Monster Book of Monsters",
+      "category": "term",
+      "unlockChapter": 1,
+      "summary": "Snapping furry Care of Magical Creatures textbooks Yuume straps shut with recycled trunk leather until Hagrid demonstrates stroking the spine."
+    },
+    {
+      "id": "dementors-azkaban",
+      "title": "Dementors of Azkaban",
+      "category": "clue",
+      "unlockChapter": 2,
+      "summary": "Tall hooded guards stationed at Hogwarts entrances whose freezing chill drains warmth and forces painful memories back to the surface.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "Plunge through November thunderclouds during Quidditch before Dumbledore catches Harry above soaked turf."
+        },
+        {
+          "chapter": 13,
+          "summary": "Swarm the Black Lake in hundreds on June 6 until a blinding silver flash scatters them; recalled permanently by June 11."
+        }
+      ]
+    },
+    {
+      "id": "boggart-riddikulus",
+      "title": "Boggarts & Riddikulus",
+      "category": "term",
+      "unlockChapter": 3,
+      "summary": "Shape-shifting creatures hiding in dark wardrobes defeated only by laughter and the Riddikulus charm taught to Lupin's spinning jazz gramophone."
+    },
+    {
+      "id": "year-three-electives-active",
+      "title": "Third-Year Elective Classrooms",
+      "category": "faction",
+      "unlockChapter": 4,
+      "summary": "Five sisters join Hagrid's outdoor paddock, three climb to Trelawney's tea attic, six study Arithmancy with Vector, five carve Runes with Babbling, and two take Muggle Studies."
+    },
+    {
+      "id": "buckbeak-paddock-incident",
+      "title": "Buckbeak's Trial & Verdict",
+      "category": "clue",
+      "unlockChapter": 4,
+      "summary": "Draco Malfoy ignores Hagrid's warning in Care of Magical Creatures and gets his arm slashed, sparking a Ministry complaint.",
+      "updates": [
+        {
+          "chapter": 10,
+          "summary": "Lucius Malfoy's pressure seals Buckbeak's March execution sentence despite failed February appeals."
+        },
+        {
+          "chapter": 12,
+          "summary": "Watchers from high corridor windows hear one heavy axe thud at 5:00 PM on June 6."
+        },
+        {
+          "chapter": 15,
+          "summary": "By June 11 Hagrid whistles cheerfully again amid puzzling rumors that the Hippogriff vanished alive."
+        }
+      ]
+    },
+    {
+      "id": "hogsmeade-first-outing",
+      "title": "Hogsmeade Shops & Butterbeer",
+      "category": "term",
+      "unlockChapter": 5,
+      "summary": "Honeydukes candy dockets, Zonko's loud rattle-gourds, warm spiced cider at The Three Broomsticks, and the snowy Shrieking Shack fence."
+    },
+    {
+      "id": "great-hall-sleeping-bags",
+      "title": "Purple Sleeping-Bag Lockdown",
+      "category": "clue",
+      "unlockChapter": 6,
+      "summary": "After Halloween slashes empty the Fat Lady canvas, all four Houses camp shoulder-to-shoulder across the Great Hall flagstones."
+    },
+    {
+      "id": "sir-cadogan-passwords",
+      "title": "Sir Cadogan's Shifting Passwords",
+      "category": "term",
+      "unlockChapter": 6,
+      "summary": "Pint-sized knight replacing the Fat Lady who invents wild new Gryffindor passwords daily until spring's security scare brings back troll guards."
+    },
+    {
+      "id": "storm-quidditch-arresto",
+      "title": "Storm Quidditch & Arresto Momentum",
+      "category": "clue",
+      "unlockChapter": 7,
+      "summary": "November 6 gale match where Dementors send Harry plunging, Dumbledore slows his fall midair, the Whomping Willow destroys his Nimbus 2000, and Cedric offers a fair rematch."
+    },
+    {
+      "id": "three-broomsticks-meeting",
+      "title": "Private Winter Pub Meeting",
+      "category": "clue",
+      "unlockChapter": 8,
+      "summary": "On December 18, Minister Fudge, Professor McGonagall, and Madam Rosmerta hurry inside The Three Broomsticks behind closed doors while students stay out in snow."
+    },
+    {
+      "id": "patronus-theory",
+      "title": "Anti-Dementor Patronus Lore",
+      "category": "term",
+      "unlockChapter": 9,
+      "summary": "Advanced seventh-year silver shield magic whispered about around library tables as Professor Lupin coaches Harry privately on Thursday evenings."
+    },
+    {
+      "id": "rowan-beeswax-tin",
+      "title": "Dented Saddle Beeswax Tin",
+      "category": "term",
+      "unlockChapter": 11,
+      "summary": "Half-used waterproof saddle wax handed from fourth-year Seeker reserve Rowan Fawley to Yuume after teasing her green-stitched second-hand flying gloves."
+    },
+    {
+      "id": "june-sixth-midnight",
+      "title": "Full Moon & Lake Silver Flash",
+      "category": "clue",
+      "unlockChapter": 13,
+      "summary": "On June 6 night, a wolf howl rises near the Whomping Willow before hundreds of Dementors freeze the Black Lake and an unseen blinding silver flash scatters them."
+    },
+    {
+      "id": "lupin-empty-trunk",
+      "title": "Professor Lupin's Quiet Departure",
+      "category": "clue",
+      "unlockChapter": 14,
+      "summary": "After Snape exposes Lupin's werewolf secret at Tuesday breakfast, the Defense professor packs his scarred trunk calmly beside Yuuri's empty ginger-biscuit bag."
+    },
+    {
+      "id": "firebolt-delivery",
+      "title": "The Red-Wrapped Firebolt",
+      "category": "ship",
+      "unlockChapter": 15,
+      "summary": "Six barn owls carry a sleek international broomstick into the Great Hall on June 12, sending Harry soaring cleanly across bright summer grass."
+    },
+    {
+      "id": "world-cup-wireless",
+      "title": "1994 Quidditch World Cup",
+      "category": "term",
+      "unlockChapter": 18,
+      "summary": "Ireland defeats Bulgaria 170 to 160 in August wireless coverage while Seeker Viktor Krum performs a dizzying Wronski Feint."
+    },
+    {
+      "id": "dark-mark-august",
+      "title": "Dark Mark Over the Campsite",
+      "category": "clue",
+      "unlockChapter": 18,
+      "summary": "Three days after the World Cup final, masked Death Eaters burn tents and conjure the green skull-and-serpent Dark Mark unseen for thirteen years."
+    },
+    {
+      "id": "dress-robes-notice",
+      "title": "Fourth-Year Dress Robes Requirement",
+      "category": "term",
+      "unlockChapter": 18,
+      "summary": "Surprise bottom line on all thirteen August 28 Hogwarts supply letters demanding one formal set of dress robes ahead of fourth year."
+    }
+  ]
+}
