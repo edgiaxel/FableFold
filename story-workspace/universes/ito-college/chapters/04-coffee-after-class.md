@@ -323,9 +323,9 @@ Axel paused halfway inside the kitchen archway, hiding an immediate grin behind 
 
 Yuuna stood over the deep stainless utility sink furiously scrubbing stubborn black axle grease off her fingernails with coarse dish soap and a lemon slice. Two paces away at the long oak table, Yuumi sat stiffly upright with a fine-tip ruler and three crisp red marker revisions slashed across a layout pad she didn't actually need to change until Tuesday.
 
-At the corner seat beside the kettle, L.A.N.G.L.E.Y. calmly blew steam off a white mug of black tea while Yuuko typed notes smoothly beside an open laptop without even blinking at the volume.
+At the corner seat beside the kettle, Langley calmly blew steam off a white mug of black tea while Yuuko typed notes smoothly beside an open laptop without even blinking at the volume.
 
-**LANGLEY:** "Let me verify the evening data log. Yuuna encountered one stubborn mechanical senior and instantly volunteered to overhaul a rear axle next week. Yuumi encountered one messy photographer and is currently redesigning an approved poster from scratch."
+**Langley:** "Let me verify the evening data log. Yuuna encountered one stubborn mechanical senior and instantly volunteered to overhaul a rear axle next week. Yuumi encountered one messy photographer and is currently redesigning an approved poster from scratch."
 
 **Yuumi:** "I am not redesigning it because of him! I am improving dynamic focal energy!"
 
@@ -335,11 +335,11 @@ At the corner seat beside the kettle, L.A.N.G.L.E.Y. calmly blew steam off a whi
 
 **Yuuna:** "Shut up, Ko-chan! Go balance your router packets!"
 
-L.A.N.G.L.E.Y. caught Axel standing quietly beside the refrigerator with dry shoes, slightly damp sleeves, and a small paper bag from Kopi Pelita holding one extra toasted banana bread slice he had bought for Yuuri's morning breakfast.
+Langley caught Axel standing quietly beside the refrigerator with dry shoes, slightly damp sleeves, and a small paper bag from Kopi Pelita holding one extra toasted banana bread slice he had bought for Yuuri's morning breakfast.
 
 Her sharp dark eyes flicked slowly from his dry collar down to the faint coffee-shop receipt edge sticking out of his jacket pocket, then back up to his suspiciously calm expression.
 
-**LANGLEY:** "And where were you until half past six while half the floor survived existential crises over margins and bolts?"
+**Langley:** "And where were you until half past six while half the floor survived existential crises over margins and bolts?"
 
 **Axel:** "Grabbed coffee near the library before the rain got heavy. Brought banana bread for Riri-chan's breakfast tomorrow. Anyone want tea before I knock on four-fourteen?"
 
@@ -349,6 +349,6 @@ Her sharp dark eyes flicked slowly from his dry collar down to the faint coffee-
 
 **Axel:** "Will do."
 
-Axel set the neat white paper bag cleanly onto Yuuri's taped shelf inside Fridge One, grabbed two cold slices of fresh sweet mango from Yuunagi's sealed container, and stepped smoothly back into the quiet west hallway toward Room 401 before L.A.N.G.L.E.Y. decided to ask who shared that banana bread table with him.
+Axel set the neat white paper bag cleanly onto Yuuri's taped shelf inside Fridge One, grabbed two cold slices of fresh sweet mango from Yuunagi's sealed container, and stepped smoothly back into the quiet west hallway toward Room 401 before Langley decided to ask who shared that banana bread table with him.
 
 Inside his single room, rain tapped one last gentle rhythm against the windowpane above his oak desk. Axel dropped his damp umbrella into the corner bucket, opened his spiral sketchbook to a fresh blank sheet, and smiled quietly as he sketched the uneven wooden roof of Kopi Pelita across the top margin. Four weeks in, everyone on Floor 4 was finally colliding with the wider campus on their own terms, and none of it looked anything like the quiet lives they had left behind.

@@ -2,7 +2,7 @@
 title: "Between Classes & Heartbeats"
 slug: "ito-college"
 publication_status: "published"
-completion_status: "ongoing"
+completion_status: "completed"
 canon_packs:
   - "yuu-household"
 original_cast: true
@@ -24,8 +24,8 @@ cover_url: null
 pov_and_tense: "Third-person limited (rotating perspectives anchored by Axel and ensemble), past tense"
 dialogue_style: "speaker-labeled"
 planned_chapters: 33
-chapter_count: 4
-word_count: 17466
+chapter_count: 33
+word_count: 148076
 publication_readiness: "published"
 shared_continuity_with: []
 ---
@@ -37,6 +37,6 @@ Thirteen siblings and one longtime family friend step onto the sunlit grounds of
 ## Production Notes (Never Publish)
 
 - Style standard: Simple Conversational Novel Style (`production-guidelines/WRITING_STANDARDS.md`) with active `antislop` and `antislop-copywriting` rules (zero em dashes, zero en dashes, zero double hyphens, everyday B1/B2 English, ~50% dialogue and ~50% narration, short mobile-friendly paragraphs <= 85 words, zero inline boldface outside speaker prefixes).
-- Canon pack integration: `yuu-household` characters adapted as ordinary human university students in modern-day Ardhana, Indonesia. All twelve sisters (strictly checking **Yuusei**) and **L.A.N.G.L.E.Y.** are female (`she/her`).
-- Speaker label convention: Keep all dialogue speaker tags free of periods (for example `**LANGLEY:**`, `**Doctor Hadi:**`, `**Pak Surya:**`, `**Ibu Ratna:**`) so `src/lib/reader/blocks.ts` parses every dialogue block cleanly. Prose refers to L.A.N.G.L.E.Y. as L.A.N.G.L.E.Y. or Langley when classmates speak to her.
-- Target length: 32 main chapters (4,000 to 5,500 words each) plus optional Epilogue (2,500 to 3,500 words), totaling approximately 130,000 to 160,000 words overall.
+- Canon pack integration: `yuu-household` characters adapted as ordinary human university students in modern-day Ardhana, Indonesia. All twelve sisters (strictly checking **Yuusei**) and **Langley Verina** (`Langley`, nickname `Ley-chan`) are ordinary human women (`she/her`).
+- Speaker label convention: Keep all dialogue speaker tags free of periods (for example `**Langley:**`, `**Doctor Hadi:**`, `**Pak Surya:**`, `**Ibu Ratna:**`) so `src/lib/reader/blocks.ts` parses every dialogue block cleanly.
+- Completed length: 32 main chapters (4,069 to 5,077 prose words each) plus Epilogue Chapter 33 (2,801 prose words), totaling 148,076 prose words overall.

@@ -323,9 +323,9 @@ At the far end of the long table, Yuusei rested her chin squarely over a spiral 
 
 **Yuusei:** "Industrial statistics professor talks at two hundred words per minute and assigns weekly factory floor case sheets. Also, someone named Farhan in Event Management tried recruiting me twice in the courtyard because I finished stacking thirty orientation chairs before the seniors even unlocked the cart."
 
-**LANGLEY:** "You stacked thirty chairs for a club you do not belong to?"
+**Langley:** "You stacked thirty chairs for a club you do not belong to?"
 
-L.A.N.G.L.E.Y. sat quietly beside Yuuko with a plate of steamed vegetables, glancing over the rim of her silver glasses as if measuring Yuusei's pulse from across the wood table.
+Langley sat quietly beside Yuuko with a plate of steamed vegetables, glancing over the rim of her silver glasses as if measuring Yuusei's pulse from across the wood table.
 
 **Yuusei:** "The stack was uneven and blocking the wheelchair ramp! What was I supposed to do, walk past crooked steel chairs?"
 
@@ -345,17 +345,17 @@ Yuumi set her chopsticks down lightly with a crisp click, lifting one eyebrow in
 
 **Yuume:** "Yuura!"
 
-L.A.N.G.L.E.Y. let out a short, quiet exhale through her nose, standing smoothly to rinse her plate at the sink while Axel caught her eye over Bagas's shoulder.
+Langley let out a short, quiet exhale through her nose, standing smoothly to rinse her plate at the sink while Axel caught her eye over Bagas's shoulder.
 
 **Axel:** "Rough first week in Computer Engineering, Ley-chan?"
 
-**LANGLEY:** "Hardly. Mei-Ling and I calibrated two test boards before noon while half our section searched for their USB drivers. I am simply heading back to four-oh-two before Yuura tries turning Friday night into a mandatory sharing circle."
+**Langley:** "Hardly. Mei-Ling and I calibrated two test boards before noon while half our section searched for their USB drivers. I am simply heading back to four-oh-two before Yuura tries turning Friday night into a mandatory sharing circle."
 
 **Yuura:** "Hey! Sharing circles build floor harmony!"
 
-**LANGLEY:** "Locked doors build sleep, Rara-chan. Good night."
+**Langley:** "Locked doors build sleep, Rara-chan. Good night."
 
-L.A.N.G.L.E.Y. offered a slight, almost invisible nod toward Bagas as she passed the doorway and slipped calmly down the west corridor toward Room 402.
+Langley offered a slight, almost invisible nod toward Bagas as she passed the doorway and slipped calmly down the west corridor toward Room 402.
 
 Bagas leaned sideways toward Axel, lowering his voice just enough not to carry past the rice cooker.
 

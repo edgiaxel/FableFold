@@ -1,7 +1,7 @@
 {
   "map": {
-    "title": "Ito College & Angsana Residence",
-    "subtitle": "Ardhana Campus Grounds and Residential Towers",
+    "title": "Ito College, Ardhana & Post-Grad Paths",
+    "subtitle": "Campus Grounds, Residential Towers, and Milestones Across Four Years",
     "terrainPaths": [
       { "d": "M 8 10 Q 50 6 92 12 L 94 92 Q 50 96 6 90 Z", "kind": "land" },
       { "d": "M 36 30 Q 44 26 48 34 Q 42 40 35 34 Z", "kind": "water" },
@@ -12,39 +12,67 @@
       {
         "id": "angsana-tower",
         "name": "Angsana Tower (Floor 4)",
-        "x": 22,
-        "y": 78,
+        "x": 20,
+        "y": 76,
         "unlockChapter": 1,
         "kind": "capital",
         "faction": "Ito Residential Complex",
-        "summary": "Nine-story dormitory housing Axel, L.A.N.G.L.E.Y., and the twelve sisters in Rooms 401 to 412, plus neighbors in 414 to 420 and Kios Angsana downstairs.",
+        "summary": "Nine-story residence housing Axel, Langley Verina, and the twelve Yuu sisters in Rooms 401 to 412 alongside neighbors in 414 to 420 and Kios Angsana downstairs.",
         "updates": [
           {
             "chapter": 3,
-            "summary": "Floor 4's east laundry room, study lounge, and recreation tables have become shared weekend hangout spaces mixing the household with neighboring residents."
+            "summary": "Floor 4's east laundry room, study lounge, and recreation tables have become shared weekend gathering hubs mixing the household with neighbors."
+          },
+          {
+            "chapter": 17,
+            "summary": "Junior specialization keeps Rooms 401 to 412 quiet most weeknights, turning shared dinners into deliberate scheduled evenings."
+          },
+          {
+            "chapter": 25,
+            "summary": "Senior year opens under Pak Surya's June 2030 room-clearance notice, counting down the household's final ten months under one corridor."
+          },
+          {
+            "chapter": 32,
+            "summary": "Rooms 401 through 412 stand bare and mopped clean beside taped moving cartons as the household wraps four years on Floor 4."
           }
         ]
       },
       {
         "id": "melati-tower",
         "name": "Melati Tower",
-        "x": 42,
+        "x": 38,
         "y": 84,
         "unlockChapter": 1,
         "kind": "port",
         "faction": "Ito Residential Complex",
-        "summary": "Adjacent student residence tower across the southern courtyard path, home to Nadia Prameswari and Sinta Maharani.",
-        "lockedLabel": "Neighboring Residence"
+        "summary": "Adjacent student residence tower across the southern walkway, home to Nadia Prameswari and Sinta Maharani.",
+        "lockedLabel": "Neighboring Residence",
+        "updates": [
+          {
+            "chapter": 15,
+            "summary": "The shaded acacia bench outside Melati Tower becomes where Axel and Nadia replace anxious guessing with plain busy-week honesty."
+          }
+        ]
       },
       {
         "id": "south-courtyard",
         "name": "South Courtyard",
-        "x": 46,
+        "x": 45,
         "y": 54,
         "unlockChapter": 1,
         "kind": "landmark",
         "faction": "Ito College Central",
-        "summary": "Banyan-shaded central plaza linking the residential towers to academic wings, hosting orientation tables and daily foot traffic."
+        "summary": "Banyan-shaded central plaza linking the residential towers to academic buildings, hosting orientation booths and daily student traffic.",
+        "updates": [
+          {
+            "chapter": 11,
+            "summary": "Hosts lively festival food lanes, paper lanterns, and the Visual Arts and Photography exhibition booth under autumn skies."
+          },
+          {
+            "chapter": 31,
+            "summary": "Filled with graduation gowns, family introductions under the banyan shade, and mortarboard photos."
+          }
+        ]
       },
       {
         "id": "main-academic-hall",
@@ -54,12 +82,22 @@
         "unlockChapter": 1,
         "kind": "capital",
         "faction": "Ito College Central",
-        "summary": "Limestone-and-glass university centerpiece housing registration pavilions, general auditoriums, and main administrative offices."
+        "summary": "Limestone-and-glass centerpiece hosting registration pavilions, general auditoriums, and main administrative offices.",
+        "updates": [
+          {
+            "chapter": 19,
+            "summary": "Its east terrace hosts the Annual International Relations and Public Policy Symposium."
+          },
+          {
+            "chapter": 30,
+            "summary": "Registrar counters on the ground floor stamp final graduation clearances after May thesis defenses conclude."
+          }
+        ]
       },
       {
         "id": "humanities-pavilion",
         "name": "Humanities Pavilion",
-        "x": 26,
+        "x": 24,
         "y": 42,
         "unlockChapter": 1,
         "kind": "landmark",
@@ -68,7 +106,11 @@
         "updates": [
           {
             "chapter": 2,
-            "summary": "Room 104 hosts Ibu Ratna Dewi's freshman Psychology lectures where Yuuri, Nadia, and Sinta share early classes."
+            "summary": "Room 104 hosts Ibu Ratna Dewi's Psychology classes where Yuuri, Nadia, and Sinta share early seminars."
+          },
+          {
+            "chapter": 27,
+            "summary": "Seminar Room 206 hosts Yuuri's calm senior thesis survey defense before Ibu Ratna and the review panel."
           }
         ]
       },
@@ -76,15 +118,23 @@
         "id": "engineering-wing",
         "name": "Engineering & Science Wing",
         "x": 76,
-        "y": 48,
+        "y": 46,
         "unlockChapter": 1,
         "kind": "landmark",
         "faction": "Engineering & CS",
-        "summary": "East-side concrete complex housing Mechanical workshops, Industrial Engineering labs, Computer Science labs, and Computer Engineering hardware bays.",
+        "summary": "East-side concrete complex housing Mechanical workshops, Industrial labs, CS terminals, and Computer Engineering hardware benches.",
         "updates": [
           {
             "chapter": 4,
-            "summary": "Its east lift bay doubles as the practical garage for Tim Otomotif Ardhana, where Yuuna and Raka first clashed over caliper assembly."
+            "summary": "Mechanical Bay 1 doubles as the practical garage for Tim Otomotif Ardhana under Raka Mahendra and Yuuna."
+          },
+          {
+            "chapter": 18,
+            "summary": "Houses the Ardhana Embedded Systems Research Lab where Langley Verina and Mei-Ling Tan work under Pak Baskara."
+          },
+          {
+            "chapter": 30,
+            "summary": "Witnesses Langley and Mei-Ling's frantic 25-minute clock-skew regulator fix right before final capstone sign-off."
           }
         ]
       },
@@ -92,12 +142,22 @@
         "id": "digital-media-studio",
         "name": "Digital Media Studio 2B",
         "x": 68,
-        "y": 26,
+        "y": 24,
         "unlockChapter": 2,
         "kind": "landmark",
         "faction": "Digital Media & Arts",
-        "summary": "Workstation studio where Doctor Hadi Pranoto leads Axel, Bagas, Fajar, and Tania through hands-on interactive media projects.",
-        "lockedLabel": "West Academic Block"
+        "summary": "Interactive workstation studio where Doctor Hadi Pranoto guides Axel, Bagas, Fajar, and Tania.",
+        "lockedLabel": "West Academic Block",
+        "updates": [
+          {
+            "chapter": 25,
+            "summary": "Hosts senior thesis sprint reviews for Axel's Ardhana Living Street Archive project."
+          },
+          {
+            "chapter": 30,
+            "summary": "Where Axel, Bagas, Fajar, and Tania defend their static offline heritage archive with distinction."
+          }
+        ]
       },
       {
         "id": "central-library",
@@ -107,12 +167,16 @@
         "unlockChapter": 2,
         "kind": "landmark",
         "faction": "Ito College Central",
-        "summary": "Five-story glass tower overlooking the central campus pond, offering rain shelter on its front portico.",
+        "summary": "Five-story glass tower overlooking the central pond, offering rain shelter on its front stone portico.",
         "lockedLabel": "Northern Glass Tower",
         "updates": [
           {
             "chapter": 3,
-            "summary": "Floor 3 houses quiet literature shelves and pond window desks frequented by Arga Pratama and Yuuri."
+            "summary": "Floor 3 holds quiet literature shelves and pond desks frequented by Arga Pratama and Yuuri."
+          },
+          {
+            "chapter": 29,
+            "summary": "Glass Study Booth 4 on Floor 3 sees Yuurei and Leon finally drop guarded diplomacy over fellowship results."
           }
         ]
       },
@@ -120,78 +184,179 @@
         "id": "arts-design-studio",
         "name": "Arts & Design Studio 3",
         "x": 60,
-        "y": 16,
+        "y": 14,
         "unlockChapter": 4,
         "kind": "landmark",
         "faction": "Digital Media & Arts",
-        "summary": "Daylit critique studio in Gedung Seni & Desain where Visual Communication Design and Photography students clash over layout and contact prints.",
-        "lockedLabel": "North Studio Wing"
+        "summary": "Daylit critique studio in Gedung Seni & Desain where Yuumi and Adrian trade sharp layout and street-photo debates.",
+        "lockedLabel": "North Studio Wing",
+        "updates": [
+          {
+            "chapter": 23,
+            "summary": "Soundproof Booth 2 in the Arts wing gives Yuusha quiet late-night space to rebuild her solo bass stems."
+          },
+          {
+            "chapter": 28,
+            "summary": "Yuumi and Adrian unveil their senior gallery exhibition Four Years in Rain and Concrete."
+          }
+        ]
       },
       {
         "id": "kopi-pelita",
         "name": "Kopi Pelita",
-        "x": 32,
-        "y": 20,
+        "x": 30,
+        "y": 18,
         "unlockChapter": 4,
         "kind": "port",
         "faction": "Campus Coffee Shop",
-        "summary": "Independent timber coffee shop tucked beside the library path, known for manual-brew Java coffee, warm banana bread, and covered rainy-afternoon benches.",
-        "lockedLabel": "Library Side Path"
+        "summary": "Timber coffee shop beside the library path known for Java manual brew, toasted banana bread, and vinyl acoustics.",
+        "lockedLabel": "Library Side Path",
+        "updates": [
+          {
+            "chapter": 13,
+            "summary": "Site of Axel and Nadia's clear honest talk under the awning and Yuuri's brave confession in the vinyl alcove."
+          },
+          {
+            "chapter": 22,
+            "summary": "Holds quiet rainy evening talks as Axel and Nadia face Year 3 pressures honestly."
+          },
+          {
+            "chapter": 26,
+            "summary": "Where Axel and Nadia align real post-graduation plans without blind self-sacrifice."
+          }
+        ]
       },
       {
         "id": "student-activity-center",
-        "name": "Student Activity Center",
-        "x": 66,
-        "y": 66,
+        "name": "Student Activity Center (PKM)",
+        "x": 64,
+        "y": 64,
         "unlockChapter": 5,
         "kind": "landmark",
         "faction": "Campus Clubs",
-        "summary": "Hub for student organizations, club booths, and event planning committees.",
-        "lockedLabel": "Student Activity Grounds"
+        "summary": "Two-story hub for Digital Media Collective, Event Management Ops, and campus club recruitment.",
+        "lockedLabel": "Student Activity Grounds",
+        "updates": [
+          {
+            "chapter": 18,
+            "summary": "Staging point for the regional student operations summit where Yuusei learns her physical limits."
+          },
+          {
+            "chapter": 27,
+            "summary": "Room 202 sees Yuusei practice healthy delegation alongside Farhan and Hendra during Career Expo."
+          }
+        ]
       },
       {
         "id": "business-law-hall",
         "name": "Business & Law Hall",
         "x": 82,
-        "y": 74,
+        "y": 72,
         "unlockChapter": 5,
         "kind": "landmark",
         "faction": "Business & Law",
-        "summary": "Modern seminar atrium hosting Business Administration and Law case discussions.",
-        "lockedLabel": "East Seminar Block"
+        "summary": "Seminar complex housing Business Council chambers, Law moot courtrooms, and placement corridors.",
+        "lockedLabel": "East Seminar Block",
+        "updates": [
+          {
+            "chapter": 14,
+            "summary": "Law Room 2B receives Yuume's blind-graded First-Seat Moot Court submission."
+          },
+          {
+            "chapter": 18,
+            "summary": "Executive Room on Floor 2 becomes the fault line between Yuuka and Dimas over Draft B sponsorship fairness."
+          },
+          {
+            "chapter": 28,
+            "summary": "The quiet east terrace hosts Dimas's unvarnished apology and cautious opening with Yuuka."
+          }
+        ]
       },
       {
         "id": "jalan-kenanga-gate",
-        "name": "Jalan Kenanga North Gate",
+        "name": "Jalan Kenanga & Teras",
         "x": 86,
-        "y": 18,
+        "y": 16,
         "unlockChapter": 6,
         "kind": "port",
         "faction": "Ardhana City",
-        "summary": "Lively off-campus street lined with food stalls, photocopy booths, and coffee shops.",
-        "lockedLabel": "North Gate Street"
-      },
-      {
-        "id": "rooftop-greenhouse",
-        "name": "Angsana Rooftop Garden",
-        "x": 16,
-        "y": 62,
-        "unlockChapter": 10,
-        "kind": "landmark",
-        "faction": "Ito Residential Complex",
-        "summary": "Open ninth-floor terrace overlooking Ardhana where residents tend potted herbs and talk late at night.",
-        "lockedLabel": "Upper Residence Terrace"
+        "summary": "Lively off-campus street beyond the north gate lined with Teras Kenanga courtyard café, noodle stalls, rehearsal rooms, and photocopy booths.",
+        "lockedLabel": "North Gate Street",
+        "updates": [
+          {
+            "chapter": 20,
+            "summary": "Upstairs rehearsal box hosts Garis Senja's strained pre-gala nights before their East Java tour."
+          }
+        ]
       },
       {
         "id": "campus-auditorium",
         "name": "Campus Auditorium",
-        "x": 52,
-        "y": 14,
+        "x": 50,
+        "y": 12,
         "unlockChapter": 11,
         "kind": "capital",
         "faction": "Ito College Central",
-        "summary": "Main concert and ceremony hall hosting annual festivals and university milestones.",
-        "lockedLabel": "Main Event Venue"
+        "summary": "Main stage and ceremony hall hosting annual music showcases and packed festival nights.",
+        "lockedLabel": "Main Event Venue",
+        "updates": [
+          {
+            "chapter": 21,
+            "summary": "Site of the March 2029 Annual Organization Gala where council politics and backstage loyalties collide."
+          },
+          {
+            "chapter": 28,
+            "summary": "Yuusha commands front-of-house sound engineering smoothly for her final college festival."
+          },
+          {
+            "chapter": 31,
+            "summary": "Welcomes families and graduates for June 2030 commencement honors."
+          }
+        ]
+      },
+      {
+        "id": "banyuwangi-retreat",
+        "name": "Banyuwangi Coastal Guesthouse",
+        "x": 92,
+        "y": 86,
+        "unlockChapter": 16,
+        "kind": "sea",
+        "faction": "East Java Coast",
+        "summary": "Two-story timber guesthouse along black volcanic sand facing the Bali Strait, site of the Year 2 break retreat and dawn Ijen foothills hike.",
+        "lockedLabel": "Coastal Retreat"
+      },
+      {
+        "id": "herbarium-greenhouse",
+        "name": "Herbarium Greenhouse & Rooftop",
+        "x": 14,
+        "y": 58,
+        "unlockChapter": 24,
+        "kind": "landmark",
+        "faction": "Environmental Science",
+        "summary": "Glass greenhouse and Angsana's ninth-floor herb terrace shared by Yuunagi, Satria, and the household before senior year.",
+        "lockedLabel": "Upper Garden Space"
+      },
+      {
+        "id": "jakarta-studios",
+        "name": "Jakarta Studios & Clinic",
+        "x": 10,
+        "y": 12,
+        "unlockChapter": 33,
+        "kind": "port",
+        "faction": "Post-Graduation",
+        "summary": "Tebet creative loft Ruang Sipil Digital, Central Jakarta pediatric counseling clinic, Menteng gallery, and embedded validation lab three years after graduation.",
+        "lockedLabel": "Future Workplaces"
+      },
+      {
+        "id": "ardhana-villa",
+        "name": "Hillside Villa South of Ardhana",
+        "x": 88,
+        "y": 54,
+        "unlockChapter": 33,
+        "kind": "capital",
+        "faction": "Reunion",
+        "summary": "Warm garden villa overlooking Ardhana where all thirteen siblings and Langley reunite three years past graduation.",
+        "lockedLabel": "Distant Reunion Ground"
       }
     ],
     "routes": [
@@ -203,270 +368,340 @@
       { "id": "r6", "from": "main-academic-hall", "to": "digital-media-studio", "unlockChapter": 2 },
       { "id": "r7", "from": "main-academic-hall", "to": "central-library", "unlockChapter": 2 },
       { "id": "r8", "from": "central-library", "to": "kopi-pelita", "label": "Rain Tree Walk", "dashed": true, "unlockChapter": 4 },
-      { "id": "r9", "from": "digital-media-studio", "to": "arts-design-studio", "unlockChapter": 4 }
+      { "id": "r9", "from": "digital-media-studio", "to": "arts-design-studio", "unlockChapter": 4 },
+      { "id": "r10", "from": "south-courtyard", "to": "student-activity-center", "unlockChapter": 5 },
+      { "id": "r11", "from": "south-courtyard", "to": "business-law-hall", "unlockChapter": 5 },
+      { "id": "r12", "from": "arts-design-studio", "to": "jalan-kenanga-gate", "dashed": true, "unlockChapter": 6 },
+      { "id": "r13", "from": "arts-design-studio", "to": "campus-auditorium", "unlockChapter": 11 },
+      { "id": "r14", "from": "angsana-tower", "to": "herbarium-greenhouse", "dashed": true, "unlockChapter": 24 },
+      { "id": "r15", "from": "ardhana-villa", "to": "jakarta-studios", "label": "Rail Line", "dashed": true, "unlockChapter": 33 }
     ]
   },
   "characters": [
     {
       "id": "axel",
       "name": "Axel",
-      "role": "Digital Media Freshman",
+      "role": "Digital Media Student",
       "faction": "Angsana Room 401",
       "accentIndex": 0,
       "x": 20,
       "y": 46,
       "unlockChapter": 1,
-      "summary": "Creative, observant freshman adjusting to college independence alongside his twelve sisters while building new friendships in Digital Media.",
+      "summary": "Creative, observant freshman stepping out from his twelve sisters' shadow into Digital Media projects and new friendships.",
       "updates": [
-        {
-          "chapter": 4,
-          "summary": "Settling comfortably into his studio group with Bagas, Fajar, and Tania while forming an easy, unhurried rapport with Nadia."
-        }
+        { "chapter": 8, "summary": "Closes Semester 1 with a praised Jalan Kenanga interactive sound map and growing ease around Nadia." },
+        { "chapter": 13, "summary": "Clears up November's misunderstanding directly and enters an official, honest relationship with Nadia." },
+        { "chapter": 25, "role": "Digital Media Senior", "summary": "Leads his senior civic heritage archive project alongside Bagas, Fajar, and Tania." },
+        { "chapter": 33, "role": "Interactive Media Designer", "summary": "Co-builds civic oral-history projects at Ruang Sipil Digital in South Jakarta and shares a bright Tebet home with Nadia." }
       ]
     },
     {
       "id": "yuuka",
       "name": "Yuuka",
-      "role": "Business Administration Freshman",
+      "role": "Business Administration Student",
       "faction": "Angsana Room 403",
       "accentIndex": 1,
       "x": 12,
       "y": 24,
       "unlockChapter": 1,
-      "summary": "Composed, organized older-sister anchor of Floor 4 who balances utility spreadsheets with warm late-night care."
+      "summary": "Composed, organized older-sister anchor balancing household budgets with warm late-night care.",
+      "updates": [
+        { "chapter": 18, "summary": "Clashes sharply with Dimas Adiwangsa over Business Council sponsorship integrity." },
+        { "chapter": 22, "summary": "Steps away cleanly from executive politics and enforces firm distance while focusing on Operations Analytics." },
+        { "chapter": 28, "summary": "Accepts Dimas's humble apology on Business Hall's terrace, leaving cautious room to rebuild calmly." },
+        { "chapter": 33, "role": "Operations Analytics Lead", "summary": "Works in Jakarta operations analytics while rebuilding a calm, steady partnership with Dimas." }
+      ]
     },
     {
       "id": "yuuna",
       "name": "Yuuna",
-      "role": "Mechanical Engineering Freshman",
+      "role": "Mechanical Engineering Student",
       "faction": "Angsana Room 404",
       "accentIndex": 2,
       "x": 28,
       "y": 22,
       "unlockChapter": 1,
-      "summary": "Blunt, energetic, hands-on engineering student eager to prove herself inside the machine bays.",
+      "summary": "Blunt, fiercely loyal engineering student eager to prove herself inside Mechanical Workshop A.",
       "updates": [
-        {
-          "chapter": 4,
-          "summary": "Earned a spot on Tim Otomotif Ardhana's suspension crew after squaring off sharply with team lead Raka Mahendra."
-        }
+        { "chapter": 4, "summary": "Earns a suspension crew spot on Tim Otomotif Ardhana after squaring off with Raka Mahendra." },
+        { "chapter": 10, "summary": "Shifts from garage shouting matches with Raka into steady, synced late-night chassis work." },
+        { "chapter": 33, "role": "Manufacturing Plant Lead", "summary": "Leads mechanical operations in Surabaya while keeping steady weekend trips with Semarang-based Raka." }
       ]
     },
     {
       "id": "yuuri",
       "name": "Yuuri",
-      "role": "Psychology Freshman",
+      "role": "Psychology Student",
       "faction": "Angsana Room 405",
       "accentIndex": 3,
       "x": 38,
       "y": 32,
       "unlockChapter": 1,
-      "summary": "Quiet, attentive, easily flustered sister sharing Room 405 with Yuunagi and lectures with Nadia and Sinta.",
+      "summary": "Gentle, observant sister sharing Room 405 with Yuunagi and early Psychology lectures with Nadia and Sinta.",
       "updates": [
-        {
-          "chapter": 3,
-          "summary": "Found peaceful study comfort on Floor 3 of Central Library after meeting sophomore Arga Pratama."
-        }
+        { "chapter": 10, "summary": "Speaks up boldly in seminar and invites Literature peer Arga Pratama to browse indie books." },
+        { "chapter": 13, "summary": "Finds the courage to tell Arga how she feels directly in Kopi Pelita's quiet vinyl alcove." },
+        { "chapter": 33, "role": "Counseling Practitioner", "summary": "Practices counseling in Bandung alongside literary editor Arga Pratama." }
       ]
     },
     {
       "id": "yuuki",
       "name": "Yuuki",
-      "role": "Computer Science Freshman",
+      "role": "Computer Science Student",
       "faction": "Angsana Room 407",
       "accentIndex": 4,
       "x": 14,
       "y": 64,
       "unlockChapter": 1,
-      "summary": "Sleep-loving, deadpan programmer with blackout curtains and sharp low-effort coding instincts."
+      "summary": "Sleep-loving, deadpan programmer with blackout curtains and sharp low-effort coding instincts.",
+      "updates": [
+        { "chapter": 13, "summary": "Realizes mid-sentence in CS Lab 3 that she and Kenji Watanabe have spent four straight months together." },
+        { "chapter": 25, "summary": "Ships Rainstep demo builds alongside Kenji for the Nusantara Indie Showcase." },
+        { "chapter": 33, "role": "Indie Game Developer", "summary": "Ships commercial indie games alongside partner Kenji Watanabe." }
+      ]
     },
     {
       "id": "yuura",
       "name": "Yuura",
-      "role": "Communication Studies Freshman",
+      "role": "Communication Studies Student",
       "faction": "Angsana Room 408",
       "accentIndex": 5,
       "x": 24,
       "y": 76,
       "unlockChapter": 1,
-      "summary": "Outgoing, bright-spirited social connector who quickly turns Floor 4's recreation tables into weekend gathering hubs."
+      "summary": "Energetic, warm connector who turns Floor 4 recreation tables into weekend gathering hubs.",
+      "updates": [
+        { "chapter": 15, "summary": "Repairs scheduling friction with Bima Santoso by establishing phone-free one-on-one evenings." },
+        { "chapter": 33, "role": "Regional Communications Specialist", "summary": "Works in communications while keeping a lively, balanced relationship with Bima." }
+      ]
     },
     {
       "id": "yuumi",
       "name": "Yuumi",
-      "role": "Visual Communication Design Freshman",
+      "role": "Visual Communication Design Student",
       "faction": "Angsana Room 406",
       "accentIndex": 6,
       "x": 38,
       "y": 74,
       "unlockChapter": 1,
-      "summary": "Polished design perfectionist particular about clean margins, alignment, and presentation.",
+      "summary": "Polished design perfectionist particular about margins, clean alignment, and gallery standards.",
       "updates": [
-        {
-          "chapter": 4,
-          "summary": "Clashed sharply with photography junior Adrian Wijaya during Studio 3 poster critiques."
-        }
+        { "chapter": 11, "summary": "Co-directs Booth V-04 alongside Adrian Wijaya, blending layout discipline with raw street photography." },
+        { "chapter": 33, "role": "Visual Studio Director", "summary": "Runs a Bandung design and photo studio alongside Adrian Wijaya." }
       ]
     },
     {
       "id": "yuusei",
       "name": "Yuusei",
-      "role": "Industrial Engineering Freshman",
+      "role": "Industrial Engineering Student",
       "faction": "Angsana Room 409",
       "accentIndex": 7,
       "x": 10,
       "y": 42,
       "unlockChapter": 1,
-      "summary": "Driven, coffee-fueled planner who times stairwell routes and finishes organizational logistics before anyone else asks."
+      "summary": "Driven, coffee-fueled planner who optimizes campus stair routes and organizational checklists.",
+      "updates": [
+        { "chapter": 18, "summary": "Exhaustion lands her in the campus clinic, forcing a hard reset on delegating and protecting rest." },
+        { "chapter": 27, "summary": "Cleanly splits Career Expo duties with Farhan Rizky and shuts off radios on time." },
+        { "chapter": 33, "role": "Clinic Operations Engineer", "summary": "Manages North Jakarta clinic logistics while guarding genuine downtime with Farhan." }
+      ]
     },
     {
       "id": "yuuko",
       "name": "Yuuko",
-      "role": "Information Systems Freshman",
+      "role": "Information Systems Student",
       "faction": "Angsana Room 410",
       "accentIndex": 0,
       "x": 10,
       "y": 82,
       "unlockChapter": 1,
-      "summary": "Logical, talkative tech diagnostician who analyzes everything from floor Wi-Fi packets to sisterly drama."
+      "summary": "Analytical, talkative systems thinker who approaches dorm router bugs and feelings with diagnostic curiosity.",
+      "updates": [
+        { "chapter": 23, "summary": "Drops mathematical deflection after Nathan Kusuma rescues her storm-corrupted database migration." },
+        { "chapter": 33, "role": "Systems Architect", "summary": "Works in enterprise systems architecture beside quantitative analyst Nathan Kusuma." }
+      ]
     },
     {
       "id": "yuume",
       "name": "Yuume",
-      "role": "Law Freshman",
+      "role": "Law Student",
       "faction": "Angsana Room 411",
       "accentIndex": 1,
       "x": 18,
       "y": 90,
       "unlockChapter": 1,
-      "summary": "Fiercely budget-conscious, tough-talking law freshman who labels every fridge jar down to the date."
+      "summary": "Budget-conscious, tough-talking law student who tracks every container in Fridge Two by date.",
+      "updates": [
+        { "chapter": 14, "summary": "Walks cleanly away from patronizing senior Fikri and stands firm on blind-graded moot competition." },
+        { "chapter": 23, "summary": "Lets Reza Prakoso sit quietly beside her after a tight moot loss without hiding behind sharp pride." },
+        { "chapter": 33, "role": "Public Interest & Appellate Advocate", "summary": "Practices appellate advocacy in Surabaya alongside Legal Aid peer Reza Prakoso." }
+      ]
     },
     {
       "id": "yuusha",
       "name": "Yuusha",
-      "role": "Music Production Freshman",
+      "role": "Music Production Student",
       "faction": "Angsana Room 408",
       "accentIndex": 2,
       "x": 28,
       "y": 88,
       "unlockChapter": 1,
-      "summary": "Warm, spontaneous bass player spending late evenings testing studio gear at the Arts building."
+      "summary": "Spontaneous, warm-hearted bass player spending late evenings testing gear in the Arts studios.",
+      "updates": [
+        { "chapter": 13, "summary": "Begins openly dating guitarist Kevin Hartono while playing festival and indie sets." },
+        { "chapter": 22, "summary": "Ends things painfully with Kevin after his tour priority and careless pride fracture trust." },
+        { "chapter": 28, "summary": "Commands main-stage live engineering cleanly as a confident solo professional peer." },
+        { "chapter": 33, "role": "Independent Touring Sound Engineer", "summary": "Thrives independently mixing studio sessions and regional tours out of Kemang, South Jakarta." }
+      ]
     },
     {
       "id": "yuurei",
       "name": "Yuurei",
-      "role": "International Relations Freshman",
+      "role": "International Relations Student",
       "faction": "Angsana Room 412",
       "accentIndex": 3,
       "x": 10,
       "y": 14,
       "unlockChapter": 1,
-      "summary": "Poised, sharp-eyed observer who keeps quiet track of photocopy rates, keycards, and unspoken intentions."
+      "summary": "Composed, perceptive strategist who keeps quiet track of budgets, keycards, and unspoken motives.",
+      "updates": [
+        { "chapter": 29, "summary": "Drops polite armor alongside Leon Wijaya after fellowship notices land, choosing an unguarded start together." },
+        { "chapter": 33, "role": "Jakarta Policy Analyst", "summary": "Works in Jakarta policy analysis in an open, steady partnership with Leon." }
+      ]
     },
     {
       "id": "yuunagi",
       "name": "Yuunagi",
-      "role": "Environmental Science Freshman",
+      "role": "Environmental Science Student",
       "faction": "Angsana Room 405",
       "accentIndex": 4,
       "x": 30,
       "y": 14,
       "unlockChapter": 1,
-      "summary": "Calm, gentle caretaker of potted ferns and rooftop herb beds who cools heated hallway arguments effortlessly."
+      "summary": "Calm caretaker of potted ferns and quiet spaces whose steady voice cools heated hallway storms.",
+      "updates": [
+        { "chapter": 24, "summary": "Maps campus watershed and rooftop beds alongside Satria Nugraha for senior research." },
+        { "chapter": 33, "role": "Watershed Ecologist", "summary": "Leads West Java field ecology projects alongside Satria." }
+      ]
     },
     {
       "id": "langley",
-      "name": "L.A.N.G.L.E.Y.",
-      "role": "Computer Engineering Freshman",
+      "name": "Langley Verina",
+      "role": "Computer Engineering Student",
       "faction": "Angsana Room 402",
       "accentIndex": 5,
       "x": 52,
       "y": 18,
       "unlockChapter": 1,
-      "summary": "Sharp-tongued longtime household friend living in Room 402, balancing dry Floor 4 commentary with her own Computer Engineering circle."
+      "summary": "Sharp-tongued longtime household friend living in Room 402, building her own Computer Engineering circle alongside dry hallway commentary.",
+      "updates": [
+        { "chapter": 16, "summary": "Secures a Year 3 embedded research assistantship with Mei-Ling Tan while confronting quiet fears about post-grad drift." },
+        { "chapter": 20, "summary": "Faces late-night doubts over losing her place in the household until Room 402 warmth steadies her." },
+        { "chapter": 30, "summary": "Patches a critical regulator clock glitch minutes before final capstone clearance." },
+        { "chapter": 33, "role": "Embedded Systems Validation Lead", "summary": "Leads automotive electronics validation in Jakarta while keeping weekly calls with Singapore-based Mei-Ling." }
+      ]
     },
     {
       "id": "nadia",
       "name": "Nadia Prameswari",
-      "role": "Psychology Freshman",
+      "role": "Psychology Student",
       "faction": "Melati Room 308",
       "accentIndex": 6,
       "x": 56,
       "y": 46,
       "unlockChapter": 1,
-      "summary": "Observant, dryly funny Psychology freshman from Bandung carrying an old 35mm manual film camera.",
+      "summary": "Observant, dryly funny Psychology freshman from Bandung carrying a 35mm manual film camera.",
       "updates": [
-        {
-          "chapter": 4,
-          "summary": "Shared a relaxed rainy afternoon at Kopi Pelita with Axel, opening up slightly about family expectations back home."
-        }
+        { "chapter": 4, "summary": "Opens up at Kopi Pelita about strict Bandung family expectations vs. her love of unposed film." },
+        { "chapter": 13, "summary": "Clears up November's misreading directly and starts dating Axel out in the open." },
+        { "chapter": 22, "summary": "Admits hidden Bandung civil-service pressures honestly and commits to practical adult honesty." },
+        { "chapter": 29, "summary": "Secures a Jakarta pediatric clinical counseling fellowship with her parents' acceptance." },
+        { "chapter": 33, "role": "Clinical Counselor & Photographer", "summary": "Practices pediatric counseling in Jakarta and exhibits Quiet Hours Between Shifts at Menteng Gallery." }
       ]
     },
     {
       "id": "sinta",
       "name": "Sinta Maharani",
-      "role": "Psychology Freshman",
+      "role": "Psychology Student",
       "faction": "Melati Room 308",
       "accentIndex": 7,
       "x": 70,
       "y": 40,
       "unlockChapter": 1,
-      "summary": "Lively, loyal roommate to Nadia who turns every lecture break into social scouting."
+      "summary": "Lively, fiercely loyal roommate who guards Nadia's quiet honesty beneath relentless teasing.",
+      "updates": [
+        { "chapter": 33, "summary": "Stays close with Nadia across Jakarta hospital placements and helps host her Menteng photo opening." }
+      ]
     },
     {
       "id": "bagas",
       "name": "Bagas Darmawan",
-      "role": "Digital Media Freshman",
+      "role": "Digital Media Student",
       "faction": "Angsana Room 414",
       "accentIndex": 2,
       "x": 38,
       "y": 58,
       "unlockChapter": 1,
-      "summary": "Cheerful, perpetually hungry dorm neighbor across the corridor and Axel's reliable project teammate."
+      "summary": "Cheerful, perpetually hungry Room 414 neighbor and Axel's dependable interactive studio partner.",
+      "updates": [
+        { "chapter": 12, "summary": "Gracefully steps back from an unspoken crush on Tania to protect their four-person team friendship." },
+        { "chapter": 33, "role": "Accessibility & Interactive Developer", "summary": "Works beside Axel, Tania, and Fajar at Ruang Sipil Digital in South Jakarta." }
+      ]
     },
     {
       "id": "fajar",
       "name": "Fajar Hidayat",
-      "role": "Digital Media Freshman",
+      "role": "Digital Media Student",
       "faction": "Angsana Room 414",
       "accentIndex": 3,
       "x": 46,
       "y": 66,
       "unlockChapter": 1,
-      "summary": "Laid-back sound-design freshman living in Room 414 alongside Bagas."
+      "summary": "Laid-back sound designer sharing Room 414 with Bagas and handling ambient audio in Axel's team.",
+      "updates": [
+        { "chapter": 33, "role": "Audio & Interactive Producer", "summary": "Continues sound engineering and studio audio installations alongside Ruang Sipil Digital." }
+      ]
     },
     {
       "id": "clara",
       "name": "Clara Gunawan",
-      "role": "Communication Studies Freshman",
+      "role": "Communication Studies Student",
       "faction": "Angsana Room 415",
       "accentIndex": 4,
       "x": 34,
       "y": 86,
       "unlockChapter": 1,
-      "summary": "Friendly Floor 4 neighbor quick to borrow tape, share iced tea, and connect dorm circles."
+      "summary": "Sociable Floor 4 neighbor who connects dorm circles between Communication Studies and Digital Media."
     },
     {
       "id": "tania",
       "name": "Tania Lestari",
-      "role": "Digital Media Freshman",
+      "role": "Digital Media Student",
       "faction": "Angsana Room 415",
       "accentIndex": 5,
       "x": 50,
       "y": 78,
       "unlockChapter": 1,
-      "summary": "Talented motion/UI illustrator sharing Room 415 with Clara and working in Axel's class group."
+      "summary": "Sharp motion/UI illustrator sharing Room 415 with Clara and keeping Axel's studio prototypes crisp.",
+      "updates": [
+        { "chapter": 19, "summary": "Wins a prized Studio Lensa Muda finalist internship slot while staying candid with Axel." },
+        { "chapter": 33, "role": "Studio Visual Designer", "summary": "Co-leads visual design at Ruang Sipil Digital in Tebet." }
+      ]
     },
     {
       "id": "mei-ling",
       "name": "Mei-Ling Tan",
-      "role": "Computer Engineering Freshman",
+      "role": "Computer Engineering Student",
       "faction": "Engineering Lab Group C",
       "accentIndex": 6,
       "x": 72,
       "y": 14,
       "unlockChapter": 1,
-      "summary": "Practical, sharp hardware lab partner who immediately clicks with L.A.N.G.L.E.Y. over split soldering costs."
+      "summary": "Practical, sharp hardware lab partner who clicks immediately with Langley Verina.",
+      "updates": [
+        { "chapter": 26, "summary": "Accepts a Jurong, Singapore junior firmware offer while planning weekly calls with Langley." },
+        { "chapter": 33, "role": "Firmware Engineer (Singapore)", "summary": "Works in Jurong hardware engineering while keeping close Friday calls with Langley." }
+      ]
     },
     {
       "id": "pak-surya",
@@ -477,7 +712,7 @@
       "x": 12,
       "y": 54,
       "unlockChapter": 1,
-      "summary": "Patient dormitory coordinator keeping Floor 4 keycards, dryer notices, and evening sign-ins running smoothly."
+      "summary": "Patient coordinator overseeing Floor 4 keycards, dryer reminders, and four years of resident check-ins."
     },
     {
       "id": "ibu-ratna",
@@ -488,7 +723,7 @@
       "x": 78,
       "y": 54,
       "unlockChapter": 1,
-      "summary": "Warm, incisive Psychology lecturer who starts Week 1 with real-world human observation drills."
+      "summary": "Incisive Psychology advisor guiding Yuuri and Nadia from first-week observation drills through senior thesis defenses."
     },
     {
       "id": "doctor-hadi",
@@ -499,115 +734,296 @@
       "x": 58,
       "y": 64,
       "unlockChapter": 2,
-      "summary": "Direct, story-first interactive media lecturer who skips heavy slide decks for sharp visual critiques."
+      "summary": "Story-first Digital Media lecturer advising Axel's cohort from silent photo sequences to senior civic archives."
     },
     {
       "id": "dito",
       "name": "Dito Kurniawan",
-      "role": "Mechanical Engineering Sophomore",
+      "role": "Mechanical Engineering Student",
       "faction": "Angsana Room 416",
       "accentIndex": 2,
       "x": 66,
       "y": 24,
       "unlockChapter": 2,
-      "summary": "Good-natured Floor 4 neighbor and automotive shop regular who bridges dorm life and garage prep."
+      "summary": "Good-natured Floor 4 neighbor and automotive shop regular who inherits Bay 1 leadership in senior year."
     },
     {
       "id": "kenji",
       "name": "Kenji Watanabe",
-      "role": "Computer Science Freshman",
+      "role": "Computer Science Student",
       "faction": "Computer Science",
       "accentIndex": 3,
       "x": 64,
       "y": 78,
       "unlockChapter": 2,
-      "summary": "Slightly awkward indie game-dev freshman with loud keyboards and quick debugging instincts."
+      "summary": "Dryly humorous indie game developer who bonds with Yuuki over quiet midnight debugging and sour candies.",
+      "updates": [
+        { "chapter": 33, "role": "Indie Game Co-Developer", "summary": "Ships indie titles alongside Yuuki." }
+      ]
     },
     {
       "id": "hendra",
       "name": "Hendra Salim",
-      "role": "Industrial Engineering Sophomore",
+      "role": "Industrial Engineering Student",
       "faction": "Angsana Room 416",
       "accentIndex": 4,
       "x": 78,
       "y": 32,
       "unlockChapter": 3,
-      "summary": "Dito's Room 416 roommate, known for speaker experiments and strong fabric softener spills."
+      "summary": "Dito's Room 416 roommate and reliable Industrial Engineering peer who backs up Yuusei's event teams."
     },
     {
       "id": "bima",
       "name": "Bima Santoso",
-      "role": "Communication Studies Freshman",
+      "role": "Communication Studies Student",
       "faction": "Communication Studies",
       "accentIndex": 5,
       "x": 46,
       "y": 90,
       "unlockChapter": 3,
-      "summary": "Easygoing, quick-talking classmate of Clara's who matches Yuura's playful card-table pace."
+      "summary": "Quick-talking, social classmate of Clara's who clicks instantly with Yuura before learning to guard one-on-one time."
     },
     {
       "id": "arga",
       "name": "Arga Pratama",
-      "role": "Literature Sophomore",
+      "role": "Literature Student",
       "faction": "Humanities Faculty",
       "accentIndex": 6,
       "x": 62,
       "y": 36,
       "unlockChapter": 3,
-      "summary": "Calm, observant Literature student who favors quiet Floor 3 library tables and short fiction collections."
+      "summary": "Calm, patient Literature student favoring Floor 3 pond desks and short story collections.",
+      "updates": [
+        { "chapter": 33, "role": "Literary Editor", "summary": "Edits literary anthologies in Bandung alongside Yuuri." }
+      ]
+    },
+    {
+      "id": "satria",
+      "name": "Satria Nugraha",
+      "role": "Environmental Science Student",
+      "faction": "Environmental Club",
+      "accentIndex": 7,
+      "x": 86,
+      "y": 74,
+      "unlockChapter": 3,
+      "summary": "Patient field researcher sharing Yuunagi's devotion to rooftop herbs, soil drainage, and campus water filters.",
+      "updates": [
+        { "chapter": 33, "role": "Watershed Field Researcher", "summary": "Conducts West Java environmental work beside Yuunagi." }
+      ]
     },
     {
       "id": "adrian",
       "name": "Adrian Wijaya",
-      "role": "Photography Junior",
+      "role": "Photography Student",
       "faction": "Digital Media & Arts",
-      "accentIndex": 7,
+      "accentIndex": 0,
       "x": 54,
       "y": 88,
       "unlockChapter": 4,
-      "summary": "Unconventional street photographer who trades blunt aesthetic disagreements with Yuumi in Studio 3."
+      "summary": "Unconventional street photographer whose raw darkroom instinct collides sharply with Yuumi's clean grids.",
+      "updates": [
+        { "chapter": 28, "summary": "Shares creative parity with Yuumi through their joint senior gallery showcase." }
+      ]
     },
     {
       "id": "raka",
       "name": "Raka Mahendra",
-      "role": "Mechanical Engineering Junior",
+      "role": "Mechanical Engineering Student",
       "faction": "Tim Otomotif Ardhana",
-      "accentIndex": 0,
+      "accentIndex": 1,
       "x": 86,
       "y": 24,
       "unlockChapter": 4,
-      "summary": "Competitive, perfectionist automotive lead who met an unexpected match in freshman Yuuna."
+      "summary": "Competitive, perfectionist automotive team lead who finds an equal match in freshman Yuuna.",
+      "updates": [
+        { "chapter": 20, "summary": "Quietly shoulders his family's Solo auto repair shop invoices while staying proud inside Bay 1." },
+        { "chapter": 33, "role": "Powertrain Engineer", "summary": "Works in Semarang powertrain engineering while staying steady with Surabaya-based Yuuna." }
+      ]
+    },
+    {
+      "id": "dimas",
+      "name": "Dimas Adiwangsa",
+      "role": "Business Student Council Leader",
+      "faction": "Business & Law Hall",
+      "accentIndex": 2,
+      "x": 90,
+      "y": 46,
+      "unlockChapter": 5,
+      "summary": "Charismatic, ambitious student leader working alongside Yuuka in External Ops.",
+      "updates": [
+        { "chapter": 21, "summary": "Executive sponsorship tradeoffs fracture Yuuka's trust during the March Gala." },
+        { "chapter": 28, "summary": "Delivers an unvarnished apology near Business Hall, starting slow, honest repair." }
+      ]
+    },
+    {
+      "id": "reno",
+      "name": "Reno Saputra",
+      "role": "Business Council Audit Lead",
+      "faction": "Business & Law Hall",
+      "accentIndex": 3,
+      "x": 88,
+      "y": 60,
+      "unlockChapter": 5,
+      "summary": "Principled Business peer who watches council budgets closely and supports Yuuka's boundaries."
+    },
+    {
+      "id": "farhan",
+      "name": "Farhan Rizky",
+      "role": "Event Management Coordinator",
+      "faction": "Student Activity Center",
+      "accentIndex": 4,
+      "x": 68,
+      "y": 54,
+      "unlockChapter": 5,
+      "summary": "Energetic logistics organizer who matches Yuusei's drive while reminding her when to eat and rest."
+    },
+    {
+      "id": "nathan",
+      "name": "Nathaniel Nathan Kusuma",
+      "role": "Mathematics Student",
+      "faction": "Engineering & Science Wing",
+      "accentIndex": 5,
+      "x": 42,
+      "y": 14,
+      "unlockChapter": 5,
+      "summary": "Quiet, literal Mathematics student fascinated by Yuuko's rapid-fire analytical mind.",
+      "updates": [
+        { "chapter": 23, "summary": "Steps beyond mathematical teasing to stay beside Yuuko during a midnight lab crash." }
+      ]
+    },
+    {
+      "id": "reza",
+      "name": "Reza Prakoso",
+      "role": "Law Student",
+      "faction": "Business & Law Hall",
+      "accentIndex": 6,
+      "x": 76,
+      "y": 86,
+      "unlockChapter": 5,
+      "summary": "Sharp, grounded debater who treats Yuume as an equal without talking down to her frugality.",
+      "updates": [
+        { "chapter": 33, "role": "Legal Aid Advocate", "summary": "Practices Legal Aid in Surabaya alongside Yuume." }
+      ]
+    },
+    {
+      "id": "fikri",
+      "name": "Fikri",
+      "role": "Law Senior",
+      "faction": "Moot Court Panel",
+      "accentIndex": 7,
+      "x": 84,
+      "y": 88,
+      "unlockChapter": 5,
+      "summary": "Polished moot court upperclassman whose condescending expectations quickly clash with Yuume's pride."
+    },
+    {
+      "id": "kevin",
+      "name": "Kevin Hartono",
+      "role": "Music Production Student",
+      "faction": "Garis Senja Band",
+      "accentIndex": 0,
+      "x": 40,
+      "y": 72,
+      "unlockChapter": 5,
+      "summary": "Charismatic guitarist sharing instant studio chemistry with Yuusha while dodging long-term schedules.",
+      "updates": [
+        { "chapter": 22, "summary": "Parts ways with Yuusha after touring pride breaks their balance." },
+        { "chapter": 28, "summary": "Returns as an alumnus performer crossing paths politely with Yuusha as sound peers." }
+      ]
+    },
+    {
+      "id": "leon",
+      "name": "Leon Wijaya",
+      "role": "Political Science Student",
+      "faction": "Humanities & Policy Forum",
+      "accentIndex": 1,
+      "x": 18,
+      "y": 8,
+      "unlockChapter": 5,
+      "summary": "Strategic policy debater whose diplomatic guard mirrors Yuurei's.",
+      "updates": [
+        { "chapter": 29, "summary": "Drops defensive hedging after fellowship results arrive, stepping honestly alongside Yuurei." }
+      ]
+    },
+    {
+      "id": "gilang",
+      "name": "Gilang Mahesa",
+      "role": "Bandung Photography Senior",
+      "faction": "Outside Alumni Friend",
+      "accentIndex": 2,
+      "x": 62,
+      "y": 8,
+      "unlockChapter": 12,
+      "summary": "Nadia's longtime next-door family friend from Jalan Riau whose brief campus visit sparks a November misunderstanding."
+    },
+    {
+      "id": "pak-baskara",
+      "name": "Pak Baskara",
+      "role": "Embedded Lab Advisor",
+      "faction": "Computer Engineering",
+      "accentIndex": 3,
+      "x": 84,
+      "y": 36,
+      "unlockChapter": 18,
+      "summary": "Uncompromising hardware engineering advisor demanding zero-jitter reliability from Langley and Mei-Ling."
+    },
+    {
+      "id": "pak-pramono",
+      "name": "Pak Pramono",
+      "role": "Nadia's Father (Bandung)",
+      "faction": "Family",
+      "accentIndex": 4,
+      "x": 58,
+      "y": 90,
+      "unlockChapter": 19,
+      "summary": "Civil engineer in Bandung whose practical career worries test Nadia before warm June commencement peace.",
+      "updates": [
+        { "chapter": 31, "summary": "Meets Axel under South Courtyard shade and respects his practical Jakarta rail commute honesty." }
+      ]
     }
   ],
   "relationships": [
-    { "id": "rel-axel-yuuka", "from": "axel", "to": "yuuka", "label": "Brother & stabilizing older sister", "unlockChapter": 1 },
-    { "id": "rel-axel-langley", "from": "axel", "to": "langley", "label": "Next-door family friends", "unlockChapter": 1 },
-    { "id": "rel-yuuri-yuunagi", "from": "yuuri", "to": "yuunagi", "label": "Room 405 roommates & calm support", "unlockChapter": 1 },
+    { "id": "rel-axel-yuuka", "from": "axel", "to": "yuuka", "label": "Brother and stabilizing older sister", "unlockChapter": 1 },
+    { "id": "rel-axel-langley", "from": "axel", "to": "langley", "label": "Next-door longtime household friends", "unlockChapter": 1 },
+    { "id": "rel-yuuri-yuunagi", "from": "yuuri", "to": "yuunagi", "label": "Room 405 roommates and calm anchors", "unlockChapter": 1 },
     { "id": "rel-yuura-yuusha", "from": "yuura", "to": "yuusha", "label": "Room 408 sisters", "unlockChapter": 1 },
-    { "id": "rel-axel-bagas", "from": "axel", "to": "bagas", "label": "Dorm neighbors & studio teammates", "unlockChapter": 1 },
-    { "id": "rel-axel-fajar", "from": "axel", "to": "fajar", "label": "Dorm neighbors & audio partner", "unlockChapter": 1 },
-    { "id": "rel-nadia-sinta", "from": "nadia", "to": "sinta", "label": "Melati 308 roommates & close friends", "unlockChapter": 1 },
-    { "id": "rel-langley-meiling", "from": "langley", "to": "mei-ling", "label": "Lab Group C partners", "unlockChapter": 1 },
-    { "id": "rel-yuura-clara", "from": "yuura", "to": "clara", "label": "Floor 4 friends & Comms peers", "unlockChapter": 1 },
+    { "id": "rel-axel-bagas", "from": "axel", "to": "bagas", "label": "Dorm neighbors and studio teammates", "unlockChapter": 1 },
+    { "id": "rel-axel-fajar", "from": "axel", "to": "fajar", "label": "Dorm neighbors and audio partners", "unlockChapter": 1 },
+    { "id": "rel-nadia-sinta", "from": "nadia", "to": "sinta", "label": "Melati 308 roommates and loyal friends", "unlockChapter": 1 },
+    { "id": "rel-langley-meiling", "from": "langley", "to": "mei-ling", "label": "Lab Group C hardware partners", "unlockChapter": 1, "updates": [{ "chapter": 18, "label": "Trusted research lab partners and lifelong friends" }] },
+    { "id": "rel-yuura-clara", "from": "yuura", "to": "clara", "label": "Floor 4 friends and Comms peers", "unlockChapter": 1 },
     {
       "id": "rel-axel-nadia",
       "from": "axel",
       "to": "nadia",
-      "label": "Met over scattered orientation packets",
+      "label": "Swapped scattered orientation packets",
       "unlockChapter": 1,
       "updates": [
         { "chapter": 2, "label": "Library rainbench acquaintances" },
-        { "chapter": 4, "label": "Comfortable Kopi Pelita coffee friends" }
+        { "chapter": 4, "label": "Unhurried Kopi Pelita coffee friends" },
+        { "chapter": 12, "label": "Strained by an unspoken November misreading" },
+        { "chapter": 13, "label": "Officially dating after clearing the air" },
+        { "chapter": 22, "label": "Tested partnership grounded in honesty" },
+        { "chapter": 33, "label": "Long-term partners sharing a Tebet home" }
       ]
     },
-    { "id": "rel-yuuri-nadia", "from": "yuuri", "to": "nadia", "label": "Friendly Psychology classmates", "unlockChapter": 2 },
-    { "id": "rel-yuuki-kenji", "from": "yuuki", "to": "kenji", "label": "CS lab & midnight debug buddies", "unlockChapter": 2 },
-    { "id": "rel-yuuna-dito", "from": "yuuna", "to": "dito", "label": "Floor 4 neighbor & workshop contact", "unlockChapter": 2 },
-    { "id": "rel-axel-tania", "from": "axel", "to": "tania", "label": "Digital Media project teammates", "unlockChapter": 2 },
-    { "id": "rel-yuura-bima", "from": "yuura", "to": "bima", "label": "Lively dorm card-table rivals", "unlockChapter": 3 },
-    { "id": "rel-yuuri-arga", "from": "yuuri", "to": "arga", "label": "Quiet Library Floor 3 acquaintances", "unlockChapter": 3 },
-    { "id": "rel-yuumi-adrian", "from": "yuumi", "to": "adrian", "label": "Studio 3 aesthetic rivals", "unlockChapter": 4 },
-    { "id": "rel-yuuna-raka", "from": "yuuna", "to": "raka", "label": "Automotive bay rivals on suspension crew", "unlockChapter": 4 }
+    { "id": "rel-yuuri-nadia", "from": "yuuri", "to": "nadia", "label": "Quiet Psychology classmates", "unlockChapter": 2 },
+    { "id": "rel-yuuki-kenji", "from": "yuuki", "to": "kenji", "label": "CS lab and midnight debug buddies", "unlockChapter": 2, "updates": [{ "chapter": 13, "label": "Deadpan couple and indie game partners" }] },
+    { "id": "rel-yuuna-dito", "from": "yuuna", "to": "dito", "label": "Floor 4 neighbor and garage contact", "unlockChapter": 2 },
+    { "id": "rel-axel-tania", "from": "axel", "to": "tania", "label": "Digital Media project teammates", "unlockChapter": 2, "updates": [{ "chapter": 33, "label": "Tebet studio co-founders" }] },
+    { "id": "rel-bagas-tania", "from": "bagas", "to": "tania", "label": "Studio teammates (Bagas holds quiet crush)", "unlockChapter": 6, "updates": [{ "chapter": 12, "label": "Trusted brotherly-sisterly studio teammates" }] },
+    { "id": "rel-yuura-bima", "from": "yuura", "to": "bima", "label": "Lively dorm card-table rivals", "unlockChapter": 3, "updates": [{ "chapter": 12, "label": "Dating through scheduling friction" }, { "chapter": 15, "label": "Balanced couple with phone-free evenings" }] },
+    { "id": "rel-yuuri-arga", "from": "yuuri", "to": "arga", "label": "Quiet Library Floor 3 acquaintances", "unlockChapter": 3, "updates": [{ "chapter": 13, "label": "Warm, steady couple" }] },
+    { "id": "rel-yuunagi-satria", "from": "yuunagi", "to": "satria", "label": "Rooftop herb and ecology teammates", "unlockChapter": 3, "updates": [{ "chapter": 24, "label": "Gentle, rooted partnership" }] },
+    { "id": "rel-yuumi-adrian", "from": "yuumi", "to": "adrian", "label": "Studio 3 aesthetic rivals", "unlockChapter": 4, "updates": [{ "chapter": 11, "label": "Festival booth co-directors" }, { "chapter": 28, "label": "Candid creative partners" }] },
+    { "id": "rel-yuuna-raka", "from": "yuuna", "to": "raka", "label": "Automotive garage torque rivals", "unlockChapter": 4, "updates": [{ "chapter": 10, "label": "Synced chassis teammates" }, { "chapter": 24, "label": "Loyal engineering couple" }] },
+    { "id": "rel-yuuka-dimas", "from": "yuuka", "to": "dimas", "label": "Business Council External Ops partners", "unlockChapter": 5, "updates": [{ "chapter": 18, "label": "Divided over sponsorship integrity" }, { "chapter": 22, "label": "Strict silent pause" }, { "chapter": 28, "label": "Cautious, humble repair" }] },
+    { "id": "rel-yuusei-farhan", "from": "yuusei", "to": "farhan", "label": "Event Management logistics team", "unlockChapter": 5, "updates": [{ "chapter": 18, "label": "Steadies Yuusei past clinic burnout" }, { "chapter": 27, "label": "Balanced partners sharing downtime" }] },
+    { "id": "rel-yuuko-nathan", "from": "yuuko", "to": "nathan", "label": "Probability and IS study buddies", "unlockChapter": 5, "updates": [{ "chapter": 23, "label": "Plain-spoken affectionate pair" }] },
+    { "id": "rel-yuume-fikri", "from": "yuume", "to": "fikri", "label": "Moot court senior acquaintance", "unlockChapter": 5, "updates": [{ "chapter": 9, "label": "Brief casual upperclassman outings" }, { "chapter": 14, "label": "Ended cleanly over broken respect" }] },
+    { "id": "rel-yuume-reza", "from": "yuume", "to": "reza", "label": "Equal Law debating peers", "unlockChapter": 5, "updates": [{ "chapter": 23, "label": "Quiet honest respect beyond sharp pride" }, { "chapter": 29, "label": "Steady partners into bar prep" }] },
+    { "id": "rel-yuusha-kevin", "from": "yuusha", "to": "kevin", "label": "Musical studio jam chemistry", "unlockChapter": 5, "updates": [{ "chapter": 13, "label": "Openly dating across sets" }, { "chapter": 22, "label": "Painfully broken up over commitment" }, { "chapter": 28, "label": "Polite professional music peers" }] },
+    { "id": "rel-yuurei-leon", "from": "yuurei", "to": "leon", "label": "Guarded IR and policy sparring peers", "unlockChapter": 5, "updates": [{ "chapter": 29, "label": "Dropped armor for an honest start" }] }
   ],
   "codex": [
     {
@@ -615,7 +1031,7 @@
       "title": "Angsana Tower Floor 4",
       "category": "term",
       "unlockChapter": 1,
-      "summary": "West-to-center rooms 401 to 412 house Axel, L.A.N.G.L.E.Y., and the twelve Yuu sisters; east rooms 414 to 420 house other Ito students."
+      "summary": "West-to-center rooms 401 to 412 house Axel, Langley Verina, and the twelve Yuu sisters; east rooms 414 to 420 house other Ito freshmen."
     },
     {
       "id": "ito-faculties",
@@ -629,28 +1045,70 @@
       "title": "Kios Angsana",
       "category": "term",
       "unlockChapter": 1,
-      "summary": "Ground-floor residential convenience store open until 23:30 for cold drinks, instant noodles, and laundry detergent sachets."
+      "summary": "Ground-floor residential convenience store open until 23:30 for cold drinks, instant noodles, and laundry sachets."
     },
     {
       "id": "three-frame-project",
       "title": "Three-Frame Silent Sequence",
       "category": "clue",
       "unlockChapter": 2,
-      "summary": "Doctor Hadi's first Digital Media assignment challenging freshmen to capture honest interaction without dialogue or filters."
+      "summary": "Doctor Hadi's first Digital Media exercise challenging freshmen to tell an honest interaction without dialogue or filters."
     },
     {
       "id": "kopi-pelita-entry",
       "title": "Kopi Pelita Hangout",
       "category": "term",
       "unlockChapter": 4,
-      "summary": "Campus coffee porch beside the library path known for Java honey manual brew, toasted banana bread, and vinyl acoustics."
+      "summary": "Independent campus coffee porch beside the library path known for Java honey manual brew and warm banana bread."
     },
     {
       "id": "tim-otomotif",
       "title": "Tim Otomotif Ardhana",
       "category": "faction",
       "unlockChapter": 4,
-      "summary": "Student automotive engineering team led by Raka Mahendra inside the east Mechanical workshop bays."
+      "summary": "Student automotive engineering crew in Mechanical Bay 1 led by Raka Mahendra, Yuuna, and Dito Kurniawan."
+    },
+    {
+      "id": "teras-kenanga-receipt",
+      "title": "Teras Kenanga Mixer Receipt",
+      "category": "clue",
+      "unlockChapter": 6,
+      "summary": "Itemized Rp 412,000 freshman mixer tally guarded in Yuume's archive binder as proof of shared college beginnings."
+    },
+    {
+      "id": "garis-senja-band",
+      "title": "Garis Senja",
+      "category": "faction",
+      "unlockChapter": 11,
+      "summary": "Student indie band fronted by Kevin Hartono alongside Revan and Toby, joined on bass by Yuusha during Years 2 and 3."
+    },
+    {
+      "id": "banyuwangi-retreat-note",
+      "title": "Banyuwangi Summer Trip",
+      "category": "term",
+      "unlockChapter": 16,
+      "summary": "June 2028 semester-break rail trip to East Java marking the household's transition into senior independence."
+    },
+    {
+      "id": "draft-b-audit",
+      "title": "Council Draft B Reallocation",
+      "category": "clue",
+      "unlockChapter": 18,
+      "summary": "Business Council sponsorship shift rerouting Rp 42M in open student grants toward executive corporate mentorship booths."
+    },
+    {
+      "id": "ardhana-street-archive",
+      "title": "Ardhana Living Street Archive",
+      "category": "clue",
+      "unlockChapter": 25,
+      "summary": "Axel, Bagas, Fajar, and Tania's senior interactive oral-history thesis project preserving local Jalan Kenanga memories."
+    },
+    {
+      "id": "rainstep-demo",
+      "title": "Rainstep Rhythm Game",
+      "category": "clue",
+      "unlockChapter": 25,
+      "summary": "Minimalist precision rhythm game engineered across four years by Yuuki and Kenji Watanabe."
     }
   ]
 }

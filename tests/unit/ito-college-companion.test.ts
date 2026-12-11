@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import { parseChapterMarkdown } from "@/lib/reader/blocks";
 import { filterCompanionForChapter, type StoryCompanionData } from "@/lib/reader/companion";
 
-describe("Between Classes & Heartbeats Story Guide (strict zero-spoiler chapter gating)", () => {
+describe("Between Classes & Heartbeats Story Guide (strict 33-chapter zero-spoiler gating)", () => {
   const companionPath = path.resolve(
     process.cwd(),
     "story-workspace/universes/ito-college/COMPANION_DATA.json",
@@ -13,10 +13,11 @@ describe("Between Classes & Heartbeats Story Guide (strict zero-spoiler chapter 
   const companionData = JSON.parse(rawJson) as StoryCompanionData;
   const totalLocations = companionData.map?.locations.length ?? 0;
 
-  it("contains zero prohibited dashes or raw HTML tags", () => {
+  it("contains zero prohibited dashes, raw HTML tags, or Langley acronyms", () => {
     expect(rawJson).not.toMatch(/[—–]/);
     expect(rawJson).not.toContain("--");
     expect(rawJson).not.toMatch(/<[a-zA-Z][^>]*>/);
+    expect(rawJson).not.toMatch(/L\.A\.N\.G\.L\.E\.Y|\*\*LANGLEY:|\bLANGLEY\b/);
   });
 
   it("exposes only Chapter 1 locations and characters at Chapter 1 with locked future pins", () => {
@@ -45,18 +46,21 @@ describe("Between Classes & Heartbeats Story Guide (strict zero-spoiler chapter 
       "Bima Santoso",
       "Kenji Watanabe",
       "Doctor Hadi",
-      "Student Activity Center",
+      "Banyuwangi",
+      "Draft B",
+      "Ruang Sipil Digital",
+      "Hillside Villa",
     ]) {
       expect(serialized).not.toContain(futureTerm);
     }
   });
 
-  it("unlocks Chapters 1 through 4 monotonically with valid links and keeps future chapters sealed", () => {
+  it("unlocks Chapters 1 through 33 monotonically with valid links and zero early spoilers", () => {
     let prevLocations = 0;
     let prevCharacters = 0;
     let prevCodex = 0;
 
-    for (let chapter = 1; chapter <= 4; chapter++) {
+    for (let chapter = 1; chapter <= 33; chapter++) {
       const filtered = filterCompanionForChapter(companionData, chapter);
       expect(filtered).not.toBeNull();
       if (!filtered) {
@@ -84,27 +88,36 @@ describe("Between Classes & Heartbeats Story Guide (strict zero-spoiler chapter 
         expect(unlockedCharacterIds.has(rel.from)).toBe(true);
         expect(unlockedCharacterIds.has(rel.to)).toBe(true);
       }
+
+      if (chapter < 13) {
+        expect(JSON.stringify(filtered)).not.toContain("Officially dating");
+      }
+      if (chapter < 22) {
+        expect(JSON.stringify(filtered)).not.toContain("Painfully broken up");
+      }
+      if (chapter < 33) {
+        expect(JSON.stringify(filtered)).not.toContain("Hillside Villa");
+      }
     }
 
-    const ch4 = filterCompanionForChapter(companionData, 4);
-    expect(ch4?.stats.unlockedLocations).toBe(10);
-    expect(ch4?.stats.unlockedCharacters).toBe(companionData.characters?.length);
-    expect(ch4?.stats.unlockedCodex).toBe(companionData.codex?.length);
-    expect(JSON.stringify(ch4)).not.toContain("Campus Auditorium");
-    expect(JSON.stringify(ch4)).not.toContain("Jalan Kenanga North Gate");
+    const ch33 = filterCompanionForChapter(companionData, 33);
+    expect(ch33?.stats.unlockedLocations).toBe(totalLocations);
+    expect(ch33?.stats.unlockedCharacters).toBe(companionData.characters?.length);
+    expect(ch33?.stats.unlockedCodex).toBe(companionData.codex?.length);
   });
 
-  it("parses all published chapters cleanly with zero fallback code blocks or prohibited punctuation", () => {
+  it("parses all 33 chapters cleanly with zero fallback code blocks, prohibited punctuation, or acronyms", () => {
     const chaptersDir = path.resolve(
       process.cwd(),
       "story-workspace/universes/ito-college/chapters",
     );
     const chapterFiles = fs.readdirSync(chaptersDir).filter((f) => f.endsWith(".md")).sort();
-    expect(chapterFiles).toHaveLength(4);
+    expect(chapterFiles).toHaveLength(33);
 
     for (const file of chapterFiles) {
       const markdown = fs.readFileSync(path.join(chaptersDir, file), "utf8");
       expect(markdown).not.toMatch(/[—–]/);
+      expect(markdown).not.toMatch(/L\.A\.N\.G\.L\.E\.Y|\*\*LANGLEY:|\bLANGLEY\b/);
       const blocks = parseChapterMarkdown(markdown);
       expect(blocks.length).toBeGreaterThan(20);
       expect(blocks.some((b) => b.type === "code")).toBe(false);

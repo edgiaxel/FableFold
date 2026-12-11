@@ -29,7 +29,7 @@ Each academic year runs across two 16-week semesters (Odd Semester: late August 
 - **Ch. 17 | Growing Apart** — *August – September 2028:* Junior specialization, diverging timetables, rare shared dinners on Floor 4.
 - **Ch. 18 | New Responsibilities** — *October 2028:* Internships, research tracks, leadership friction; Yuusei faces physical burnout; Yuuka & Dimas clash over ambition vs. loyalty.
 - **Ch. 19 | Things We Don't Say** — *November 2028:* Emotional distance; Nadia hides family stress; Axel and Nadia hit a hard talk without easy reassurance.
-- **Ch. 20 | The Other Side** — *January – February 2029:* Shifting spotlight to supporting cast POVs (Nadia, Raka, Dimas, Kevin, L.A.N.G.L.E.Y.) showing multiple valid sides to brewing conflicts.
+- **Ch. 20 | The Other Side** — *January – February 2029:* Shifting spotlight to supporting cast POVs (Nadia, Raka, Dimas, Kevin, Langley) showing multiple valid sides to brewing conflicts.
 - **Ch. 21 | A Night to Remember** — *March 2029:* Major formal university celebration; old and new faces cross paths; emotional turning point and regrettable choices.
 - **Ch. 22 | When It Hurts** — *April 2029:* Major breakup hits one key couple; real aftermath across academics, sleep, and daily dorm life; Axel & Nadia learn affection alone isn't enough.
 - **Ch. 23 | Finding Ourselves** — *May 2029:* Recovery, boundaries, reconnecting with neglected friends, household learning not to rescue by controlling.
@@ -43,5 +43,5 @@ Each academic year runs across two 16-week semesters (Odd Semester: late August 
 - **Ch. 29 | The Things We Keep** — *April 2030:* Revisiting freshman memories, keepsakes, lasting commitments vs. graceful goodbyes.
 - **Ch. 30 | The Final Examination** — *May 2030:* Thesis defenses and last exams; realistic exhaustion without tidy miracle fixes.
 - **Ch. 31 | Graduation** — *June 2030:* Ito College commencement; proud household, families, supporting cast milestones.
-- **Ch. 32 | After the Last Bell** — *Late June 2030:* Final campus gathering; mature, earned closure for Axel, Nadia, all twelve sisters, and L.A.N.G.L.E.Y.
+- **Ch. 32 | After the Last Bell** — *Late June 2030:* Final campus gathering; mature, earned closure for Axel, Nadia, all twelve sisters, and Langley
 - **Ch. 33 | Epilogue: A Few Years Later** — *Spring 2033:* Three years post-graduation; careers, enduring friendships, evolved relationships, and the household reuniting as adults.

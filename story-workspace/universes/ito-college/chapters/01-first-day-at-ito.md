@@ -30,9 +30,9 @@ At the glass entrance desk twenty paces away, Pak Surya Darma checked names off 
 
 Yuuka stepped forward with a clean zip binder tucked under her arm and accepted the tray of keycards without dropping a beat. Her dark hair stayed neat despite the humidity, though a thin crease between her brows showed she had barely slept before the drive into Ardhana.
 
-Behind her, L.A.N.G.L.E.Y. climbed down from the front passenger seat of the second van, carefully balancing a padded monitor sleeve against her forearm with one hand and a compact canvas suitcase with the other.
+Behind her, Langley Verina climbed down from the front passenger seat of the second van, carefully balancing a padded monitor sleeve against her forearm with one hand and a compact canvas suitcase with the other.
 
-**LANGLEY:** "Twenty minutes assumes nobody stops in the lobby to admire the vending machine or argue about elevator weight limits. Given this group, thirty-five is a conservative estimate."
+**Langley:** "Twenty minutes assumes nobody stops in the lobby to admire the vending machine or argue about elevator weight limits. Given this group, thirty-five is a conservative estimate."
 
 **Yuusei:** "Elevator Two is rated for eight hundred kilograms. If we split heavy furniture into three lifts and carry personal bags up the stairs, we finish in twenty-two minutes."
 
@@ -42,7 +42,7 @@ Yuusei already had a yellow lanyard around her neck and an iced coffee bottle tu
 
 **Yuusei:** "My monitor box is already by the stairs. Room four-oh-nine is two doors down from the stairwell, which cuts twelve seconds per trip."
 
-**LANGLEY:** "She timed the stairwell distance from the parking curb. I cannot tell whether to respect her efficiency or call a doctor."
+**Langley:** "She timed the stairwell distance from the parking curb. I cannot tell whether to respect her efficiency or call a doctor."
 
 Yuuna snorted and jerked her chin toward the lobby doors.
 
@@ -79,17 +79,17 @@ For the first time in his life, closing the door behind him meant actual quiet.
 
 That quiet lasted roughly four seconds before two crisp knocks rattled the wood.
 
-**LANGLEY:** "Do not lock yourself in yet. Your router cable ended up inside my suitcase somehow."
+**Langley:** "Do not lock yourself in yet. Your router cable ended up inside my suitcase somehow."
 
-Axel opened the door to find L.A.N.G.L.E.Y. standing in the hallway outside Room 402 with a neat black ethernet coil draped over two fingers like something unpleasant she had pulled from a drain.
+Axel opened the door to find Langley standing in the hallway outside Room 402 with a neat black ethernet coil draped over two fingers like something unpleasant she had pulled from a drain.
 
 **Axel:** "Pretty sure Yuuko tossed every cable she found into your crate last night."
 
-**LANGLEY:** "Yuuko is running a pocket spectrum analyzer outside Room four-ten right now because she claims the west wall steals two bars of five-gigahertz signal. Take your cable before I drop it out the window."
+**Langley:** "Yuuko is running a pocket spectrum analyzer outside Room four-ten right now because she claims the west wall steals two bars of five-gigahertz signal. Take your cable before I drop it out the window."
 
 **Axel:** "Good morning to you too, Ley-chan."
 
-**LANGLEY:** "Ask me if it is a good morning after Yuura stops screaming about closet mirror angles inside four-oh-eight."
+**Langley:** "Ask me if it is a good morning after Yuura stops screaming about closet mirror angles inside four-oh-eight."
 
 Right on cue, muffled laughter drifted down from Room 408, followed by Yuumi's clear, sharp voice cutting straight across the corridor from Room 406.
 
@@ -283,37 +283,37 @@ Soft laughter rippled across the lecture hall. Yuuri exhaled slowly, uncapping h
 
 Half a kilometer away across the covered concrete paths of the Engineering and Science Wing, the afternoon felt far louder and sharper.
 
-L.A.N.G.L.E.Y. leaned against a brushed-steel railing outside the Computer Engineering hardware bay while upperclassmen demonstrated soldering stations to passing freshmen. Sunlight caught the sharp corners of her silver-rimmed glasses as she flipped through a thin lab syllabus.
+Langley leaned against a brushed-steel railing outside the Computer Engineering hardware bay while upperclassmen demonstrated soldering stations to passing freshmen. Sunlight caught the sharp corners of her silver-rimmed glasses as she flipped through a thin lab syllabus.
 
 **Yuuna:** "Look at the size of those workbenches over in Mechanical, Ley-chan! Two hydraulic lifts and actual lathe machines, not those miniature kits we had back in high school!"
 
 Yuuna stood beside her in a sleeveless black top with greasy smudge marks already somehow across one wrist from peeking inside the machine bay.
 
-**LANGLEY:** "Try not to dismantle a campus lathe during your first week, Yuuna. Yuuka does not have university equipment replacement funds written into our monthly spreadsheet."
+**Langley:** "Try not to dismantle a campus lathe during your first week, Yuuna. Yuuka does not have university equipment replacement funds written into our monthly spreadsheet."
 
 **Yuuna:** "I know how to read safety clearances. Look, I'm heading down to check the automotive club booth before they pack up. Are you staying here, or going back to four-oh-two to glare at your router?"
 
-**LANGLEY:** "I am waiting for my lab group roster to post outside Room two-twelve. Go bother the car mechanics."
+**Langley:** "I am waiting for my lab group roster to post outside Room two-twelve. Go bother the car mechanics."
 
 Yuuna grinned, waved over her shoulder, and strode briskly toward the garage courtyard.
 
-With Yuuna gone, the noise dropped into a comfortable mechanical hum of cooling fans and soldering vents. L.A.N.G.L.E.Y. stood reading the printed sheet pinned inside the glass notice board beside Room 212 when another girl stepped up next to her holding a dark iced americano and squinting at the same list.
+With Yuuna gone, the noise dropped into a comfortable mechanical hum of cooling fans and soldering vents. Langley stood reading the printed sheet pinned inside the glass notice board beside Room 212 when another girl stepped up next to her holding a dark iced americano and squinting at the same list.
 
 **Mei-Ling:** "Tell me you aren't in Lab Group C too. Please tell me someone else in Group C knows the difference between a breadboard and a cutting board."
 
-L.A.N.G.L.E.Y. glanced sideways at the speaker: a neat, sharp-eyed girl wearing dark-framed glasses, a navy overshirt with rolled sleeves, and a worn university canvas bag loaded with thick textbooks.
+Langley glanced sideways at the speaker: a neat, sharp-eyed girl wearing dark-framed glasses, a navy overshirt with rolled sleeves, and a worn university canvas bag loaded with thick textbooks.
 
-**LANGLEY:** "Langley Verina. Line eleven on Group C. And yes, I prefer my circuits free of crumbs."
+**Langley:** "Langley Verina. Line eleven on Group C. And yes, I prefer my circuits free of crumbs."
 
 **Mei-Ling:** "Thank goodness. Mei-Ling Tan. I took one look at the guy in front of me at registration trying to plug a display cable into an Ethernet port and nearly switched majors before lunch."
 
-**LANGLEY:** "Statistically, at least four freshmen in every cohort skip reading the lab diagram first. Have you checked the microcontroller kit fee yet?"
+**Langley:** "Statistically, at least four freshmen in every cohort skip reading the lab diagram first. Have you checked the microcontroller kit fee yet?"
 
 **Mei-Ling:** "Don't start. Thirty percent higher than the parts shop outside Jalan Kenanga. If we pool two soldering kits instead of buying singles, we save enough for coffee all October."
 
-A rare, genuine smile tugged briefly at the corner of L.A.N.G.L.E.Y.'s mouth. Outside Angsana Tower, away from eleven squabbling sisters and endless hallway chatter, talking to someone who spoke directly in clean, sharp sentences felt unexpectedly good.
+A rare, genuine smile tugged briefly at the corner of Langley's mouth. Outside Angsana Tower, away from eleven squabbling sisters and endless hallway chatter, talking to someone who spoke directly in clean, sharp sentences felt unexpectedly good.
 
-**LANGLEY:** "There is a decent iced coffee stand behind the library, or so the upperclassmen claim. Let's inspect the hardware closet before they lock it at four."
+**Langley:** "There is a decent iced coffee stand behind the library, or so the upperclassmen claim. Let's inspect the hardware closet before they lock it at four."
 
 **Mei-Ling:** "Lead the way, Group C."
 
@@ -379,7 +379,7 @@ Yuume sat at the long dining table carefully slapping sticky tape labels marked 
 
 Yuunagi quietly set two warm plates down in front of Yuusei and Axel without making a sound, her calm tone cutting effortlessly through the overlapping chatter.
 
-Around the long table, strangers and siblings mingled naturally: Bagas and Fajar wandered in holding fresh bowls, Clara laughed with Yuura over orientation mishaps, and L.A.N.G.L.E.Y. sat quietly near the corner end nursing a mug of black tea while trading brief, dry texts with Mei-Ling about Monday lab fees.
+Around the long table, strangers and siblings mingled naturally: Bagas and Fajar wandered in holding fresh bowls, Clara laughed with Yuura over orientation mishaps, and Langley sat quietly near the corner end nursing a mug of black tea while trading brief, dry texts with Mei-Ling about Monday lab fees.
 
 Axel sat between Bagas and Yuuri, spooning warm chicken soup into his bowl while rain clouds finally broke softly against the dining room windowpanes outside. Thunder rumbled once in the distance over Ardhana, cool and steady.
 

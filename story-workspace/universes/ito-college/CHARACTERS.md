@@ -1,6 +1,6 @@
 # Characters & Relationship Architecture: Ito College
 
-All characters below are adults aged 18 or older at story start and ordinary human students/faculty. Pronouns for all twelve sisters (including **Yuusei**) and **L.A.N.G.L.E.Y.** are strictly `she/her`.
+All characters below are adults aged 18 or older at story start and ordinary human students/faculty. Pronouns for all twelve sisters (including **Yuusei**) and **Langley** are strictly `she/her`.
 
 ---
 
@@ -66,9 +66,9 @@ All characters below are adults aged 18 or older at story start and ordinary hum
 
 ---
 
-## 3. L.A.N.G.L.E.Y. (Family Friend — Human)
+## 3. Langley (Family Friend — Human)
 
-- **L.A.N.G.L.E.Y. / Langley Verina** (20, `she/her`, nickname `Ley-chan`, Room 402; dialogue tag `**LANGLEY:**`)
+- **Langley Verina** (20, `she/her`, nickname `Ley-chan`, Room 402; dialogue tag `**Langley:**`)
   - **Major:** Computer Engineering.
   - **Role & Arc:** Longtime family friend treated as part of the household since childhood. Dry, sarcastic, sharp-eyed, allergic to unnecessary drama. She refuses to be reduced to the household's commentator: she builds her own friendship with hardware lab partner **Mei-Ling Tan**, enters an outside internship rivalry/friendship, confronts an unspoken fear of drifting away from the household after graduation, and makes an independent career choice in Year 4.
 
@@ -98,7 +98,7 @@ All characters below are adults aged 18 or older at story start and ordinary hum
 - **Female Friends Outside Household:**
   - **Sinta Maharani** (19, Psychology, Melati 308): Nadia's energetic, loyal roommate who teases Nadia mercilessly while guarding her privacy.
   - **Clara Gunawan** (19, Communication Studies, Angsana 415): Neighbor across the hall, dorm social connector, friends with Yuura and Bima.
-  - **Mei-Ling Tan** (20, Computer Engineering): L.A.N.G.L.E.Y.'s sharpest lab partner and genuine friend outside the household.
+  - **Mei-Ling Tan** (20, Computer Engineering): Langley's sharpest lab partner and genuine friend outside the household.
   - **Tania Lestari** (19, Digital Media, Angsana 415): Axel's talented animation classmate and candid friend who calls him out when he overthinks.
 - **Male Friends Outside Household:**
   - **Bagas Darmawan** (19, Digital Media, Angsana 414): Axel's cheerful, perpetually hungry dorm neighbor and project partner.

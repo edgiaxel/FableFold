@@ -31,10 +31,10 @@ Ito College is a prestigious private university known for modern labs, active st
 Located at the southern edge of campus, the residential complex consists of multi-story student towers organized around a shared green courtyard.
 
 ### Angsana Tower — Floor 4 Allocation
-The Yuu household and L.A.N.G.L.E.Y. occupy twelve rooms along the west-to-center wing of Floor 4, while regular non-household students live down the east wing and across the hall:
+The Yuu household and Langley occupy twelve rooms along the west-to-center wing of Floor 4, while regular non-household students live down the east wing and across the hall:
 
 - **Room 401 (Single):** Axel
-- **Room 402 (Single):** L.A.N.G.L.E.Y. (registered as Langley Verina)
+- **Room 402 (Single):** Langley Verina
 - **Room 403 (Single):** Yuuka
 - **Room 404 (Single):** Yuuna
 - **Room 405 (Double):** Yuuri & Yuunagi

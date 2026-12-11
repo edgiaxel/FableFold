@@ -4,26 +4,25 @@
 
 - **Title:** Between Classes & Heartbeats
 - **Slug:** `ito-college`
-- **Target Structure:** 32 main chapters + Epilogue (33 entries), 4,000 to 5,500 words per main chapter (~130,000 to 160,000+ words total)
+- **Target Structure:** 32 main chapters + Epilogue (33 entries), 4,000 to 5,500 words per main chapter plus 2,500 to 3,500 words Epilogue (~130,000 to 160,000 words total)
 - **Style Standards:** Simple Conversational Novel Style (`production-guidelines/WRITING_STANDARDS.md`) + active `antislop` & `antislop-copywriting` rules (zero em dashes, zero en dashes, zero double hyphens, everyday B1/B2 English, ~50% dialogue / ~50% narration, short paragraphs <= 85 words)
-- **Canon Pack:** `yuu-household` (read-only baseline, adapted as ordinary human university students in modern Ardhana, Indonesia; Axel as principal protagonist; strict `she/her` for all 12 sisters including Yuusei and L.A.N.G.L.E.Y.)
+- **Canon Pack:** `yuu-household` (read-only baseline, adapted as ordinary human university students in modern Ardhana, Indonesia; Axel as principal protagonist; strict `she/her` for all 12 sisters including Yuusei and Langley Verina)
 
 ## Milestone Progress
 
 | Phase / Milestone | Status | Notes |
 |---|---|---|
-| Milestone 1 — Workspace & Docs | Complete | Authored complete internal production suite (`STORY_METADATA.md`, `STORY_BIBLE.md`, `WORLD_BUILDING.md`, `CHARACTERS.md`, `TIMELINE.md`, `STORY_OUTLINE.md`, `CONTINUITY.md`, `PRODUCTION_LOG.md`). |
-| Milestone 1 — Initial Chapters (1–4) | Complete | Drafted Chapters 1 through 4 (`01-first-day-at-ito.md` through `04-coffee-after-class.md`) totaling `17,466` prose words (each chapter 4,069 to 4,721 words). |
-| Milestone 1 — Story Guide & QA | Complete | Built spoiler-gated `COMPANION_DATA.json` (15 locations with 10 unlocked by Ch. 4, 9 routes, 31 characters, 18 relationships, 6 codex entries) and verified parser/antislop/gating QA cleanly. |
-| Milestone 1 — Supabase & GitHub | Complete | Published `ito-college` (`published` / `ongoing`, 4 chapters, 17,466 words, `story_companions`) to linked Supabase project `vgsrlpbheqhlvblaclmh` with verified readback + anon RLS (`0/0/0`); committing and pushing to `origin/main`. |
-| Milestone 2+ — Remaining Chapters | Next | Resume drafting sequentially starting at **Chapter 5: Invitations** (`05-invitations.md`). |
+| Milestone 1 — Workspace, Docs & Ch 1–4 | Complete | Authored complete 33-chapter internal production suite and drafted Chapters 1–4 (`17,467` prose words). |
+| Langley Naming Update (Retroactive) | Complete | Renamed `L.A.N.G.L.E.Y.` / `**LANGLEY:**` to `Langley Verina` / `Langley` / `Ley-chan` / `**Langley:**` across Chapters 1–4, all workspace docs, Story Guide, and tests (`0` remaining acronym forms). |
+| Waves 1–7 — Chapters 5–33 | Complete | Drafted Chapters 5 through 32 plus Epilogue Chapter 33 (`148,076` total prose words across 33 chapters; every main chapter `4,069`–`5,077` words; Epilogue `2,801` words) with `CONTINUITY.md` updated after every chapter. |
+| Story Guide (`1..33`) & Automated QA | Complete | Expanded `COMPANION_DATA.json` across Chapters 1–33 (18 locations, 15 routes, 42 characters, 27 relationship edges, 12 codex entries); verified zero-spoiler monotonic gating, `parseChapterMarkdown` (`0` fallback code blocks), `typecheck`, `lint`, `test`, and `build`. |
+| Supabase Publication & GitHub Delivery | Complete | Published complete `ito-college` (`published` / `completed`, `33` chapters, `148,076` words, `story_companions`) to linked Supabase project `vgsrlpbheqhlvblaclmh` with verified admin readback, anon RLS (`0/0/0`), authenticated reader checks, and clean push to `origin/main`. |
 
-## Milestone 1 QA Metrics (Chapters 1–4)
+## Final QA Verification Summary (Chapters 1–33)
 
-- **Chapter Word Counts (excluding top H1 and fenced directive blocks):**
-  - Ch. 01 (`01-first-day-at-ito.md`): `4,721` words (57% dialogue, max paragraph 63 words, 7 scene + 1 document)
-  - Ch. 02 (`02-different-classrooms.md`): `4,069` words (62% dialogue, max paragraph 61 words, 5 scene + 1 diagram)
-  - Ch. 03 (`03-the-people-next-door.md`): `4,320` words (55% dialogue, max paragraph 75 words, 6 scene + 1 document + 1 diagram)
-  - Ch. 04 (`04-coffee-after-class.md`): `4,356` words (52% dialogue, max paragraph 84 words, 6 scene + 1 document)
-- **Total Prose Words Published in Milestone 1:** `17,466` words across 4 chapters.
-- **Formatting & Canon Hygiene:** PASS (`0` em dashes, `0` en dashes, `0` raw HTML, `0` inline boldface outside speaker prefixes, `0` periods in speaker tags, `0` fallback code blocks, strict `she/her` for all 12 sisters and L.A.N.G.L.E.Y.).
+- **Manuscript Files:** `33 / 33` (`01-first-day-at-ito.md` through `33-epilogue-a-few-years-later.md`)
+- **Total Prose Word Count:** `148,076` prose words (excluding top H1 headings and `fablefold-*` fenced directive blocks)
+  - Main chapters (1–32): min `4,069` (`02`), max `5,077` (`05`)
+  - Epilogue (33): `2,801` words
+- **Paragraph Comfort & Hygiene:** Max paragraph `84` words (`<= 85`), `0` em dashes, `0` en dashes, `0` stray `--` outside `---`, `0` raw HTML, `0` inline boldface outside speaker labels, `0` periods in speaker tags, `0` acronym/all-caps Langley forms, `0` fallback `code` blocks across `parseChapterMarkdown`.
+- **Canon & Pronoun Integrity:** Zero sibling romance; all 12 sisters (strictly checked Yuusei) and Langley Verina strictly `she/her`; all 14 household members and full supporting cast resolved with believable four-year arcs.

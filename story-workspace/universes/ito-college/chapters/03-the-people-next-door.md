@@ -302,21 +302,21 @@ Tania smiled innocently behind her tablet screen without missing a stroke, while
 
 **Fajar:** "Sure, man. Just make sure screen five loads crisp before nine AM class tomorrow."
 
-Outside the glass partition, footsteps paused briefly in the hallway. Through the clear glass, L.A.N.G.L.E.Y. stood beside Mei-Ling Tan, both carrying flat gray plastic component cases back from the Computer Engineering lab across campus.
+Outside the glass partition, footsteps paused briefly in the hallway. Through the clear glass, Langley stood beside Mei-Ling Tan, both carrying flat gray plastic component cases back from the Computer Engineering lab across campus.
 
-Axel glanced up and gave a quick hand wave through the glass. L.A.N.G.L.E.Y. stepped two paces to open the lounge door an inch, glancing cleanly across the messy wireframes, empty cups, and headphones.
+Axel glanced up and gave a quick hand wave through the glass. Langley stepped two paces to open the lounge door an inch, glancing cleanly across the messy wireframes, empty cups, and headphones.
 
-**LANGLEY:** "Room four-oh-one has three clean outlets if your team needs quieter power before eleven. Yuuka and Yuurei are currently sorting utility splits inside the kitchen, so do not leave empty noodle cups near the sink unless you enjoy budget lectures."
+**Langley:** "Room four-oh-one has three clean outlets if your team needs quieter power before eleven. Yuuka and Yuurei are currently sorting utility splits inside the kitchen, so do not leave empty noodle cups near the sink unless you enjoy budget lectures."
 
 **Mei-Ling:** "Wait, is that an interactive HTML map prototype? Looks neat. Nice color palette on the button cards."
 
 **Axel:** "Thanks, Mei-Ling. Still trying to stop the transitions from stuttering on screen four."
 
-**LANGLEY:** "Check your image compression before blaming CSS timing. Uncompressed smartphone photos choke browser paint frames. Also, Mei-Ling, your campus shuttle leaves the south gate in twelve minutes."
+**Langley:** "Check your image compression before blaming CSS timing. Uncompressed smartphone photos choke browser paint frames. Also, Mei-Ling, your campus shuttle leaves the south gate in twelve minutes."
 
 **Mei-Ling:** "Oh shoot, thanks for keeping track, Langley. Catch you guys later, good luck with tomorrow's review!"
 
-L.A.N.G.L.E.Y. gave Axel one brief, dry glance over her glasses before following Mei-Ling back toward the stairwell to walk her down to the gate.
+Langley gave Axel one brief, dry glance over her glasses before following Mei-Ling back toward the stairwell to walk her down to the gate.
 
 Bagas blinked slowly as the glass door clicked shut behind them.
 
