@@ -1,7 +1,7 @@
 ---
 title: "Hogwarts: The Other Side of the Great Hall, Book 1: The First Years"
 slug: "hogwarts-other-side-great-hall-book-1"
-publication_status: "draft"
+publication_status: "published"
 completion_status: "completed"
 canon_packs:
   - "yuu-household"

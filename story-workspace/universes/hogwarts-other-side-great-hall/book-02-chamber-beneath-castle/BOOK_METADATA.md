@@ -1,7 +1,7 @@
 ---
 title: "Hogwarts: The Other Side of the Great Hall, Book 2: The Chamber Beneath the Castle"
 slug: "hogwarts-other-side-great-hall-book-2"
-publication_status: "draft"
+publication_status: "published"
 completion_status: "completed"
 canon_packs:
   - "yuu-household"
