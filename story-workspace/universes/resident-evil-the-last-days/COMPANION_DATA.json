@@ -1,0 +1,1380 @@
+{
+  "map": {
+    "title": "Raccoon City & The Arklay Ridge",
+    "subtitle": "City corridors, shelters, and upland roads unlocked as you read.",
+    "terrainPaths": [
+      {
+        "d": "M 5 8 L 48 8 L 40 34 Q 24 40 6 36 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 32 34 L 94 34 L 94 94 L 30 94 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 12 42 C 30 48 48 56 64 72 C 74 82 82 88 94 92",
+        "kind": "water"
+      },
+      {
+        "d": "M 22 44 L 36 42 L 42 54",
+        "kind": "border"
+      }
+    ],
+    "locations": [
+      {
+        "id": "cedar-ridge",
+        "name": "418 Cedar Ridge Lane",
+        "x": 44,
+        "y": 46,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "Yuu Household",
+        "summary": "A remodeled four-story brick-and-timber house on Cedar Hill with a side conservatory greenhouse and two-bay garage.",
+        "updates": [
+          {
+            "chapter": 3,
+            "summary": "Ground-floor conservatory breached overnight during rolling blackouts; pantry planks brace the smashed frame only temporarily."
+          },
+          {
+            "chapter": 4,
+            "summary": "Permanently evacuated at 4:00 PM Thursday after grid power, water pressure, and neighborhood order collapse."
+          }
+        ]
+      },
+      {
+        "id": "downtown-market",
+        "name": "Downtown & North Market",
+        "x": 62,
+        "y": 60,
+        "unlockChapter": 1,
+        "kind": "capital",
+        "faction": "Raccoon City",
+        "summary": "Brick commercial blocks, Chen's Pharmacy, Raccoon Municipal Library, RCPD Precinct, and Raccoon General Hospital.",
+        "updates": [
+          {
+            "chapter": 2,
+            "summary": "Raccoon General locks its ER bay behind police tape as ambulance queues jam North Market and payphone circuits overload."
+          },
+          {
+            "chapter": 6,
+            "summary": "Overturned transit buses and wandering infected trap civilians along the shuttered North Market clinic corner."
+          }
+        ]
+      },
+      {
+        "id": "arklay-foothills",
+        "name": "Arklay Forest Trails",
+        "x": 28,
+        "y": 24,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "County Forestry",
+        "summary": "Forested mountain ridges north and west of Raccoon City, abruptly closed by officials over reported wild dog attacks.",
+        "updates": [
+          {
+            "chapter": 12,
+            "summary": "County Road 4 winds safely above city river pollution into high pine timberland."
+          }
+        ]
+      },
+      {
+        "id": "victory-river",
+        "name": "Victory River & Reservoir",
+        "x": 54,
+        "y": 72,
+        "unlockChapter": 1,
+        "kind": "sea",
+        "faction": "Municipal Watershed",
+        "summary": "Main river watershed running south from the Arklay basin past Raccoon City treatment plants.",
+        "updates": [
+          {
+            "chapter": 2,
+            "summary": "City tap water develops a sour chemical-rot odor, prompting strict ten-minute boiling rules."
+          },
+          {
+            "chapter": 15,
+            "summary": "Storm runoff carries biological contamination downstream toward regional river tributaries."
+          }
+        ]
+      },
+      {
+        "id": "jefferson-ave",
+        "name": "Jefferson Avenue",
+        "x": 68,
+        "y": 68,
+        "unlockChapter": 5,
+        "kind": "landmark",
+        "lockedLabel": "Central City Corridor",
+        "summary": "Major commercial strip clogged bumper-to-bumper with abandoned sedans, spilled suitcases, and burning service stations."
+      },
+      {
+        "id": "victory-park",
+        "name": "Victory Park Parkway",
+        "x": 58,
+        "y": 54,
+        "unlockChapter": 5,
+        "kind": "landmark",
+        "lockedLabel": "Urban Parkland",
+        "summary": "Shrub-lined park road where fast infected dogs ambush the van and split its lower coolant hose."
+      },
+      {
+        "id": "highway-7-ramp",
+        "name": "Highway 7 West On-Ramp",
+        "x": 44,
+        "y": 66,
+        "unlockChapter": 5,
+        "kind": "port",
+        "lockedLabel": "Western Highway Ramp",
+        "summary": "Outbound bypass ramp completely sealed by a burned eighteen-wheel fuel tanker and concrete jersey barriers.",
+        "updates": [
+          {
+            "chapter": 11,
+            "summary": "Bypassed via Mission District frontage roads leading toward Stonebridge."
+          }
+        ]
+      },
+      {
+        "id": "st-jude-annex",
+        "name": "St. Jude Parish & Annex",
+        "x": 50,
+        "y": 56,
+        "unlockChapter": 6,
+        "kind": "landmark",
+        "faction": "Parish Shelter",
+        "lockedLabel": "Mission District Walls",
+        "summary": "Walled brick church courtyard and basement gym housing twenty-three survivors behind chained wrought-iron gates.",
+        "updates": [
+          {
+            "chapter": 9,
+            "summary": "East stairwell jamb splinters during an internal crisis, killing three residents and forcing retreat to the choir loft."
+          },
+          {
+            "chapter": 11,
+            "summary": "Evacuated at dawn on September 30 toward the Stonebridge highway cordon."
+          }
+        ]
+      },
+      {
+        "id": "kessler-depot",
+        "name": "Kessler's Hardware & Freight Yard",
+        "x": 76,
+        "y": 78,
+        "unlockChapter": 8,
+        "kind": "port",
+        "faction": "Depot Crew",
+        "lockedLabel": "South Industrial Rail Yard",
+        "summary": "Chained concrete loading bays and hardware warehouse held by Dale Pritchard's eleven-person scavenging crew.",
+        "updates": [
+          {
+            "chapter": 16,
+            "summary": "Depot tinned food reserves run dry, driving Dale Pritchard's crew toward desperate raids."
+          }
+        ]
+      },
+      {
+        "id": "stonebridge-zone",
+        "name": "Stonebridge Evacuation Zone",
+        "x": 38,
+        "y": 76,
+        "unlockChapter": 11,
+        "kind": "port",
+        "faction": "Abandoned Cordon",
+        "lockedLabel": "Outer Bridge Crossing",
+        "summary": "Overrun National Guard highway checkpoint holding jackknifed trucks, dead generators, and proof that troops withdrew east."
+      },
+      {
+        "id": "hollow-creek",
+        "name": "Hollow Creek Farmstead",
+        "x": 24,
+        "y": 38,
+        "unlockChapter": 12,
+        "kind": "landmark",
+        "faction": "Hollow Creek",
+        "lockedLabel": "Northwest Upland Farm",
+        "summary": "High-ground stone-and-oak farmstead with clean well water, root cellar, three-acre apple orchard, and uphill Forestry watch cabin.",
+        "updates": [
+          {
+            "chapter": 17,
+            "summary": "Timber barn and back mudroom burn during the October 25 storm siege, leaving main farmhouse, cellar, and tower standing."
+          },
+          {
+            "chapter": 18,
+            "summary": "Expanded into an open mutual-aid community welcoming twelve departing Fairview families."
+          },
+          {
+            "chapter": 20,
+            "summary": "Equipped with rebuilt well gaskets, winter seed sacks, solar panels, and marine batteries before snowfall."
+          },
+          {
+            "chapter": 21,
+            "summary": "Thriving spring settlement with thirty potato ridges, planted corn rows, laying hens, and daily shortwave contact."
+          }
+        ]
+      },
+      {
+        "id": "creek-junction-clinic",
+        "name": "Arklay Urgent Care Clinic",
+        "x": 32,
+        "y": 48,
+        "unlockChapter": 13,
+        "kind": "landmark",
+        "lockedLabel": "Creek Junction Clinic",
+        "summary": "Water-damaged rural clinic off Creek Junction raided in driving rain for IV saline, injectable antibiotics, and heart pills."
+      },
+      {
+        "id": "fairview-mill",
+        "name": "Fairview Mill Settlement",
+        "x": 14,
+        "y": 54,
+        "unlockChapter": 14,
+        "kind": "capital",
+        "faction": "Fairview Mill",
+        "lockedLabel": "Western Grain Elevator",
+        "summary": "Fortified concrete grain elevator and warehouse complex six miles west, run under Claire Mercer's strict labor-scrip rules.",
+        "updates": [
+          {
+            "chapter": 16,
+            "summary": "Failing industrial pump pushes Mercer to demand Hollow Creek submit by November 1."
+          },
+          {
+            "chapter": 18,
+            "summary": "Splits apart after the failed raid; Alvarez, Pendelton, and ordinary families relocate peacefully to Hollow Creek."
+          }
+        ]
+      },
+      {
+        "id": "kestrel-coop",
+        "name": "Kestrel Dam & Seed Co-op",
+        "x": 20,
+        "y": 14,
+        "unlockChapter": 19,
+        "kind": "port",
+        "lockedLabel": "Northern Ridge Depot",
+        "summary": "County spillway garage and seed warehouse nine miles north holding winter seed corn, solar panels, batteries, and pump cups.",
+        "updates": [
+          {
+            "chapter": 20,
+            "summary": "Cleared quietly using wind-up timers without gunfire, securing all winter survival supplies before heavy snow."
+          }
+        ]
+      },
+      {
+        "id": "regional-relay",
+        "name": "Eastern Shortwave Relays",
+        "x": 86,
+        "y": 18,
+        "unlockChapter": 19,
+        "kind": "landmark",
+        "faction": "Civilian Net",
+        "lockedLabel": "Outlying Radio Beacons",
+        "summary": "Surviving regional settlements confirmed on 40-meter and 20-meter SSB bands across Kentucky, Lake Michigan, and the Ohio River.",
+        "updates": [
+          {
+            "chapter": 21,
+            "summary": "Expanded to five active North American survival hubs exchanging agricultural and clinical notes by spring."
+          }
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "cedar-downtown",
+        "from": "cedar-ridge",
+        "to": "downtown-market",
+        "label": "Cedar Hill Commute",
+        "dashed": false,
+        "unlockChapter": 1
+      },
+      {
+        "id": "downtown-jefferson",
+        "from": "downtown-market",
+        "to": "jefferson-ave",
+        "label": "Jefferson Gridlock",
+        "dashed": false,
+        "unlockChapter": 5
+      },
+      {
+        "id": "park-stjude",
+        "from": "victory-park",
+        "to": "st-jude-annex",
+        "label": "Mission Escape",
+        "dashed": true,
+        "unlockChapter": 6
+      },
+      {
+        "id": "stjude-kessler",
+        "from": "st-jude-annex",
+        "to": "kessler-depot",
+        "label": "Supply Run",
+        "dashed": true,
+        "unlockChapter": 8
+      },
+      {
+        "id": "stjude-stonebridge",
+        "from": "st-jude-annex",
+        "to": "stonebridge-zone",
+        "label": "Evacuation Convoy",
+        "dashed": false,
+        "unlockChapter": 11
+      },
+      {
+        "id": "stonebridge-hollow",
+        "from": "stonebridge-zone",
+        "to": "hollow-creek",
+        "label": "County Road 4 Climb",
+        "dashed": false,
+        "unlockChapter": 12
+      },
+      {
+        "id": "hollow-clinic",
+        "from": "hollow-creek",
+        "to": "creek-junction-clinic",
+        "label": "Rain Med Run",
+        "dashed": true,
+        "unlockChapter": 13
+      },
+      {
+        "id": "hollow-fairview",
+        "from": "hollow-creek",
+        "to": "fairview-mill",
+        "label": "Creek Road Trade",
+        "dashed": false,
+        "unlockChapter": 14
+      },
+      {
+        "id": "hollow-kestrel",
+        "from": "hollow-creek",
+        "to": "kestrel-coop",
+        "label": "Winter Seed Run",
+        "dashed": false,
+        "unlockChapter": 20
+      },
+      {
+        "id": "hollow-relay",
+        "from": "hollow-creek",
+        "to": "regional-relay",
+        "label": "40m SSB Link",
+        "dashed": true,
+        "unlockChapter": 19
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "yuuka",
+      "name": "Yuuka",
+      "role": "Household Coordinator",
+      "faction": "Yuu Household",
+      "accentIndex": 0,
+      "x": 50,
+      "y": 46,
+      "unlockChapter": 1,
+      "summary": "Calm twenty-two-year-old bookkeeper who balances bills, rent shares, and chore lists while hiding her own exhaustion.",
+      "updates": [
+        {
+          "chapter": 4,
+          "role": "Convoy Leader",
+          "summary": "Organizes the evacuation from Cedar Ridge after municipal order fails."
+        },
+        {
+          "chapter": 13,
+          "summary": "Confronts the painful truth that strict ration spreadsheets cannot prevent every loss."
+        },
+        {
+          "chapter": 20,
+          "faction": "Hollow Creek Covenant",
+          "summary": "Finally shares administrative authority openly on the parlor shelf rather than carrying every number alone."
+        }
+      ]
+    },
+    {
+      "id": "yuuna",
+      "name": "Yuuna",
+      "role": "Mechanic & Enforcer",
+      "faction": "Yuu Household",
+      "accentIndex": 1,
+      "x": 38,
+      "y": 38,
+      "unlockChapter": 1,
+      "summary": "Blunt twenty-four-year-old auto mechanic who fixes brakes and vehicles while fiercely shielding her sisters.",
+      "updates": [
+        {
+          "chapter": 5,
+          "summary": "Patches the Econoline's bitten radiator hose under pressure after the Victory Park dog attack."
+        },
+        {
+          "chapter": 17,
+          "summary": "Takes severe slashing wounds to her right thigh and left shoulder protecting Elena, Yuuri, and Toby during the storm siege."
+        },
+        {
+          "chapter": 21,
+          "faction": "Hollow Creek Covenant",
+          "summary": "Walks with an oak cane and stiff shoulder while calmly mentoring Kenny Briggs on well-pump mechanics."
+        }
+      ]
+    },
+    {
+      "id": "yuuri",
+      "name": "Yuuri",
+      "role": "Pharmacy Assistant",
+      "faction": "Yuu Household",
+      "accentIndex": 2,
+      "x": 62,
+      "y": 42,
+      "unlockChapter": 1,
+      "summary": "Quiet, observant twenty-three-year-old clerk who notices strange fever shortages downtown before anyone else suspects an outbreak.",
+      "updates": [
+        {
+          "chapter": 7,
+          "role": "Medical Trainee",
+          "summary": "Trains under ER nurse Elena Morales in sterile wound care, pulse checks, and triage."
+        },
+        {
+          "chapter": 9,
+          "summary": "Spots hidden bloodstained gauze behind the Annex boiler, exposing an internal breach."
+        },
+        {
+          "chapter": 13,
+          "role": "Camp Medic",
+          "summary": "Fights alongside Elena through septic triage and sits quietly in rain beside grieving Toby."
+        }
+      ]
+    },
+    {
+      "id": "yuuki",
+      "name": "Yuuki",
+      "role": "Night Tech & Realist",
+      "faction": "Yuu Household",
+      "accentIndex": 3,
+      "x": 34,
+      "y": 54,
+      "unlockChapter": 1,
+      "summary": "Sleepy twenty-year-old student draped in charcoal fleece who uses clever technical shortcuts and dry humor to conserve effort.",
+      "updates": [
+        {
+          "chapter": 10,
+          "summary": "Steps up steadily during St. Jude choir-loft watches, relieving exhausted Yuusei."
+        },
+        {
+          "chapter": 15,
+          "summary": "Rebuilds the farm bicycle-dynamo charger with Arthur's steel bushing to power L.A.N.G.L.E.Y. and the tower radio."
+        },
+        {
+          "chapter": 18,
+          "faction": "Hollow Creek Covenant",
+          "summary": "Helps rebuild L.A.N.G.L.E.Y.'s broken chassis into a stationary solar-wired parlor archive."
+        }
+      ]
+    },
+    {
+      "id": "yuura",
+      "name": "Yuura",
+      "role": "Cook & Scout",
+      "faction": "Yuu Household",
+      "accentIndex": 4,
+      "x": 58,
+      "y": 30,
+      "unlockChapter": 1,
+      "summary": "Fast-talking nineteen-year-old diner cook whose boundless curiosity lifts spirits yet risks pulling trouble too close.",
+      "updates": [
+        {
+          "chapter": 5,
+          "summary": "Narrowly survives lunging infected dogs at Victory Park after sprinting ahead without iron backup."
+        },
+        {
+          "chapter": 14,
+          "summary": "Makes warm first contact with Arthur Pendelton at Fairview Mill, spotting crucial shortwave gear."
+        },
+        {
+          "chapter": 20,
+          "faction": "Hollow Creek Covenant",
+          "summary": "Executes quiet, disciplined scouting on the Kestrel seed convoy without reckless shortcuts."
+        }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "name": "Yuumi",
+      "role": "Standards & Tailoring",
+      "faction": "Yuu Household",
+      "accentIndex": 5,
+      "x": 70,
+      "y": 36,
+      "unlockChapter": 1,
+      "summary": "Poised twenty-three-year-old seamstress whose perfectionist standards grate on sisters until hygiene becomes lifesaving.",
+      "updates": [
+        {
+          "chapter": 7,
+          "role": "Sanitation Quartermaster",
+          "summary": "Enforces boiled-cloth dressings, bleach washing zones, and cellar food storage rules."
+        },
+        {
+          "chapter": 14,
+          "summary": "Secretly slips orchard apples to hungry mill children behind Fairview's grain shed."
+        }
+      ]
+    },
+    {
+      "id": "yuusei",
+      "name": "Yuusei",
+      "role": "Courier & Logistics",
+      "faction": "Yuu Household",
+      "accentIndex": 6,
+      "x": 44,
+      "y": 60,
+      "unlockChapter": 1,
+      "summary": "Chronically overworked twenty-one-year-old courier fueled by gas-station coffee who knows every side alley in Raccoon City.",
+      "updates": [
+        {
+          "chapter": 5,
+          "role": "Lead Driver",
+          "summary": "Steers the overloaded Ford Econoline off gridlocked avenues using service alleys."
+        },
+        {
+          "chapter": 10,
+          "summary": "Hits severe caffeine withdrawal and exhaustion until Yuuki insists she sleep before driving."
+        },
+        {
+          "chapter": 21,
+          "faction": "Hollow Creek Covenant",
+          "summary": "Trades panicked hustle for calm dawn tea rounds and disciplined supply schedules."
+        }
+      ]
+    },
+    {
+      "id": "yuuko",
+      "name": "Yuuko",
+      "role": "IT Tech & Analyst",
+      "faction": "Yuu Household",
+      "accentIndex": 7,
+      "x": 28,
+      "y": 44,
+      "unlockChapter": 1,
+      "summary": "Talkative twenty-two-year-old data thinker tracking county police bands on a Bearcat scanner.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Audits Nadia's cold-chain cargo dispatch timestamps to prove innocence during Annex panic."
+        },
+        {
+          "chapter": 15,
+          "summary": "Connects international freight manifests, newspapers, and shortwave traffic to map why containment failed."
+        }
+      ]
+    },
+    {
+      "id": "yuume",
+      "name": "Yuume",
+      "role": "Night Watch & Budget",
+      "faction": "Yuu Household",
+      "accentIndex": 0,
+      "x": 54,
+      "y": 64,
+      "unlockChapter": 1,
+      "summary": "Eighteen-year-old night cashier in steel-toe boots who guards the house from midnight to six and counts every cent.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Haggles fiercely over hardware and antibiotics at Kessler's Freight Yard before escaping the swarm."
+        },
+        {
+          "chapter": 18,
+          "faction": "Hollow Creek Covenant",
+          "summary": "Quietly writes Paid beside Yuusha's debt entry after the storm siege and helps rebuild L.A.N.G.L.E.Y."
+        }
+      ]
+    },
+    {
+      "id": "yuusha",
+      "name": "Yuusha",
+      "role": "Bassist & Heavy Labor",
+      "faction": "Yuu Household",
+      "accentIndex": 1,
+      "x": 46,
+      "y": 28,
+      "unlockChapter": 1,
+      "summary": "Carefree twenty-five-year-old bass player hiding sober anxiety behind cheap beer and heavy unpaid rent tabs.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "Faces cold alcohol withdrawal while soothing nine-year-old Toby with quiet unplugged bass rhythms."
+        },
+        {
+          "chapter": 12,
+          "summary": "Builds timber choke-gates across Hollow Creek's drive with clear-headed steady focus."
+        },
+        {
+          "chapter": 17,
+          "role": "Fallen Protector",
+          "summary": "Sober for thirty days, holds the inner oak fire-door against the breach to buy her sisters time to escape, dying surrounded in the parlor."
+        }
+      ]
+    },
+    {
+      "id": "yuurei",
+      "name": "Yuurei",
+      "role": "Archivist & Strategist",
+      "faction": "Yuu Household",
+      "accentIndex": 2,
+      "x": 66,
+      "y": 54,
+      "unlockChapter": 1,
+      "summary": "Polite twenty-two-year-old municipal archivist who records household chores and spots political shifts before others do.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Secretly sends a compromise letter to Fairview without consulting her sisters, sparking a bitter household rift."
+        },
+        {
+          "chapter": 19,
+          "faction": "Hollow Creek Covenant",
+          "summary": "Burns old leverage slips and helps draft an open public Winter Covenant."
+        }
+      ]
+    },
+    {
+      "id": "yuunagi",
+      "name": "Yuunagi",
+      "role": "Gardener & Peacekeeper",
+      "faction": "Yuu Household",
+      "accentIndex": 3,
+      "x": 74,
+      "y": 46,
+      "unlockChapter": 1,
+      "summary": "Warm twenty-one-year-old greenhouse apprentice whose calm steadies panicked rooms and whose quiet wrath ends loud fights.",
+      "updates": [
+        {
+          "chapter": 12,
+          "summary": "Tests Hollow Creek's deep clean well water and begins prepping orchard harvests and winter beds."
+        },
+        {
+          "chapter": 17,
+          "summary": "Fires Elena's revolver point-blank to stop an armed attacker grabbing Toby, suffering deep moral shock."
+        },
+        {
+          "chapter": 21,
+          "faction": "Hollow Creek Covenant",
+          "summary": "Leads spring seed cultivation alongside Toby, balancing scarred conscience with patient renewal."
+        }
+      ]
+    },
+    {
+      "id": "langley",
+      "name": "L.A.N.G.L.E.Y.",
+      "role": "1998 Companion Droid",
+      "faction": "Yuu Household",
+      "accentIndex": 4,
+      "x": 40,
+      "y": 50,
+      "unlockChapter": 1,
+      "summary": "Sarcastic fourteen-inch cat-eared prototype unit with monochrome LCD eyes, 2.1 GB drive, Bearcat scanner antennas, and finite NiMH packs.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Goes completely offline from phone networks and rations battery pack charge carefully on the road."
+        },
+        {
+          "chapter": 17,
+          "summary": "Crushed under falling porch timber shielding Yuuko's legs, cracking her screen and ruining her wheel frame."
+        },
+        {
+          "chapter": 18,
+          "role": "Stationary Archive Core",
+          "faction": "Hollow Creek Covenant",
+          "summary": "Rebuilt by her sisters into a riveted solar-powered desk unit tracking radio logs and inventories."
+        }
+      ]
+    },
+    {
+      "id": "elena-morales",
+      "name": "Elena Morales",
+      "role": "ER Trauma Nurse",
+      "faction": "North Market Survivors",
+      "accentIndex": 5,
+      "x": 82,
+      "y": 60,
+      "unlockChapter": 6,
+      "summary": "Sharp-tongued thirty-one-year-old Raccoon General nurse rescued off North Market carrying a bloodstained trauma bag.",
+      "updates": [
+        {
+          "chapter": 13,
+          "summary": "Fights relentlessly through sepsis triage before Marcus and Gladys pass away."
+        },
+        {
+          "chapter": 19,
+          "faction": "Hollow Creek Covenant",
+          "summary": "Co-authors and broadcasts plain clinical quarantine advice over 40-meter shortwave."
+        }
+      ]
+    },
+    {
+      "id": "marcus-vance",
+      "name": "Marcus Vance",
+      "role": "Waterworks Mechanic",
+      "faction": "North Market Survivors",
+      "accentIndex": 6,
+      "x": 86,
+      "y": 70,
+      "unlockChapter": 6,
+      "summary": "Thirty-eight-year-old municipal pipefitter injured with a non-bite rebar calf gash while protecting his nephew Toby.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "Develops rising bacterial calf cellulitis requiring prescription antibiotics."
+        },
+        {
+          "chapter": 13,
+          "role": "Deceased",
+          "summary": "Dies around 3:15 AM from deep bacterial sepsis despite clinic IV saline, entrusting Toby to Yuuri and Yuuka."
+        }
+      ]
+    },
+    {
+      "id": "toby-vance",
+      "name": "Toby Vance",
+      "role": "Young Survivor",
+      "faction": "North Market Survivors",
+      "accentIndex": 7,
+      "x": 76,
+      "y": 54,
+      "unlockChapter": 6,
+      "summary": "Quiet nine-year-old boy separated from his mother during Raccoon General's lockdown, clutching a yellow Sony Walkman.",
+      "updates": [
+        {
+          "chapter": 13,
+          "summary": "Grieves his uncle Marcus silently beside the orchard fence until Yuuri sits beside him in the rain."
+        },
+        {
+          "chapter": 21,
+          "faction": "Hollow Creek Covenant",
+          "summary": "Turns ten in spring 1999, gardening with Yuunagi and learning bass chords on Yuusha's oiled Fender."
+        }
+      ]
+    },
+    {
+      "id": "gladys-kowalski",
+      "name": "Gladys Kowalski",
+      "role": "Retired Teacher",
+      "faction": "North Market Survivors",
+      "accentIndex": 0,
+      "x": 88,
+      "y": 50,
+      "unlockChapter": 6,
+      "summary": "Dry-witted seventy-one-year-old retired Cedar Hill teacher relying on dwindling heart tablets.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "Teaches Yuunagi and Yuumi winter vegetable preservation while hiding chest pain."
+        },
+        {
+          "chapter": 13,
+          "role": "Deceased",
+          "summary": "Passes peacefully in her sleep before dawn on October 6 after heart medication runs dry."
+        }
+      ]
+    },
+    {
+      "id": "ray-callahan",
+      "name": "Ray Callahan",
+      "role": "Retired Deputy",
+      "faction": "Parish Shelter",
+      "accentIndex": 1,
+      "x": 50,
+      "y": 78,
+      "unlockChapter": 6,
+      "summary": "Weary fifty-nine-year-old former county deputy holding St. Jude's perimeter gates with a Remington 870.",
+      "updates": [
+        {
+          "chapter": 12,
+          "faction": "Hollow Creek",
+          "summary": "Escorts the group uphill into the Arklay foothills and oversees compound watch discipline."
+        },
+        {
+          "chapter": 17,
+          "summary": "Helps kill the storm-siege Licker through the porch vent alongside Victor Alvarez."
+        }
+      ]
+    },
+    {
+      "id": "thomas-reed",
+      "name": "Pastor Thomas Reed",
+      "role": "Parish Pastor",
+      "faction": "Parish Shelter",
+      "accentIndex": 2,
+      "x": 42,
+      "y": 82,
+      "unlockChapter": 6,
+      "summary": "Exhausted fifty-four-year-old pastor trying to shelter terrified strangers without the hardness to enforce security rules.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Shattered after an internal breach kills two elderly parishioners inside St. Jude's basement."
+        },
+        {
+          "chapter": 11,
+          "role": "Departed",
+          "summary": "Refuses to flee Raccoon County, driving his rusted church pickup east toward rural St. Agnes Parish."
+        }
+      ]
+    },
+    {
+      "id": "nadia-okafor",
+      "name": "Nadia Okafor",
+      "role": "Logistics Clerk",
+      "faction": "Parish Shelter",
+      "accentIndex": 3,
+      "x": 22,
+      "y": 62,
+      "unlockChapter": 7,
+      "summary": "Guarded twenty-six-year-old clerk at St. Jude Annex protecting a locked leather briefcase.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Exposed as a former Umbrella Raccoon Distribution clerk carrying cold-chain cargo dispatch sheets."
+        },
+        {
+          "chapter": 15,
+          "faction": "Hollow Creek",
+          "summary": "Shares pre-cordon flight manifests proving how viral cargo reached Chicago, St. Louis, Frankfurt, and Osaka."
+        }
+      ]
+    },
+    {
+      "id": "garrett-stone",
+      "name": "Garrett Stone",
+      "role": "Angry Resident",
+      "faction": "Parish Shelter",
+      "accentIndex": 4,
+      "x": 62,
+      "y": 82,
+      "unlockChapter": 7,
+      "summary": "Loud thirty-four-year-old grader operator bitter over surrendered guns and thin Annex rations.",
+      "updates": [
+        {
+          "chapter": 9,
+          "role": "Deceased",
+          "summary": "Dies after hiding a forearm bite and morphine theft, triggering the fatal St. Jude stairwell breach."
+        }
+      ]
+    },
+    {
+      "id": "kenny-briggs",
+      "name": "Kenny Briggs",
+      "role": "Stranded Student",
+      "faction": "Parish Shelter",
+      "accentIndex": 5,
+      "x": 32,
+      "y": 72,
+      "unlockChapter": 7,
+      "summary": "Frightened seventeen-year-old high-schooler trying to make himself useful at St. Jude.",
+      "updates": [
+        {
+          "chapter": 12,
+          "faction": "Hollow Creek",
+          "summary": "Builds gravel choke-gates alongside Yuusha and becomes a steady worker at Hollow Creek."
+        },
+        {
+          "chapter": 21,
+          "faction": "Hollow Creek Covenant",
+          "summary": "Eighteen years old and training as an apprentice pump and diesel mechanic under Yuuna."
+        }
+      ]
+    },
+    {
+      "id": "dale-pritchard",
+      "name": "Dale Pritchard",
+      "role": "Freight Boss",
+      "faction": "Depot Crew",
+      "accentIndex": 6,
+      "x": 78,
+      "y": 86,
+      "unlockChapter": 8,
+      "summary": "Cynical forty-two-year-old rail supervisor rationing Kessler Yard hardware behind locked loading bays.",
+      "updates": [
+        {
+          "chapter": 17,
+          "role": "Missing / Presumed Dead",
+          "summary": "Leads starving men into the Hollow Creek storm raid and flees blindly into the infected orchard."
+        }
+      ]
+    },
+    {
+      "id": "mara-pritchard",
+      "name": "Mara Pritchard",
+      "role": "Depot Cook",
+      "faction": "Depot Crew",
+      "accentIndex": 7,
+      "x": 70,
+      "y": 74,
+      "unlockChapter": 8,
+      "summary": "Thirty-seven-year-old quiet cook disgusted when her brother Dale leaves an injured loader behind.",
+      "updates": [
+        {
+          "chapter": 16,
+          "faction": "Hollow Creek",
+          "summary": "Hikes uphill at midnight to warn Yuume and Ray of the planned raid, staying permanently at Hollow Creek."
+        }
+      ]
+    },
+    {
+      "id": "daniel-cho",
+      "name": "Cpl Daniel Cho",
+      "role": "Guard Signalman",
+      "faction": "National Guard",
+      "accentIndex": 0,
+      "x": 20,
+      "y": 82,
+      "unlockChapter": 11,
+      "summary": "Dying twenty-three-year-old National Guard medic at Stonebridge who gives the sisters his topo map before confirming troops pulled east."
+    },
+    {
+      "id": "claire-mercer",
+      "name": "Claire Mercer",
+      "role": "Fairview Director",
+      "faction": "Fairview Mill",
+      "accentIndex": 1,
+      "x": 10,
+      "y": 50,
+      "unlockChapter": 14,
+      "summary": "Forty-seven-year-old former grain manager ruling Fairview Mill through strict labor quotas and unsentimental utility math.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Issues a November 1 takeover ultimatum demanding Hollow Creek's clean spring and orchard."
+        },
+        {
+          "chapter": 18,
+          "summary": "Loses half her settlement after Alvarez, Pendelton, and mill families walk out over the storm raid."
+        }
+      ]
+    },
+    {
+      "id": "victor-alvarez",
+      "name": "Sgt Victor Alvarez",
+      "role": "Mill Security Chief",
+      "faction": "Fairview Mill",
+      "accentIndex": 2,
+      "x": 16,
+      "y": 64,
+      "unlockChapter": 14,
+      "summary": "Weary thirty-nine-year-old former security chief maintaining order around Fairview's gates.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "Defies Mercer's assault orders and drives through storm rain to help Ray save Hollow Creek."
+        },
+        {
+          "chapter": 18,
+          "faction": "Hollow Creek Covenant",
+          "summary": "Escorts Arthur Pendelton and ten Fairview civilians to Hollow Creek under an equal mutual-aid truce."
+        }
+      ]
+    },
+    {
+      "id": "arthur-pendelton",
+      "name": "Arthur Pendelton",
+      "role": "HAM Radio Electrician",
+      "faction": "Fairview Mill",
+      "accentIndex": 3,
+      "x": 16,
+      "y": 38,
+      "unlockChapter": 14,
+      "summary": "Gentle sixty-three-year-old retired electrician nursing a Collins shortwave transceiver at Fairview Mill.",
+      "updates": [
+        {
+          "chapter": 15,
+          "summary": "Mounts the Collins shortwave rig atop Hollow Creek's Forestry tower, catching distant global reports."
+        },
+        {
+          "chapter": 18,
+          "faction": "Hollow Creek Covenant",
+          "summary": "Moves permanently to Hollow Creek alongside Alvarez and ten Fairview families under an equal mutual-aid truce."
+        },
+        {
+          "chapter": 19,
+          "summary": "Connects his Collins shortwave rig inside the parlor to link surviving settlements in Kentucky, Lake Michigan, and the Ohio River."
+        },
+        {
+          "chapter": 21,
+          "summary": "Maintains daily solar-powered 40m and 20m SSB relays across five steady North American survival towns."
+        }
+      ]
+    },
+    {
+      "id": "samir-patel",
+      "name": "Samir Patel",
+      "role": "Medical Courier",
+      "faction": "Hollow Creek",
+      "accentIndex": 4,
+      "x": 24,
+      "y": 72,
+      "unlockChapter": 15,
+      "summary": "Stranded thirty-three-year-old Indiana courier carrying October newspapers proving hospitals collapsed nationwide along I-70.",
+      "updates": [
+        {
+          "chapter": 20,
+          "faction": "Hollow Creek Covenant",
+          "summary": "Helps clear the frozen Kestrel bridge barricade without firing a shot."
+        }
+      ]
+    },
+    {
+      "id": "ruth-hayes",
+      "name": "Ruth Hayes",
+      "role": "Fairview Parent",
+      "faction": "Hollow Creek Covenant",
+      "accentIndex": 5,
+      "x": 10,
+      "y": 76,
+      "unlockChapter": 18,
+      "summary": "Mother of four thin children who leaves Claire Mercer's harsh porridge lines for Hollow Creek's equal winter table."
+    },
+    {
+      "id": "jack-miller",
+      "name": "Jack Miller",
+      "role": "Mill Loader",
+      "faction": "Fairview Mill",
+      "accentIndex": 6,
+      "x": 14,
+      "y": 86,
+      "unlockChapter": 14,
+      "summary": "Twenty-eight-year-old Fairview grain-auger mechanic whose deep forearm cut Elena Morales sutures cleanly during Sunday trade.",
+      "updates": [
+        {
+          "chapter": 18,
+          "faction": "Hollow Creek Covenant",
+          "summary": "Walks away from Mercer's locked yard alongside Alvarez and Ruth Hayes to help rebuild Hollow Creek's back door and well pump."
+        },
+        {
+          "chapter": 20,
+          "summary": "Drives the white utility truck to Kestrel Dam, hauling solar panels, marine batteries, and spare pump seals before heavy snow."
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-yuuna-yuuka",
+      "from": "yuuna",
+      "to": "yuuka",
+      "label": "Blunt shield vs steady organizer",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuunagi-yuuri",
+      "from": "yuunagi",
+      "to": "yuuri",
+      "label": "Quiet sanctuary and steady breathing",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuuki-yuusei",
+      "from": "yuuki",
+      "to": "yuusei",
+      "label": "Sleepy mentor vs exhausted workhorse",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 10,
+          "label": "Protects Yuusei from caffeine burnout"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuume-yuusha",
+      "from": "yuume",
+      "to": "yuusha",
+      "label": "Rent-debt feud hiding deep care",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 18,
+          "label": "Writes Paid beside Yuusha's final memory"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuki-langley",
+      "from": "yuuki",
+      "to": "langley",
+      "label": "Dry cynicism and power caretaker",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 18,
+          "label": "Rebuilds L.A.N.G.L.E.Y. into desk archive"
+        }
+      ]
+    },
+    {
+      "id": "rel-elena-yuuri",
+      "from": "elena-morales",
+      "to": "yuuri",
+      "label": "Trauma nurse mentoring steady hands",
+      "unlockChapter": 7,
+      "updates": [
+        {
+          "chapter": 13,
+          "label": "Fought sepsis side by side"
+        }
+      ]
+    },
+    {
+      "id": "rel-marcus-toby",
+      "from": "marcus-vance",
+      "to": "toby-vance",
+      "label": "Uncle protecting orphaned nephew",
+      "unlockChapter": 6
+    },
+    {
+      "id": "rel-yuuri-toby",
+      "from": "yuuri",
+      "to": "toby-vance",
+      "label": "Gentle promise kept in rain",
+      "unlockChapter": 13
+    },
+    {
+      "id": "rel-ray-yuume",
+      "from": "ray-callahan",
+      "to": "yuume",
+      "label": "Veteran deputy mentoring night watch",
+      "unlockChapter": 10
+    },
+    {
+      "id": "rel-yuuna-kenny",
+      "from": "yuuna",
+      "to": "kenny-briggs",
+      "label": "Mechanic teaching pump repairs",
+      "unlockChapter": 21
+    },
+    {
+      "id": "rel-dale-mara",
+      "from": "dale-pritchard",
+      "to": "mara-pritchard",
+      "label": "Sibling split over ruthless survival",
+      "unlockChapter": 8,
+      "updates": [
+        {
+          "chapter": 16,
+          "label": "Mara warns Hollow Creek against Dale"
+        }
+      ]
+    },
+    {
+      "id": "rel-mercer-alvarez",
+      "from": "claire-mercer",
+      "to": "victor-alvarez",
+      "label": "Mill director and skeptical enforcer",
+      "unlockChapter": 14,
+      "updates": [
+        {
+          "chapter": 17,
+          "label": "Alvarez breaks ranks over storm raid"
+        }
+      ]
+    },
+    {
+      "id": "rel-arthur-yuuko",
+      "from": "arthur-pendelton",
+      "to": "yuuko",
+      "label": "Shortwave partners tracing world fallout",
+      "unlockChapter": 15
+    },
+    {
+      "id": "rel-yuuka-yuurei",
+      "from": "yuuka",
+      "to": "yuurei",
+      "label": "Tested trust over hidden diplomacy",
+      "unlockChapter": 16,
+      "updates": [
+        {
+          "chapter": 19,
+          "label": "Reunited behind open Winter Covenant"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuunagi-toby",
+      "from": "yuunagi",
+      "to": "toby-vance",
+      "label": "Spring gardening partners",
+      "unlockChapter": 21
+    }
+  ],
+  "codex": [
+    {
+      "id": "yuu-house-rules",
+      "title": "418 Cedar Ridge Lane",
+      "category": "term",
+      "unlockChapter": 1,
+      "summary": "Shared four-story Raccoon City house split across twelve sisters and L.A.N.G.L.E.Y., run on tight chore lists and thin rent margins."
+    },
+    {
+      "id": "langley-specs",
+      "title": "L.A.N.G.L.E.Y. 1998 Hardware",
+      "category": "term",
+      "unlockChapter": 1,
+      "summary": "Fourteen-inch prototype unit running a 2.1 GB drive, Bearcat scanner antennas, and twin 12V NiMH packs; powerless once phone lines and wall power fail.",
+      "updates": [
+        {
+          "chapter": 18,
+          "summary": "Rebuilt into a riveted sheet-metal desk core wired to a solar trickle battery after storm damage."
+        }
+      ]
+    },
+    {
+      "id": "water-odor",
+      "title": "Tap Water Contamination",
+      "category": "clue",
+      "unlockChapter": 2,
+      "summary": "Raccoon municipal mains carry a sour metallic smell linked to Victory River runoff, requiring a rolling ten-minute boil before drinking.",
+      "updates": [
+        {
+          "chapter": 15,
+          "summary": "Confirmed as a major vector carrying biological contamination downstream beyond city borders."
+        }
+      ]
+    },
+    {
+      "id": "cranial-rule",
+      "title": "Infected Mobility & Reanimation",
+      "category": "clue",
+      "unlockChapter": 3,
+      "summary": "Infected walkers ignore chest bruises and cracked ribs, stopping cleanly only through heavy cranial trauma."
+    },
+    {
+      "id": "ebs-failure",
+      "title": "1998 Infrastructure Blackout",
+      "category": "term",
+      "unlockChapter": 4,
+      "summary": "Losing Bell landlines, payphones, cellular circuits, and local AM transmitters leaves neighborhoods completely blind to outside conditions."
+    },
+    {
+      "id": "cerberus-dogs",
+      "title": "Infected Dogs (Cerberus)",
+      "category": "clue",
+      "unlockChapter": 5,
+      "summary": "Fast, relentless stray dogs near Victory Park able to outrun humans and ambush scouts on open intersections."
+    },
+    {
+      "id": "ubcs-collapse",
+      "title": "U.B.C.S. Armored Wreck",
+      "category": "faction",
+      "unlockChapter": 5,
+      "summary": "Overturned Umbrella Biohazard Countermeasure Service vehicle proving even armed corporate response teams lost downtown streets."
+    },
+    {
+      "id": "st-jude-rules",
+      "title": "St. Jude House Rules",
+      "category": "term",
+      "unlockChapter": 7,
+      "summary": "Locked vestry arms, twice-daily ration cards, and 12-hour cut checks enforced unevenly inside the Mission District basement."
+    },
+    {
+      "id": "kessler-crew",
+      "title": "Kessler Freight Depot Crew",
+      "category": "faction",
+      "unlockChapter": 8,
+      "summary": "Eleven hard-edged rail workers led by Dale Pritchard guarding hardware bays with shotguns and scarce tinned food."
+    },
+    {
+      "id": "umbrella-cold-chain",
+      "title": "Umbrella Cold-Chain Flights",
+      "category": "clue",
+      "unlockChapter": 9,
+      "summary": "Sept 18 to 23 cargo bills saved by Nadia Okafor showing refrigerated crates flown out of Raccoon City to St. Louis, Chicago, Atlanta, Frankfurt, and Osaka.",
+      "updates": [
+        {
+          "chapter": 15,
+          "summary": "Cross-checked with stranded newspapers proving tainted exports seeded global outbreaks before quarantines closed."
+        }
+      ]
+    },
+    {
+      "id": "sepsis-vs-virus",
+      "title": "Bacterial Sepsis vs T-Virus",
+      "category": "clue",
+      "unlockChapter": 7,
+      "summary": "Not every fatal fever comes from zombies; deep ordinary metal cuts turn deadly without broad-spectrum antibiotics and sterile fluids.",
+      "updates": [
+        {
+          "chapter": 13,
+          "summary": "Tragically proven when deep calf sepsis claims Marcus Vance despite clinic IV saline."
+        }
+      ]
+    },
+    {
+      "id": "mist-stalker",
+      "title": "The Blind Wall-Climber",
+      "category": "clue",
+      "unlockChapter": 10,
+      "summary": "A pale crouching creature climbing wet church brick by sound alone in thick fog, avoiding detection only through total silence.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "Identified during the storm siege as a skinless, razor-clawed Licker flushed from flooded culvert drains."
+        }
+      ]
+    },
+    {
+      "id": "stonebridge-orders",
+      "title": "Order 09-29 Cordon Pullout",
+      "category": "clue",
+      "unlockChapter": 11,
+      "summary": "National Guard bridges did not collapse to monsters alone; troops withdrew east overnight as riots hit St. Louis and Chicago."
+    },
+    {
+      "id": "hollow-creek-compact",
+      "title": "Hollow Creek Compact",
+      "category": "faction",
+      "unlockChapter": 12,
+      "summary": "Democratic upland farmstead built around clean well water, a 24-hour Forestry quarantine cabin, and transparent porch chalk tallies.",
+      "updates": [
+        {
+          "chapter": 19,
+          "summary": "Formalized into the thirty-person Hollow Creek Winter Covenant."
+        }
+      ]
+    },
+    {
+      "id": "fairview-scrip",
+      "title": "Fairview Mill Labor Scrip",
+      "category": "faction",
+      "unlockChapter": 14,
+      "summary": "Claire Mercer's rigid work-for-porridge token system excluding elders and children without double labor shifts.",
+      "updates": [
+        {
+          "chapter": 18,
+          "summary": "Collapses into mutiny after Mercer backs an armed raid on Hollow Creek."
+        }
+      ]
+    },
+    {
+      "id": "pedal-dynamo",
+      "title": "Bicycle Dynamo Charging Rig",
+      "category": "term",
+      "unlockChapter": 15,
+      "summary": "Rebuilt farm bicycle axle coupled to a 13.8V alternator using Fairview's lathe bushing to charge batteries without wasting gas."
+    },
+    {
+      "id": "kestrel-solar-rig",
+      "title": "Kestrel Solar & Seed Haul",
+      "category": "term",
+      "unlockChapter": 20,
+      "summary": "Four hundred pounds of winter seed corn and beans, four marine batteries, two solar panels, and pump gaskets recovered before snowfall."
+    },
+    {
+      "id": "forty-meter-net",
+      "title": "North American 40m Civilian Net",
+      "category": "clue",
+      "unlockChapter": 19,
+      "summary": "Confirmed shortwave radio links connecting surviving agricultural and lighthouse settlements while capital bands stay dark.",
+      "updates": [
+        {
+          "chapter": 21,
+          "summary": "Grown to five steady regional towns trading clinical guidance and planting logs by spring 1999."
+        }
+      ]
+    }
+  ]
+}
