@@ -2,7 +2,7 @@
 title: "Hogwarts: The Other Side of the Great Hall, Book 1: The First Years"
 slug: "hogwarts-other-side-great-hall-book-1"
 publication_status: "draft"
-completion_status: "ongoing"
+completion_status: "completed"
 canon_packs:
   - "yuu-household"
 original_cast: true
@@ -24,8 +24,8 @@ cover_url: null
 pov_and_tense: "Third-person limited (rotating focus among the thirteen protagonists), past tense"
 dialogue_style: "speaker-labeled"
 planned_chapters: 18
-chapter_count: 0
-word_count: 0
+chapter_count: 18
+word_count: 45808
 shared_continuity_with:
   - "hogwarts-other-side-great-hall-book-2"
   - "hogwarts-other-side-great-hall-book-3"

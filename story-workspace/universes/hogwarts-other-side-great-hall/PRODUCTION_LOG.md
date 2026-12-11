@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|
 | Phase 1: Isolated Worktree Setup | Complete | - | - | - | Worktree active on `story/hogwarts-other-side-great-hall`; npm dependencies installed. |
 | Phase 2: Series Foundation & Outlines | Complete | - | - | - | Created bible, roster, worldbuilding, timeline, continuity ledger, metadata, and 148-chapter outline. |
-| Book 1: The First Years | Pending | 0 / 18 | 0 | Pending | - |
+| Book 1: The First Years | Complete | 18 / 18 | 45,808 | Complete | QA passed; Story Guide built & verified Ch 1..18; End-State locked in CONTINUITY.md. |
 | Book 2: The Chamber Beneath the Castle | Pending | 0 / 18 | 0 | Pending | - |
 | Book 3: Shadows of Azkaban | Pending | 0 / 18 | 0 | Pending | - |
 | Book 4: The Tournament Year | Pending | 0 / 20 | 0 | Pending | - |
