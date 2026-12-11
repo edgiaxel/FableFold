@@ -18,7 +18,7 @@
 | Phase 2: Series Foundation & Outlines | Complete | - | - | - | Created bible, roster, worldbuilding, timeline, continuity ledger, metadata, and 148-chapter outline. |
 | Book 1: The First Years | Published | 18 / 18 | 45,808 | Complete | QA passed; Story Guide built & verified Ch 1..18; End-State locked in CONTINUITY.md; published to Supabase. |
 | Book 2: The Chamber Beneath the Castle | Published | 18 / 18 | 44,774 | Complete | QA passed; Ch 12->13 May 14 curfew seam aligned; Story Guide built & verified Ch 1..18; End-State locked in CONTINUITY.md; published to Supabase. |
-| Book 3: Shadows of Azkaban | Pending | 0 / 18 | 0 | Pending | - |
+| Book 3: Shadows of Azkaban | Published | 18 / 18 | 45,758 | Complete | QA passed; Story Guide built & verified Ch 1..18; End-State locked in CONTINUITY.md; published to Supabase. |
 | Book 4: The Tournament Year | Pending | 0 / 20 | 0 | Pending | - |
 | Book 5: The Year of the High Inquisitor | Pending | 0 / 20 | 0 | Pending | - |
 | Book 6: The Half-Blood Prince Year | Pending | 0 / 18 | 0 | Pending | - |
