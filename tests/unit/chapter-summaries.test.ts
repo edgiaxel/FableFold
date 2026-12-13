@@ -50,6 +50,11 @@ const PUBLISHED_SUMMARIES = [
     dir: "story-workspace/universes/hogwarts-other-side-great-hall/book-03-shadows-of-azkaban",
     expectedCount: 18,
   },
+  {
+    slug: "hogwarts-other-side-great-hall-book-4",
+    dir: "story-workspace/universes/hogwarts-other-side-great-hall/book-04-tournament-year",
+    expectedCount: 20,
+  },
 ] as const;
 
 describe("chapter summary parsing and formatting", () => {
@@ -84,7 +89,7 @@ describe("chapter summary parsing and formatting", () => {
 });
 
 describe("published chapter summaries corpus integrity", () => {
-  it("covers all 196 published chapters matching markdown manuscripts on disk", () => {
+  it("covers all 216 published chapters matching markdown manuscripts on disk", () => {
     let totalChapters = 0;
 
     for (const story of PUBLISHED_SUMMARIES) {
@@ -138,6 +143,6 @@ describe("published chapter summaries corpus integrity", () => {
       });
     }
 
-    expect(totalChapters).toBe(196);
+    expect(totalChapters).toBe(216);
   });
 });

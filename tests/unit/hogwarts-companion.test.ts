@@ -8,9 +8,10 @@ const PUBLISHED_BOOKS = [
   { folder: "book-01-first-years", expectedChapters: 18 },
   { folder: "book-02-chamber-beneath-castle", expectedChapters: 18 },
   { folder: "book-03-shadows-of-azkaban", expectedChapters: 18 },
+  { folder: "book-04-tournament-year", expectedChapters: 20 },
 ] as const;
 
-describe("Hogwarts: The Other Side of the Great Hall (Books 1-3 QA & Story Guides)", () => {
+describe("Hogwarts: The Other Side of the Great Hall (Books 1-4 QA & Story Guides)", () => {
   for (const book of PUBLISHED_BOOKS) {
     const bookDir = path.resolve(
       process.cwd(),
