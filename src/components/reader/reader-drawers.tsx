@@ -16,6 +16,7 @@ interface ChapterDrawerProps {
   storySlug: string;
   chapters: ChapterSummary[];
   currentChapterNumber: number;
+  savedChapterNumber?: number | null;
 }
 
 export function ChapterDrawer({
@@ -25,6 +26,7 @@ export function ChapterDrawer({
   storySlug,
   chapters,
   currentChapterNumber,
+  savedChapterNumber,
 }: ChapterDrawerProps) {
   return (
     <Drawer
@@ -37,6 +39,10 @@ export function ChapterDrawer({
       <ol className="divide-y divide-[var(--border-subtle)]">
         {chapters.map((chapter) => {
           const isCurrent = chapter.chapter_number === currentChapterNumber;
+          const isSavedProgress =
+            savedChapterNumber !== null &&
+            savedChapterNumber !== undefined &&
+            chapter.chapter_number === savedChapterNumber;
           return (
             <li key={chapter.id}>
               <Link
@@ -56,10 +62,14 @@ export function ChapterDrawer({
                     {chapter.title}
                   </p>
                 </div>
-                <span className="shrink-0 text-xs font-medium text-[var(--text-muted)]">
+                <span className="flex shrink-0 items-center gap-1.5 text-xs font-medium text-[var(--text-muted)]">
                   {isCurrent ? (
                     <span className="rounded-sm bg-[var(--accent-solid)] px-2 py-0.5 text-[11px] font-medium text-[var(--accent-on-solid)]">
                       Current
+                    </span>
+                  ) : isSavedProgress ? (
+                    <span className="rounded-sm border border-[var(--border-strong)] bg-[var(--bg-surface)] px-2 py-0.5 text-[11px] font-medium text-[var(--accent-text)]">
+                      Saved
                     </span>
                   ) : (
                     `${estimateReadingMinutes(chapter.word_count)} min`

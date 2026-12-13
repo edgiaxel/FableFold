@@ -60,11 +60,18 @@ Cohort labels (`1st Gen`, `2nd Gen`, `3rd Gen`) reflect introduction and househo
 
 ## 6. Explicitly Unspecified Canon Areas
 
-Do not invent replacements silently inside this canon pack. Individual story universes may leave these unspecified or define story-local answers in `STORY_BIBLE.md`:
+Do not invent replacements silently inside this canon pack. Individual AU universes (`standalone-au`) may define story-local answers in `STORY_BIBLE.md`, while Main Canon (`main-canon`) confirms details explicitly inside the dedicated registry docs:
 
-- **Nature, species, biology, and origin of all thirteen members:** Universe-dependent and intentionally `Unspecified` in the shared canon.
-- **External institutions or oversight entities:** Not part of the shared canon (`Unspecified`; only introduced if newly created for a specific universe).
-- **Shared household vehicle model(s):** `Unspecified`.
-- **Source of household income:** `Unspecified` (beyond Yuuka managing bills/savings and Yuusha busking for spare change).
-- **Exact city, neighborhood, and calendar year:** `Unspecified`.
+- **Nature, species, biology, and origin of all thirteen members:** Universe-dependent and intentionally `Unspecified` in the shared baseline (`main-canon` portrays them as a lived-in household without corporate/Axel lore).
+- **External institutions or oversight entities:** Not part of the shared canon (`Unspecified`; zero Axel or Zeryuz Corp lore in default canon).
+- **Shared household vehicles:** Three confirmed models (`BMW M3 Touring`, `Toyota Innova Zenix Hybrid`, `Ford Raptor`); years, trims, colors (except silver MPV), plates, and primary drivers remain `[Pending user canon]` in [`VEHICLE_REGISTRY.md`](./VEHICLE_REGISTRY.md).
+- **Source of household income & individual outside jobs:** `[Pending user canon]` in [`DAILY_ROUTINES.md`](./DAILY_ROUTINES.md) (beyond Yuuka managing bills/savings, Yuusei's courier work, and Yuusha's busking).
+- **Exact city and address:** `Jalan Kenanga` suburban Indonesian lane is confirmed for `main-canon`; exact city/province remains `Unspecified` in [`LOCATIONS.md`](./LOCATIONS.md).
 - **3rd Gen mentors & L.A.N.G.L.E.Y. personal stats (birthday, height, zodiac, likes, favorites):** `Unspecified`.
+
+## 7. Shared Main Canon vs. Standalone AU Worlds
+
+Stories using this canon pack fall into one of two explicit tracks:
+
+- **Track A (`main-canon`) — One Continuous Household Timeline:** Governed by [`MAIN_CANON_TIMELINE.md`](./MAIN_CANON_TIMELINE.md), [`HOUSEHOLD_CANON_DETAILS.md`](./HOUSEHOLD_CANON_DETAILS.md), [`MANSION_LAYOUT.md`](./MANSION_LAYOUT.md), [`VEHICLE_REGISTRY.md`](./VEHICLE_REGISTRY.md), [`DAILY_ROUTINES.md`](./DAILY_ROUTINES.md), [`SUPPORTING_CHARACTERS.md`](./SUPPORTING_CHARACTERS.md), and [`LOCATIONS.md`](./LOCATIONS.md).
+- **Track B (`standalone-au`) — Independent AU / Crossover Universes:** Stories like *The Four Crowns*, *Resident Evil: The Last Days*, *Between Classes & Heartbeats*, *Hogwarts: The Other Side of the Great Hall*, and *The Sprite: A World Divided* that place the household cast in separate worlds. They never alter Track A, though they may include optional nods to Track A quirks or items when desired.

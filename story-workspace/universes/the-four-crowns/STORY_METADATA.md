@@ -29,6 +29,7 @@ planned_chapters: 32
 chapter_count: 32
 word_count: 130525
 publication_readiness: "published"
+continuity_track: "standalone-au"
 shared_continuity_with: []
 ---
 

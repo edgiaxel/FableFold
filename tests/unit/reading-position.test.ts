@@ -1,9 +1,13 @@
 import { describe, expect, it } from "vitest";
 import {
   clamp01,
+  compareReadingPosition,
   computeBlockOffset,
   computeChapterProgress,
   computeScrollTargetY,
+  evaluateProgressUpdate,
+  hasReadingEngagement,
+  isSavedPositionMeaningfullyAhead,
   shouldFlushProgress,
 } from "@/lib/reader/position";
 
@@ -45,5 +49,147 @@ describe("reading position math", () => {
     expect(shouldFlushProgress(prev, { blockIndex: 5, positionOffset: 0.3, chapterProgress: 0.53 })).toBe(
       true,
     );
+  });
+
+  it("detects reading engagement only after moving past the chapter top", () => {
+    expect(hasReadingEngagement({ blockIndex: 0, positionOffset: 0, chapterProgress: 0 })).toBe(false);
+    expect(hasReadingEngagement({ blockIndex: 0, positionOffset: 0.05, chapterProgress: 0.01 })).toBe(true);
+    expect(hasReadingEngagement({ blockIndex: 1, positionOffset: 0, chapterProgress: 0.05 })).toBe(true);
+  });
+
+  it("compares positions monotonically within the same chapter", () => {
+    const earlier = { blockIndex: 4, positionOffset: 0.2, chapterProgress: 0.4 };
+    const later = { blockIndex: 5, positionOffset: 0.1, chapterProgress: 0.5 };
+    const bottom = { blockIndex: 4, positionOffset: 0.8, chapterProgress: 1 };
+
+    expect(compareReadingPosition(later, earlier)).toBeGreaterThan(0);
+    expect(compareReadingPosition(earlier, later)).toBeLessThan(0);
+    expect(compareReadingPosition(earlier, { ...earlier })).toBe(0);
+    expect(compareReadingPosition(bottom, later)).toBeGreaterThan(0);
+  });
+
+  it("detects when saved position is meaningfully ahead for stale-tab prompts", () => {
+    const current = { blockIndex: 10, positionOffset: 0.2, chapterProgress: 0.3 };
+    expect(
+      isSavedPositionMeaningfullyAhead(
+        { blockIndex: 11, positionOffset: 0.1, chapterProgress: 0.32 },
+        current,
+      ),
+    ).toBe(false);
+    expect(
+      isSavedPositionMeaningfullyAhead(
+        { blockIndex: 13, positionOffset: 0, chapterProgress: 0.34 },
+        current,
+      ),
+    ).toBe(true);
+    expect(
+      isSavedPositionMeaningfullyAhead(
+        { blockIndex: 10, positionOffset: 0.9, chapterProgress: 0.36 },
+        current,
+      ),
+    ).toBe(true);
+  });
+
+  it("enforces monotonic +1 auto-advance and jump guard rules", () => {
+    const savedAtCh5 = {
+      chapterIndex: 4,
+      blockIndex: 12,
+      positionOffset: 0.4,
+      chapterProgress: 0.5,
+    };
+
+    // Unread story: first chapter needs scroll engagement; jumping ahead is blocked.
+    expect(
+      evaluateProgressUpdate(null, {
+        chapterIndex: 0,
+        blockIndex: 0,
+        positionOffset: 0,
+        chapterProgress: 0,
+      }),
+    ).toEqual({ allowed: false, reason: "ignored_unengaged" });
+    expect(
+      evaluateProgressUpdate(null, {
+        chapterIndex: 0,
+        blockIndex: 1,
+        positionOffset: 0,
+        chapterProgress: 0.05,
+      }),
+    ).toEqual({ allowed: true, reason: "initial_first_chapter" });
+    expect(
+      evaluateProgressUpdate(null, {
+        chapterIndex: 4,
+        blockIndex: 2,
+        positionOffset: 0.1,
+        chapterProgress: 0.2,
+      }),
+    ).toEqual({ allowed: false, reason: "blocked_jump" });
+
+    // Older chapter never regresses saved progress automatically.
+    expect(
+      evaluateProgressUpdate(savedAtCh5, {
+        chapterIndex: 3,
+        blockIndex: 20,
+        positionOffset: 0.9,
+        chapterProgress: 0.9,
+      }),
+    ).toEqual({ allowed: false, reason: "stale_chapter" });
+
+    // Same chapter only advances forward.
+    expect(
+      evaluateProgressUpdate(savedAtCh5, {
+        chapterIndex: 4,
+        blockIndex: 5,
+        positionOffset: 0.2,
+        chapterProgress: 0.2,
+      }),
+    ).toEqual({ allowed: false, reason: "stale_position" });
+    expect(
+      evaluateProgressUpdate(savedAtCh5, {
+        chapterIndex: 4,
+        blockIndex: 13,
+        positionOffset: 0.1,
+        chapterProgress: 0.55,
+      }),
+    ).toEqual({ allowed: true, reason: "same_chapter_forward" });
+
+    // +1 chapter requires small scroll engagement.
+    expect(
+      evaluateProgressUpdate(savedAtCh5, {
+        chapterIndex: 5,
+        blockIndex: 0,
+        positionOffset: 0,
+        chapterProgress: 0,
+      }),
+    ).toEqual({ allowed: false, reason: "ignored_unengaged" });
+    expect(
+      evaluateProgressUpdate(savedAtCh5, {
+        chapterIndex: 5,
+        blockIndex: 1,
+        positionOffset: 0.1,
+        chapterProgress: 0.04,
+      }),
+    ).toEqual({ allowed: true, reason: "next_chapter" });
+
+    // > +1 chapter (e.g. Ch 5 -> Ch 11) is blocked unless forced.
+    expect(
+      evaluateProgressUpdate(savedAtCh5, {
+        chapterIndex: 10,
+        blockIndex: 15,
+        positionOffset: 0.5,
+        chapterProgress: 0.6,
+      }),
+    ).toEqual({ allowed: false, reason: "blocked_jump" });
+    expect(
+      evaluateProgressUpdate(
+        savedAtCh5,
+        {
+          chapterIndex: 10,
+          blockIndex: 0,
+          positionOffset: 0,
+          chapterProgress: 0,
+        },
+        { force: true },
+      ),
+    ).toEqual({ allowed: true, reason: "forced" });
   });
 });

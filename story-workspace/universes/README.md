@@ -51,6 +51,8 @@ Every story universe must contain a `STORY_METADATA.md` file using YAML frontmat
 | `pov_and_tense` | Yes | String | Production guide (e.g. `Third-person limited, past tense`) |
 | `dialogue_style` | Yes | `literary-prose` \| `speaker-labeled` \| `mixed` | Matches formatting rules in `WRITING_STANDARDS.md` |
 | `planned_chapters` | No | Integer or `unspecified` | Estimated chapter count for pacing |
+| `continuity_track` | No | `main-canon` \| `standalone-au` | Distinguishes shared main-canon timeline stories from standalone AU/crossover worlds |
+| `canon_era` | No | String (e.g. `childhood`, `high-school`, `college-young-adulthood`, `adulthood`) | Era anchor for `main-canon` stories |
 | `shared_continuity_with` | No | Array of story slugs or `[]` | Only populated for intentional sequels or direct companion stories |
 
 ### Copy-Ready Template (`STORY_METADATA.md`)
@@ -74,6 +76,7 @@ cover_url: null
 pov_and_tense: "Third-person limited, past tense"
 dialogue_style: "literary-prose"
 planned_chapters: 12
+continuity_track: "standalone-au"
 shared_continuity_with: []
 ---
 

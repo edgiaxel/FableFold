@@ -195,3 +195,14 @@ export function LockIcon(props: IconProps) {
     </svg>
   );
 }
+
+export function BarChartIcon(props: IconProps) {
+  return (
+    <svg {...baseProps(props)}>
+      <line x1="6" y1="19" x2="6" y2="11" />
+      <line x1="12" y1="19" x2="12" y2="5" />
+      <line x1="18" y1="19" x2="18" y2="14" />
+      <line x1="3" y1="19" x2="21" y2="19" />
+    </svg>
+  );
+}

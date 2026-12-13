@@ -26,6 +26,7 @@ dialogue_style: "speaker-labeled"
 planned_chapters: 18
 chapter_count: 18
 word_count: 45808
+continuity_track: "standalone-au"
 shared_continuity_with:
   - "hogwarts-other-side-great-hall-book-2"
   - "hogwarts-other-side-great-hall-book-3"

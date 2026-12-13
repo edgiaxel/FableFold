@@ -84,6 +84,7 @@ export default async function ReaderPage({ params, searchParams }: ReaderPagePro
   return (
     <ReaderPreferencesProvider initialPreferences={initialPreferences}>
       <ReaderView
+        key={data.chapter.id}
         story={{
           id: data.story.id,
           title: data.story.title,
@@ -94,12 +95,14 @@ export default async function ReaderPage({ params, searchParams }: ReaderPagePro
           chapter_number: data.chapter.chapter_number,
           title: data.chapter.title,
           word_count: data.chapter.word_count,
+          summary: data.chapter.summary ?? null,
         }}
         blocks={blocks}
         chapters={data.chapters}
         previousChapterNumber={data.previousChapterNumber}
         nextChapterNumber={data.nextChapterNumber}
         savedProgress={data.savedProgress}
+        initialStoryProgress={data.storyProgress}
         initialBookmarks={data.chapterBookmarks}
         initialTargetBlock={parsedBlock}
         initialTargetOffset={parsedOffset}

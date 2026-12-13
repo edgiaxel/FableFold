@@ -3,6 +3,7 @@ import type {
   FontFamilyChoice,
   FontWeightChoice,
   LineHeightChoice,
+  PageStyleChoice,
   ReadingModeChoice,
   ReadingWidthChoice,
   TextAlignChoice,
@@ -19,6 +20,7 @@ export interface ReaderPreferences {
   textAlign: TextAlignChoice;
   readingWidth: ReadingWidthChoice;
   readingMode: ReadingModeChoice;
+  pageStyle: PageStyleChoice;
 }
 
 export const PREFERENCES_STORAGE_KEY = "fablefold:preferences";
@@ -38,6 +40,7 @@ export const DEFAULT_READER_PREFERENCES: ReaderPreferences = {
   textAlign: "left",
   readingWidth: "normal",
   readingMode: "classic",
+  pageStyle: "scroll",
 };
 
 export const FONT_FAMILY_MAP: Record<FontFamilyChoice, string> = {
@@ -77,6 +80,7 @@ const VALID_WEIGHTS = new Set<FontWeightChoice>(["regular", "medium"]);
 const VALID_LINE_HEIGHTS = new Set<LineHeightChoice>(["compact", "comfortable", "relaxed"]);
 const VALID_ALIGN = new Set<TextAlignChoice>(["left", "justify"]);
 const VALID_MODES = new Set<ReadingModeChoice>(["classic", "immersive"]);
+const VALID_PAGE_STYLES = new Set<PageStyleChoice>(["scroll", "book"]);
 const VALID_WIDTHS = new Set<ReadingWidthChoice>(READING_WIDTH_ORDER);
 
 function clampNumber(value: unknown, min: number, max: number, fallback: number): number {
@@ -101,6 +105,7 @@ export function parseReaderPreferences(input: unknown): ReaderPreferences {
   const textAlignCandidate = (raw.textAlign ?? raw.text_align) as TextAlignChoice;
   const readingWidthCandidate = (raw.readingWidth ?? raw.reading_width) as ReadingWidthChoice;
   const readingModeCandidate = (raw.readingMode ?? raw.reading_mode) as ReadingModeChoice;
+  const pageStyleCandidate = (raw.pageStyle ?? raw.page_style) as PageStyleChoice;
   const themeCandidate = raw.theme as ThemeMode;
 
   const roundedLetterSpacing =
@@ -142,6 +147,9 @@ export function parseReaderPreferences(input: unknown): ReaderPreferences {
     readingMode: VALID_MODES.has(readingModeCandidate)
       ? readingModeCandidate
       : DEFAULT_READER_PREFERENCES.readingMode,
+    pageStyle: VALID_PAGE_STYLES.has(pageStyleCandidate)
+      ? pageStyleCandidate
+      : DEFAULT_READER_PREFERENCES.pageStyle,
   };
 }
 
@@ -167,6 +175,7 @@ export function arePreferencesEqual(a: ReaderPreferences, b: ReaderPreferences):
     a.letterSpacing === b.letterSpacing &&
     a.textAlign === b.textAlign &&
     a.readingWidth === b.readingWidth &&
-    a.readingMode === b.readingMode
+    a.readingMode === b.readingMode &&
+    a.pageStyle === b.pageStyle
   );
 }

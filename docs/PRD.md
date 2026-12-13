@@ -136,31 +136,34 @@ Avoid conventional dashboard layouts, excessive cards, unnecessary borders, and 
 ### 4.1 Reading Layout
 
 Requirements:
-- Centered reading column.
-- Comfortable reading width.
-- Responsive horizontal margins.
+- Two independent page styles (`scroll` default vs. `book` paginated mode) compatible with both Classic and Immersive reading modes:
+  - **Scroll (`scroll`):** Centered reading column, comfortable reading width, responsive horizontal margins.
+  - **Book Pages (`book`):** Single responsive paginated page on mobile (horizontal swipe or edge tap, preserving chosen font size without zooming out) and a two-page spread with a subtle central spine and keyboard arrow navigation on desktop.
 - Clear chapter title and chapter number.
 - Consistent paragraph spacing.
 - Appropriate line height.
 - Clear separation between narration and dialogue.
+- Collapsible **Chapter Summary** recap card at the end of a chapter (collapsed by default above chapter navigation).
 - Minimal reader controls.
 - Responsive mobile and desktop layouts.
 
 The reading column must not stretch excessively on large displays.
 
-### 4.2 Typography Controls
+### 4.2 Typography & Layout Controls
 
 Provide the following configurable settings:
 
 | Setting | Requirement |
 |---|---|
+| Reading mode | Classic and Immersive |
+| Page style | Scroll and Book Pages |
 | Font family | Serif, Sans-serif, Dyslexia-friendly |
 | Font size | Adjustable |
 | Font weight | Regular and Medium |
 | Line height | Compact, Comfortable, Relaxed |
 | Letter spacing | Adjustable |
 | Text alignment | Left and Justified |
-| Reading width | Narrow, Normal, Wide |
+| Reading width | Narrow, Normal, Wide, Full |
 
 Provide reasonable default values.
 
@@ -215,6 +218,8 @@ Prefer a stable content-block identifier and an offset within that block over re
 
 Save progress periodically and when the reader navigates away or changes chapters.
 
+Preserve the furthest sequential reading progress across devices: do not automatically regress saved progress when opening an earlier chapter or waking a stale tab, require initial reading scroll before advancing to the next chapter (`+1`), and ask for explicit confirmation before overwriting progress on multi-chapter jumps (`> +1`).
+
 If the user changes font size or reading width, restore their approximate reading position rather than relying on an old absolute pixel coordinate.
 
 ### 4.6 Bookmarks
@@ -229,6 +234,13 @@ Each bookmark should contain:
 - Creation timestamp.
 
 Bookmarks must be accessible from the main navigation.
+
+### 4.7 Reading Analytics
+
+Provide lightweight, personal reading analytics without cluttering the immersive reader or slowing page loads:
+- Track active reading time in the reader with idle detection (pausing when hidden or inactive).
+- Aggregate metrics daily per story (`reading_activity_daily`) and per chapter (`chapter_reads`) rather than storing raw scroll/heartbeat event logs.
+- Provide a dedicated Reading Stats view (`/stats`) showing total time read, daily streaks, 28-day activity, time-of-day reading habits, reading pace (WPM), chapters finished, favorite genres, and most-read stories.
 
 ---
 
@@ -336,6 +348,7 @@ Suggested fields:
 - chapter_number: integer.
 - title: text.
 - content_markdown: text.
+- summary: text, nullable (spoiler-collapsed neutral chapter recap).
 - word_count: integer.
 - published_at: timestamp.
 - created_at: timestamp.
@@ -512,7 +525,6 @@ The initial release does not include:
 - Subscription systems.
 - Payment processing.
 - Public story publishing.
-- Complex analytics.
 - Advanced recommendation systems.
 
 These features may be considered in future versions.

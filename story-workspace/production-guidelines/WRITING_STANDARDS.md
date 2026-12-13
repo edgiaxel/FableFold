@@ -1,14 +1,16 @@
-# Universal Writing Standards: Simple Conversational Novel Style
+# Universal Writing Standards: Accessible Cinematic Novel Style (Revised Edition)
 
-These standards apply to every story produced for Fablefold unless a specific universe explicitly requests a different style in its `STORY_METADATA.md` and `STORY_BIBLE.md`. They are cast-agnostic and apply across all genres, time periods, and universes.
+These standards apply to every **new** story produced for Fablefold unless a specific universe explicitly requests a different style in its `STORY_METADATA.md` and `STORY_BIBLE.md`. They are cast-agnostic and apply across all genres, time periods, and universes.
+
+*Existing published manuscripts remain preserved as written; do not rewrite or truncate completed stories solely to match the updated chapter-length target.*
 
 ---
 
 ## 1. Core Writing Philosophy
 
-The default Fablefold writing style is **Simple Conversational Novel Style**.
+The default Fablefold writing style is **Accessible Cinematic Novel Style** (built on Simple Conversational English).
 
-The goal is to write engaging, complete novels for entertainment that are effortless to read, including for non-native English readers, without watering down the plot, emotion, or worldbuilding.
+The goal is to write engaging, complete novels for entertainment that are effortless to read, including for non-native English readers and readers who prefer crisp article-like pacing, without watering down plot, emotion, or worldbuilding.
 
 - Write like a clear, lively modern novel, never a screenplay, chat transcript, roleplay log, or dry summary.
 - **Simplify the language, never the story.** Keep complex plots, political conflicts, mysteries, historical events, and deep character relationships 100% intact. Simply tell them in plain, everyday English.
@@ -61,12 +63,25 @@ Let characters carry much of the scene through natural spoken conversation.
 
 ## 4. Clean, Selective Narration
 
-Narration sets the scene, moves the action, and grounds emotion without overwhelming the reader.
+Narration sets the scene, moves the action, and grounds emotion without overwhelming or stalling the reader.
 
-- Keep descriptions short, visual, and purposeful. Focus on the 2 or 3 details that matter right now instead of listing every object, fabric, or weather change.
+- Keep descriptions short, visual, and purposeful. Focus on the 2 or 3 details that matter right now instead of describing every minor physical movement, furniture layout, or repeated sensory cue.
 - Write direct sentences with one main idea each. Vary sentence length naturally so the prose flows smoothly without feeling choppy or exhausting.
 - Do not repeat in narration what dialogue or action already made clear.
-- Ground readers early in each scene so they immediately know where they are, who is there, and what is happening.
+- Start scenes with a clear sense of place and purpose; avoid slow, prolonged warm-up intros or stretching simple errands into long sequences.
+- Make every paragraph contribute to the scene.
+
+---
+
+## 4A. Chapter Length & Session Pacing Standard
+
+Fablefold chapters are tuned for satisfying, focused reading sessions (~8 to 12 minutes per chapter):
+
+- **Preferred target:** **1,800 to 2,200 words per chapter** (~2,000 words ideal).
+- **Flexible range:** **1,500 to 2,500 words** when a chapter's action or emotional arc genuinely needs more or less room.
+- **No artificial padding:** Never pad scenes with filler banter or repeated atmospheric beats just to inflate word count.
+- **No rushed cutting:** Never drop important emotional moments, clues, or consequences just to force a lower number.
+- **Existing manuscripts:** Do not retroactively truncate already-published chapters; apply this pacing standard to all new stories and future chapters.
 
 ---
 
@@ -117,18 +132,20 @@ Fablefold renders chapter Markdown safely with distinct visual styling for narra
 - **Scene Breaks:** Standard Markdown horizontal rule (`---`).
 - **Immersive Story Components:** Fablefold supports optional interactive fenced blocks (`fablefold-scene`, `fablefold-document`, `fablefold-diagram`) rendered in Immersive mode (and cleanly skipped or flattened in Classic mode), alongside a universe-level `COMPANION_DATA.json` file for spoiler-gated maps, character webs, and clue logs. Follow [`IMMERSIVE_COMPONENTS.md`](./IMMERSIVE_COMPONENTS.md) for JSON schemas, strict chapter-gating rules, and reusable component patterns across any story or genre.
 - **Prohibited Markup:** Never embed raw HTML (`<div>`, `<script>`, `<span>`), `javascript:`/`data:` URLs, or unverified external images.
+- **Chapter Summary (Mandatory for Publication):** Every finished chapter includes a concise, neutral narrator-recap **Chapter Summary** (3–5 short bullet points or one brief recap paragraph) capturing key events, revelations, and character shifts present in that chapter—never line-by-line dialogue and never introducing future spoilers. Stored in `chapters.summary` (collapsed by default beneath the chapter body in Fablefold).
 
 ---
 
 ## 9. Editorial Quality Checklist
 
-Before marking any chapter ready for publication, check all five dimensions:
+Before marking any chapter ready for publication, check all six dimensions:
 
 1. **Simple, Everyday English:** Can a non-native English reader understand every sentence on the first try without looking up obscure words or archaic terms?
 2. **Dialogue & Flow:** Does dialogue carry roughly half the chapter, sounding like real people talking with natural contractions and back-and-forth reactions?
-3. **Short, Comfortable Paragraphs:** Are paragraphs light, visual, and easy to scan on a phone screen with zero prose walls?
-4. **Story & Character Integrity:** Are all plot events, clues, character voices, emotional stakes, and relationships preserved completely?
-5. **Continuity & Clean Formatting:** Do dates, names, locations, and Fablefold Markdown rules (`src/lib/reader/blocks.ts`, zero em dashes, zero raw HTML) match `TIMELINE.md` and `CONTINUITY.md`?
+3. **Short, Comfortable Paragraphs & Pacing:** Are paragraphs light, visual, and free of prose walls or dragged-out filler, landing cleanly in the ~1,500 to 2,500 word range (target ~2,000)?
+4. **Story & Character Integrity:** Are all plot events, clues, character voices, emotional stakes, and relationships preserved completely without flattening characters into catchphrases?
+5. **Chapter Summary Accuracy:** Does the Chapter Summary recap the actual events and revelations of that chapter accurately in neutral narrator voice without spoilers from later chapters?
+6. **Continuity & Clean Formatting:** Do dates, names, locations, and Fablefold Markdown rules (`src/lib/reader/blocks.ts`, zero em dashes, zero raw HTML) match `TIMELINE.md` and `CONTINUITY.md`?
 
 ---
 

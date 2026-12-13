@@ -2,6 +2,27 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [0.3.0] - 2026-12-13
+
+### Added
+- **Main Household Canon & Multiverse Architecture** (`story-workspace/`): separated `Track A (main-canon)` continuous household timeline (`MAIN_CANON_TIMELINE.md`, `HOUSEHOLD_CANON_DETAILS.md`, `MANSION_LAYOUT.md`, `VEHICLE_REGISTRY.md`, `DAILY_ROUTINES.md`, `SUPPORTING_CHARACTERS.md`, `LOCATIONS.md`, `december-at-the-yuu-household/HOUSEHOLD_STATE.md`) from `Track B (standalone-au)` alternate universes while tagging all universe `STORY_METADATA.md` and `BOOK_METADATA.md` files explicitly.
+- **Collapsible Chapter Summaries**: added `chapters.summary` (`supabase/migrations/20261213000001_chapter_summaries.sql`, populated across all 196 published chapters via `supabase/migrations/20261213000003_populate_chapter_summaries.sql`), parser/formatter (`src/lib/reader/summary.ts`), and collapsed-by-default `Chapter Summary` recap card in both Scroll and Book Pages views.
+- **Book Pages Reading Layout** (`pageStyle: "scroll" | "book"` persisted in `reader_preferences.page_style` via `supabase/migrations/20261213000002_reader_page_style.sql`): single responsive page on mobile (swipe/edge-tap) and two-page spread with central spine and arrow-key navigation on desktop (`src/components/reader/book-pages-viewport.tsx`, `src/lib/reader/book-pagination.ts`), independent of Classic/Immersive reading mode.
+- **Background Next-Chapter Prefetching**: `ReaderView` prefetches the next chapter (`router.prefetch(nextHref, { kind: "full" })`) once per chapter upon reaching `>= 60%` progress.
+
+### Changed
+- Revised `story-workspace/production-guidelines/WRITING_STANDARDS.md` and `PUBLISHING_GUIDELINES.md` to Accessible Cinematic Novel Style (~2,000-word target per future chapter, `1,800-2,200` preferred) with mandatory chapter summaries while leaving existing manuscripts untouched.
+
+## [0.2.2] - 2026-12-12
+
+### Added
+- Lightweight, aggregated **Reading Stats** (`/stats`, `src/components/stats/reading-stats-view.tsx`, `src/lib/reader/analytics.ts`, `src/lib/data/analytics.ts`, `POST /api/analytics`): tracks idle-filtered active reading time (`75s` inactivity pause), reading streaks, 28-day daily activity, time-of-day habits (`hourly_seconds[24]`), estimated reading pace (WPM), chapters finished, favorite genres, and most-read stories via `supabase/migrations/20261212000001_reading_analytics.sql`.
+
+### Changed
+- Made reading progress monotonic with a sequential `+1` jump guard (`src/lib/reader/position.ts`, `src/lib/data/progress.ts`, `src/app/api/progress/route.ts`): older chapters and stale tabs no longer auto-regress saved progress, same-chapter auto-saves advance forward-only, `+1` chapter advances require scroll engagement past the chapter header, and multi-chapter jumps (`> +1`) require explicit confirmation instead of overwriting progress on misclick.
+- Added `GET /api/progress?storyId=...` tab-focus sync checks and non-blocking reader banners (`src/components/reader/reader-view.tsx`) for catching up to newer cross-device progress, guarding accidental chapter jumps, or explicitly setting progress manually (`Set progress here` / `Move progress`), plus a `Saved` indicator in `ChapterDrawer`.
+- Cut server-side loading waterfalls by deduplicating `requireAuthenticatedUser()`, `getStoryBySlug`, and `getChapterForReading` per request with React `cache()`, and parallelizing chapter bookmark queries inside `getChapterForReading`.
+
 ## [0.2.1] - 2026-12-10
 
 ### Changed

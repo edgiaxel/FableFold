@@ -12,8 +12,10 @@ Schema changes are managed strictly via SQL migrations under `supabase/migration
 2. `chapters`: Ordered chapter Markdown content belonging to a story.
 3. `reading_progress`: One persistent reading-location record per `(user_id, story_id)` storing `chapter_id`, `block_index`, proportional `position_offset`, and `chapter_progress`.
 4. `bookmarks`: Saved passage bookmarks per `(user_id, story_id, chapter_id)` with `block_index`, `position_offset`, `excerpt`, and optional personal `note`.
-5. `reader_preferences`: Persistent per-user typography, width, reading mode (`classic` / `immersive`), and theme settings.
+5. `reader_preferences`: Persistent per-user typography, width, reading mode (`classic` / `immersive`), page style (`scroll` / `book`), and theme settings.
 6. `story_companions`: Optional per-story structured JSON (`map`, `characters`, `relationships`, `codex`) with chapter unlock gates for the spoiler-free Story Guide.
+7. `reading_activity_daily`: Aggregated per-user, per-story, per-day active reading seconds, session counts, and 24-hour distribution (`hourly_seconds[24]`).
+8. `chapter_reads`: Per-user, per-chapter active reading seconds, maximum progress reached, and completion timestamp (`completed_at`).
 
 Internal story outlines, character bibles, or AI production artifacts are never stored in these reader-facing tables.
 
@@ -47,6 +49,7 @@ Internal story outlines, character bibles, or AI production artifacts are never 
 | `chapter_number` | `integer` | `NOT NULL CHECK (chapter_number > 0)` | 1-based chapter sequence |
 | `title` | `text` | `NOT NULL` | Chapter title |
 | `content_markdown` | `text` | `NOT NULL` | Untrusted Markdown prose |
+| `summary` | `text` | `NULL CHECK (summary IS NULL OR char_length(summary) <= 4000)` | Optional spoiler-collapsed neutral narrator recap |
 | `word_count` | `integer` | `NOT NULL DEFAULT 0 CHECK (word_count >= 0)` | Word count for reading time estimate |
 | `published_at` | `timestamptz` | `NULL` | Non-null indicates chapter is published |
 | `created_at` | `timestamptz` | `NOT NULL DEFAULT now()` | Creation timestamp |
@@ -104,6 +107,7 @@ Additional constraint:
 | `text_align` | `text` | `NOT NULL DEFAULT 'left' CHECK (in ('left','justify'))` | Text alignment |
 | `reading_width` | `text` | `NOT NULL DEFAULT 'normal' CHECK (in ('narrow','normal','wide','full'))` | Reading column width |
 | `reading_mode` | `text` | `NOT NULL DEFAULT 'classic' CHECK (in ('classic','immersive'))` | Classic vs. Immersive scroll mode |
+| `page_style` | `text` | `NOT NULL DEFAULT 'scroll' CHECK (in ('scroll','book'))` | Scroll vs. Book Pages paginated layout |
 | `updated_at` | `timestamptz` | `NOT NULL DEFAULT now()` | Maintained by `set_updated_at()` trigger |
 
 ### `public.story_companions`
@@ -114,11 +118,46 @@ Additional constraint:
 | `data` | `jsonb` | `NOT NULL DEFAULT '{}'::jsonb` | Interactive map, cast graph, and codex gated by `unlockChapter` |
 | `updated_at` | `timestamptz` | `NOT NULL DEFAULT now()` | Maintained by `set_updated_at()` trigger |
 
+### `public.reading_activity_daily`
+
+| Column | Type | Constraints | Notes |
+|---|---|---|---|
+| `id` | `uuid` | `PRIMARY KEY DEFAULT gen_random_uuid()` | Record identifier |
+| `user_id` | `uuid` | `NOT NULL REFERENCES auth.users(id) ON DELETE CASCADE` | Owner user ID |
+| `story_id` | `uuid` | `NOT NULL REFERENCES public.stories(id) ON DELETE CASCADE` | Story reference |
+| `activity_date` | `date` | `NOT NULL` | Reader local calendar date (`YYYY-MM-DD`) |
+| `active_seconds` | `integer` | `NOT NULL DEFAULT 0 CHECK (active_seconds >= 0)` | Idle-filtered active reading seconds |
+| `sessions_count` | `integer` | `NOT NULL DEFAULT 0 CHECK (sessions_count >= 0)` | Active sessions recorded that day |
+| `hourly_seconds` | `integer[]` | `NOT NULL DEFAULT array_fill(0, array[24])` | 24-bucket hourly reading distribution |
+| `updated_at` | `timestamptz` | `NOT NULL DEFAULT now()` | Maintained by `set_updated_at()` trigger |
+
+Additional constraint:
+- `UNIQUE (user_id, story_id, activity_date)`
+
+### `public.chapter_reads`
+
+| Column | Type | Constraints | Notes |
+|---|---|---|---|
+| `user_id` | `uuid` | `NOT NULL REFERENCES auth.users(id) ON DELETE CASCADE` | Owner user ID |
+| `story_id` | `uuid` | `NOT NULL REFERENCES public.stories(id) ON DELETE CASCADE` | Story reference |
+| `chapter_id` | `uuid` | `NOT NULL` | Chapter reference |
+| `active_seconds` | `integer` | `NOT NULL DEFAULT 0 CHECK (active_seconds >= 0)` | Active seconds spent in chapter |
+| `max_progress` | `numeric(6,4)` | `NOT NULL DEFAULT 0 CHECK (0 <= max_progress <= 1)` | Highest chapter completion ratio reached |
+| `completed_at` | `timestamptz` | `NULL` | Timestamp when `max_progress >= 0.9` was first reached |
+| `first_read_at` | `timestamptz` | `NOT NULL DEFAULT now()` | First recorded read timestamp |
+| `last_read_at` | `timestamptz` | `NOT NULL DEFAULT now()` | Most recent read timestamp |
+
+Additional constraints:
+- `PRIMARY KEY (user_id, chapter_id)`
+- `FOREIGN KEY (story_id, chapter_id) REFERENCES public.chapters(story_id, id) ON DELETE CASCADE`
+
+Atomic updates run through the `security invoker` RPC `public.record_reading_activity(...)`.
+
 ---
 
 ## 3. Row Level Security (RLS)
 
-RLS is enabled on all five tables, with zero policies granted to `anon`:
+RLS is enabled on all tables, with zero policies granted to `anon`:
 
 - `stories`: `authenticated` users may `SELECT` only rows where `publication_status = 'published'`.
 - `chapters`: `authenticated` users may `SELECT` only rows where `published_at IS NOT NULL` and the parent story has `publication_status = 'published'`.
@@ -126,6 +165,8 @@ RLS is enabled on all five tables, with zero policies granted to `anon`:
 - `bookmarks`: `authenticated` users may `SELECT`, `INSERT`, `UPDATE`, `DELETE` only rows where `(select auth.uid()) = user_id`, and writes verify the target chapter is published.
 - `reader_preferences`: `authenticated` users may `SELECT`, `INSERT`, `UPDATE`, `DELETE` only rows where `(select auth.uid()) = user_id`.
 - `story_companions`: `authenticated` users may `SELECT` only rows belonging to a story where `publication_status = 'published'`.
+- `reading_activity_daily`: `authenticated` users may `SELECT`, `INSERT`, `UPDATE`, `DELETE` only rows where `(select auth.uid()) = user_id`, and writes verify the target story is published.
+- `chapter_reads`: `authenticated` users may `SELECT`, `INSERT`, `UPDATE`, `DELETE` only rows where `(select auth.uid()) = user_id`, and writes verify the target chapter is published.
 
 Writes into `stories`, `chapters`, and `story_companions` happen out-of-band via an external publishing pipeline using server-side credentials (outside this web application).
 

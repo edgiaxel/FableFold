@@ -39,11 +39,13 @@ src/
       page.tsx                         # Home / Personal Library
       stories/[slug]/page.tsx          # Story details & chapter listing
       bookmarks/page.tsx               # Saved bookmarks & notes
+      stats/page.tsx                   # Personal reading stats & habits
       settings/page.tsx                # Live typography preview, settings, sign out
     stories/[slug]/chapters/[chapterNumber]/
       page.tsx                         # Standalone distraction-free reader route
     api/
-      progress/route.ts                # POST reading progress upsert
+      analytics/route.ts               # POST aggregated reading time & chapter activity
+      progress/route.ts                # GET story progress & POST guarded reading progress upsert
       bookmarks/route.ts               # POST create bookmark
       bookmarks/[id]/route.ts          # PATCH update note / DELETE bookmark
       preferences/route.ts             # PUT upsert reader preferences
@@ -94,5 +96,21 @@ Chapter Markdown is parsed with `unified`, `remark-parse`, and `remark-gfm` in `
 
 - Every block element renders with a deterministic `data-block-index` attribute.
 - During reading, `src/components/reader/reader-view.tsx` tracks the block intersecting a comfortable top sightline (`min(180px, 25vh)`) and computes a normalized `positionOffset` (`0..1`) within that block (`src/lib/reader/position.ts`).
+- Automatic progress updates (`POST /api/progress` and `evaluateProgressUpdate` in `src/lib/reader/position.ts`) follow a monotonic high-water mark with a sequential jump guard:
+  - Older chapters never auto-regress saved progress, and same-chapter updates only auto-advance forward so stale tabs on other devices cannot pull back newer progress.
+  - Advancing to the next sequential chapter (`+1`) or starting the first chapter requires scroll engagement past the top of the chapter (`scrollY > 36` or page bottom).
+  - Larger forward jumps (`> +1` chapter, or jumping into a later chapter of an unread story) never overwrite saved progress automatically; the reader displays a non-blocking notice banner with explicit jump-back and manual override (`force: true`) actions.
+- When a reader tab regains visibility (`visibilitychange`), `GET /api/progress?storyId=...` checks for newer cross-device progress and surfaces a catch-up prompt if another device read further.
 - Updates flush via `POST /api/progress` using an `1800ms` scroll debounce, `15s` periodic checks, and `keepalive` flushes on `visibilitychange`, `pagehide`, chapter navigation, and unmount.
 - When font size, line height, or reading width changes, `useLayoutEffect` recalculates the scroll offset for the saved `(blockIndex, positionOffset)` anchor so the reader stays on the exact passage after reflow.
+
+---
+
+## 7. Lightweight Reading Analytics & Chapter Navigation Performance
+
+- **Idle-aware tracking:** `ReaderView` tracks active reading seconds using a passive interaction window (`75s` idle timeout while `visibilityState === "visible"`), flushing increments every `30s` and on `visibilitychange` / `pagehide` / unmount to `POST /api/analytics`.
+- **Aggregated storage:** `public.record_reading_activity(...)` atomically updates daily per-story rows (`reading_activity_daily`, including a 24-hour bucket array) and per-chapter completion/time (`chapter_reads`), avoiding raw event log bloat.
+- **Isolated stats view:** `/stats` queries and aggregates analytics only when visited, keeping library and reader routes fast.
+- **Request deduplication:** `requireAuthenticatedUser()` (`src/lib/auth/session.ts`) and `getStoryBySlug` / `getChapterForReading` (`src/lib/data/stories.ts`) use React `cache()` to deduplicate auth and DB reads across `layout`, `generateMetadata`, and `page` renders, while `getChapterForReading` fetches chapter bookmarks in parallel with chapter metadata.
+- **Hybrid content storage + background next-chapter prefetch:** Canonical story manuscripts and `CHAPTER_SUMMARIES.json` files live in `story-workspace/` while published reader data is served from Supabase (`public.chapters` with `summary`). Because reader routes are authenticated and `force-dynamic`, `ReaderView` triggers `router.prefetch(nextHref, { kind: "full" })` once per chapter when reading progress reaches `>= 60%`, keeping chapter transitions immediate without shifting manuscripts away from Supabase RLS.
+- **Book Pages pagination (`pageStyle = 'book'`):** `src/components/reader/book-pages-viewport.tsx` and `src/lib/reader/book-pagination.ts` use responsive CSS multi-column layout (`1` readable page on mobile with swipe/edge tap; `2`-page spread with spine rule and arrow-key navigation on desktop) anchored to `(blockIndex, positionOffset)` so progress sync, bookmarks, font changes, themes, and Classic/Immersive styling remain synchronized across reflows and resize events.

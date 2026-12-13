@@ -48,6 +48,7 @@ export async function upsertUserPreferences(
         text_align: validated.textAlign,
         reading_width: validated.readingWidth,
         reading_mode: validated.readingMode,
+        page_style: validated.pageStyle,
       },
       { onConflict: "user_id" },
     )

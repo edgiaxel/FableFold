@@ -22,6 +22,7 @@ describe("reader preferences validation and CSS vars", () => {
       text_align: "justify",
       reading_width: "wide",
       reading_mode: "immersive",
+      page_style: "book",
     });
 
     expect(parsed).toEqual({
@@ -34,6 +35,7 @@ describe("reader preferences validation and CSS vars", () => {
       textAlign: "justify",
       readingWidth: "wide",
       readingMode: "immersive",
+      pageStyle: "book",
     });
   });
 
@@ -48,6 +50,7 @@ describe("reader preferences validation and CSS vars", () => {
       textAlign: "left",
       readingWidth: "narrow",
       readingMode: "classic",
+      pageStyle: "scroll",
     }) as Record<string, string>;
 
     expect(vars["--reader-font-size"]).toBe("20px");
@@ -58,10 +61,13 @@ describe("reader preferences validation and CSS vars", () => {
     expect(vars["--reader-font-family"]).toContain("--font-literary-sans");
   });
 
-  it("defaults readingMode to classic for missing or unknown values", () => {
+  it("defaults readingMode to classic and pageStyle to scroll for missing or unknown values", () => {
     expect(parseReaderPreferences({}).readingMode).toBe("classic");
     expect(parseReaderPreferences({ reading_mode: "unknown" }).readingMode).toBe("classic");
     expect(parseReaderPreferences({ reading_mode: "immersive" }).readingMode).toBe("immersive");
+    expect(parseReaderPreferences({}).pageStyle).toBe("scroll");
+    expect(parseReaderPreferences({ page_style: "invalid" }).pageStyle).toBe("scroll");
+    expect(parseReaderPreferences({ page_style: "book" }).pageStyle).toBe("book");
   });
 
   it("supports wide and full desktop reading widths", () => {

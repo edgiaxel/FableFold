@@ -27,6 +27,8 @@ planned_chapters: 32
 chapter_count: 32
 word_count: 36240
 publication_readiness: "published"
+continuity_track: "main-canon"
+canon_era: "college-young-adulthood"
 shared_continuity_with: []
 ---
 

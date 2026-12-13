@@ -4,9 +4,12 @@ Long-form fiction stays immersive when settings, chronology, and character knowl
 
 ## 1. Canon Layering & Isolation
 
-- **Canon packs are read-only baselines.** A story using a canon pack must never mutate files inside `canon-packs/` to reflect events from a single story.
+- **Canon packs are read-only baselines.** A story using a canon pack must never mutate files inside `canon-packs/` to reflect events from a single story unless a completed **Main Canon (`continuity_track: "main-canon"`)** story explicitly promotes permanent timeline updates.
+- **Separate Main Canon vs. Standalone AU tracks.** Every story referencing a canon pack declares `continuity_track` in `STORY_METADATA.md`:
+  - `main-canon`: Shares a single continuous timeline across life eras (for `yuu-household`, governed by `canon-packs/yuu-household/MAIN_CANON_TIMELINE.md` and `HOUSEHOLD_CANON_DETAILS.md`). Events, relationships, vehicles, pets, and friends carry forward chronologically.
+  - `standalone-au`: Independent AU or crossover world. Never alters the main canon timeline, though it may borrow harmless character nods or household references when noted in `STORY_BIBLE.md`.
 - **Universe-local canon lives in the universe folder.** Every story records its own world rules, local setting adaptations, character developments, and continuity decisions inside `universes/<story-slug>/`.
-- **No cross-universe bleed.** Events, injuries, secrets, or relationship shifts from Story A do not carry into Story B unless Story B explicitly declares itself a sequel or shared-continuity companion in its `STORY_METADATA.md` and `STORY_BIBLE.md`.
+- **No cross-universe bleed.** Events, injuries, secrets, or relationship shifts from Story A do not carry into Story B unless both share `continuity_track: "main-canon"` or Story B explicitly declares itself a sequel in `shared_continuity_with`.
 - **Standalone universes remain self-contained.** A standalone story must make complete sense without knowledge of any canon pack or other Fablefold story.
 
 ## 2. Required Universe Continuity Documents

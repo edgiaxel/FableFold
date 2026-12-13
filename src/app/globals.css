@@ -411,3 +411,29 @@
     animation: none;
   }
 }
+
+/* Book Pages pagination layout (1-page mobile swipe, 2-page desktop spread) */
+.reader-book-columns {
+  column-fill: auto;
+  max-width: none;
+}
+
+.reader-book-columns .reader-scene-heading,
+.reader-book-columns .reader-heading {
+  break-after: avoid;
+  break-inside: avoid;
+  margin-top: 1.25em;
+}
+
+.reader-book-columns .reader-dialogue,
+.reader-book-columns .reader-action,
+.reader-book-columns .reader-blockquote,
+.reader-book-columns .reader-break,
+.reader-book-columns .reader-book-endcard {
+  break-inside: avoid;
+}
+
+.reader-book-columns .reader-block {
+  orphans: 2;
+  widows: 2;
+}

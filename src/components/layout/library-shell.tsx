@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookOpenIcon, BookmarkIcon, SlidersIcon } from "@/components/icons";
+import { BarChartIcon, BookOpenIcon, BookmarkIcon, SlidersIcon } from "@/components/icons";
 import { cn } from "@/lib/utils";
 
 interface NavItem {
@@ -24,6 +24,12 @@ const NAV_ITEMS: NavItem[] = [
     label: "Bookmarks",
     matches: (pathname) => pathname.startsWith("/bookmarks"),
     icon: (active) => <BookmarkIcon className="h-5 w-5" filled={active} />,
+  },
+  {
+    href: "/stats",
+    label: "Stats",
+    matches: (pathname) => pathname.startsWith("/stats"),
+    icon: () => <BarChartIcon className="h-5 w-5" />,
   },
   {
     href: "/settings",
@@ -83,7 +89,7 @@ export function LibraryShell({ children }: { children: React.ReactNode }) {
         aria-label="Mobile navigation"
         className="fixed inset-x-0 bottom-0 z-40 border-t border-[var(--border-subtle)] bg-[var(--bg-elevated)] pb-[env(safe-area-inset-bottom)] md:hidden"
       >
-        <div className="mx-auto grid max-w-md grid-cols-3">
+        <div className="mx-auto grid max-w-md grid-cols-4">
           {NAV_ITEMS.map((item) => {
             const active = item.matches(pathname);
             return (

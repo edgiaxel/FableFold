@@ -94,6 +94,7 @@ interface ChapterContentProps {
   highlightedBlockIndex: number | null;
   readingMode?: ReadingModeChoice;
   speakerAccentMap?: Record<string, number>;
+  disableScrollReveal?: boolean;
   onActiveMoodChange?: (mood: SceneMood) => void;
   onTriggerEffect?: (effect: SceneEffect) => void;
 }
@@ -103,6 +104,7 @@ export function ChapterContent({
   highlightedBlockIndex,
   readingMode = "classic",
   speakerAccentMap,
+  disableScrollReveal = false,
   onActiveMoodChange,
   onTriggerEffect,
 }: ChapterContentProps) {
@@ -126,11 +128,13 @@ export function ChapterContent({
       container.querySelectorAll<HTMLElement>("[data-block-index]"),
     );
 
-    if (!isImmersive) {
+    if (!isImmersive || disableScrollReveal) {
       for (const el of blockEls) {
         el.classList.remove("immersive-reveal", "immersive-reveal-visible");
       }
-      onActiveMoodChange?.("default");
+      if (!isImmersive) {
+        onActiveMoodChange?.("default");
+      }
       return;
     }
 
@@ -225,7 +229,14 @@ export function ChapterContent({
       effectObserver.disconnect();
       window.removeEventListener("scroll", updateMoodFromScroll);
     };
-  }, [isImmersive, blocks, highlightedBlockIndex, onActiveMoodChange, onTriggerEffect]);
+  }, [
+    isImmersive,
+    disableScrollReveal,
+    blocks,
+    highlightedBlockIndex,
+    onActiveMoodChange,
+    onTriggerEffect,
+  ]);
 
   return (
     <div ref={rootRef}>

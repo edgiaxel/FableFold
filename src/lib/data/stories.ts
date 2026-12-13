@@ -1,5 +1,9 @@
+import { cache } from "react";
 import type { SupabaseClient } from "@supabase/supabase-js";
+import type { StoryProgressSummary } from "@/lib/data/progress";
 import type { BookmarkRow, ChapterRow, Database, Json, StoryRow } from "@/lib/types/database";
+
+export type { StoryProgressSummary };
 
 export interface ChapterSummary {
   id: string;
@@ -8,16 +12,6 @@ export interface ChapterSummary {
   title: string;
   word_count: number;
   published_at: string | null;
-}
-
-export interface StoryProgressSummary {
-  chapterId: string;
-  chapterNumber: number;
-  chapterTitle: string;
-  blockIndex: number;
-  positionOffset: number;
-  chapterProgress: number;
-  updatedAt: string;
 }
 
 export interface StorySummary {
@@ -64,6 +58,7 @@ export interface ChapterReadingData {
     positionOffset: number;
     chapterProgress: number;
   } | null;
+  storyProgress: StoryProgressSummary | null;
   chapterBookmarks: Pick<
     BookmarkRow,
     "id" | "block_index" | "position_offset" | "excerpt" | "note" | "created_at"
@@ -184,7 +179,7 @@ export async function getLibraryOverview(
   };
 }
 
-export async function getStoryBySlug(
+export const getStoryBySlug = cache(async function getStoryBySlug(
   supabase: SupabaseClient<Database>,
   slug: string,
   userId: string,
@@ -250,9 +245,9 @@ export async function getStoryBySlug(
     totalWordCount,
     progress,
   };
-}
+});
 
-export async function getChapterForReading(
+export const getChapterForReading = cache(async function getChapterForReading(
   supabase: SupabaseClient<Database>,
   slug: string,
   chapterNumber: number,
@@ -276,7 +271,7 @@ export async function getChapterForReading(
     return null;
   }
 
-  const [chaptersRes, currentChapterRes, progressRes, companionRes] = await Promise.all([
+  const [chaptersRes, currentChapterRes, progressRes, companionRes, bookmarksRes] = await Promise.all([
     supabase
       .from("chapters")
       .select("id, story_id, chapter_number, title, word_count, published_at")
@@ -292,7 +287,7 @@ export async function getChapterForReading(
       .maybeSingle(),
     supabase
       .from("reading_progress")
-      .select("chapter_id, block_index, position_offset, chapter_progress")
+      .select("chapter_id, block_index, position_offset, chapter_progress, updated_at")
       .eq("user_id", userId)
       .eq("story_id", story.id)
       .maybeSingle(),
@@ -301,6 +296,12 @@ export async function getChapterForReading(
       .select("data")
       .eq("story_id", story.id)
       .maybeSingle(),
+    supabase
+      .from("bookmarks")
+      .select("id, chapter_id, block_index, position_offset, excerpt, note, created_at")
+      .eq("user_id", userId)
+      .eq("story_id", story.id)
+      .order("created_at", { ascending: false }),
   ]);
 
   if (chaptersRes.error) {
@@ -311,6 +312,9 @@ export async function getChapterForReading(
   }
   if (progressRes.error) {
     throw new Error(`Failed to load reading progress: ${progressRes.error.message}`);
+  }
+  if (bookmarksRes.error) {
+    throw new Error(`Failed to load chapter bookmarks: ${bookmarksRes.error.message}`);
   }
 
   const chapter = currentChapterRes.data;
@@ -327,16 +331,33 @@ export async function getChapterForReading(
       ? chapters[currentIdx + 1].chapter_number
       : null;
 
-  const { data: chapterBookmarks, error: bookmarksError } = await supabase
-    .from("bookmarks")
-    .select("id, block_index, position_offset, excerpt, note, created_at")
-    .eq("user_id", userId)
-    .eq("chapter_id", chapter.id)
-    .order("created_at", { ascending: false });
+  const chapterBookmarks = (bookmarksRes.data ?? [])
+    .filter((b) => b.chapter_id === chapter.id)
+    .map(({ id, block_index, position_offset, excerpt, note, created_at }) => ({
+      id,
+      block_index,
+      position_offset,
+      excerpt,
+      note,
+      created_at,
+    }));
 
-  if (bookmarksError) {
-    throw new Error(`Failed to load chapter bookmarks: ${bookmarksError.message}`);
-  }
+  const matchedProgressChapter = progressRes.data
+    ? chapters.find((c) => c.id === progressRes.data?.chapter_id) ?? null
+    : null;
+
+  const storyProgress: StoryProgressSummary | null =
+    progressRes.data && matchedProgressChapter
+      ? {
+          chapterId: progressRes.data.chapter_id,
+          chapterNumber: matchedProgressChapter.chapter_number,
+          chapterTitle: matchedProgressChapter.title,
+          blockIndex: progressRes.data.block_index,
+          positionOffset: Number(progressRes.data.position_offset),
+          chapterProgress: Number(progressRes.data.chapter_progress),
+          updatedAt: progressRes.data.updated_at,
+        }
+      : null;
 
   return {
     story,
@@ -345,15 +366,16 @@ export async function getChapterForReading(
     previousChapterNumber,
     nextChapterNumber,
     savedProgress:
-      progressRes.data && progressRes.data.chapter_id === chapter.id
+      storyProgress && storyProgress.chapterId === chapter.id
         ? {
-            chapterId: progressRes.data.chapter_id,
-            blockIndex: progressRes.data.block_index,
-            positionOffset: Number(progressRes.data.position_offset),
-            chapterProgress: Number(progressRes.data.chapter_progress),
+            chapterId: storyProgress.chapterId,
+            blockIndex: storyProgress.blockIndex,
+            positionOffset: storyProgress.positionOffset,
+            chapterProgress: storyProgress.chapterProgress,
           }
         : null,
-    chapterBookmarks: chapterBookmarks ?? [],
+    storyProgress,
+    chapterBookmarks,
     rawCompanionData: companionRes.error ? null : (companionRes.data?.data ?? null),
   };
-}
+});

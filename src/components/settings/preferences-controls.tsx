@@ -1,7 +1,7 @@
 "use client";
 
 import { useId } from "react";
-import { MoonIcon, PageIcon, SparklesIcon, SunIcon } from "@/components/icons";
+import { BookOpenIcon, MoonIcon, PageIcon, SparklesIcon, SunIcon } from "@/components/icons";
 import { Button } from "@/components/ui/button";
 import { useReaderPreferences } from "@/hooks/use-reader-preferences";
 import {
@@ -14,6 +14,7 @@ import type {
   FontFamilyChoice,
   FontWeightChoice,
   LineHeightChoice,
+  PageStyleChoice,
   ReadingModeChoice,
   ReadingWidthChoice,
   TextAlignChoice,
@@ -59,6 +60,11 @@ const WIDTH_OPTIONS: { value: ReadingWidthChoice; label: string }[] = [
 const MODE_OPTIONS: { value: ReadingModeChoice; label: string; icon: React.ReactNode }[] = [
   { value: "classic", label: "Classic", icon: <PageIcon className="h-4 w-4" /> },
   { value: "immersive", label: "Immersive", icon: <SparklesIcon className="h-4 w-4" /> },
+];
+
+const PAGE_STYLE_OPTIONS: { value: PageStyleChoice; label: string; icon: React.ReactNode }[] = [
+  { value: "scroll", label: "Scroll", icon: <PageIcon className="h-4 w-4" /> },
+  { value: "book", label: "Book Pages", icon: <BookOpenIcon className="h-4 w-4" /> },
 ];
 
 export function PreferencesControls() {
@@ -381,6 +387,37 @@ export function PreferencesControls() {
         </div>
         <p className="mt-2 text-xs text-[var(--text-muted)]">
           Classic keeps a plain book page. Immersive adds scroll reveals, subtle scene moods, interactive diagrams, and a spoiler-safe Story Guide.
+        </p>
+      </section>
+
+      <section aria-label="Page style">
+        <h3 className="text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">
+          Page layout
+        </h3>
+        <div className="mt-2.5 grid grid-cols-2 gap-2">
+          {PAGE_STYLE_OPTIONS.map((option) => {
+            const active = preferences.pageStyle === option.value;
+            return (
+              <button
+                key={option.value}
+                type="button"
+                aria-pressed={active}
+                onClick={() => updatePreferences({ pageStyle: option.value })}
+                className={cn(
+                  "flex min-h-[44px] items-center justify-center gap-2 rounded-md border px-3 py-2 text-sm font-medium transition-colors",
+                  active
+                    ? "border-[var(--accent-solid)] bg-[var(--accent-solid)] text-[var(--accent-on-solid)]"
+                    : "border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:bg-[var(--bg-page)]",
+                )}
+              >
+                {option.icon}
+                <span>{option.label}</span>
+              </button>
+            );
+          })}
+        </div>
+        <p className="mt-2 text-xs text-[var(--text-muted)]">
+          Scroll flows vertically. Book Pages shows one swipeable page on phone and a two-page book spread on desktop.
         </p>
       </section>
 
