@@ -1,0 +1,6 @@
+# Production Log: The Black Veil
+
+- **2026-12-14:** Completed Stage A Private Development for `the-black-veil` (`STORY_METADATA.md`, `STORY_BIBLE.md`, `WORLDBUILDING.md`, `CHARACTERS.md`, `TIMELINE.md`, `STORY_OUTLINE.md`, `CONTINUITY.md`).
+- **2026-12-14:** Completed Stage B Manuscript Production (`28` sequential chapters spanning `1921-04-08` through `1939-09-03`, `CHAPTER_SUMMARIES.json`, and `COMPANION_DATA.json`).
+- **2026-12-14:** Completed Stage C Comprehensive Editorial, Historical, Continuity & Parser QA (`28` chapters, `57,577` words total, `1,844` to `2,201` words per chapter). Verified 1921 to 1939 Birmingham historical fidelity, strict `she/her` pronouns across all thirteen principals (`Yuuka` through `Yuusei` plus human `Langley`), exact birth-year age math, clean knowledge boundaries, zero em/en dashes, zero double hyphens outside scene breaks, zero raw HTML, zero periods in speaker labels, zero excluded characters, clean `parseChapterMarkdown` parsing across every block and directive, valid `CHAPTER_SUMMARIES.json`, and strictly chapter-gated `COMPANION_DATA.json`.
+- **2026-12-14:** Updated `STORY_METADATA.md` (`completion_status: "completed"`, `chapter_count: 28`, `word_count: 57577`, `publication_status: "draft"`, `publication_readiness: "ready-for-reader-approval"`), pending reader approval before publication.

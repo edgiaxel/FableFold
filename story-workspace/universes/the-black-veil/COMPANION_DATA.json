@@ -1,0 +1,2196 @@
+{
+  "map": {
+    "title": "Interwar Birmingham District & Canal Grid",
+    "subtitle": "Civic courts, canal locks, foundry lanes, and rearmament belts from 1921 to 1939.",
+    "terrainPaths": [
+      {
+        "d": "M 4 4 L 96 4 L 96 64 L 4 64 Z",
+        "kind": "border"
+      },
+      {
+        "d": "M 14 10 L 82 10 L 88 46 L 14 48 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 8 34 Q 24 34 34 27 T 54 38 T 84 48",
+        "kind": "water"
+      },
+      {
+        "d": "M 26 62 Q 46 54 64 46 T 92 54",
+        "kind": "water"
+      },
+      {
+        "d": "M 10 18 L 52 24 L 90 18",
+        "kind": "current"
+      },
+      {
+        "d": "M 52 24 L 36 60",
+        "kind": "current"
+      }
+    ],
+    "locations": [
+      {
+        "id": "chambers-yard",
+        "name": "Chambers Yard",
+        "x": 52,
+        "y": 40,
+        "unlockChapter": 1,
+        "kind": "capital",
+        "faction": "Corporation Street",
+        "summary": "Third-floor inquiry office at No. 42 Chambers Yard off Corporation Street rented by Yuuka and Yuuna Kanzaki overlooking tram wires.",
+        "updates": [
+          {
+            "chapter": 15,
+            "faction": "Corporation Street",
+            "summary": "Survives November quarter rent via an unsigned twenty-pound cream envelope while Yuuna nurses her locked left knee on stove bricks."
+          },
+          {
+            "chapter": 25,
+            "faction": "Corporation Street",
+            "summary": "Becomes the archive hub receiving Langley's Whitehall dossiers, Yuumi's clearing ledgers, and Yuurei's stolen station registers."
+          },
+          {
+            "chapter": 28,
+            "faction": "Corporation Street",
+            "summary": "Third-floor windows taped behind blackout wool as Yuuka, Yuuna, and Yuunagi click on one shaded desk lamp over honest ledgers."
+          }
+        ]
+      },
+      {
+        "id": "farmers-bridge",
+        "name": "Farmers Bridge Locks",
+        "x": 34,
+        "y": 40,
+        "unlockChapter": 1,
+        "kind": "port",
+        "faction": "Birmingham Canal",
+        "summary": "Steep soot-blackened flight of thirteen red-brick locks below Snow Hill where Thomas Redfern washed up beside heavy dray wheel ruts.",
+        "updates": [
+          {
+            "chapter": 26,
+            "faction": "Birmingham Canal",
+            "summary": "Midnight ambush site at Lock 4 where Yuuna and Yuume defend the Assize evidence box and Yuuki dies shielding Yuuri."
+          }
+        ]
+      },
+      {
+        "id": "curzon-street",
+        "name": "Curzon St Goods Yard",
+        "x": 72,
+        "y": 38,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "LMS Railway Freight",
+        "summary": "Steam-choked freight depot and east gate weighbridge staffed on night shifts by tally clerk Yuusei Kurose.",
+        "updates": [
+          {
+            "chapter": 2,
+            "faction": "LMS Railway Freight",
+            "summary": "Duplicate scrap-iron transfers expose diverted midnight wagons bound for Hal Bramwell's canal wharf."
+          },
+          {
+            "chapter": 22,
+            "faction": "LMS Railway Freight",
+            "summary": "Chief Routing Supervisor Yuusei intercepts fraudulent Lot AF-318 aero-alloy waybills routed toward Cofton Hackett."
+          },
+          {
+            "chapter": 28,
+            "faction": "LMS Railway Freight",
+            "summary": "Operating smoothly round the clock routing verified wartime supply trains cleanly toward Longbridge."
+          }
+        ]
+      },
+      {
+        "id": "victoria-courts",
+        "name": "Victoria Law Courts",
+        "x": 52,
+        "y": 26,
+        "unlockChapter": 1,
+        "kind": "capital",
+        "faction": "Corporation Street",
+        "summary": "Red-brick and terracotta Assize court where Dr Whitaker closed Thomas Redfern's tray and Yuuri showed Yuuka the brass watch filings.",
+        "updates": [
+          {
+            "chapter": 8,
+            "faction": "Corporation Street",
+            "summary": "Aldous Merrick easily posts bail inside while Yuuri passes copied 1923 to 1926 coroner abstracts beneath the terracotta archway."
+          },
+          {
+            "chapter": 27,
+            "faction": "Corporation Street",
+            "summary": "Packed Midland Circuit Assizes dismantle Merrick, Harrow, and Hargrave while clearing Thomas Redfern's name for Clara."
+          }
+        ]
+      },
+      {
+        "id": "velvet-pit",
+        "name": "Hurst St & Velvet Pit",
+        "x": 64,
+        "y": 56,
+        "unlockChapter": 2,
+        "kind": "landmark",
+        "faction": "Digbeth & Hurst Street",
+        "lockedLabel": "Southern Cellar District",
+        "summary": "Illicit Hurst Street cellar club where bassist Yuusha plays Onikoro and oil-smelling foundry crates hide behind stout casks.",
+        "updates": [
+          {
+            "chapter": 5,
+            "faction": "Digbeth & Hurst Street",
+            "summary": "Raided past 10 PM under the Licensing Act minutes before a Bramwell runner is found stabbed beside the alley ash bins."
+          },
+          {
+            "chapter": 20,
+            "faction": "Digbeth & Hurst Street",
+            "summary": "Where Yuusha locks Onikoro safely away and pours her last gin bottle down a gutter grate before marching toward Bell's burning shed."
+          }
+        ]
+      },
+      {
+        "id": "harborne-glasshouse",
+        "name": "Harborne Glasshouse",
+        "x": 18,
+        "y": 72,
+        "unlockChapter": 3,
+        "kind": "landmark",
+        "faction": "Harborne Fringe",
+        "lockedLabel": "Southwest Parish Lane",
+        "summary": "Brick-and-glass flower and herb nursery run by Yuunagi Shiraishi, bridging Edgbaston cooks and working mothers.",
+        "updates": [
+          {
+            "chapter": 15,
+            "faction": "Harborne Fringe",
+            "summary": "Warm refuge over barley broth where Yuuka confesses the unsigned twenty-pound cash envelope."
+          },
+          {
+            "chapter": 21,
+            "faction": "Harborne Fringe",
+            "summary": "Quiet sanctuary where Miriam Goldfarb pots rosemary cuttings after Yuunagi breaks Yuurei's twelve-year secrecy."
+          },
+          {
+            "chapter": 28,
+            "faction": "Harborne Fringe",
+            "summary": "Backyard timber shelter where Yuunagi, Miriam, and Yuurei weather Birmingham's first false-alarm wartime siren in peace."
+          }
+        ]
+      },
+      {
+        "id": "hockley-lanes",
+        "name": "Hockley & Warstone",
+        "x": 32,
+        "y": 16,
+        "unlockChapter": 3,
+        "kind": "landmark",
+        "faction": "Jewellery Quarter",
+        "lockedLabel": "Northern Workshop Quarter",
+        "summary": "Dense brick lanes of small watch shops and plating yards housing Yuuko Tachibana's locked repair bench north of Warstone Lane.",
+        "updates": [
+          {
+            "chapter": 6,
+            "faction": "Jewellery Quarter",
+            "summary": "Withered dock leaves beside Hockley Brook reveal nitric and antimony wash drained behind Yuuko's bolted oak door."
+          },
+          {
+            "chapter": 16,
+            "faction": "Jewellery Quarter",
+            "summary": "Site of elderly watch-case engraver Isaac Goldfarb's staged cyanide death inside his bolted plating workroom."
+          },
+          {
+            "chapter": 22,
+            "faction": "Jewellery Quarter",
+            "summary": "Back bench where Yuuko snaps Hargrave's scrap-blended aero-engine bracket at 4.3 tons on her screw load-press."
+          }
+        ]
+      },
+      {
+        "id": "edgbaston-villas",
+        "name": "Edgbaston Villas",
+        "x": 18,
+        "y": 48,
+        "unlockChapter": 3,
+        "kind": "capital",
+        "faction": "West Suburb",
+        "lockedLabel": "Western Suburb",
+        "summary": "Leafy laurel-hedged villas west of Five Ways where Edmund Hargrave hosts dinners and Yuumi signs hardware credit guarantees.",
+        "updates": [
+          {
+            "chapter": 21,
+            "faction": "West Suburb",
+            "summary": "Dark parlor where Yuumi drops soot-stained white kid gloves into the coal scuttle and pulls on black wool mourning gloves."
+          },
+          {
+            "chapter": 24,
+            "faction": "West Suburb",
+            "summary": "Site of Yuuki's midnight safe raid inside Hargrave's study to steal his 1921 to 1938 leather bribery ledger."
+          },
+          {
+            "chapter": 28,
+            "faction": "West Suburb",
+            "summary": "Church basement converted into an ARP Wardens' Post staffed by civilian clerk Langley Verica."
+          }
+        ]
+      },
+      {
+        "id": "newhall-office",
+        "name": "Newhall St Liaison",
+        "x": 38,
+        "y": 28,
+        "unlockChapter": 4,
+        "kind": "landmark",
+        "faction": "Whitehall Liaison",
+        "lockedLabel": "Central Business Block",
+        "summary": "Curtained office behind a Midlands Commercial Statistical Liaison plate where Langley Verica decodes racecourse telegrams.",
+        "updates": [
+          {
+            "chapter": 14,
+            "faction": "Whitehall Liaison",
+            "summary": "Whitehall Deputy Director Giles Falkner seals Birmingham's strike-week transport files here under Directive HO/SI-MID/26-14."
+          },
+          {
+            "chapter": 25,
+            "faction": "Whitehall Liaison",
+            "summary": "Langley receives her clearance revocation order, burns File K-4 notebooks, and carries five red-taped dossiers to Yuuka."
+          }
+        ]
+      },
+      {
+        "id": "steelhouse-lane",
+        "name": "Newton & Steelhouse",
+        "x": 62,
+        "y": 16,
+        "unlockChapter": 4,
+        "kind": "capital",
+        "faction": "Birmingham City Police",
+        "lockedLabel": "Central Civic Block",
+        "summary": "Police headquarters and 1891 cell corridor where Yuurei guards detective registers and Yuume and Yuuri patrol without arrest warrants.",
+        "updates": [
+          {
+            "chapter": 17,
+            "faction": "Birmingham City Police",
+            "summary": "Reopens in June 1933 as the neo-Georgian Steelhouse Lane Central Station housing Harrow's shared confidential cross-index."
+          },
+          {
+            "chapter": 21,
+            "faction": "Birmingham City Police",
+            "summary": "Detective Records office where Yuurei burns her twelve-year Black Book to grey ash inside a galvanized bucket before Yuunagi."
+          },
+          {
+            "chapter": 25,
+            "faction": "Birmingham City Police",
+            "summary": "Charge desk where Yuuko Tachibana surrenders her forged Air Ministry dies, snapped bracket halves, and signed confession."
+          }
+        ]
+      },
+      {
+        "id": "cannon-street",
+        "name": "The Ledger (Cannon St)",
+        "x": 66,
+        "y": 28,
+        "unlockChapter": 6,
+        "kind": "landmark",
+        "faction": "The Birmingham Ledger",
+        "lockedLabel": "Central Press Lane",
+        "summary": "Ink-warm third-floor newsroom off Cannon Street where editor Arthur Pemberton guards The Birmingham Ledger against libel suits.",
+        "updates": [
+          {
+            "chapter": 23,
+            "faction": "The Birmingham Ledger",
+            "summary": "Barred behind its heavy iron fire-bar during the Munich Crisis while assembling four-safe Shadow Factory copies."
+          },
+          {
+            "chapter": 28,
+            "faction": "The Birmingham Ledger",
+            "summary": "Sets Birmingham's uncensored first wartime front page celebrating July's Assize verdicts."
+          }
+        ]
+      },
+      {
+        "id": "longbridge-cofton",
+        "name": "Longbridge & Cofton",
+        "x": 36,
+        "y": 84,
+        "unlockChapter": 6,
+        "kind": "port",
+        "faction": "South Industrial Belt",
+        "lockedLabel": "Southern Motor Works",
+        "summary": "Austin Motor Company gates where the Austin Seven unveils in July 1922 and a foundry fitter whispers of melted brass scrap.",
+        "updates": [
+          {
+            "chapter": 22,
+            "faction": "South Rearmament Belt",
+            "summary": "Expanded with the 1,500-foot Cofton Hackett Air Ministry Shadow Factory and deep sandstone underground tunnels."
+          },
+          {
+            "chapter": 23,
+            "faction": "South Rearmament Belt",
+            "summary": "Vanished Air Ministry engineer Leonard Barnes leaves his cardboard gas-mask box on a Longbridge tram shelter bench."
+          }
+        ]
+      },
+      {
+        "id": "lawley-street",
+        "name": "Lawley St & Small Heath",
+        "x": 85,
+        "y": 46,
+        "unlockChapter": 11,
+        "kind": "reef",
+        "faction": "East Freight Corridor",
+        "lockedLabel": "Eastern Railway Fringe",
+        "summary": "Brick freight sidings and dark alleys east of Curzon Street where night watchman George Pike is fatally shot.",
+        "updates": [
+          {
+            "chapter": 13,
+            "faction": "East Freight Corridor",
+            "summary": "Day Eight loading-gantry ambush kills apprentice Alfie and permanently shatters Yuuna's left knee."
+          },
+          {
+            "chapter": 18,
+            "faction": "East Freight Corridor",
+            "summary": "Nearby Talbot Entry in Small Heath sees Samuel Croft killed and gives attested Constable Yuume her first arrest."
+          }
+        ]
+      },
+      {
+        "id": "gas-street-basin",
+        "name": "Gas Street Basin",
+        "x": 46,
+        "y": 56,
+        "unlockChapter": 12,
+        "kind": "port",
+        "faction": "Canal Wharf",
+        "lockedLabel": "Southern Canal Wharf",
+        "summary": "Narrowboat basin and echoing brick canal tunnel where sober Yuusha faces down armed thugs to save Yuusei and young Billy."
+      },
+      {
+        "id": "bingley-hall",
+        "name": "Bingley Hall Yard",
+        "x": 32,
+        "y": 54,
+        "unlockChapter": 19,
+        "kind": "landmark",
+        "faction": "Broad Street",
+        "lockedLabel": "Western Exhibition Hall",
+        "summary": "Storm-swept exhibition hall and blind rear coal chutes where Yuura photographs Blackshirt cash payoffs before suffering broken ribs."
+      },
+      {
+        "id": "castle-bromwich",
+        "name": "Castle Bromwich Gates",
+        "x": 84,
+        "y": 16,
+        "unlockChapter": 27,
+        "kind": "port",
+        "faction": "East Airfield",
+        "lockedLabel": "Northeastern Airfield",
+        "summary": "Spitfire assembly complex northeast of town where DS Tomlin blocks fleeing Edmund Hargrave's saloon and inspectors ground defective wing brackets."
+      },
+      {
+        "id": "winson-green",
+        "name": "Winson Green Prison",
+        "x": 15,
+        "y": 26,
+        "unlockChapter": 27,
+        "kind": "capital",
+        "faction": "HM Prison Birmingham",
+        "lockedLabel": "Western Radial Walls",
+        "summary": "Radial brick prison west of the centre where reconciled Yuuko and Yuumi Tachibana enter custody together after the July Assize verdicts.",
+        "updates": [
+          {
+            "chapter": 28,
+            "faction": "HM Prison Birmingham",
+            "summary": "Visited Sunday afternoon by Yuunagi Shiraishi as Yuuko and Yuumi sew Admiralty canvas calmly in plain grey prison wool."
+          }
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "chambers-to-farmers",
+        "from": "chambers-yard",
+        "to": "farmers-bridge",
+        "label": "Newhall Ramp",
+        "dashed": false,
+        "unlockChapter": 1
+      },
+      {
+        "id": "farmers-to-curzon",
+        "from": "farmers-bridge",
+        "to": "curzon-street",
+        "label": "Night Dray Track",
+        "dashed": true,
+        "unlockChapter": 1
+      },
+      {
+        "id": "chambers-to-courts",
+        "from": "chambers-yard",
+        "to": "victoria-courts",
+        "label": "Corporation St",
+        "dashed": false,
+        "unlockChapter": 1
+      },
+      {
+        "id": "curzon-to-velvet",
+        "from": "curzon-street",
+        "to": "velvet-pit",
+        "label": "Digbeth Viaduct",
+        "dashed": true,
+        "unlockChapter": 2
+      },
+      {
+        "id": "edgbaston-to-harborne",
+        "from": "edgbaston-villas",
+        "to": "harborne-glasshouse",
+        "label": "Five Ways Lane",
+        "dashed": false,
+        "unlockChapter": 3
+      },
+      {
+        "id": "edgbaston-to-hockley",
+        "from": "edgbaston-villas",
+        "to": "hockley-lanes",
+        "label": "Credit Conduit",
+        "dashed": true,
+        "unlockChapter": 3
+      },
+      {
+        "id": "newhall-to-steelhouse",
+        "from": "newhall-office",
+        "to": "steelhouse-lane",
+        "label": "Records Audit",
+        "dashed": true,
+        "unlockChapter": 4
+      },
+      {
+        "id": "courts-to-steelhouse",
+        "from": "victoria-courts",
+        "to": "steelhouse-lane",
+        "label": "Court Brick Tunnel",
+        "dashed": false,
+        "unlockChapter": 4
+      },
+      {
+        "id": "cannon-to-hockley",
+        "from": "cannon-street",
+        "to": "hockley-lanes",
+        "label": "Press Tip Line",
+        "dashed": true,
+        "unlockChapter": 6
+      },
+      {
+        "id": "cannon-to-longbridge",
+        "from": "cannon-street",
+        "to": "longbridge-cofton",
+        "label": "Bristol Road",
+        "dashed": false,
+        "unlockChapter": 6
+      },
+      {
+        "id": "curzon-to-lawley",
+        "from": "curzon-street",
+        "to": "lawley-street",
+        "label": "East Freight Rail",
+        "dashed": false,
+        "unlockChapter": 11
+      },
+      {
+        "id": "velvet-to-gas-street",
+        "from": "velvet-pit",
+        "to": "gas-street-basin",
+        "label": "Canal Towpath",
+        "dashed": true,
+        "unlockChapter": 12
+      },
+      {
+        "id": "bingley-to-edgbaston",
+        "from": "bingley-hall",
+        "to": "edgbaston-villas",
+        "label": "Broad St Saloon",
+        "dashed": true,
+        "unlockChapter": 19
+      },
+      {
+        "id": "curzon-to-longbridge",
+        "from": "curzon-street",
+        "to": "longbridge-cofton",
+        "label": "Lot AF-318 Route",
+        "dashed": true,
+        "unlockChapter": 22
+      },
+      {
+        "id": "courts-to-castle",
+        "from": "victoria-courts",
+        "to": "castle-bromwich",
+        "label": "Arrest Pursuit",
+        "dashed": true,
+        "unlockChapter": 27
+      },
+      {
+        "id": "harborne-to-winson",
+        "from": "harborne-glasshouse",
+        "to": "winson-green",
+        "label": "Sunday Visit",
+        "dashed": false,
+        "unlockChapter": 27
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "yuuka",
+      "name": "Yuuka Kanzaki",
+      "role": "Founder, Kanzaki Inquiry Agency",
+      "faction": "Corporation Street",
+      "accentIndex": 0,
+      "x": 12,
+      "y": 14,
+      "unlockChapter": 1,
+      "summary": "Composed private investigator at No. 42 Chambers Yard who accepts widow Clara Redfern's ten-shilling retainer over Thomas Redfern's Lock 4 death.",
+      "updates": [
+        {
+          "chapter": 8,
+          "role": "Founder, Kanzaki Inquiry Agency",
+          "faction": "Corporation Street",
+          "summary": "Stretches thin agency reserves through union cases while uncovering four copied coroner abstracts tying accidental deaths to Hargrave haulage."
+        },
+        {
+          "chapter": 14,
+          "role": "Founder, Kanzaki Inquiry Agency",
+          "faction": "Corporation Street",
+          "summary": "Abandons five years of faith in polite magistrates after Whitehall seals strike files, pledging to track Edmund Hargrave personally."
+        },
+        {
+          "chapter": 15,
+          "role": "Founder, Kanzaki Inquiry Agency",
+          "faction": "Corporation Street",
+          "summary": "Clears November rent through an anonymous twenty-pound cream envelope slid under her office door while keeping ten pounds behind a hearth brick."
+        },
+        {
+          "chapter": 25,
+          "role": "Founder, Kanzaki Inquiry Agency",
+          "faction": "Corporation Street",
+          "summary": "Receives Langley's sealed Whitehall dossiers, Yuumi's clearing books, and Yuurei's stolen station registers to assemble the Assize brief."
+        },
+        {
+          "chapter": 27,
+          "role": "Founder, Kanzaki Inquiry Agency",
+          "faction": "Corporation Street",
+          "summary": "Sees eighteen years of evidence clear Thomas Redfern's name at Victoria Law Courts before stepping into wartime blackout beside Yuuna and Yuunagi."
+        }
+      ]
+    },
+    {
+      "id": "yuuna",
+      "name": "Yuuna Kanzaki",
+      "role": "Field Investigator & Mechanic",
+      "faction": "Corporation Street",
+      "accentIndex": 1,
+      "x": 28,
+      "y": 12,
+      "unlockChapter": 1,
+      "summary": "Broad-shouldered former army motor transport mechanic who traces heavy iron-rimmed dray ruts from Farmers Bridge Lock 4 to Curzon Street.",
+      "updates": [
+        {
+          "chapter": 9,
+          "role": "Field Investigator & Mechanic",
+          "faction": "Corporation Street",
+          "summary": "Guards Yuura's illegal Roneo strike press in an Aston wash-house with a steel tyre lever without telling Yuuka."
+        },
+        {
+          "chapter": 13,
+          "role": "Field Investigator & Mechanic",
+          "faction": "Corporation Street",
+          "summary": "Suffers a permanent left-knee shatter from an iron coupling bar while shielding Yuusei and apprentice Alfie behind Lawley Street."
+        },
+        {
+          "chapter": 18,
+          "role": "Field Investigator & Mechanic",
+          "faction": "Corporation Street",
+          "summary": "Uses her heavy iron-shod ash walking cane despite a stiff knee to pin Samuel Croft's attacker in Talbot Entry."
+        },
+        {
+          "chapter": 26,
+          "role": "Field Investigator & Mechanic",
+          "faction": "Corporation Street",
+          "summary": "Holds the six-foot brick bridge arch at Farmers Bridge Locks under revolver fire to shield Yuuri, Yuume, and the Assize box."
+        }
+      ]
+    },
+    {
+      "id": "yuusei",
+      "name": "Yuusei Kurose",
+      "role": "Night Freight Tally Clerk",
+      "faction": "Curzon Street Goods Yard",
+      "accentIndex": 7,
+      "x": 14,
+      "y": 66,
+      "unlockChapter": 1,
+      "summary": "Sleep-starved LMS weighbridge clerk guarding missing coal tallies while secretly placing a red tick beside Bramwell Haulage, Dray 3.",
+      "updates": [
+        {
+          "chapter": 2,
+          "role": "Night Freight Tally Clerk",
+          "faction": "Curzon Street Goods Yard",
+          "summary": "Refuses to burn duplicate scrap-iron transfers under Foreman Finch's threats and flashes Bramwell's Gas Street Shed 4 address to Yuura."
+        },
+        {
+          "chapter": 12,
+          "role": "Night Freight Tally Clerk",
+          "faction": "Curzon Street Goods Yard",
+          "summary": "Rescues fourteen-year-old apprentice Billy behind a reversing Hargrave lorry in Gas Street tunnel until sober Yuusha drives armed thugs off."
+        },
+        {
+          "chapter": 20,
+          "role": "Night Freight Tally Clerk",
+          "faction": "Curzon Street Goods Yard",
+          "summary": "Intercepts 3 AM Hargrave paraffin arson waybills and escapes Bell's burning Digbeth shed when Yuusha braces the flaming doorway."
+        },
+        {
+          "chapter": 22,
+          "role": "Chief Freight Routing Supervisor",
+          "faction": "Curzon Street Goods Yard",
+          "summary": "Catches fraudulent Lot AF-318 Shadow Factory alloy weights at 3 AM and passes copied tonnage figures to Langley and Yuuka."
+        },
+        {
+          "chapter": 27,
+          "role": "Chief Freight Routing Supervisor",
+          "faction": "Curzon Street Goods Yard",
+          "summary": "Delivers decisive freight testimony at Victoria Law Courts before routing verified wartime army supply trains cleanly to Longbridge."
+        }
+      ]
+    },
+    {
+      "id": "yuuri",
+      "name": "Yuuri Fujimoto",
+      "role": "Police Court Matron",
+      "faction": "Birmingham City Police",
+      "accentIndex": 6,
+      "x": 62,
+      "y": 14,
+      "unlockChapter": 1,
+      "summary": "Quiet, apologetic police matron who shows Yuuka Thomas Redfern's stopped silver watch holding seven yellow brass filings and dry wool cuff dust.",
+      "updates": [
+        {
+          "chapter": 4,
+          "role": "Police Court Matron",
+          "faction": "Birmingham City Police",
+          "summary": "Slips a reversed blue carbon blotter inside Langley's Steelhouse Lane folder linking Inspector Harrow to erased April 4 Digbeth arms logs."
+        },
+        {
+          "chapter": 5,
+          "role": "Police Court Matron",
+          "faction": "Birmingham City Police",
+          "summary": "Proves a dead Bramwell runner carried dry flannel cuffs and cellar lime from below ground before being dumped in Hurst Street rain."
+        },
+        {
+          "chapter": 8,
+          "role": "Police Court Matron",
+          "faction": "Birmingham City Police",
+          "summary": "Compiles four copied 1923 to 1926 coroner abstracts linking rushed canal and yard deaths to Hargrave night haulage."
+        },
+        {
+          "chapter": 11,
+          "role": "Police Court Matron",
+          "faction": "Birmingham City Police",
+          "summary": "Finds a spent .455 casing in George Pike's pocket carrying her late father's distinctive Swiss number-four needle-file cross-notch."
+        },
+        {
+          "chapter": 16,
+          "role": "Police Court Matron",
+          "faction": "Birmingham City Police",
+          "summary": "Proves Isaac Goldfarb's Hockley workroom death was staged via a ceiling skylight while glimpsing a small charcoal coat above."
+        },
+        {
+          "chapter": 18,
+          "role": "Attested Police Constable",
+          "faction": "Birmingham City Police",
+          "summary": "Sworn under October 1933 arrest reform; uncovers that Steelhouse Lane Detective Records leaked Samuel Croft's Small Heath lodging."
+        },
+        {
+          "chapter": 23,
+          "role": "Police Sergeant (Forensics)",
+          "faction": "Birmingham City Police",
+          "summary": "Extracts missing Air Ministry engineer Leonard Barnes's watermarked inspection slip sewn inside his khaki gas-mask strap."
+        },
+        {
+          "chapter": 26,
+          "role": "Police Sergeant (Forensics)",
+          "faction": "Birmingham City Police",
+          "summary": "Holds dying Yuuki beside Farmers Bridge Lock 4, learning the full 1919 File K-4 bargain and receiving Hargrave's safe key."
+        },
+        {
+          "chapter": 27,
+          "role": "Police Sergeant (Forensics)",
+          "faction": "Birmingham City Police",
+          "summary": "Presents eighteen years of unbroken forensic proof before the Assize Judge, winning formal judicial tribute to Yuuki."
+        }
+      ]
+    },
+    {
+      "id": "clara-redfern",
+      "name": "Clara Redfern",
+      "role": "Small Heath Widow",
+      "faction": "Small Heath",
+      "accentIndex": 7,
+      "x": 12,
+      "y": 30,
+      "unlockChapter": 1,
+      "summary": "Black-veiled widow of BSA fitter Thomas Redfern who brings Yuuka ten shillings and his Small Heath wage docket to clear his name.",
+      "updates": [
+        {
+          "chapter": 7,
+          "role": "Small Heath Widow",
+          "faction": "Small Heath",
+          "summary": "Watches Hal Bramwell dragged away in handcuffs at Digbeth Wharf, urging Yuuka not to stop at one haulage driver."
+        },
+        {
+          "chapter": 27,
+          "role": "Small Heath Widow",
+          "faction": "Small Heath",
+          "summary": "Watches Merrick and Harrow led down the court tunnel to cells, then unpins and folds away her black mourning veil after eighteen years."
+        }
+      ]
+    },
+    {
+      "id": "dr-whitaker",
+      "name": "Dr Arthur Whitaker",
+      "role": "City Police Surgeon",
+      "faction": "Birmingham Pathology",
+      "accentIndex": 5,
+      "x": 90,
+      "y": 18,
+      "unlockChapter": 1,
+      "summary": "Weary city pathologist who rushes Thomas Redfern's routine canal release under CID pressure while relying on Yuuri's property trays.",
+      "updates": [
+        {
+          "chapter": 5,
+          "role": "City Police Surgeon",
+          "faction": "Birmingham Pathology",
+          "summary": "Credits Yuuri's dry-cuff cellar deduction beside Hurst Street ash bins and orders back cellar coal doors bolted."
+        },
+        {
+          "chapter": 11,
+          "role": "City Police Surgeon",
+          "faction": "Birmingham Pathology",
+          "summary": "Examines dying watchman George Pike with Yuuri before sealing the cross-notched .455 casing inside waxed kraft paper."
+        },
+        {
+          "chapter": 23,
+          "role": "City Police Surgeon",
+          "faction": "Birmingham Pathology",
+          "summary": "Holds Leonard Barnes's gas-mask evidence inside his toxicology safe under DS Tomlin's thumbprint away from Harrow."
+        }
+      ]
+    },
+    {
+      "id": "yuura",
+      "name": "Yuura Minase",
+      "role": "Investigative Reporter",
+      "faction": "The Birmingham Ledger",
+      "accentIndex": 5,
+      "x": 42,
+      "y": 14,
+      "unlockChapter": 2,
+      "summary": "Brisk, fast-talking reporter pressing Yuusei at Aston tram stop before catching a glimpse of Bramwell's Gas Street Wharf address.",
+      "updates": [
+        {
+          "chapter": 6,
+          "role": "Investigative Reporter",
+          "faction": "The Birmingham Ledger",
+          "summary": "Buys a Longbridge fitter's two-shilling tip to Hockley Brook before editor Pemberton spikes her named proof over strict libel rules."
+        },
+        {
+          "chapter": 9,
+          "role": "Investigative Reporter",
+          "faction": "The Birmingham Ledger",
+          "summary": "Cranks an illegal Roneo stencil duplicator in Aston with Yuuna to print strike bulletins while union presses stay shut."
+        },
+        {
+          "chapter": 15,
+          "role": "Investigative Reporter",
+          "faction": "The Birmingham Ledger",
+          "summary": "Traces Land Registry deeds linking Aldous Merrick's distress trust to condemned Ladywood courts and mortgaged Hockley shops."
+        },
+        {
+          "chapter": 19,
+          "role": "Investigative Reporter",
+          "faction": "The Birmingham Ledger",
+          "summary": "Photographs Hargrave clerks paying Blackshirt squad leaders behind Bingley Hall before bruisers crack two ribs and cut her eyebrow."
+        },
+        {
+          "chapter": 23,
+          "role": "Senior Crime Reporter",
+          "faction": "The Birmingham Ledger",
+          "summary": "Carries a white eyebrow scar while locking down the Cannon Street newsroom with Pemberton to protect Shadow Factory copies."
+        },
+        {
+          "chapter": 28,
+          "role": "Senior Crime Reporter",
+          "faction": "The Birmingham Ledger",
+          "summary": "Sets The Birmingham Ledger's uncensored wartime front page beside Arthur Pemberton after seeing July's Assize verdicts home."
+        }
+      ]
+    },
+    {
+      "id": "yuusha",
+      "name": "Yuusha Kurose",
+      "role": "Upright Bassist & Cellar Hand",
+      "faction": "Hurst Street (The Velvet Pit)",
+      "accentIndex": 2,
+      "x": 30,
+      "y": 66,
+      "unlockChapter": 2,
+      "summary": "Tall mahogany bass player wielding Onikoro at The Velvet Pit who mocks Finch's collector Ned to keep her sister Yuusei clear of roughs.",
+      "updates": [
+        {
+          "chapter": 12,
+          "role": "Upright Bassist & Cellar Hand",
+          "faction": "Hurst Street (The Velvet Pit)",
+          "summary": "Dragged into Gas Street tunnel over unpaid rent debts, she smashes her stout bottle, snaps dead sober, and saves Yuusei with an iron barge pole."
+        },
+        {
+          "chapter": 20,
+          "role": "Died Sober Saving Her Sister (Age 39)",
+          "faction": "Remembered in Digbeth",
+          "summary": "Pours her last gin bottle down a Hurst Street grate, breaks into Bell's burning Digbeth shed to throw Yuusei and Ted Harris clear, and dies bracing the fiery beam."
+        }
+      ]
+    },
+    {
+      "id": "arthur-bellamy",
+      "name": "Arthur Bellamy",
+      "role": "Union Organizer",
+      "faction": "Rail & Means Test Defense",
+      "accentIndex": 6,
+      "x": 14,
+      "y": 82,
+      "unlockChapter": 2,
+      "summary": "Principled Birmingham railway union organizer fuming over Black Friday's collapse beside cold Midland coal locomotives.",
+      "updates": [
+        {
+          "chapter": 10,
+          "role": "Union Organizer",
+          "faction": "Rail & Means Test Defense",
+          "summary": "Detained inside Steelhouse Lane Cell Three without remand during the General Strike, warmed by Yuume's sixpenny wool scarf."
+        },
+        {
+          "chapter": 13,
+          "role": "Union Organizer",
+          "faction": "Rail & Means Test Defense",
+          "summary": "Steadies pickets outside Lawley Street Goods Yard on magistrate bail still wearing Yuume's grey wool scarf."
+        },
+        {
+          "chapter": 15,
+          "role": "Union Organizer",
+          "faction": "Rail & Means Test Defense",
+          "summary": "Organizes Means Test Defense Committees across windy Kingstanding council estate alongside Yuura and Yuume."
+        },
+        {
+          "chapter": 19,
+          "role": "Union Organizer",
+          "faction": "Rail & Means Test Defense",
+          "summary": "Distributes anti-fascist union handbills outside Bingley Hall and warns Yuura away from Hargrave-paid rear stewards."
+        }
+      ]
+    },
+    {
+      "id": "hector-finch",
+      "name": "Foreman Hector Finch",
+      "role": "Yard Freight Foreman",
+      "faction": "Curzon & Lawley St Yards",
+      "accentIndex": 3,
+      "x": 32,
+      "y": 82,
+      "unlockChapter": 2,
+      "summary": "Hostile railway yard foreman who threatens Yuusei's clerk stool and Yuusha's Hurst Street slate over overweight Bramwell waybills.",
+      "updates": [
+        {
+          "chapter": 9,
+          "role": "Yard Freight Foreman",
+          "faction": "Curzon & Lawley St Yards",
+          "summary": "Slams his own supervisor stamp over an unweighed Hargrave lorry during the General Strike when Yuusei refuses."
+        },
+        {
+          "chapter": 13,
+          "role": "Yard Freight Foreman",
+          "faction": "Curzon & Lawley St Yards",
+          "summary": "Brings hired roughs carrying iron bars into Lawley Street weighbridge before Yuuna drives them back out."
+        }
+      ]
+    },
+    {
+      "id": "yuunagi",
+      "name": "Yuunagi Shiraishi",
+      "role": "Botanist & Nursery Owner",
+      "faction": "Shiraishi Seed & Glasshouse",
+      "accentIndex": 2,
+      "x": 28,
+      "y": 28,
+      "unlockChapter": 3,
+      "summary": "Serene twenty-six-year-old Harborne glasshouse owner who shares birthday tea with Yuumi and gently cautions her about Edgbaston obligations.",
+      "updates": [
+        {
+          "chapter": 6,
+          "role": "Botanist & Nursery Owner",
+          "faction": "Shiraishi Seed & Glasshouse",
+          "summary": "Collects withered antimony-and-nitric-scorched dock leaves downstream of Yuuko's Hockley drainpipe."
+        },
+        {
+          "chapter": 19,
+          "role": "Botanist & Nursery Owner",
+          "faction": "Shiraishi Seed & Glasshouse",
+          "summary": "Serves hot barley tea outside Bingley Hall before racing behind the coal chutes with Langley to bind Yuura's bleeding eyebrow."
+        },
+        {
+          "chapter": 21,
+          "role": "Botanist & Nursery Owner",
+          "faction": "Shiraishi Seed & Glasshouse",
+          "summary": "Drops into icy wrath at Steelhouse Lane carrying Yuusha's charred maple bass-bridge, forcing Yuurei to burn her Black Book."
+        },
+        {
+          "chapter": 28,
+          "role": "Botanist & Nursery Owner",
+          "faction": "Shiraishi Seed & Glasshouse",
+          "summary": "Weathers Birmingham's first air-raid alert in Harborne beside Miriam and Yuurei before thawing five years of family silence."
+        }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "name": "Yuumi Tachibana",
+      "role": "Antique Broker & Financier",
+      "faction": "Maison Tachibana",
+      "accentIndex": 3,
+      "x": 72,
+      "y": 62,
+      "unlockChapter": 3,
+      "summary": "Immaculate white-gloved New Street dealer who funds Yuuko's Hockley bench and signs a three-thousand-pound credit guarantee for Hargrave and Merrick.",
+      "updates": [
+        {
+          "chapter": 7,
+          "role": "Antique Broker & Financier",
+          "faction": "Maison Tachibana",
+          "summary": "Pays sleepy Yuuki behind Snow Hill after Bramwell's arrest and tells her to burn Bramwell's surviving November shipping page."
+        },
+        {
+          "chapter": 11,
+          "role": "Antique Broker & Financier",
+          "faction": "Maison Tachibana",
+          "summary": "Wipes coal soot off her white kid gloves with benzine in a Jewellery Quarter attic after George Pike's night shooting."
+        },
+        {
+          "chapter": 16,
+          "role": "Antique Broker & Financier",
+          "faction": "Maison Tachibana",
+          "summary": "Fractures her partnership with Yuuko by defending Merrick's forged sanitary closure order against elderly Isaac Goldfarb."
+        },
+        {
+          "chapter": 21,
+          "role": "Antique Broker & Financier",
+          "faction": "Maison Tachibana",
+          "summary": "Drops soot-stained white kid gloves into her dark Edgbaston coal scuttle after Yuusha's death and pulls on black wool mourning gloves."
+        },
+        {
+          "chapter": 22,
+          "role": "Antique Broker & Financier",
+          "faction": "Maison Tachibana",
+          "summary": "Blackmailed by Hargrave over sixteen years of paper when she balks at putting bogus Air Ministry stamps on scrap brackets."
+        },
+        {
+          "chapter": 25,
+          "role": "Former Broker (Surrendered Ledgers)",
+          "faction": "Self-Surrendered",
+          "summary": "Refuses Merrick's Bordeaux escape bribe, hands Maison Tachibana's clearing books to Yuuka, and pulls off her black mourning gloves outside Steelhouse Lane."
+        },
+        {
+          "chapter": 27,
+          "role": "Assize Prisoner (Remanded)",
+          "faction": "Winson Green Prison",
+          "summary": "Rejects severance in Assize court, authenticates Hargrave's bribery entries beside Yuuko, and accepts imprisonment at Winson Green in quiet peace."
+        }
+      ]
+    },
+    {
+      "id": "yuuko",
+      "name": "Yuuko Tachibana",
+      "role": "Optical & Metalwork Specialist",
+      "faction": "Tachibana Precision Repairs",
+      "accentIndex": 6,
+      "x": 88,
+      "y": 60,
+      "unlockChapter": 3,
+      "summary": "Talkative, acid-stained Hockley technician who files Ordnance serial stamps off .455 Webleys while pushing imaginary spectacles up her nose.",
+      "updates": [
+        {
+          "chapter": 6,
+          "role": "Optical & Metalwork Specialist",
+          "faction": "Tachibana Precision Repairs",
+          "summary": "Deflects Yuuna, Yuura, and Yuunagi with brass-button wash chatter before bolting her door over Hockley Brook."
+        },
+        {
+          "chapter": 9,
+          "role": "Optical & Metalwork Specialist",
+          "faction": "Tachibana Precision Repairs",
+          "summary": "Rebuilds a Lucas motorcar magneto and acid-etches forged Emergency Committee lorry permits during the General Strike."
+        },
+        {
+          "chapter": 12,
+          "role": "Optical & Metalwork Specialist",
+          "faction": "Tachibana Precision Repairs",
+          "summary": "Secretly pockets a loose signed Hargrave strike-haulage bonus sheet spilled in the mud outside Gas Street tunnel."
+        },
+        {
+          "chapter": 16,
+          "role": "Optical & Metalwork Specialist",
+          "faction": "Tachibana Precision Repairs",
+          "summary": "Finds her forged sanitary plate used to ruin Isaac Goldfarb and shields fleeing Yuuki in Hockley rain."
+        },
+        {
+          "chapter": 22,
+          "role": "Optical & Metalwork Specialist",
+          "faction": "Tachibana Precision Repairs",
+          "summary": "Wears real horn-rimmed glasses; snaps Hargrave's brittle wing bracket at 4.3 tons on her load-press and locks the shards away."
+        },
+        {
+          "chapter": 25,
+          "role": "Self-Confessed Forger",
+          "faction": "Steelhouse Lane Custody",
+          "summary": "Surrenders the snapped steel bracket, four forged Air Ministry dies, and signed confession directly to DS Tomlin at Steelhouse Lane."
+        },
+        {
+          "chapter": 27,
+          "role": "Assize Prisoner (Remanded)",
+          "faction": "Winson Green Prison",
+          "summary": "Clasps hands with reconciled Yuumi in the Assize dock before serving her sentence sewing Admiralty canvas calmly at Winson Green."
+        }
+      ]
+    },
+    {
+      "id": "edmund-hargrave",
+      "name": "Edmund Hargrave",
+      "role": "Drop-Forgings Industrialist",
+      "faction": "Edgbaston & Digbeth",
+      "accentIndex": 0,
+      "x": 68,
+      "y": 80,
+      "unlockChapter": 3,
+      "summary": "Silver-whiskered Edgbaston industrialist sponsoring Yuumi's three-thousand-pound hardware brokerage while uneasy over Small Heath rumors.",
+      "updates": [
+        {
+          "chapter": 19,
+          "role": "Drop-Forgings Industrialist",
+          "faction": "Edgbaston & Digbeth",
+          "summary": "Photographed behind Bingley Hall by Yuura while his haulage clerks pass brown cash envelopes to local Blackshirt squad leaders."
+        },
+        {
+          "chapter": 22,
+          "role": "Shadow Factory Subcontractor",
+          "faction": "Edgbaston & Digbeth",
+          "summary": "Blackmails Yuumi and Yuuko with 1921 to 1932 evidence to stamp forged Air Ministry marks onto scrap-blended aircraft brackets."
+        },
+        {
+          "chapter": 24,
+          "role": "Shadow Factory Subcontractor",
+          "faction": "Edgbaston & Digbeth",
+          "summary": "Loses his private 1921 to 1938 leather bribery and alloy ledger when Yuuki cracks his Edgbaston study safe at midnight."
+        },
+        {
+          "chapter": 27,
+          "role": "Arrested Industrialist",
+          "faction": "Steelhouse Lane Remand",
+          "summary": "Blocked and arrested by DS Tomlin outside Castle Bromwich Spitfire gates while Air Ministry inspectors ground defective brackets."
+        }
+      ]
+    },
+    {
+      "id": "aldous-merrick",
+      "name": "Aldous Merrick",
+      "role": "Senior Legal Partner",
+      "faction": "Merrick, Shaw & Vance",
+      "accentIndex": 2,
+      "x": 88,
+      "y": 78,
+      "unlockChapter": 3,
+      "summary": "Soft-spoken Colmore Row solicitor coordinating Hargrave's hardware credit shields and Watch Committee goodwill.",
+      "updates": [
+        {
+          "chapter": 8,
+          "role": "Senior Legal Partner",
+          "faction": "Merrick, Shaw & Vance",
+          "summary": "Uses firm surety at Victoria Law Courts to win fifty-pound bail for haulage guards who fractured an Aston carter's collarbone."
+        },
+        {
+          "chapter": 15,
+          "role": "Senior Legal Partner",
+          "faction": "Merrick, Shaw & Vance",
+          "summary": "Exposed in Land Registry records as controller of Midland Freehold & Distress Trust, snapping up foreclosed slums and shops."
+        },
+        {
+          "chapter": 25,
+          "role": "Senior Legal Partner",
+          "faction": "Merrick, Shaw & Vance",
+          "summary": "Offers Yuumi two hundred pounds and forged Bordeaux passage designed to leave Yuuko taking the Assize fall alone."
+        },
+        {
+          "chapter": 27,
+          "role": "Convicted Solicitor",
+          "faction": "Penal Servitude",
+          "summary": "Convicted across every conspiracy count at Victoria Law Courts after Yuumi authenticates his trust initials and ledgers."
+        }
+      ]
+    },
+    {
+      "id": "langley",
+      "name": "Langley Verica",
+      "role": "Home Office Liaison Officer",
+      "faction": "Midlands Statistical Liaison",
+      "accentIndex": 4,
+      "x": 46,
+      "y": 48,
+      "unlockChapter": 4,
+      "summary": "Cool, sardonic Whitehall field officer on Newhall Street decoding Bromford Bridge racecourse telegrams and clashing with Inspector Harrow.",
+      "updates": [
+        {
+          "chapter": 7,
+          "role": "Home Office Liaison Officer",
+          "faction": "Midlands Statistical Liaison",
+          "summary": "Revealed as handler of secret informant File K-4, collecting Bramwell's surviving Hargrave slip beneath Snow Hill railway arch."
+        },
+        {
+          "chapter": 14,
+          "role": "Home Office Liaison Officer",
+          "faction": "Midlands Statistical Liaison",
+          "summary": "Ordered by Deputy Director Falkner under Directive HO/SI-MID/26-14 to seal Birmingham strike dossiers while shielding Matron Yuuri."
+        },
+        {
+          "chapter": 19,
+          "role": "Home Office Liaison Officer",
+          "faction": "Midlands Statistical Liaison",
+          "summary": "Steps behind Bingley Hall coal chutes with a drawn service automatic to rescue injured Yuura and carry her unbroken glass plates."
+        },
+        {
+          "chapter": 22,
+          "role": "Home Office Liaison Officer",
+          "faction": "Midlands Statistical Liaison",
+          "summary": "Intercepts Yuusei outside Cofton Hackett's Shadow Factory gates and directs Lot AF-318 alloy copies to Yuuka and Temple Row."
+        },
+        {
+          "chapter": 24,
+          "role": "Home Office Liaison Officer",
+          "faction": "Midlands Statistical Liaison",
+          "summary": "Offers Yuuki a Liverpool train ticket and twenty pounds after overhearing Falkner and Harrow plot against File K-4 and Sergeant Yuuri."
+        },
+        {
+          "chapter": 25,
+          "role": "Suspended Intelligence Officer",
+          "faction": "Whitehall Clearances Revoked",
+          "summary": "Burns File K-4 notebooks to protect Yuuri, defies Falkner's revocation order, and delivers five sealed dossiers straight to Yuuka."
+        },
+        {
+          "chapter": 28,
+          "role": "ARP Communications Clerk",
+          "faction": "Edgbaston Wardens' Post",
+          "summary": "Stripped of Whitehall keys yet steady in plain wool with silver-streaked hair, wearing fresh rosemary from Yuunagi during war readiness."
+        }
+      ]
+    },
+    {
+      "id": "yuurei",
+      "name": "Yuurei Shiraishi",
+      "role": "Detective Records Clerk",
+      "faction": "Birmingham City Police",
+      "accentIndex": 4,
+      "x": 62,
+      "y": 30,
+      "unlockChapter": 4,
+      "summary": "Immaculate silk-and-cameo senior clerk guarding Newton Street registers behind Watch Committee seals and twice-knotted binder thread.",
+      "updates": [
+        {
+          "chapter": 8,
+          "role": "Detective Records Clerk",
+          "faction": "Birmingham City Police",
+          "summary": "Warns Yuuka away from 1924 coroner dockets while carrying a black cloth notebook missing a freshly torn page."
+        },
+        {
+          "chapter": 10,
+          "role": "Detective Records Clerk",
+          "faction": "Birmingham City Police",
+          "summary": "Misdirects Langley onto dusty D-Four overflow bundles yet discreetly allows Yuume to pass a wool scarf to prisoner Arthur Bellamy."
+        },
+        {
+          "chapter": 17,
+          "role": "Detective Records Clerk",
+          "faction": "Birmingham City Police",
+          "summary": "Denies Yuuri access to Samuel Croft's 1926 safe-house file while slotting his card neatly under Harrow's shared index key."
+        },
+        {
+          "chapter": 21,
+          "role": "Detective Records Clerk",
+          "faction": "Birmingham City Police",
+          "summary": "Breaks down when Yuunagi confronts her over Croft's murder and burns her private twelve-year Black Book to grey ash."
+        },
+        {
+          "chapter": 25,
+          "role": "Former Records Clerk (Resigned)",
+          "faction": "Independent Witness",
+          "summary": "Delivers intact Watch Committee registers and hidden 1924 bail leaves to Yuuka while forfeiting her twenty-three-year pension."
+        },
+        {
+          "chapter": 27,
+          "role": "Assize Witness (Resigned)",
+          "faction": "Independent Witness",
+          "summary": "Reads Harrow's wet-ink initials into open Assize record without cameo or silk before stepping humbly back toward parish work."
+        },
+        {
+          "chapter": 28,
+          "role": "Parish Relief Volunteer",
+          "faction": "Harborne Parish Relief",
+          "summary": "Ties blackout curtain bundles calmly beside Miriam Goldfarb until Yuunagi touches her wool sleeve in quiet sisterly peace."
+        }
+      ]
+    },
+    {
+      "id": "yuume",
+      "name": "Yuume Minase",
+      "role": "Police Matron",
+      "faction": "Birmingham City Police",
+      "accentIndex": 1,
+      "x": 78,
+      "y": 12,
+      "unlockChapter": 4,
+      "summary": "Frugal, loud-voiced lock-up matron wearing thick built-up boots and fuming over Watch Committee coal cuts and missing arrest powers.",
+      "updates": [
+        {
+          "chapter": 5,
+          "role": "Police Matron",
+          "faction": "Birmingham City Police",
+          "summary": "Spots Yuuki behind The Velvet Pit's coal bin during a Licensing Act raid and conceals her exit to spare Yuuri grief."
+        },
+        {
+          "chapter": 10,
+          "role": "Police Matron",
+          "faction": "Birmingham City Police",
+          "summary": "Buys a sixpenny wool scarf from Aston market and passes it through Cell Three bars to shivering Arthur Bellamy."
+        },
+        {
+          "chapter": 15,
+          "role": "Police Matron",
+          "faction": "Birmingham City Police",
+          "summary": "Spends sixteen pence of patched-petticoat savings on slack coal for evicted widow Mrs Baines under the Household Means Test."
+        },
+        {
+          "chapter": 18,
+          "role": "Attested Police Constable (#17)",
+          "faction": "Birmingham City Police",
+          "summary": "Takes a brass-knuckle blow to make her first legal arrest in Small Heath, winning rare respect from DS Tomlin."
+        },
+        {
+          "chapter": 23,
+          "role": "Detective Constable",
+          "faction": "Birmingham City Police CID",
+          "summary": "Tracks missing Air Ministry engineer Leonard Barnes's respirator box alongside cane-wielding Yuuna."
+        },
+        {
+          "chapter": 26,
+          "role": "Detective Constable",
+          "faction": "Birmingham City Police CID",
+          "summary": "Shields Yuuri and the locked Assize box under gunfire at Farmers Bridge Lock 4 until Tomlin's whistle squad storms in."
+        }
+      ]
+    },
+    {
+      "id": "rupert-harrow",
+      "name": "Rupert Harrow",
+      "role": "CID Detective Inspector",
+      "faction": "Birmingham City Police CID",
+      "accentIndex": 3,
+      "x": 78,
+      "y": 28,
+      "unlockChapter": 4,
+      "summary": "Patronizing Watch-Committee-favored detective inspector linked by Yuuri's reversed carbon blotter to erased April 4 Digbeth arms logs.",
+      "updates": [
+        {
+          "chapter": 10,
+          "role": "CID Detective Inspector",
+          "faction": "Birmingham City Police CID",
+          "summary": "Detains union organizer Arthur Bellamy without remand during the strike while keeping Hargrave lorry permits out of general registers."
+        },
+        {
+          "chapter": 17,
+          "role": "CID Detective Superintendent",
+          "faction": "Birmingham City Police CID",
+          "summary": "Promoted to crown-and-pip Superintendent at rebuilt Steelhouse Lane, holding a duplicate key to the confidential index drawer."
+        },
+        {
+          "chapter": 24,
+          "role": "CID Detective Superintendent",
+          "faction": "Birmingham City Police CID",
+          "summary": "Conspires with Whitehall's Falkner to purge File K-4 and silence Sergeant Yuuri along a foggy Small Heath canal bank."
+        },
+        {
+          "chapter": 26,
+          "role": "CID Detective Superintendent",
+          "faction": "Arrested at Farmers Bridge",
+          "summary": "Ambushes Yuuri and Yuume with two Digbeth gunmen at Lock 4 before DS Tomlin's uniformed squad pins him in handcuffs."
+        },
+        {
+          "chapter": 27,
+          "role": "Convicted Former Superintendent",
+          "faction": "Convicted & Committed",
+          "summary": "Marched down Victoria Law Courts' underground prison stairs under Assize convictions and a separate capital committal."
+        }
+      ]
+    },
+    {
+      "id": "yuuki",
+      "name": "Yuuki Fujimoto",
+      "role": "Quiet Sister Off Warstone Lane",
+      "faction": "Jewellery Quarter",
+      "accentIndex": 0,
+      "x": 60,
+      "y": 46,
+      "unlockChapter": 5,
+      "summary": "Sleepy-eyed younger sister of Yuuri found playing patience cards behind The Velvet Pit coal bin in an oversized charcoal coat before vanishing into canal fog.",
+      "updates": [
+        {
+          "chapter": 7,
+          "role": "Syndicate Hand & Whitehall Asset K-4",
+          "faction": "Dual Loyalty (Unrecorded)",
+          "summary": "Revealed as Yuumi's errand courier and Langley's off-books informant since 1919 to keep Yuuri's police file unstained."
+        },
+        {
+          "chapter": 11,
+          "role": "Syndicate Hand & Whitehall Asset K-4",
+          "faction": "Dual Loyalty (Unrecorded)",
+          "summary": "Shoots panicked lorry watchman George Pike near Lawley Street on Yuumi's orders, dropping one notched shell."
+        },
+        {
+          "chapter": 13,
+          "role": "Syndicate Hand & Whitehall Asset K-4",
+          "faction": "Dual Loyalty (Unrecorded)",
+          "summary": "Fires one .455 gantry warning shot to scatter thugs threatening Yuuna, Yuusei, and Yuura before melting into steam."
+        },
+        {
+          "chapter": 16,
+          "role": "Syndicate Hand & Whitehall Asset K-4",
+          "faction": "Dual Loyalty (Unrecorded)",
+          "summary": "Watches silently above Isaac Goldfarb's Hockley workroom skylight before dropping quietly past Yuuko into October rain."
+        },
+        {
+          "chapter": 24,
+          "role": "Syndicate Hand & Whitehall Asset K-4",
+          "faction": "Dual Loyalty (Unrecorded)",
+          "summary": "Refuses escape after hearing Harrow target Yuuri, stealing Hargrave's bribery ledger and pulling his alarm to draw pursuit onto herself."
+        },
+        {
+          "chapter": 26,
+          "role": "Died Shielding Yuuri (Age 43)",
+          "faction": "Asset K-4 (Honored)",
+          "summary": "Drops from Farmers Bridge parapet to stop Harrow's lead gunman, takes a fatal bullet for Yuuri, and dies passing Hargrave's safe key and signed confession."
+        }
+      ]
+    },
+    {
+      "id": "arthur-pemberton",
+      "name": "Arthur Pemberton",
+      "role": "Newspaper Editor",
+      "faction": "The Birmingham Ledger",
+      "accentIndex": 4,
+      "x": 44,
+      "y": 30,
+      "unlockChapter": 6,
+      "summary": "Grizzled, cigarette-smoking Cannon Street editor who spikes Yuura's named proof slip to shield thirty printers from libel ruin.",
+      "updates": [
+        {
+          "chapter": 23,
+          "role": "Newspaper Editor",
+          "faction": "The Birmingham Ledger",
+          "summary": "Slams the heavy iron fire-bar across his newsroom door against Colmore Row intimidation during the Munich Crisis."
+        },
+        {
+          "chapter": 28,
+          "role": "Newspaper Editor",
+          "faction": "The Birmingham Ledger",
+          "summary": "Leans from his press sill cheering on Yuura as they set The Ledger's uncensored wartime front page."
+        }
+      ]
+    },
+    {
+      "id": "hal-bramwell",
+      "name": "Hal Bramwell",
+      "role": "Digbeth Scrap Wharf Boss",
+      "faction": "Bramwell Haulage",
+      "accentIndex": 1,
+      "x": 52,
+      "y": 82,
+      "unlockChapter": 2,
+      "summary": "Scarred Digbeth scrap hauler whose Gas Street Wharf receives overweight Curzon Street wagons marked as boiler iron.",
+      "updates": [
+        {
+          "chapter": 7,
+          "role": "Arrested Wharf Boss",
+          "faction": "Remand Custody",
+          "summary": "Dragged from his Digbeth canal wharf in handcuffs during BBC 5IT's wireless debut while shouting about white-gloved lords in Edgbaston."
+        }
+      ]
+    },
+    {
+      "id": "giles-falkner",
+      "name": "Deputy Director Falkner",
+      "role": "Home Office Deputy Director",
+      "faction": "Whitehall Intelligence",
+      "accentIndex": 3,
+      "x": 30,
+      "y": 48,
+      "unlockChapter": 14,
+      "summary": "Patronizing London official who seals Langley's May 1926 Hargrave files under industrial-stability orders.",
+      "updates": [
+        {
+          "chapter": 24,
+          "role": "Home Office Deputy Director",
+          "faction": "Whitehall Intelligence",
+          "summary": "Invokes Section 2 of the Official Secrets Act to bury Cofton Hackett fraud, wipe File K-4, and banish Langley."
+        },
+        {
+          "chapter": 25,
+          "role": "Home Office Deputy Director",
+          "faction": "Whitehall Intelligence",
+          "summary": "Revokes Langley's clearances on March 18, unaware she burns File K-4 notes and hands every red-taped dossier to Yuuka."
+        }
+      ]
+    },
+    {
+      "id": "miriam-goldfarb",
+      "name": "Miriam Goldfarb",
+      "role": "Hockley Engraver's Widow",
+      "faction": "Hockley & Harborne",
+      "accentIndex": 5,
+      "x": 48,
+      "y": 68,
+      "unlockChapter": 16,
+      "summary": "Shaken sixty-year-old widow whose watch-case engraver husband Isaac dies behind a bolted Hockley plating room after forged bailiff threats.",
+      "updates": [
+        {
+          "chapter": 21,
+          "role": "Hockley Engraver's Widow",
+          "faction": "Hockley & Harborne",
+          "summary": "Tends rosemary cuttings with Yuunagi in Harborne's warm glasshouse while healing from October 1932."
+        },
+        {
+          "chapter": 27,
+          "role": "Assize Witness & Survivor",
+          "faction": "Hockley & Harborne",
+          "summary": "Watches calmly from Victoria Law Courts' public gallery beside Clara Redfern as Merrick and Harrow fall."
+        },
+        {
+          "chapter": 28,
+          "role": "Harborne Companion",
+          "faction": "Hockley & Harborne",
+          "summary": "Peels apples and shelters safely beside Yuunagi and Yuurei in Harborne when September third sirens wail."
+        }
+      ]
+    },
+    {
+      "id": "ds-tomlin",
+      "name": "DS Tomlin",
+      "role": "CID Detective Sergeant",
+      "faction": "Birmingham City Police CID",
+      "accentIndex": 7,
+      "x": 90,
+      "y": 36,
+      "unlockChapter": 18,
+      "summary": "Cynical old-school CID sergeant who drops twelve years of prejudice after watching attested Constables Yuume and Yuuri face Talbot Entry thugs.",
+      "updates": [
+        {
+          "chapter": 23,
+          "role": "CID Detective Sergeant",
+          "faction": "Birmingham City Police CID",
+          "summary": "Seals Leonard Barnes's gas-mask evidence inside Dr Whitaker's safe with his own thumbprint away from Harrow's index."
+        },
+        {
+          "chapter": 26,
+          "role": "CID Detective Sergeant",
+          "faction": "Birmingham City Police CID",
+          "summary": "Sends a Broad Street decoy, storms Farmers Bridge Lock 4 to arrest Harrow, and lifts his helmet beside fallen Yuuki."
+        },
+        {
+          "chapter": 27,
+          "role": "CID Detective Sergeant",
+          "faction": "Birmingham City Police CID",
+          "summary": "Blocks and arrests fleeing Edmund Hargrave outside Castle Bromwich Spitfire assembly gates at quarter to five."
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "yuuka-yuuna",
+      "from": "yuuka",
+      "to": "yuuna",
+      "label": "Sisters and partners running Kanzaki Inquiry Agency out of Chambers Yard",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 13,
+          "label": "Yuuna's left knee is shattered shielding witnesses at Lawley Street; Yuuka vows never to bow to Hargrave"
+        },
+        {
+          "chapter": 28,
+          "label": "Stand side by side at Chambers Yard, closing eighteen years of honest ledgers beneath one shaded lamp"
+        }
+      ]
+    },
+    {
+      "id": "yuuka-clara",
+      "from": "yuuka",
+      "to": "clara-redfern",
+      "label": "Widow Clara Redfern hires Yuuka for ten shillings to clear Thomas Redfern's name",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 27,
+          "label": "Stand together on Victoria Law Courts steps as Clara folds away her black mourning veil after eighteen years"
+        }
+      ]
+    },
+    {
+      "id": "yuuka-yuuri",
+      "from": "yuuka",
+      "to": "yuuri",
+      "label": "Police matron Yuuri quietly passes overlooked forensic clues from court trays to Yuuka",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 8,
+          "label": "Yuuri compiles four copied coroner abstracts tying Hargrave haulage to rushed canal and yard deaths"
+        },
+        {
+          "chapter": 18,
+          "label": "Sworn Constable Yuuri brings Samuel Croft's rent stub to Chambers Yard to expose the records leak"
+        }
+      ]
+    },
+    {
+      "id": "yuusei-yuusha",
+      "from": "yuusei",
+      "to": "yuusha",
+      "label": "Bone-tired freight clerk and her gin-drinking bassist sister hiding debt fears behind rough jokes",
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 12,
+          "label": "Yuusha snaps dead sober in Gas Street tunnel to save Yuusei from armed thugs"
+        },
+        {
+          "chapter": 20,
+          "label": "Yuusha dies sober bracing a burning Digbeth doorway so Yuusei can escape alive"
+        }
+      ]
+    },
+    {
+      "id": "yuusei-finch",
+      "from": "yuusei",
+      "to": "hector-finch",
+      "label": "Hostile foreman Finch threatens Yuusei's clerk stool and Yuusha's rent over overweight waybills",
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 13,
+          "label": "Finch brings hired roughs to seize Yuusei's ledger tin before Yuuna backs him out of Lawley Street"
+        }
+      ]
+    },
+    {
+      "id": "yuunagi-yuumi",
+      "from": "yuunagi",
+      "to": "yuumi",
+      "label": "Childhood Hockley acquaintances separated by wealth as Yuumi visits Harborne while hiding Edgbaston deals",
+      "unlockChapter": 3,
+      "updates": [
+        {
+          "chapter": 28,
+          "label": "Reconciled gently in Winson Green's visiting room after Yuumi casts off her parlor masks"
+        }
+      ]
+    },
+    {
+      "id": "yuumi-yuuko",
+      "from": "yuumi",
+      "to": "yuuko",
+      "label": "Sisters split between Yuumi's New Street silver parlor and Yuuko's acid-heavy Hockley workshop",
+      "unlockChapter": 3,
+      "updates": [
+        {
+          "chapter": 16,
+          "label": "Fractured bitterly when Yuuko discovers Yuumi used her forged sanitary seal against Isaac Goldfarb"
+        },
+        {
+          "chapter": 25,
+          "label": "Reunited in quiet resolve as Yuumi refuses Bordeaux escape and stands beside Yuuko at Steelhouse Lane"
+        },
+        {
+          "chapter": 27,
+          "label": "Clasp hands in the Assize dock before entering Winson Green Prison side by side"
+        }
+      ]
+    },
+    {
+      "id": "yuumi-hargrave",
+      "from": "yuumi",
+      "to": "edmund-hargrave",
+      "label": "Yuumi signs a three-thousand-pound hardware credit guarantee for Hargrave at his Edgbaston dinner",
+      "unlockChapter": 3,
+      "updates": [
+        {
+          "chapter": 22,
+          "label": "Hargrave blackmails Yuumi with sixteen years of paper to force forged aircraft bracket stamps"
+        },
+        {
+          "chapter": 27,
+          "label": "Yuumi reads Hargrave's bribery entries into open Assize record, sealing his arrest outside Castle Bromwich"
+        }
+      ]
+    },
+    {
+      "id": "hargrave-merrick",
+      "from": "edmund-hargrave",
+      "to": "aldous-merrick",
+      "label": "Industrialist and Colmore Row solicitor coordinating quiet hardware brokerage behind Edgbaston doors",
+      "unlockChapter": 3,
+      "updates": [
+        {
+          "chapter": 27,
+          "label": "Both convicted together at Victoria Law Courts once their private ledger and trust initials surface"
+        }
+      ]
+    },
+    {
+      "id": "langley-yuuri",
+      "from": "langley",
+      "to": "yuuri",
+      "label": "Quiet matron Yuuri slips erased April carbon evidence into Whitehall officer Langley's visitor folder",
+      "unlockChapter": 4,
+      "updates": [
+        {
+          "chapter": 24,
+          "label": "Langley risks Whitehall ruin to warn Yuuki when Harrow plots to target Sergeant Yuuri along the canal"
+        }
+      ]
+    },
+    {
+      "id": "yuurei-harrow",
+      "from": "yuurei",
+      "to": "rupert-harrow",
+      "label": "Detective Records clerk Yuurei balances polite obedience with quiet ledger leverage over Inspector Harrow",
+      "unlockChapter": 4,
+      "updates": [
+        {
+          "chapter": 17,
+          "label": "Yuurei logs Samuel Croft's safe house under Harrow's shared index key to prove her new cabinets spotless"
+        },
+        {
+          "chapter": 27,
+          "label": "Yuurei reads Harrow's wet-ink initials into Assize evidence, ending his protection forever"
+        }
+      ]
+    },
+    {
+      "id": "yuume-yuuri",
+      "from": "yuume",
+      "to": "yuuri",
+      "label": "Un-attested Steelhouse Lane matrons sharing cold lock-up corridors, darned linings, and quiet trust",
+      "unlockChapter": 4,
+      "updates": [
+        {
+          "chapter": 18,
+          "label": "Sworn partners under full constable warrants arresting Samuel Croft's Small Heath killers together"
+        },
+        {
+          "chapter": 26,
+          "label": "Stand shoulder to shoulder guarding the Assize box at Farmers Bridge under gunfire"
+        }
+      ]
+    },
+    {
+      "id": "yuuki-yuuri",
+      "from": "yuuki",
+      "to": "yuuri",
+      "label": "Warstone Lane sisters sharing modest rooms while gentle Yuuri assumes sleepy Yuuki fixes watch springs",
+      "unlockChapter": 5,
+      "updates": [
+        {
+          "chapter": 11,
+          "label": "Yuuri recognizes her late father's Swiss file notch on a murder shell without daring to name her sister"
+        },
+        {
+          "chapter": 16,
+          "label": "Yuuri glimpses a small charcoal-coated figure on the Hockley skylight landing and catches painful dread"
+        },
+        {
+          "chapter": 26,
+          "label": "Yuuki dies in Yuuri's arms at Farmers Bridge Lock 4, confessing File K-4 and leaving Hargrave's safe key"
+        }
+      ]
+    },
+    {
+      "id": "yuura-pemberton",
+      "from": "yuura",
+      "to": "arthur-pemberton",
+      "label": "Pushy young reporter and gruff Birmingham Ledger editor clashing over English libel rules",
+      "unlockChapter": 6,
+      "updates": [
+        {
+          "chapter": 23,
+          "label": "Barricade the Cannon Street newsroom together to guard Shadow Factory proof during the Munich Crisis"
+        },
+        {
+          "chapter": 28,
+          "label": "Publish The Ledger's uncensored wartime front page celebrating the July Assize verdicts"
+        }
+      ]
+    },
+    {
+      "id": "yuura-yuuna",
+      "from": "yuura",
+      "to": "yuuna",
+      "label": "Blunt investigator and brisk reporter chasing Hockley Brook acid runoff and Longbridge tips together",
+      "unlockChapter": 6,
+      "updates": [
+        {
+          "chapter": 9,
+          "label": "Print illegal General Strike bulletins in an Aston wash-house behind bolted doors"
+        },
+        {
+          "chapter": 13,
+          "label": "Yuuna's left knee is shattered defending Yuura's glass plates and Yuusei's ledgers behind Lawley Street"
+        }
+      ]
+    },
+    {
+      "id": "yuuki-langley",
+      "from": "yuuki",
+      "to": "langley",
+      "label": "Whitehall handler and secret off-books informant File K-4, bound since 1919 to keep Yuuri's police file clean",
+      "unlockChapter": 7,
+      "updates": [
+        {
+          "chapter": 24,
+          "label": "Yuuki refuses Langley's Liverpool escape ticket and steals Hargrave's safe ledger to draw pursuit onto herself"
+        },
+        {
+          "chapter": 25,
+          "label": "Langley burns every File K-4 notebook before defying London so Yuuki's sacrifice shields Yuuri"
+        }
+      ]
+    },
+    {
+      "id": "yuuki-yuumi",
+      "from": "yuuki",
+      "to": "yuumi",
+      "label": "Yuumi pays sleepy Yuuki to destroy Bramwell's remaining shipping slip, unaware Yuuki passes it to Whitehall",
+      "unlockChapter": 7,
+      "updates": [
+        {
+          "chapter": 11,
+          "label": "Yuuki kills panicked driver George Pike in Lawley Street rain on Yuumi's orders, losing one notched casing"
+        }
+      ]
+    },
+    {
+      "id": "yuume-bellamy",
+      "from": "yuume",
+      "to": "arthur-bellamy",
+      "label": "Frugal matron Yuume spends sixpence on an Aston wool scarf for union organizer Bellamy inside Cell Three",
+      "unlockChapter": 10,
+      "updates": [
+        {
+          "chapter": 15,
+          "label": "Bellamy rallies Means Test defense committees alongside Yuume and Yuura out in windy Kingstanding"
+        }
+      ]
+    },
+    {
+      "id": "langley-falkner",
+      "from": "langley",
+      "to": "giles-falkner",
+      "label": "Patronizing Whitehall Deputy Director seals Langley's 1926 Hargrave files as industrial friction",
+      "unlockChapter": 14,
+      "updates": [
+        {
+          "chapter": 25,
+          "label": "Falkner revokes Langley's clearances over Official Secrets rules, driving her to hand every dossier to Yuuka"
+        }
+      ]
+    },
+    {
+      "id": "yuunagi-yuurei",
+      "from": "yuunagi",
+      "to": "yuurei",
+      "label": "Harborne gardener and Steelhouse Lane clerk divided as Yuunagi begs her sister not to hoard Samuel Croft's file",
+      "unlockChapter": 17,
+      "updates": [
+        {
+          "chapter": 21,
+          "label": "Yuunagi's icy confrontation breaks Yuurei's control, forcing the Black Book into ash and severing Sunday visits"
+        },
+        {
+          "chapter": 28,
+          "label": "Thawed gently in Harborne's air-raid shelter as Yuunagi touches Yuurei's wool sleeve in peace"
+        }
+      ]
+    },
+    {
+      "id": "yuuri-tomlin",
+      "from": "yuuri",
+      "to": "ds-tomlin",
+      "label": "Veteran CID sergeant drops twelve years of prejudice after attested Constables Yuuri and Yuume face Talbot Entry thugs",
+      "unlockChapter": 18,
+      "updates": [
+        {
+          "chapter": 23,
+          "label": "Tomlin stamps his thumbprint beside Yuuri's to lock Leonard Barnes's gas-mask proof inside Dr Whitaker's safe"
+        },
+        {
+          "chapter": 26,
+          "label": "Leads the midnight rescue squad into Farmers Bridge Lock 4 and salutes fallen Yuuki beside Yuuri"
+        }
+      ]
+    },
+    {
+      "id": "yuunagi-miriam",
+      "from": "yuunagi",
+      "to": "miriam-goldfarb",
+      "label": "Yuunagi tends grieving Hockley widow Miriam Goldfarb with rosemary cuttings and chamomile tea in Harborne",
+      "unlockChapter": 21,
+      "updates": [
+        {
+          "chapter": 28,
+          "label": "Weather the September third air-raid alert side by side inside the Harborne garden shelter"
+        }
+      ]
+    },
+    {
+      "id": "yuusei-langley",
+      "from": "yuusei",
+      "to": "langley",
+      "label": "Night routing supervisor passes copied Lot AF-318 alloy discrepancies to Langley outside Cofton Hackett's gates",
+      "unlockChapter": 22
+    }
+  ],
+  "codex": [
+    {
+      "id": "kanzaki-agency",
+      "title": "Kanzaki Inquiry Agency",
+      "category": "faction",
+      "unlockChapter": 1,
+      "summary": "Two-room private inquiry office at No. 42, Chambers Yard off Corporation Street run by Yuuka and Yuuna Kanzaki.",
+      "updates": [
+        {
+          "chapter": 15,
+          "summary": "Kept solvent through Depression hardship via union cases and an unexplained twenty-pound cream envelope."
+        },
+        {
+          "chapter": 25,
+          "summary": "Central archive holding Langley's Whitehall folders, Yuumi's clearing books, and Yuurei's municipal station registers."
+        }
+      ]
+    },
+    {
+      "id": "redfern-watch",
+      "title": "Thomas Redfern's Silver Watch",
+      "category": "clue",
+      "unlockChapter": 1,
+      "summary": "Stopped at 11:40 PM with seven yellow brass foundry filings wedged beneath cracked crystal and dry dust inside his buttoned wool cuffs.",
+      "updates": [
+        {
+          "chapter": 27,
+          "summary": "Presented in open Assize court as cornerstone forensic proof clearing Thomas Redfern's accidental drowning verdict."
+        }
+      ]
+    },
+    {
+      "id": "coal-lockout-1921",
+      "title": "1921 Coal Lockout & Black Friday",
+      "category": "term",
+      "unlockChapter": 1,
+      "summary": "Bitter April coal dispute starving Midlands grates while union men wait on railway and transport sympathy pledges.",
+      "updates": [
+        {
+          "chapter": 2,
+          "summary": "Triple Alliance collapse on Black Friday (April 15) deepens Curzon Street desperation and covers diverted scrap-iron shipments."
+        }
+      ]
+    },
+    {
+      "id": "bramwell-haulage",
+      "title": "Bramwell Haulage & Gas St Wharf",
+      "category": "faction",
+      "unlockChapter": 2,
+      "summary": "Digbeth haulage and wharf front receiving overweight Curzon Street boiler-scrap wagons and oil-smelling foundry crates.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "Raided by CID during BBC 5IT's wireless debut, leaving Hal Bramwell arrested as scapegoat while wealthier sponsors stay untouched."
+        }
+      ]
+    },
+    {
+      "id": "birmingham-ledger",
+      "title": "The Birmingham Ledger",
+      "category": "faction",
+      "unlockChapter": 2,
+      "summary": "Independent Cannon Street morning newspaper employing investigative reporter Yuura Minase.",
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "Compelled by strict English libel law and editor Arthur Pemberton to spike unnamed accusations lacking court-grade deeds."
+        },
+        {
+          "chapter": 23,
+          "summary": "Barred behind steel shutters during the Munich Crisis while assembling four-safe copies of Shadow Factory proof."
+        },
+        {
+          "chapter": 28,
+          "summary": "Publishes its uncensored September 1939 wartime front page after July's Assize verdicts."
+        }
+      ]
+    },
+    {
+      "id": "maison-tachibana",
+      "title": "Maison Tachibana & Hockley Bench",
+      "category": "faction",
+      "unlockChapter": 3,
+      "summary": "Yuumi Tachibana's polished New Street silver brokerage paired with Yuuko's acid-heavy Hockley workshop altering Webley serial stamps.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Divided bitterly when Yuuko finds her forged sanitary plate used to condemn elderly watchmaker Isaac Goldfarb's shop."
+        },
+        {
+          "chapter": 25,
+          "summary": "Closed permanently as Yuumi hands clearing books to Yuuka and Yuuko surrenders her forged Air Ministry dies at Steelhouse Lane."
+        }
+      ]
+    },
+    {
+      "id": "hargrave-merrick-trust",
+      "title": "Hargrave Drop-Forgings & Colmore Row",
+      "category": "faction",
+      "unlockChapter": 3,
+      "summary": "Commercial credit alliance binding industrialist Edmund Hargrave and solicitor Aldous Merrick behind Yuumi's three-thousand-pound guarantee.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Merrick posts easy magistrate bail for haulage thugs while Hargrave routes continue through four suspicious 1923 to 1926 deaths."
+        },
+        {
+          "chapter": 19,
+          "summary": "Hargrave clerks secretly distribute brown cash envelopes to local Blackshirt squad leaders behind Bingley Hall."
+        },
+        {
+          "chapter": 27,
+          "summary": "Dismantled in open Assize court as Hargrave, Merrick, and Harrow receive Guilty verdicts across fraud and conspiracy charges."
+        }
+      ]
+    },
+    {
+      "id": "blue-carbon-blotter",
+      "title": "Blue Carbon-Sheet Blotter",
+      "category": "clue",
+      "unlockChapter": 4,
+      "summary": "Reversed blotting sheet slipped into Langley Verica's folder by Yuuri proving Inspector Harrow cleared four Digbeth arms cases on April 4, 1921."
+    },
+    {
+      "id": "midlands-statistical-liaison",
+      "title": "Midlands Statistical Liaison",
+      "category": "faction",
+      "unlockChapter": 4,
+      "summary": "Unmarked Newhall Street and Temple Row Home Office cover office where Langley Verica monitors Midlands rail wires and coded dispatches.",
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "Gagged under Deputy Director Falkner's Directive HO/SI-MID/26-14 sealing all strike-week Hargrave lorry files."
+        },
+        {
+          "chapter": 25,
+          "summary": "Emptied when Langley defies Falkner's revocation writ and carries five red-taped dossiers straight to Yuuka."
+        }
+      ]
+    },
+    {
+      "id": "licensing-act-1921",
+      "title": "Licensing Act 1921",
+      "category": "term",
+      "unlockChapter": 5,
+      "summary": "Legislation effective August 31, 1921 enforcing 10:00 PM pub closing bells across Birmingham and driving late drinking into cellar clubs."
+    },
+    {
+      "id": "bbc-5it",
+      "title": "BBC 5IT Birmingham Wireless",
+      "category": "term",
+      "unlockChapter": 7,
+      "summary": "Historic November 15, 1922 inaugural Birmingham wireless broadcast from Witton transmitter drawing crowds around Corporation Street shop horns."
+    },
+    {
+      "id": "file-k4",
+      "title": "File K-4 (Special Intelligence)",
+      "category": "term",
+      "unlockChapter": 7,
+      "summary": "Off-books Home Office cipher assigned to Yuuki Fujimoto in November 1919 after Langley Verica buried her Warstone Lane warrant to protect Yuuri.",
+      "updates": [
+        {
+          "chapter": 24,
+          "summary": "Marked for Whitehall erasure by Deputy Director Falkner, pushing Yuuki to blow her cover and raid Hargrave's Edgbaston safe."
+        },
+        {
+          "chapter": 26,
+          "summary": "Signed confession placed into Sergeant Yuuri's hands beside Farmers Bridge Lock 4, earning solemn judicial honor."
+        }
+      ]
+    },
+    {
+      "id": "yuureis-black-book",
+      "title": "Yuurei's Black Cloth Notebook",
+      "category": "clue",
+      "unlockChapter": 8,
+      "summary": "Private bail and docket index carried by Detective Records clerk Yuurei showing a freshly torn stub between 1924 and 1925.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "Shielded by hiding loose 1924 bail leaves under a Harborne floorboard while slotting Samuel Croft's card under Harrow's key."
+        },
+        {
+          "chapter": 21,
+          "summary": "Torn apart and burned to grey ash inside a galvanized bucket after Yuunagi confronts Yuurei over Croft's murder."
+        }
+      ]
+    },
+    {
+      "id": "general-strike-1926",
+      "title": "May 1926 General Strike",
+      "category": "term",
+      "unlockChapter": 9,
+      "summary": "Nine-day stoppage halting Birmingham trams and freight yards while Special Constables escort emergency lorries under forged permits.",
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "Collapsed at noon May 12, enabling Whitehall to seal strike-week convoy deaths behind industrial-stability orders."
+        }
+      ]
+    },
+    {
+      "id": "cross-notched-casing",
+      "title": "Cross-Notched .455 Casing",
+      "category": "clue",
+      "unlockChapter": 11,
+      "summary": "Spent revolver shell dropped in George Pike's crushed pocket, notched with Takeshi Fujimoto's distinctive Swiss #4 needle-file grip.",
+      "updates": [
+        {
+          "chapter": 26,
+          "summary": "Confirmed by Yuuki's dying confession beside Lock 4 and admitted into the unbroken Assize forensic chain."
+        }
+      ]
+    },
+    {
+      "id": "means-test-1931",
+      "title": "1931 Household Means Test",
+      "category": "term",
+      "unlockChapter": 15,
+      "summary": "Harsh November 1931 relief audit deducting shillings from unemployed households over relatives' bicycles or shared kitchen items."
+    },
+    {
+      "id": "midland-freehold-trust",
+      "title": "Midland Freehold & Distress Trust",
+      "category": "faction",
+      "unlockChapter": 15,
+      "summary": "Colmore Row shell trust managed by Aldous Merrick snapping up condemned Ladywood slums and mortgaged Hockley workshops ahead of clearances.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Served forged municipal sanitary closure seals bearing Yuuko Tachibana's nitric nick against elderly watchmaker Isaac Goldfarb."
+        }
+      ]
+    },
+    {
+      "id": "anonymous-twenty-pounds",
+      "title": "Plain Cream Twenty-Pound Envelope",
+      "category": "clue",
+      "unlockChapter": 15,
+      "summary": "Four crisp unsigned five-pound banknotes slid silently under Chambers Yard's third-floor oak door to save November 1931 agency rent."
+    },
+    {
+      "id": "women-attestation-1933",
+      "title": "1933 Women Police Attestation",
+      "category": "term",
+      "unlockChapter": 18,
+      "summary": "October 1933 Birmingham Watch Committee reform granting former police matrons full constable warrant numbers and arrest powers."
+    },
+    {
+      "id": "bingley-hall-rally",
+      "title": "1934 Bingley Hall BUF Rally",
+      "category": "term",
+      "unlockChapter": 19,
+      "summary": "January 21, 1934 British Union of Fascists rally guarded by 2,000 Blackshirt stewards privately subsidized by Hargrave clerks."
+    },
+    {
+      "id": "shadow-factories",
+      "title": "Air Ministry Shadow Factories",
+      "category": "term",
+      "unlockChapter": 22,
+      "summary": "Covert pre-war rearmament complex at Cofton Hackett featuring a 1,500-foot shed and deep sandstone tunnels running three-shift aero machining.",
+      "updates": [
+        {
+          "chapter": 27,
+          "summary": "Both Cofton Hackett and Castle Bromwich Shadow Factories purged as all Hargrave Lot AF-318 and AF-409 brackets are stamped GROUNDED by Air Ministry inspectors."
+        }
+      ]
+    },
+    {
+      "id": "lot-af-318-fracture",
+      "title": "Lot AF-318 & 4.3-Ton Fracture",
+      "category": "clue",
+      "unlockChapter": 22,
+      "summary": "Hargrave wing-mounting brackets cast from mixed scrap steel that snap violently at 4.3 tons instead of the 6.5-ton Spec S.65 minimum.",
+      "updates": [
+        {
+          "chapter": 25,
+          "summary": "Both fractured steel halves and four forged Air Ministry dies surrendered by Yuuko Tachibana at Steelhouse Lane."
+        }
+      ]
+    },
+    {
+      "id": "barnes-mask-slip",
+      "title": "Water-Marked AID Slip (L. Barnes)",
+      "category": "clue",
+      "unlockChapter": 23,
+      "summary": "Embossed Air Ministry inspection slip sewn with white darning thread inside missing engineer Leonard Barnes's khaki gas-mask strap."
+    },
+    {
+      "id": "munich-blackout-arp",
+      "title": "Munich Crisis & Wartime Blackout",
+      "category": "term",
+      "unlockChapter": 23,
+      "summary": "September 1938 war scare bringing park slit trenches and cardboard ARP gas-mask boxes across Birmingham.",
+      "updates": [
+        {
+          "chapter": 28,
+          "summary": "Culminates September 3, 1939 with Chamberlain's wireless broadcast, Birmingham's first air-raid siren, and full evening blackout."
+        }
+      ]
+    },
+    {
+      "id": "hargrave-eh-ledger",
+      "title": "Hargrave's 1921-1938 E.H. Ledger",
+      "category": "clue",
+      "unlockChapter": 24,
+      "summary": "Black leather bribery and alloy account book stolen by Yuuki from Hargrave's Edgbaston study safe during her midnight alarm decoy.",
+      "updates": [
+        {
+          "chapter": 26,
+          "summary": "Unlocked via Hargrave's Digbeth floor-box key handed to Sergeant Yuuri by dying Yuuki at Farmers Bridge Lock 4."
+        },
+        {
+          "chapter": 27,
+          "summary": "Authenticated line by line in open Assize court by Yuumi Tachibana, sealing convictions against Merrick, Harrow, and Hargrave."
+        }
+      ]
+    }
+  ]
+}
