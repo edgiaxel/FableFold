@@ -49,6 +49,10 @@ export async function upsertUserPreferences(
         reading_width: validated.readingWidth,
         reading_mode: validated.readingMode,
         page_style: validated.pageStyle,
+        auto_scroll_wpm: validated.autoScrollWpm,
+        auto_scroll_adaptive: validated.autoScrollAdaptive,
+        auto_open_summary: validated.autoOpenSummary,
+        auto_advance_chapter: validated.autoAdvanceChapter,
       },
       { onConflict: "user_id" },
     )

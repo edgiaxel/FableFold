@@ -26,6 +26,16 @@ const PUBLISHED_SUMMARIES = [
     expectedCount: 8,
   },
   {
+    slug: "the-hunger-game",
+    dir: "story-workspace/universes/the-hunger-game",
+    expectedCount: 22,
+  },
+  {
+    slug: "below-the-white-meridian",
+    dir: "story-workspace/universes/below-the-white-meridian",
+    expectedCount: 18,
+  },
+  {
     slug: "the-four-crowns",
     dir: "story-workspace/universes/the-four-crowns",
     expectedCount: 32,
@@ -89,7 +99,7 @@ describe("chapter summary parsing and formatting", () => {
 });
 
 describe("published chapter summaries corpus integrity", () => {
-  it("covers all 163 published chapters matching markdown manuscripts on disk", () => {
+  it("covers all 203 published chapters matching markdown manuscripts on disk", () => {
     let totalChapters = 0;
 
     for (const story of PUBLISHED_SUMMARIES) {
@@ -143,6 +153,6 @@ describe("published chapter summaries corpus integrity", () => {
       });
     }
 
-    expect(totalChapters).toBe(163);
+    expect(totalChapters).toBe(203);
   });
 });

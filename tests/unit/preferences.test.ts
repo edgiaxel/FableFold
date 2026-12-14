@@ -23,6 +23,10 @@ describe("reader preferences validation and CSS vars", () => {
       reading_width: "wide",
       reading_mode: "immersive",
       page_style: "book",
+      auto_scroll_wpm: 260,
+      auto_scroll_adaptive: false,
+      auto_open_summary: true,
+      auto_advance_chapter: false,
     });
 
     expect(parsed).toEqual({
@@ -36,7 +40,25 @@ describe("reader preferences validation and CSS vars", () => {
       readingWidth: "wide",
       readingMode: "immersive",
       pageStyle: "book",
+      autoScrollWpm: 260,
+      autoScrollAdaptive: false,
+      autoOpenSummary: true,
+      autoAdvanceChapter: false,
     });
+  });
+
+  it("clamps autoScrollWpm and falls back cleanly on invalid auto-scroll flags", () => {
+    const parsed = parseReaderPreferences({
+      auto_scroll_wpm: 999,
+      auto_scroll_adaptive: "yes",
+      auto_open_summary: null,
+      auto_advance_chapter: false,
+    });
+
+    expect(parsed.autoScrollWpm).toBe(420);
+    expect(parsed.autoScrollAdaptive).toBe(true);
+    expect(parsed.autoOpenSummary).toBe(true);
+    expect(parsed.autoAdvanceChapter).toBe(false);
   });
 
   it("maps validated preferences to CSS variables for the reader prose container", () => {
@@ -51,6 +73,10 @@ describe("reader preferences validation and CSS vars", () => {
       readingWidth: "narrow",
       readingMode: "classic",
       pageStyle: "scroll",
+      autoScrollWpm: 220,
+      autoScrollAdaptive: true,
+      autoOpenSummary: true,
+      autoAdvanceChapter: true,
     }) as Record<string, string>;
 
     expect(vars["--reader-font-size"]).toBe("20px");

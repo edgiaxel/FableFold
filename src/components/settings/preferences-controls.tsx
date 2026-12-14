@@ -5,6 +5,11 @@ import { BookOpenIcon, MoonIcon, PageIcon, SparklesIcon, SunIcon } from "@/compo
 import { Button } from "@/components/ui/button";
 import { useReaderPreferences } from "@/hooks/use-reader-preferences";
 import {
+  AUTO_SCROLL_WPM_MAX,
+  AUTO_SCROLL_WPM_MIN,
+  AUTO_SCROLL_WPM_STEP,
+} from "@/lib/reader/auto-scroll";
+import {
   FONT_SIZE_MAX,
   FONT_SIZE_MIN,
   LETTER_SPACING_MAX,
@@ -73,6 +78,7 @@ export function PreferencesControls() {
 
   const fontSizeId = useId();
   const letterSpacingId = useId();
+  const autoScrollWpmId = useId();
 
   return (
     <div className="space-y-6">
@@ -418,6 +424,128 @@ export function PreferencesControls() {
         </div>
         <p className="mt-2 text-xs text-[var(--text-muted)]">
           Scroll flows vertically. Book Pages shows one swipeable page on phone and a two-page book spread on desktop.
+        </p>
+      </section>
+
+      <section aria-label="Auto-scroll settings" className="space-y-4 border-t border-[var(--border-subtle)] pt-5">
+        <div>
+          <div className="flex items-center justify-between gap-2">
+            <label
+              htmlFor={autoScrollWpmId}
+              className="text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]"
+            >
+              Auto-scroll speed
+            </label>
+            <span className="text-sm font-medium tabular-nums text-[var(--text-primary)]">
+              {preferences.autoScrollWpm} WPM
+            </span>
+          </div>
+          <div className="mt-2.5 flex items-center gap-3">
+            <Button
+              variant="secondary"
+              size="compact"
+              aria-label="Decrease auto-scroll speed"
+              disabled={preferences.autoScrollWpm <= AUTO_SCROLL_WPM_MIN}
+              onClick={() =>
+                updatePreferences({
+                  autoScrollWpm: Math.max(
+                    AUTO_SCROLL_WPM_MIN,
+                    preferences.autoScrollWpm - AUTO_SCROLL_WPM_STEP,
+                  ),
+                })
+              }
+            >
+              -
+            </Button>
+            <input
+              id={autoScrollWpmId}
+              type="range"
+              min={AUTO_SCROLL_WPM_MIN}
+              max={AUTO_SCROLL_WPM_MAX}
+              step={10}
+              value={preferences.autoScrollWpm}
+              onChange={(event) =>
+                updatePreferences({ autoScrollWpm: Number(event.target.value) })
+              }
+              className="h-2 flex-1 accent-[var(--accent-solid)]"
+            />
+            <Button
+              variant="secondary"
+              size="compact"
+              aria-label="Increase auto-scroll speed"
+              disabled={preferences.autoScrollWpm >= AUTO_SCROLL_WPM_MAX}
+              onClick={() =>
+                updatePreferences({
+                  autoScrollWpm: Math.min(
+                    AUTO_SCROLL_WPM_MAX,
+                    preferences.autoScrollWpm + AUTO_SCROLL_WPM_STEP,
+                  ),
+                })
+              }
+            >
+              +
+            </Button>
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 gap-2 sm:grid-cols-3">
+          <button
+            type="button"
+            aria-pressed={preferences.autoScrollAdaptive}
+            onClick={() =>
+              updatePreferences({
+                autoScrollAdaptive: !preferences.autoScrollAdaptive,
+              })
+            }
+            className={cn(
+              "flex min-h-[44px] items-center justify-center rounded-md border px-3 py-2 text-xs font-medium transition-colors",
+              preferences.autoScrollAdaptive
+                ? "border-[var(--accent-solid)] bg-[var(--accent-solid)] text-[var(--accent-on-solid)]"
+                : "border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:bg-[var(--bg-page)]",
+            )}
+          >
+            Adaptive pace
+          </button>
+
+          <button
+            type="button"
+            aria-pressed={preferences.autoOpenSummary}
+            onClick={() =>
+              updatePreferences({
+                autoOpenSummary: !preferences.autoOpenSummary,
+              })
+            }
+            className={cn(
+              "flex min-h-[44px] items-center justify-center rounded-md border px-3 py-2 text-xs font-medium transition-colors",
+              preferences.autoOpenSummary
+                ? "border-[var(--accent-solid)] bg-[var(--accent-solid)] text-[var(--accent-on-solid)]"
+                : "border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:bg-[var(--bg-page)]",
+            )}
+          >
+            Auto-open summary
+          </button>
+
+          <button
+            type="button"
+            aria-pressed={preferences.autoAdvanceChapter}
+            onClick={() =>
+              updatePreferences({
+                autoAdvanceChapter: !preferences.autoAdvanceChapter,
+              })
+            }
+            className={cn(
+              "flex min-h-[44px] items-center justify-center rounded-md border px-3 py-2 text-xs font-medium transition-colors",
+              preferences.autoAdvanceChapter
+                ? "border-[var(--accent-solid)] bg-[var(--accent-solid)] text-[var(--accent-on-solid)]"
+                : "border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:bg-[var(--bg-page)]",
+            )}
+          >
+            Auto-next chapter
+          </button>
+        </div>
+
+        <p className="text-xs text-[var(--text-muted)]">
+          Adaptive pace slows for dialogue, breaks, and upward nudges. Hold touch or Space to pause momentarily; scrolling auto-pauses when you switch tabs.
         </p>
       </section>
 

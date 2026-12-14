@@ -206,3 +206,30 @@ export function BarChartIcon(props: IconProps) {
     </svg>
   );
 }
+
+export function PlayIcon(props: IconProps) {
+  return (
+    <svg {...baseProps(props)} fill="currentColor" stroke="none">
+      <polygon points="7 5 19 12 7 19 7 5" />
+    </svg>
+  );
+}
+
+export function PauseIcon(props: IconProps) {
+  return (
+    <svg {...baseProps(props)} fill="currentColor" stroke="none">
+      <rect x="6" y="5" width="4" height="14" rx="1" />
+      <rect x="14" y="5" width="4" height="14" rx="1" />
+    </svg>
+  );
+}
+
+export function AutoScrollIcon(props: IconProps) {
+  return (
+    <svg {...baseProps(props)}>
+      <path d="M12 4v11" />
+      <path d="M8 11l4 4 4-4" />
+      <line x1="5" y1="19" x2="19" y2="19" />
+    </svg>
+  );
+}

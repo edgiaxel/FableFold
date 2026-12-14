@@ -8,6 +8,8 @@ Use this template when preparing a complete, self-contained production prompt fo
 ---
 
 ```markdown
+yuu house
+
 # FABLEFOLD — CREATIVE STORY DEVELOPMENT & GREG PRODUCTION PROMPT GENERATOR
 
 ## ROLE

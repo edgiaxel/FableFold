@@ -9,6 +9,10 @@ import type {
   TextAlignChoice,
   ThemeMode,
 } from "@/lib/types/database";
+import {
+  AUTO_SCROLL_WPM_DEFAULT,
+  clampAutoScrollWpm,
+} from "@/lib/reader/auto-scroll";
 
 export interface ReaderPreferences {
   theme: ThemeMode;
@@ -21,6 +25,10 @@ export interface ReaderPreferences {
   readingWidth: ReadingWidthChoice;
   readingMode: ReadingModeChoice;
   pageStyle: PageStyleChoice;
+  autoScrollWpm: number;
+  autoScrollAdaptive: boolean;
+  autoOpenSummary: boolean;
+  autoAdvanceChapter: boolean;
 }
 
 export const PREFERENCES_STORAGE_KEY = "fablefold:preferences";
@@ -41,6 +49,10 @@ export const DEFAULT_READER_PREFERENCES: ReaderPreferences = {
   readingWidth: "normal",
   readingMode: "classic",
   pageStyle: "scroll",
+  autoScrollWpm: AUTO_SCROLL_WPM_DEFAULT,
+  autoScrollAdaptive: true,
+  autoOpenSummary: true,
+  autoAdvanceChapter: true,
 };
 
 export const FONT_FAMILY_MAP: Record<FontFamilyChoice, string> = {
@@ -83,6 +95,10 @@ const VALID_MODES = new Set<ReadingModeChoice>(["classic", "immersive"]);
 const VALID_PAGE_STYLES = new Set<PageStyleChoice>(["scroll", "book"]);
 const VALID_WIDTHS = new Set<ReadingWidthChoice>(READING_WIDTH_ORDER);
 
+function parseBoolean(value: unknown, fallback: boolean): boolean {
+  return typeof value === "boolean" ? value : fallback;
+}
+
 function clampNumber(value: unknown, min: number, max: number, fallback: number): number {
   const n = typeof value === "number" ? value : Number(value);
   if (!Number.isFinite(n)) {
@@ -106,6 +122,10 @@ export function parseReaderPreferences(input: unknown): ReaderPreferences {
   const readingWidthCandidate = (raw.readingWidth ?? raw.reading_width) as ReadingWidthChoice;
   const readingModeCandidate = (raw.readingMode ?? raw.reading_mode) as ReadingModeChoice;
   const pageStyleCandidate = (raw.pageStyle ?? raw.page_style) as PageStyleChoice;
+  const autoScrollWpmCandidate = raw.autoScrollWpm ?? raw.auto_scroll_wpm;
+  const autoScrollAdaptiveCandidate = raw.autoScrollAdaptive ?? raw.auto_scroll_adaptive;
+  const autoOpenSummaryCandidate = raw.autoOpenSummary ?? raw.auto_open_summary;
+  const autoAdvanceChapterCandidate = raw.autoAdvanceChapter ?? raw.auto_advance_chapter;
   const themeCandidate = raw.theme as ThemeMode;
 
   const roundedLetterSpacing =
@@ -150,6 +170,22 @@ export function parseReaderPreferences(input: unknown): ReaderPreferences {
     pageStyle: VALID_PAGE_STYLES.has(pageStyleCandidate)
       ? pageStyleCandidate
       : DEFAULT_READER_PREFERENCES.pageStyle,
+    autoScrollWpm: clampAutoScrollWpm(
+      autoScrollWpmCandidate,
+      DEFAULT_READER_PREFERENCES.autoScrollWpm,
+    ),
+    autoScrollAdaptive: parseBoolean(
+      autoScrollAdaptiveCandidate,
+      DEFAULT_READER_PREFERENCES.autoScrollAdaptive,
+    ),
+    autoOpenSummary: parseBoolean(
+      autoOpenSummaryCandidate,
+      DEFAULT_READER_PREFERENCES.autoOpenSummary,
+    ),
+    autoAdvanceChapter: parseBoolean(
+      autoAdvanceChapterCandidate,
+      DEFAULT_READER_PREFERENCES.autoAdvanceChapter,
+    ),
   };
 }
 
@@ -176,6 +212,10 @@ export function arePreferencesEqual(a: ReaderPreferences, b: ReaderPreferences):
     a.textAlign === b.textAlign &&
     a.readingWidth === b.readingWidth &&
     a.readingMode === b.readingMode &&
-    a.pageStyle === b.pageStyle
+    a.pageStyle === b.pageStyle &&
+    a.autoScrollWpm === b.autoScrollWpm &&
+    a.autoScrollAdaptive === b.autoScrollAdaptive &&
+    a.autoOpenSummary === b.autoOpenSummary &&
+    a.autoAdvanceChapter === b.autoAdvanceChapter
   );
 }

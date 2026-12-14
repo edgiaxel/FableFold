@@ -174,6 +174,10 @@ export type Database = {
       };
       reader_preferences: {
         Row: {
+          auto_advance_chapter: boolean;
+          auto_open_summary: boolean;
+          auto_scroll_adaptive: boolean;
+          auto_scroll_wpm: number;
           font_family: string;
           font_size: number;
           font_weight: string;
@@ -189,6 +193,10 @@ export type Database = {
         };
         ComputedFields: never;
         Insert: {
+          auto_advance_chapter?: boolean;
+          auto_open_summary?: boolean;
+          auto_scroll_adaptive?: boolean;
+          auto_scroll_wpm?: number;
           font_family?: string;
           font_size?: number;
           font_weight?: string;
@@ -203,6 +211,10 @@ export type Database = {
           user_id: string;
         };
         Update: {
+          auto_advance_chapter?: boolean;
+          auto_open_summary?: boolean;
+          auto_scroll_adaptive?: boolean;
+          auto_scroll_wpm?: number;
           font_family?: string;
           font_size?: number;
           font_weight?: string;

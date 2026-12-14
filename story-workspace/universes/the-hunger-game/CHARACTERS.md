@@ -1,0 +1,18 @@
+# Characters: The Twelve Contestants (AU Survival Adaptation)
+
+All twelve contestants belong to the Yuu Household canon pack (`she/her` strictly enforced for all twelve, including Kurose Yuusei), adapted cleanly into an independent 48-hour urban survival AU with zero Axel characters and zero L.A.N.G.L.E.Y. participation.
+
+| # | Name & Legal Surname | Nickname | Age / Height | Drop Sector | Survival Temperament & Style | Starting Clothes |
+|---|---|---|---|---|---|---|
+| 01 | **Kanzaki Yuuna** | Nana-chan | 21 / 175 cm | Pier 4 Crane Yard | Blunt frontline protector; strong with shotguns, crowbars, and mechanical jury-rigging; impatient with stealth and mind games. | Dark utility jacket, grey T-shirt, cargo jeans, work boots |
+| 02 | **Fujimoto Yuuri** | Riri-chan | 20 / 162 cm | Sunmall Pharmacy | Quiet observer and medical caretaker; avoids early fights, tracks details others miss, shows fierce bravery under cornered stress. | Oversized cream knit cardigan, pleated skirt over leggings, sneakers |
+| 03 | **Kanzaki Yuuka** | Kaa-chan | 20 / 168 cm | North Metro Concourse | Calm command strategist; attempts to organize survival rules and rescues, hides fatigue until forced into brutal choices. | Navy tailored coat, white button shirt, dark slacks, low-heel boots |
+| 04 | **Fujimoto Yuuki** | Kii-chan | 19 / 158 cm | Midorigaoka Roof | Deadpan efficiency thinker; studies patrol timings, picks patient sniper angles, conserves energy until pushed awake for loved ones. | Oversized charcoal hoodie, dark joggers, slip-on canvas shoes |
+| 05 | **Minase Yuura** | Rara-chan | 20 / 155 cm | Botanical West Overpass | High-speed flanker and warm optimist; scavenges fast, boosts morale, takes fierce protective risks for Yuume. | Bright mustard windbreaker, athletic shorts over tights, running shoes |
+| 06 | **Tachibana Yuumi** | Mii-chan | 20 / 170 cm | West Office Lobby | Icy perfectionist; demands clean angles, orderly gear, and sharp SMG accuracy; refuses to break poise even when bloodied. | Tailored beige trench over dark turtleneck, slim trousers, leather boots |
+| 07 | **Kurose Yuusei** | Sei-chan | 21 / 160 cm | North Rail Freight Yard | Relentless courier and workaholic (`she/her`); runs tireless reconnaissance routes, trades fast deadpan jokes, shields Yuuki and Yuusha. | Black track jacket, dark utility trousers, worn running shoes |
+| 08 | **Tachibana Yuuko** | Ko-chan | 21 / 165 cm | Mercy Hospital Wing | Analytical systems mind; decodes turret angles, maps schematics, diagnoses threats; shaken when human betrayal ignores logic. | Olive utility shirt over white tee, dark chinos, walking shoes |
+| 09 | **Minase Yuume** | Me-chan | 18 / 160 cm | Storm Conduit Steps | Resourceful night-watch scavenger; guards supplies, crafts wire alarms, puts on tough swagger while hiding fierce devotion. | Burgundy bomber jacket, dark jeans, heavy scuffed steel-toe boots |
+| 10 | **Kurose Yuusha** | Sasha-chan | 20 / 174 cm | Power & Foundry Catwalk | Physically powerful; struggles through forced alcohol withdrawal at first, then locks into terrifying sober clarity under crisis. | Torn flannel over black graphic tee, dark denim, combat boots |
+| 11 | **Shiraishi Yuurei** | Rei-chan | 21 / 167 cm | Tower 9 Scaffolding | Psychological tactician; leverages sisters' habits, debts, and fears from the shadows; vulnerable when unprecedented chaos breaks patterns. | Dark burgundy long coat, blouse, pleated midi skirt, ankle boots |
+| 12 | **Shiraishi Yuunagi** | Nagi-chan | 19 / 164 cm | Botanical Conservatory | Warm botanical peacekeeper who refuses manipulative mind games; turns into the ice-calm "Silent Berserker" when cruelty crosses her line. | Sage green overshirt, soft cotton tee, wide-leg linen pants, trail shoes |

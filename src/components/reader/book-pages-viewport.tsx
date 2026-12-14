@@ -22,13 +22,24 @@ import {
   findScreenForColumn,
   type BookPageLayout,
 } from "@/lib/reader/book-pagination";
+import { countBlockWords } from "@/lib/reader/auto-scroll";
 import type { SceneEffect, SceneMood } from "@/lib/reader/immersive";
 import { clamp01, type ReadingPosition } from "@/lib/reader/position";
 import { preferencesToCssVars, type ReaderPreferences } from "@/lib/reader/preferences";
 import type { ParsedChapterSummary } from "@/lib/reader/summary";
 
+export interface BookScreenInfo {
+  currentScreen: number;
+  totalScreens: number;
+  isLastScreen: boolean;
+  estimatedWordsOnScreen: number;
+}
+
 export interface BookPagesHandle {
   jumpToBlock: (blockIndex: number, offset: number) => void;
+  nextScreen: () => boolean;
+  prevScreen: () => boolean;
+  getScreenInfo: () => BookScreenInfo;
 }
 
 interface BookPagesViewportProps {
@@ -57,6 +68,7 @@ interface BookPagesViewportProps {
   onTriggerEffect: (effect: SceneEffect) => void;
   onPreviousChapterClick: () => void;
   onNextChapterClick: () => void;
+  onManualScreenTurn?: (direction: "next" | "prev") => void;
 }
 
 export function BookPagesViewport({
@@ -81,6 +93,7 @@ export function BookPagesViewport({
   onTriggerEffect,
   onPreviousChapterClick,
   onNextChapterClick,
+  onManualScreenTurn,
 }: BookPagesViewportProps) {
   const frameRef = useRef<HTMLDivElement>(null);
   const columnsRef = useRef<HTMLDivElement>(null);
@@ -258,15 +271,43 @@ export function BookPagesViewport({
   );
 
   const goToScreen = useCallback(
-    (nextScreen: number) => {
+    (nextScreen: number, source: "manual" | "auto" = "manual") => {
       const clamped = Math.max(0, Math.min(totalScreens - 1, nextScreen));
+      if (source === "manual" && clamped !== safeScreen) {
+        onManualScreenTurn?.(clamped > safeScreen ? "next" : "prev");
+      }
       setCurrentScreen(clamped);
       const pos = capturePagePosition(clamped, totalScreens);
       anchorRef.current = pos;
       onPositionChange(pos);
     },
-    [capturePagePosition, onPositionChange, totalScreens],
+    [capturePagePosition, onManualScreenTurn, onPositionChange, safeScreen, totalScreens],
   );
+
+  const estimateVisibleWords = useCallback((): number => {
+    const columnsEl = columnsRef.current;
+    if (!columnsEl || blocks.length === 0) {
+      return 160;
+    }
+    const columnsRect = columnsEl.getBoundingClientRect();
+    const visibleStartPx = safeScreen * layout.screenStride - 4;
+    const visibleEndPx =
+      safeScreen * layout.screenStride + layout.screenStride - layout.columnGap + 4;
+    const blockEls = columnsEl.querySelectorAll<HTMLElement>("[data-block-index]");
+    let words = 0;
+    for (const el of blockEls) {
+      const rect = el.getBoundingClientRect();
+      const relLeft = rect.left - columnsRect.left;
+      const relRight = rect.right - columnsRect.left;
+      if (relRight >= visibleStartPx && relLeft <= visibleEndPx) {
+        const idx = Number(el.dataset.blockIndex ?? "-1");
+        if (Number.isFinite(idx) && idx >= 0 && idx < blocks.length) {
+          words += countBlockWords(blocks[idx]);
+        }
+      }
+    }
+    return words > 0 ? words : Math.max(60, Math.round(blocks.length * 25 / Math.max(1, totalScreens)));
+  }, [blocks, layout.columnGap, layout.screenStride, safeScreen, totalScreens]);
 
   useImperativeHandle(
     viewportHandleRef,
@@ -280,8 +321,30 @@ export function BookPagesViewport({
         anchorRef.current = target;
         measureAndSyncAnchor(target);
       },
+      nextScreen() {
+        if (safeScreen >= totalScreens - 1) {
+          return false;
+        }
+        goToScreen(safeScreen + 1, "auto");
+        return true;
+      },
+      prevScreen() {
+        if (safeScreen <= 0) {
+          return false;
+        }
+        goToScreen(safeScreen - 1, "auto");
+        return true;
+      },
+      getScreenInfo() {
+        return {
+          currentScreen: safeScreen,
+          totalScreens,
+          isLastScreen: safeScreen >= totalScreens - 1,
+          estimatedWordsOnScreen: estimateVisibleWords(),
+        };
+      },
     }),
-    [measureAndSyncAnchor],
+    [estimateVisibleWords, goToScreen, measureAndSyncAnchor, safeScreen, totalScreens],
   );
 
   useEffect(() => {

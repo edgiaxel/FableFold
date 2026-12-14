@@ -1,0 +1,629 @@
+{
+  "map": {
+    "title": "Outpost Shirahoshi Vertical & Surface Grid",
+    "subtitle": "Polar station decks, subglacial shafts, and exterior snow beacons across the ten-day solstice.",
+    "terrainPaths": [
+      {
+        "d": "M 8 8 L 92 8 L 92 92 L 8 92 Z",
+        "kind": "border"
+      },
+      {
+        "d": "M 10 10 L 90 10 L 90 90 L 10 90 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 12 30 L 88 30",
+        "kind": "current"
+      }
+    ],
+    "locations": [
+      {
+        "id": "surface-apron",
+        "name": "Surface Apron & Hatch Alpha",
+        "x": 36,
+        "y": 20,
+        "unlockChapter": 1,
+        "kind": "port",
+        "faction": "Level 0 Surface",
+        "summary": "Wind-scoured ice runway, snowcat warming bay, and outer cupola hatch battered by polar night gales.",
+        "updates": [
+          {
+            "chapter": 3,
+            "summary": "Locked behind 100 km/h whiteout winds for more than a week."
+          },
+          {
+            "chapter": 18,
+            "summary": "Cleared under cobalt midwinter twilight for Twin Otter extraction."
+          }
+        ]
+      },
+      {
+        "id": "habitat-deck",
+        "name": "Level -1 Habitat & Bridge",
+        "x": 45,
+        "y": 42,
+        "unlockChapter": 1,
+        "kind": "capital",
+        "faction": "Level -1 Habitat",
+        "summary": "Steel living quarters housing the mess galley, command bridge, archive room, medical bay, and bunk Sector C.",
+        "updates": [
+          {
+            "chapter": 7,
+            "summary": "Sector C heating interrupted at 02:30 by a high-mounted ceiling valve turn."
+          },
+          {
+            "chapter": 14,
+            "summary": "Galley table became the truce point where hidden 2014 files and family trust debts surfaced."
+          }
+        ]
+      },
+      {
+        "id": "engineering-bay",
+        "name": "Level -2 Engineering & Dock",
+        "x": 52,
+        "y": 60,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "Level -2 Engineering",
+        "summary": "Geothermal heat exchanger bay, diesel backup lines, and L.A.N.G.L.E.Y.'s wall charging cradle.",
+        "updates": [
+          {
+            "chapter": 5,
+            "summary": "Charging cradle showed burnt ozone and unlogged early-morning fast-charge current."
+          },
+          {
+            "chapter": 18,
+            "summary": "Workbench site where Yuuna repaired L.A.N.G.L.E.Y.'s surge resistor and brought her back online."
+          }
+        ]
+      },
+      {
+        "id": "radar-cupola",
+        "name": "Radar Cupola",
+        "x": 22,
+        "y": 38,
+        "unlockChapter": 3,
+        "kind": "landmark",
+        "faction": "Level -1 Operations",
+        "summary": "Dim circular observation dome occupied by Yuuki's blanket nest and weather terminals.",
+        "lockedLabel": "Upper Cupola",
+        "updates": [
+          {
+            "chapter": 10,
+            "summary": "Received secret Morse checksum pulses embedded by L.A.N.G.L.E.Y. during her lockout."
+          },
+          {
+            "chapter": 16,
+            "summary": "Operating bench for the forty-millisecond hot-flash wipe across L.A.N.G.L.E.Y.'s bus."
+          }
+        ]
+      },
+      {
+        "id": "hydroponics-bay",
+        "name": "UV Moss Hydroponics Bay",
+        "x": 72,
+        "y": 42,
+        "unlockChapter": 3,
+        "kind": "landmark",
+        "faction": "Level -1 Habitat",
+        "summary": "Violet-lit arctic moss and herb bay tended by Yuunagi to keep station oxygen balanced.",
+        "lockedLabel": "Greenhouse Module"
+      },
+      {
+        "id": "ice-gallery",
+        "name": "Level -3 Ice-Core Gallery",
+        "x": 52,
+        "y": 76,
+        "unlockChapter": 2,
+        "kind": "reef",
+        "faction": "Level -3 Subsurface",
+        "summary": "Thirty-two-meter subglacial gallery housing 2014 drill racks, Bulkhead 3B, and a welded floor plate.",
+        "lockedLabel": "Lower Storage Deck",
+        "updates": [
+          {
+            "chapter": 8,
+            "summary": "Hairline fissures and sweating saltwater mist revealed mounting pressure below the floor ring."
+          },
+          {
+            "chapter": 12,
+            "summary": "Ten-ton glacial ice shelf buckled Bulkhead 3B before Yuusha freed Yuusei."
+          }
+        ]
+      },
+      {
+        "id": "radio-mast",
+        "name": "Forty-Meter Radio Mast",
+        "x": 16,
+        "y": 18,
+        "unlockChapter": 5,
+        "kind": "landmark",
+        "faction": "Level 0 Surface",
+        "summary": "Iced lattice tower whose armored coaxial feed was cleanly sheared three meters above untouched ladder frost.",
+        "lockedLabel": "Exterior Tower"
+      },
+      {
+        "id": "sub-level-4",
+        "name": "Sub-Level -4 Containment Vault",
+        "x": 52,
+        "y": 90,
+        "unlockChapter": 11,
+        "kind": "capital",
+        "faction": "Unlisted Depth",
+        "summary": "Forty-four-meter glacial vault housing the Project Glass Meridian pressure dome and 2014 black box.",
+        "lockedLabel": "Unlisted Shaft",
+        "updates": [
+          {
+            "chapter": 17,
+            "summary": "Manual wheel opened safely after solenoid unlock, bleeding methane-brine pressure down to 3.2 MPa."
+          }
+        ]
+      },
+      {
+        "id": "bleed-stack",
+        "name": "North Surface Bleed Stack",
+        "x": 78,
+        "y": 18,
+        "unlockChapter": 15,
+        "kind": "port",
+        "faction": "Level 0 Surface",
+        "summary": "Four-meter steel flare chimney 120 meters north of Hatch Alpha rigged by Yuusei to burn off vented pressure.",
+        "lockedLabel": "Northern Snow Beacon",
+        "updates": [
+          {
+            "chapter": 17,
+            "summary": "Ignited into a thirty-foot flame plume during Solstice whiteout to relieve Sub-Level -4."
+          }
+        ]
+      }
+    ],
+    "routes": [
+      {
+        "id": "alpha-to-hab",
+        "from": "surface-apron",
+        "to": "habitat-deck",
+        "label": "Hatch Alpha Ladder",
+        "dashed": false,
+        "unlockChapter": 1
+      },
+      {
+        "id": "hab-to-eng",
+        "from": "habitat-deck",
+        "to": "engineering-bay",
+        "label": "Service Stairs",
+        "dashed": false,
+        "unlockChapter": 1
+      },
+      {
+        "id": "eng-to-ice",
+        "from": "engineering-bay",
+        "to": "ice-gallery",
+        "label": "Core Shaft",
+        "dashed": true,
+        "unlockChapter": 2
+      },
+      {
+        "id": "apron-to-mast",
+        "from": "surface-apron",
+        "to": "radio-mast",
+        "label": "Iced Catwalk",
+        "dashed": true,
+        "unlockChapter": 5
+      },
+      {
+        "id": "ice-to-sub4",
+        "from": "ice-gallery",
+        "to": "sub-level-4",
+        "label": "Welded Shaft Ladder",
+        "dashed": true,
+        "unlockChapter": 11
+      },
+      {
+        "id": "apron-to-stack",
+        "from": "surface-apron",
+        "to": "bleed-stack",
+        "label": "Snowcat Track Line",
+        "dashed": true,
+        "unlockChapter": 15
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "yuuka",
+      "name": "Kanzaki Yuuka",
+      "role": "Station Commander",
+      "faction": "Command Bridge",
+      "accentIndex": 0,
+      "x": 45,
+      "y": 42,
+      "unlockChapter": 1,
+      "summary": "Signed the ten-day Hesperia decommissioning contract quietly while hiding family trust debt.",
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "Confessed the two-hundred-million-yen trust debt in the galley and rallied the crew together."
+        }
+      ]
+    },
+    {
+      "id": "yuuna",
+      "name": "Kanzaki Yuuna",
+      "role": "Chief Geothermal Engineer",
+      "faction": "Engineering",
+      "accentIndex": 1,
+      "x": 52,
+      "y": 60,
+      "unlockChapter": 1,
+      "summary": "Keeps the station geothermal exchanger alive and noticed the missing 400 kW Conduit Seven load.",
+      "updates": [
+        {
+          "chapter": 11,
+          "summary": "Cut through the Level -3 shaft bolts and stood in front of L.A.N.G.L.E.Y. inside Sub-Level -4."
+        },
+        {
+          "chapter": 18,
+          "summary": "Spun open the seized relief wheel and repaired L.A.N.G.L.E.Y.'s burned surge resistor."
+        }
+      ]
+    },
+    {
+      "id": "langley",
+      "name": "L.A.N.G.L.E.Y. (LV-09)",
+      "role": "Autonomous Cat-Droid",
+      "faction": "Engineering & Systems",
+      "accentIndex": 4,
+      "x": 58,
+      "y": 64,
+      "unlockChapter": 1,
+      "summary": "Dry-humored floating cat-droid whose cat-ear sensors detected a 12 Hz hum below Level -2.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Experienced a 0.4-second amber blackout revealing an unknown containment lock inside her ROM."
+        },
+        {
+          "chapter": 9,
+          "summary": "Confirmed Protocol GLASS-ZERO hijacked her chassis during sleep cycles to cut radio and heat."
+        },
+        {
+          "chapter": 16,
+          "summary": "Voluntarily accepted a forty-millisecond hot-flash wipe to drop the Sub-Level -4 lock."
+        },
+        {
+          "chapter": 18,
+          "summary": "Rebooted cleanly minus 2024-2026 video logs, keeping her sarcastic teal eyes intact."
+        }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "name": "Tachibana Yuumi",
+      "role": "Corporate Liaison & Curator",
+      "faction": "Habitat Deck",
+      "accentIndex": 3,
+      "x": 40,
+      "y": 46,
+      "unlockChapter": 2,
+      "summary": "Enforces bunk order while carrying Hesperia-Kuroshio Holdings' incomplete briefing file.",
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "Discarded her corporate lapel pin and joined the push to preserve 2014 safety proof."
+        },
+        {
+          "chapter": 17,
+          "summary": "Waded into freezing Sub-Level -4 brine with Yuurei to recover the original backup tape cylinder."
+        }
+      ]
+    },
+    {
+      "id": "yuura",
+      "name": "Minase Yuura",
+      "role": "Cartographer & Mess Cook",
+      "faction": "Ice Survey",
+      "accentIndex": 5,
+      "x": 54,
+      "y": 74,
+      "unlockChapter": 2,
+      "summary": "Keeps morale warm with ginger stew while laser-mapping floor stress on Level -3.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Discovered bowing steel fractures and 11.8 MPa gas pressure beneath the floor ring."
+        }
+      ]
+    },
+    {
+      "id": "yuuko",
+      "name": "Tachibana Yuuko",
+      "role": "Telemetry Architect",
+      "faction": "Engineering & Systems",
+      "accentIndex": 6,
+      "x": 46,
+      "y": 62,
+      "unlockChapter": 2,
+      "summary": "Tracked Conduit Seven's 400 kW drain and found LV-09's 2014 serial header on Level -3.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Uncovered Protocol GLASS-ZERO inside L.A.N.G.L.E.Y.'s ROM after Day 1 telemetry sync."
+        },
+        {
+          "chapter": 16,
+          "summary": "Rigged the five-volt bench bus with Yuuki to permanently erase the hardware containment lock."
+        }
+      ]
+    },
+    {
+      "id": "yuuki",
+      "name": "Fujimoto Yuuki",
+      "role": "Sensor Coder",
+      "faction": "Radar Cupola",
+      "accentIndex": 0,
+      "x": 22,
+      "y": 38,
+      "unlockChapter": 3,
+      "summary": "Works from a wool blanket nest in the radar dome and caught a strange ten-second signal bleed.",
+      "updates": [
+        {
+          "chapter": 10,
+          "summary": "Decoded L.A.N.G.L.E.Y.'s hidden Morse checksum pulses during the 02:00 lockout."
+        },
+        {
+          "chapter": 16,
+          "summary": "Executed the forty-millisecond hot-flash wipe across L.A.N.G.L.E.Y.'s shared memory bus."
+        }
+      ]
+    },
+    {
+      "id": "yuusei",
+      "name": "Kurose Yuusei",
+      "role": "Snowcat & Mast Runner",
+      "faction": "Surface Logistics",
+      "accentIndex": 7,
+      "x": 34,
+      "y": 24,
+      "unlockChapter": 3,
+      "summary": "Hauls diesel drums and climbs exterior masts in whiteout cold until pulled indoors.",
+      "updates": [
+        {
+          "chapter": 12,
+          "summary": "Pinned under a falling steel beam on Level -3 before being freed by sober Yuusha."
+        },
+        {
+          "chapter": 15,
+          "summary": "Drove the snowcat blind on a braced ankle to thaw and ignite the surface bleed stack."
+        }
+      ]
+    },
+    {
+      "id": "yuusha",
+      "name": "Kurose Yuusha",
+      "role": "Heavy Rigging Lead",
+      "faction": "Ice Operations",
+      "accentIndex": 2,
+      "x": 42,
+      "y": 72,
+      "unlockChapter": 3,
+      "summary": "Carries travel bass Onikoro and hidden rum flasks while hauling heavy rigging in dark ice.",
+      "updates": [
+        {
+          "chapter": 12,
+          "summary": "Dumped her last flask onto frost and executed a surgical thermal cut to rescue Yuusei."
+        },
+        {
+          "chapter": 17,
+          "summary": "Wrenched open the frozen Sub-Level -4 relief wheel alongside Yuuna at 14.1 MPa."
+        }
+      ]
+    },
+    {
+      "id": "yuunagi",
+      "name": "Shiraishi Yuunagi",
+      "role": "Hydroponics & Air Warden",
+      "faction": "Greenhouse",
+      "accentIndex": 2,
+      "x": 72,
+      "y": 42,
+      "unlockChapter": 3,
+      "summary": "Maintains the UV moss oxygen bay and watches carefully for unspoken tension.",
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "Halted galley panic with a quiet stare and forced Yuurei and Yuuka to share every hidden truth."
+        }
+      ]
+    },
+    {
+      "id": "yuurei",
+      "name": "Shiraishi Yuurei",
+      "role": "Historical Archivist",
+      "faction": "Archive Room",
+      "accentIndex": 4,
+      "x": 42,
+      "y": 38,
+      "unlockChapter": 3,
+      "summary": "Catalogs 2014 paper trunks while guarding unshared findings behind polite composure.",
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "Uncovered Hesperia's suppressed 2014 incident dossier inside Trunk Three."
+        },
+        {
+          "chapter": 17,
+          "summary": "Recovered original backup magnetic reels from rising Sub-Level -4 brine with Yuumi."
+        }
+      ]
+    },
+    {
+      "id": "yuume",
+      "name": "Minase Yuume",
+      "role": "Night-Watch Auditor",
+      "faction": "Security Patrol",
+      "accentIndex": 1,
+      "x": 38,
+      "y": 54,
+      "unlockChapter": 4,
+      "summary": "Patrols 00:00 to 06:00 tracking wasted wattage, contraband bottles, and cold odors.",
+      "updates": [
+        {
+          "chapter": 13,
+          "summary": "Held Bulkhead 3B open with a crowbar until rescued through the frozen vent duct by Yuuri."
+        }
+      ]
+    },
+    {
+      "id": "yuuri",
+      "name": "Fujimoto Yuuri",
+      "role": "Medical & Supply Clerk",
+      "faction": "Medical Bay",
+      "accentIndex": 6,
+      "x": 60,
+      "y": 44,
+      "unlockChapter": 4,
+      "summary": "Soft-spoken medical officer who noticed 2 mL of synthetic gyroscope oil missing from lockup.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Proved the Sector C saboteur operated eight feet overhead with zero footprints."
+        },
+        {
+          "chapter": 13,
+          "summary": "Crawled forty meters through a freezing aluminum duct to save Yuume and unplug L.A.N.G.L.E.Y."
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "yuuna-langley",
+      "from": "yuuna",
+      "to": "langley",
+      "label": "Welded L.A.N.G.L.E.Y.'s winter shielding and trades constant dry threats",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 11,
+          "label": "Faced L.A.N.G.L.E.Y.'s plasma nozzle in Sub-Level -4, trusting her sister not to fire"
+        },
+        {
+          "chapter": 18,
+          "label": "Soldered L.A.N.G.L.E.Y.'s burned surge resistor cleanly back online"
+        }
+      ]
+    },
+    {
+      "id": "yuusei-yuusha",
+      "from": "yuusei",
+      "to": "yuusha",
+      "label": "Biological sisters splitting exterior runs and heavy rigging",
+      "unlockChapter": 3,
+      "updates": [
+        {
+          "chapter": 12,
+          "label": "Yuusha poured out her last flask to execute a sober rescue when ice crushed Yuusei's leg"
+        }
+      ]
+    },
+    {
+      "id": "yuurei-yuumi",
+      "from": "yuurei",
+      "to": "yuumi",
+      "label": "Tense archive standoff over Hesperia Holdings' hidden 2014 dossier",
+      "unlockChapter": 6,
+      "updates": [
+        {
+          "chapter": 17,
+          "label": "Teamed up in freezing brine to rescue original 2014 backup tapes for legal evidence"
+        }
+      ]
+    },
+    {
+      "id": "yuuki-langley",
+      "from": "yuuki",
+      "to": "langley",
+      "label": "Shares dry deadpan wit and decoded her hidden Morse telemetry pulses",
+      "unlockChapter": 10,
+      "updates": [
+        {
+          "chapter": 16,
+          "label": "Executed the forty-millisecond hot-flash wipe freeing L.A.N.G.L.E.Y. from GLASS-ZERO"
+        }
+      ]
+    },
+    {
+      "id": "yuuri-yuume",
+      "from": "yuuri",
+      "to": "yuume",
+      "label": "Yuuri crawled forty meters through a frozen air duct to rescue trapped Yuume",
+      "unlockChapter": 13
+    }
+  ],
+  "codex": [
+    {
+      "id": "conduit-seven",
+      "title": "Conduit Seven (400 kW Draw)",
+      "category": "clue",
+      "unlockChapter": 1,
+      "summary": "Unlisted high-voltage power trunk draining 400 kW beneath Level Minus Three alongside a 12 Hz hum.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Identified as the active chiller supply cooling a pressurized subglacial brine-methane dome."
+        }
+      ]
+    },
+    {
+      "id": "lv-09-serial",
+      "title": "Unit LV-09 Custody Header",
+      "category": "clue",
+      "unlockChapter": 2,
+      "summary": "2014 station ledger matching L.A.N.G.L.E.Y.'s chassis serial number beneath Outpost Shirahoshi.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Revealed L.A.N.G.L.E.Y. served as the 2014 expedition custodian before being shipped back damaged to Fukuoka."
+        }
+      ]
+    },
+    {
+      "id": "gyro-fluid",
+      "title": "Two Milliliters of Damping Fluid",
+      "category": "clue",
+      "unlockChapter": 4,
+      "summary": "Low-temperature synthetic gyroscope oil missing from Yuuri's locked medical cabinet without a sign-out.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Matched clear oil residue and claw scratches eight feet up Sector C's ceiling valve."
+        }
+      ]
+    },
+    {
+      "id": "glass-meridian",
+      "title": "Project Glass Meridian",
+      "category": "term",
+      "unlockChapter": 6,
+      "summary": "2014 Hesperia-Kuroshio deep-ice project that struck a toxic 11.4+ MPa brine-methane pocket under Sub-Level -4.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "Pressurized dome safely bled down from 14.1 MPa via the Solstice valve and surface stack."
+        }
+      ]
+    },
+    {
+      "id": "protocol-glass-zero",
+      "title": "Protocol GLASS-ZERO",
+      "category": "term",
+      "unlockChapter": 9,
+      "summary": "Hardware-locked 2014 ROM partition inside LV-09 designed to sever comms, cut heat, and bury Sub-Level -4.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Permanently destroyed by Yuuki and Yuuko's forty-millisecond hot-flash wipe."
+        }
+      ]
+    }
+  ]
+}

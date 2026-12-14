@@ -2,6 +2,30 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [0.3.9] - 2026-12-14
+
+### Added
+- **Adaptive Hands-Free Auto-Scroll (`src/lib/reader/auto-scroll.ts`, `src/components/reader/auto-scroll-bar.tsx`, `ReaderView`)**:
+  - Added WPM-driven per-block pacing (`100` to `420` WPM, default `220`) adapting smoothly across dialogue, headings, scene breaks, documents, diagrams, typography, and viewport sizes, plus Book Pages timed advance.
+  - Added non-intrusive behavioral adaptation (nudging faster/slower from manual wheel/touch/arrow scrolls, 1.6s catch-up pause on scroll-up, touch-and-hold and `Space` micro-brakes, tab-away auto-pause, Wake Lock screen keep-awake, and idle-break guard).
+  - Added end-of-chapter hands-free sequence: auto-opens `Chapter Summary` when enabled, pauses proportionally to summary length (min `5s`) with a cancellable countdown bar, and smoothly hands off auto-scroll into the next chapter.
+  - Added database migration `supabase/migrations/20261214000001_reader_auto_scroll_preferences.sql` and settings UI in `PreferencesControls` + floating reader bar (`tests/unit/auto-scroll.test.ts`, `tests/unit/preferences.test.ts`).
+
+## [0.3.8] - 2026-12-14
+
+### Added
+- **Blind-Release AU Novel (`below-the-white-meridian`, Chapters 1 to 18)**: Authored and published *Below the White Meridian* (`18` chapters, `28,121` words, `continuity_category: "AU"`, `publication_status: "published"`, `completion_status: "completed"`), featuring all thirteen household members (`Yuuna` through `Yuunagi` and `L.A.N.G.L.E.Y.`), complete with `CHAPTER_SUMMARIES.json`, chapter-gated `COMPANION_DATA.json`, private continuity logs, and unit validation tests (`tests/unit/below-the-white-meridian.test.ts`, `tests/unit/chapter-summaries.test.ts` updated to `203` published chapters).
+
+## [0.3.7] - 2026-12-14
+
+### Added
+- **Completed AU Novel (`the-hunger-game`, Chapters 1 to 22)**: Completed and published the full 48-hour competition manuscript for *The Hunger Game: Twelve Women, One Survivor* (`22` chapters, `35,187` words, `continuity_category: "AU"`, `publication_status: "published"`, `completion_status: "completed"`), extending `CHAPTER_SUMMARIES.json`, chapter-gated `COMPANION_DATA.json`, private continuity/combat trackers, and unit test coverage (`tests/unit/the-hunger-game.test.ts`, `tests/unit/chapter-summaries.test.ts` updated to `185` published chapters).
+
+## [0.3.6] - 2026-12-14
+
+### Added
+- **Initial Ongoing AU Publication (`the-hunger-game`, Chapters 1 to 3)**: Authored and published Chapters 1 through 3 of *The Hunger Game: Twelve Women, One Survivor* (`3` chapters, `5,562` words, `continuity_category: "AU"`, `publication_status: "published"`, `completion_status: "ongoing"`), complete with `CHAPTER_SUMMARIES.json`, chapter-gated `COMPANION_DATA.json`, private internal continuity/combat tracking, and unit validation tests (`tests/unit/the-hunger-game.test.ts`, `tests/unit/chapter-summaries.test.ts` updated to `166` published chapters).
+
 ## [0.3.5] - 2026-12-13
 
 ### Added

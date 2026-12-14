@@ -11,6 +11,7 @@ import {
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
+  AutoScrollIcon,
   BookOpenIcon,
   BookmarkIcon,
   ChevronLeftIcon,
@@ -23,6 +24,10 @@ import {
   SlidersIcon,
   SparklesIcon,
 } from "@/components/icons";
+import {
+  AutoScrollBar,
+  type AutoScrollStatus,
+} from "@/components/reader/auto-scroll-bar";
 import {
   BookPagesViewport,
   type BookPagesHandle,
@@ -42,6 +47,20 @@ import { Button } from "@/components/ui/button";
 import { EmptyState } from "@/components/ui/empty-state";
 import { useReaderPreferences } from "@/hooks/use-reader-preferences";
 import type { ChapterSummary, StoryProgressSummary } from "@/lib/data/stories";
+import {
+  AUTO_SCROLL_MAX_AUTO_ADVANCE_STREAK,
+  AUTO_SCROLL_SESSION_STORAGE_KEY,
+  AUTO_SCROLL_UPWARD_GRACE_MS,
+  adjustWpmFromNudge,
+  calculateBlockDwellSeconds,
+  calculateBookPageDwellSeconds,
+  calculateSummaryDwellSeconds,
+  clampAutoScrollWpm,
+  computeEndDecelerationMultiplier,
+  computeRampMultiplier,
+  shouldPauseForIdle,
+  smoothVelocity,
+} from "@/lib/reader/auto-scroll";
 import {
   estimateReadingMinutes,
   extractBlockExcerpt,
@@ -134,6 +153,7 @@ export function ReaderView({
   const router = useRouter();
 
   const contentRef = useRef<HTMLDivElement>(null);
+  const summarySectionRef = useRef<HTMLElement | null>(null);
   const bookViewportRef = useRef<BookPagesHandle | null>(null);
   const prefetchedNextHrefRef = useRef<string | null>(null);
   const currentAnchorRef = useRef<ReadingPosition>(
@@ -151,6 +171,29 @@ export function ReaderView({
   const isProgrammaticScrollRef = useRef(false);
   const debounceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const prevLayoutKeyRef = useRef<string | null>(null);
+
+  const [autoScrollVisible, setAutoScrollVisible] = useState(false);
+  const [autoScrollStatus, setAutoScrollStatus] = useState<AutoScrollStatus>("paused_user");
+  const [countdownSeconds, setCountdownSeconds] = useState(0);
+  const autoScrollVisibleRef = useRef(false);
+  const autoScrollStatusRef = useRef<AutoScrollStatus>("paused_user");
+  const autoScrollStartAtRef = useRef(0);
+  const autoScrollGraceUntilRef = useRef(0);
+  const autoScrollLastTickRef = useRef(0);
+  const autoScrollCarryRef = useRef(0);
+  const autoScrollVelocityRef = useRef(0);
+  const autoScrollInteractionAtRef = useRef(0);
+  const autoScrollLastNudgeAtRef = useRef(0);
+  const consecutiveAutoAdvancesRef = useRef(0);
+  const endSequenceTriggeredRef = useRef(false);
+  const touchHoldTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const touchHoldActiveRef = useRef(false);
+  const touchStartYRef = useRef<number | null>(null);
+  const spaceHoldTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const spaceHeldBrakeRef = useRef(false);
+  const bookPageElapsedMsRef = useRef(0);
+  const wakeLockRef = useRef<{ release: () => Promise<void> } | null>(null);
+  const autoAdvanceHandoffTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const [storyProgress, setStoryProgress] = useState<StoryProgressSummary | null>(
     initialStoryProgress,
@@ -559,7 +602,22 @@ export function ReaderView({
     );
   }, [chapter.id, scrollToAnchor]);
 
-  function handleNextChapterNavigation() {
+  const handleNextChapterNavigation = useCallback(() => {
+    if (autoScrollVisibleRef.current && autoScrollStatusRef.current === "playing") {
+      try {
+        sessionStorage.setItem(
+          AUTO_SCROLL_SESSION_STORAGE_KEY,
+          JSON.stringify({
+            storySlug: story.slug,
+            streak: consecutiveAutoAdvancesRef.current,
+            timestamp: Date.now(),
+          }),
+        );
+      } catch {
+        // Ignore session storage restrictions.
+      }
+    }
+
     const currentPos = currentAnchorRef.current;
     const hasNoOverflow =
       typeof window !== "undefined" &&
@@ -582,7 +640,7 @@ export function ReaderView({
     }
 
     void persistProgress(currentPos, { skipDedupe: true });
-  }
+  }, [blocks.length, persistProgress, story.slug]);
 
   // Restore saved progress or explicit bookmark jump after fonts and layout settle.
   useEffect(() => {
@@ -976,6 +1034,624 @@ export function ReaderView({
     router.prefetch(nextHref, { kind: "full" });
   }, [nextHref, progressPct, router]);
 
+  const setAutoScrollState = useCallback(
+    (visible: boolean, status: AutoScrollStatus) => {
+      autoScrollVisibleRef.current = visible;
+      autoScrollStatusRef.current = status;
+      setAutoScrollVisible(visible);
+      setAutoScrollStatus(status);
+    },
+    [],
+  );
+
+  const releaseWakeLock = useCallback(() => {
+    const lock = wakeLockRef.current;
+    wakeLockRef.current = null;
+    if (lock) {
+      void lock.release().catch(() => {});
+    }
+  }, []);
+
+  const acquireWakeLock = useCallback(async () => {
+    if (typeof navigator === "undefined" || !("wakeLock" in navigator)) {
+      return;
+    }
+    if (wakeLockRef.current || document.visibilityState !== "visible") {
+      return;
+    }
+    try {
+      const sentinel = await (
+        navigator as Navigator & {
+          wakeLock: { request: (type: "screen") => Promise<{ release: () => Promise<void> }> };
+        }
+      ).wakeLock.request("screen");
+      wakeLockRef.current = sentinel;
+    } catch {
+      // Ignore Wake Lock rejections on unsupported devices or low-power mode.
+    }
+  }, []);
+
+  const stopAutoScroll = useCallback(
+    (clearHandoff = true) => {
+      setAutoScrollState(false, "paused_user");
+      setCountdownSeconds(0);
+      autoScrollVelocityRef.current = 0;
+      autoScrollCarryRef.current = 0;
+      bookPageElapsedMsRef.current = 0;
+      endSequenceTriggeredRef.current = false;
+      releaseWakeLock();
+      if (clearHandoff) {
+        try {
+          sessionStorage.removeItem(AUTO_SCROLL_SESSION_STORAGE_KEY);
+        } catch {
+          // Ignore storage restrictions.
+        }
+      }
+      setAnnouncement("Auto-scroll stopped.");
+    },
+    [releaseWakeLock, setAutoScrollState],
+  );
+
+  const startAutoScroll = useCallback(
+    (reason: "manual" | "resume" | "handoff" = "manual") => {
+      const now = Date.now();
+      autoScrollStartAtRef.current = now;
+      autoScrollLastTickRef.current = performance.now();
+      autoScrollGraceUntilRef.current = 0;
+      autoScrollCarryRef.current = 0;
+      bookPageElapsedMsRef.current = 0;
+      if (reason !== "handoff") {
+        autoScrollInteractionAtRef.current = now;
+        consecutiveAutoAdvancesRef.current = 0;
+      }
+      endSequenceTriggeredRef.current = false;
+      setCountdownSeconds(0);
+      setAutoScrollState(true, "playing");
+      void acquireWakeLock();
+      setAnnouncement("Auto-scroll started.");
+    },
+    [acquireWakeLock, setAutoScrollState],
+  );
+
+  const pauseAutoScroll = useCallback(
+    (reason: "paused_user" | "paused_hold" | "paused_away" | "paused_idle") => {
+      autoScrollVelocityRef.current = 0;
+      autoScrollCarryRef.current = 0;
+      releaseWakeLock();
+      setAutoScrollState(true, reason);
+      if (reason === "paused_user") {
+        setAnnouncement("Auto-scroll paused.");
+      } else if (reason === "paused_idle") {
+        setAnnouncement("Auto-scroll paused for a break.");
+      }
+    },
+    [releaseWakeLock, setAutoScrollState],
+  );
+
+  const toggleAutoScrollPlayPause = useCallback(() => {
+    autoScrollInteractionAtRef.current = Date.now();
+    consecutiveAutoAdvancesRef.current = 0;
+    if (!autoScrollVisibleRef.current) {
+      startAutoScroll("manual");
+      return;
+    }
+    if (autoScrollStatusRef.current === "playing") {
+      pauseAutoScroll("paused_user");
+    } else {
+      startAutoScroll("resume");
+    }
+  }, [pauseAutoScroll, startAutoScroll]);
+
+  const toggleAutoScrollFeature = useCallback(() => {
+    if (!autoScrollVisibleRef.current) {
+      startAutoScroll("manual");
+    } else if (autoScrollStatusRef.current === "playing") {
+      pauseAutoScroll("paused_user");
+    } else {
+      stopAutoScroll();
+    }
+  }, [pauseAutoScroll, startAutoScroll, stopAutoScroll]);
+
+  const handleAdjustAutoScrollWpm = useCallback(
+    (delta: number) => {
+      autoScrollInteractionAtRef.current = Date.now();
+      consecutiveAutoAdvancesRef.current = 0;
+      const nextWpm = clampAutoScrollWpm(preferences.autoScrollWpm + delta);
+      updatePreferences({ autoScrollWpm: nextWpm });
+      setAnnouncement(`Auto-scroll speed set to ${nextWpm} words per minute.`);
+    },
+    [preferences.autoScrollWpm, updatePreferences],
+  );
+
+  const executeChapterAdvance = useCallback(
+    (isAutoAdvance: boolean) => {
+      if (!nextHref) {
+        setAutoScrollState(true, "finished");
+        releaseWakeLock();
+        return;
+      }
+      if (isAutoAdvance) {
+        try {
+          sessionStorage.setItem(
+            AUTO_SCROLL_SESSION_STORAGE_KEY,
+            JSON.stringify({
+              storySlug: story.slug,
+              streak: consecutiveAutoAdvancesRef.current + 1,
+              timestamp: Date.now(),
+            }),
+          );
+        } catch {
+          // Ignore storage restrictions.
+        }
+      }
+      handleNextChapterNavigation();
+      router.push(nextHref);
+    },
+    [handleNextChapterNavigation, nextHref, releaseWakeLock, router, setAutoScrollState, story.slug],
+  );
+
+  const beginEndOfChapterSequence = useCallback(() => {
+    if (endSequenceTriggeredRef.current) {
+      return;
+    }
+    endSequenceTriggeredRef.current = true;
+    autoScrollVelocityRef.current = 0;
+
+    const openedSummaryNow =
+      preferences.autoOpenSummary && parsedSummary !== null && !summaryOpen;
+
+    if (openedSummaryNow) {
+      setSummaryState({ chapterId: chapter.id, open: true });
+      if (!isBookLayout) {
+        const reduced =
+          typeof window !== "undefined" &&
+          window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            summarySectionRef.current?.scrollIntoView({
+              behavior: reduced ? "auto" : "smooth",
+              block: "center",
+            });
+          });
+        });
+      }
+    }
+
+    if (isBookLayout && openedSummaryNow) {
+      // Wait for book layout to re-measure if opening the summary added another page.
+      setTimeout(() => {
+        const info = bookViewportRef.current?.getScreenInfo();
+        if (info && !info.isLastScreen) {
+          endSequenceTriggeredRef.current = false;
+          bookPageElapsedMsRef.current = 0;
+          return;
+        }
+        if (preferences.autoAdvanceChapter && nextHref) {
+          const dwell = calculateSummaryDwellSeconds(parsedSummary, preferences.autoScrollWpm);
+          setCountdownSeconds(dwell);
+          setAutoScrollState(true, "countdown");
+          setAnnouncement(`Opening Chapter ${nextChapterNumber} in ${dwell} seconds.`);
+        } else {
+          releaseWakeLock();
+          setAutoScrollState(true, "finished");
+          setAnnouncement("Reached end of chapter.");
+        }
+      }, 120);
+      return;
+    }
+
+    if (preferences.autoAdvanceChapter && nextHref) {
+      const dwell = calculateSummaryDwellSeconds(
+        preferences.autoOpenSummary ? parsedSummary : null,
+        preferences.autoScrollWpm,
+      );
+      setCountdownSeconds(dwell);
+      setAutoScrollState(true, "countdown");
+      setAnnouncement(`Opening Chapter ${nextChapterNumber} in ${dwell} seconds.`);
+    } else {
+      releaseWakeLock();
+      setAutoScrollState(true, "finished");
+      setAnnouncement("Reached end of chapter.");
+    }
+  }, [
+    chapter.id,
+    isBookLayout,
+    nextChapterNumber,
+    nextHref,
+    parsedSummary,
+    preferences.autoAdvanceChapter,
+    preferences.autoOpenSummary,
+    preferences.autoScrollWpm,
+    releaseWakeLock,
+    setAutoScrollState,
+    summaryOpen,
+  ]);
+
+  // Continue hands-free auto-scroll cleanly after an automatic chapter transition.
+  useEffect(() => {
+    let raw: string | null = null;
+    try {
+      raw = sessionStorage.getItem(AUTO_SCROLL_SESSION_STORAGE_KEY);
+      if (raw) {
+        sessionStorage.removeItem(AUTO_SCROLL_SESSION_STORAGE_KEY);
+      }
+    } catch {
+      raw = null;
+    }
+    if (!raw) {
+      return;
+    }
+    try {
+      const parsed = JSON.parse(raw) as {
+        storySlug?: string;
+        streak?: number;
+        timestamp?: number;
+      };
+      if (
+        parsed.storySlug === story.slug &&
+        typeof parsed.timestamp === "number" &&
+        Date.now() - parsed.timestamp < 30_000
+      ) {
+        const streak = typeof parsed.streak === "number" ? parsed.streak : 0;
+        consecutiveAutoAdvancesRef.current = streak;
+        autoScrollInteractionAtRef.current = Date.now();
+
+        autoAdvanceHandoffTimerRef.current = setTimeout(() => {
+          if (streak >= AUTO_SCROLL_MAX_AUTO_ADVANCE_STREAK) {
+            setAutoScrollState(true, "paused_idle");
+            setAnnouncement("Auto-scroll paused between chapters. Press resume to continue.");
+          } else {
+            startAutoScroll("handoff");
+          }
+        }, 900);
+      }
+    } catch {
+      // Ignore malformed sessionStorage payload.
+    }
+
+    return () => {
+      if (autoAdvanceHandoffTimerRef.current) {
+        clearTimeout(autoAdvanceHandoffTimerRef.current);
+      }
+    };
+  }, [chapter.id, setAutoScrollState, startAutoScroll, story.slug]);
+
+  // Countdown tick at the end of a chapter.
+  useEffect(() => {
+    if (autoScrollStatus !== "countdown") {
+      return;
+    }
+    const delayMs = countdownSeconds <= 0 ? 0 : 1000;
+    const timer = setTimeout(() => {
+      if (countdownSeconds <= 1) {
+        setCountdownSeconds(0);
+        executeChapterAdvance(true);
+      } else {
+        setCountdownSeconds((prev) => Math.max(0, prev - 1));
+      }
+    }, delayMs);
+    return () => clearTimeout(timer);
+  }, [autoScrollStatus, countdownSeconds, executeChapterAdvance]);
+
+  // Core adaptive scroll / book-page pacing loop.
+  useEffect(() => {
+    if (!autoScrollVisible || autoScrollStatus !== "playing") {
+      return;
+    }
+
+    let rafId = 0;
+    autoScrollLastTickRef.current = performance.now();
+
+    const step = (now: number) => {
+      if (autoScrollStatusRef.current !== "playing") {
+        return;
+      }
+      const wallNow = Date.now();
+      const dtMs = Math.min(80, Math.max(0, now - autoScrollLastTickRef.current));
+      autoScrollLastTickRef.current = now;
+      const dtSec = dtMs / 1000;
+
+      if (
+        shouldPauseForIdle(
+          wallNow - autoScrollInteractionAtRef.current,
+          consecutiveAutoAdvancesRef.current,
+        )
+      ) {
+        pauseAutoScroll("paused_idle");
+        return;
+      }
+
+      // Refresh reading analytics heartbeat while reader is actively progressing hands-free.
+      lastInteractionAtRef.current = wallNow;
+
+      if (wallNow < autoScrollGraceUntilRef.current) {
+        rafId = requestAnimationFrame(step);
+        return;
+      }
+
+      if (isBookLayout) {
+        const info = bookViewportRef.current?.getScreenInfo();
+        if (!info) {
+          rafId = requestAnimationFrame(step);
+          return;
+        }
+        bookPageElapsedMsRef.current += dtMs;
+        const pageDwellMs =
+          calculateBookPageDwellSeconds(
+            info.estimatedWordsOnScreen,
+            preferences.autoScrollWpm,
+          ) * 1000;
+        if (bookPageElapsedMsRef.current >= pageDwellMs) {
+          bookPageElapsedMsRef.current = 0;
+          if (info.isLastScreen) {
+            beginEndOfChapterSequence();
+            return;
+          }
+          bookViewportRef.current?.nextScreen();
+        }
+        rafId = requestAnimationFrame(step);
+        return;
+      }
+
+      const maxScrollY = Math.max(
+        0,
+        document.documentElement.scrollHeight - window.innerHeight,
+      );
+      const remainingPx = maxScrollY - window.scrollY;
+      if (remainingPx > 140) {
+        endSequenceTriggeredRef.current = false;
+      }
+
+      if (remainingPx <= 4) {
+        beginEndOfChapterSequence();
+        return;
+      }
+
+      const container = contentRef.current;
+      let targetPxPerSec = (preferences.autoScrollWpm / 220) * 58;
+
+      if (container) {
+        const anchorY = getReadingAnchorY();
+        const blockEls = container.querySelectorAll<HTMLElement>("[data-block-index]");
+        let activeEl: HTMLElement | null = null;
+        for (const el of blockEls) {
+          const rect = el.getBoundingClientRect();
+          if (rect.top <= anchorY) {
+            activeEl = el;
+          }
+          if (rect.top <= anchorY && rect.bottom >= anchorY) {
+            activeEl = el;
+            break;
+          }
+          if (rect.top > anchorY) {
+            break;
+          }
+        }
+
+        if (activeEl) {
+          const idx = Number(activeEl.dataset.blockIndex ?? "0");
+          const block = Number.isFinite(idx) ? blocks[idx] : undefined;
+          const rect = activeEl.getBoundingClientRect();
+          const style = window.getComputedStyle(activeEl);
+          const marginBottom = Number.parseFloat(style.marginBottom || "16") || 16;
+          const effectiveHeightPx = Math.max(28, rect.height + marginBottom);
+          const dwellSeconds = calculateBlockDwellSeconds(
+            block,
+            preferences.autoScrollWpm,
+            preferences.autoScrollAdaptive,
+          );
+          targetPxPerSec = effectiveHeightPx / Math.max(0.45, dwellSeconds);
+        }
+      }
+
+      const smoothed = smoothVelocity(autoScrollVelocityRef.current, targetPxPerSec, dtSec);
+      autoScrollVelocityRef.current = smoothed;
+
+      const ramp = computeRampMultiplier(wallNow - autoScrollStartAtRef.current);
+      const decel = computeEndDecelerationMultiplier(remainingPx);
+      const frameDeltaPx = smoothed * ramp * decel * dtSec;
+
+      autoScrollCarryRef.current += frameDeltaPx;
+      const wholePx = Math.floor(autoScrollCarryRef.current);
+      if (wholePx >= 1) {
+        autoScrollCarryRef.current -= wholePx;
+        window.scrollBy({ top: wholePx, behavior: "auto" });
+      }
+
+      rafId = requestAnimationFrame(step);
+    };
+
+    rafId = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(rafId);
+  }, [
+    autoScrollStatus,
+    autoScrollVisible,
+    beginEndOfChapterSequence,
+    blocks,
+    isBookLayout,
+    pauseAutoScroll,
+    preferences.autoScrollAdaptive,
+    preferences.autoScrollWpm,
+  ]);
+
+  // Behavioral adaptation from manual nudges, visibility pause, and Space-bar hold/toggle.
+  useEffect(() => {
+    if (!autoScrollVisible) {
+      return;
+    }
+
+    function applyNudge(direction: "faster" | "slower") {
+      const now = Date.now();
+      autoScrollInteractionAtRef.current = now;
+      consecutiveAutoAdvancesRef.current = 0;
+      if (autoScrollStatusRef.current !== "playing") {
+        return;
+      }
+      if (direction === "slower") {
+        autoScrollGraceUntilRef.current = now + AUTO_SCROLL_UPWARD_GRACE_MS;
+      }
+      if (now - autoScrollLastNudgeAtRef.current < 900) {
+        return;
+      }
+      autoScrollLastNudgeAtRef.current = now;
+      if (!preferences.autoScrollAdaptive) {
+        return;
+      }
+      const nextWpm = adjustWpmFromNudge(preferences.autoScrollWpm, direction);
+      if (nextWpm !== preferences.autoScrollWpm) {
+        updatePreferences({ autoScrollWpm: nextWpm });
+      }
+    }
+
+    function onWheel(event: WheelEvent) {
+      if (Math.abs(event.deltaY) < 10) {
+        return;
+      }
+      applyNudge(event.deltaY < 0 ? "slower" : "faster");
+    }
+
+    function onTouchStart(event: TouchEvent) {
+      touchStartYRef.current = event.changedTouches[0]?.clientY ?? null;
+    }
+
+    function onTouchMove(event: TouchEvent) {
+      const startY = touchStartYRef.current;
+      const currentY = event.changedTouches[0]?.clientY;
+      if (startY === null || currentY === undefined) {
+        return;
+      }
+      const dy = startY - currentY;
+      if (Math.abs(dy) >= 22) {
+        touchStartYRef.current = currentY;
+        applyNudge(dy < 0 ? "slower" : "faster");
+      }
+    }
+
+    function onKeyDown(event: KeyboardEvent) {
+      if (activeSheet !== null) {
+        return;
+      }
+      const target = event.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === "INPUT" ||
+          target.tagName === "TEXTAREA" ||
+          target.tagName === "SELECT" ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+
+      if (!isBookLayout) {
+        if (event.key === "ArrowUp" || event.key === "PageUp") {
+          applyNudge("slower");
+          return;
+        }
+        if (event.key === "ArrowDown" || event.key === "PageDown") {
+          applyNudge("faster");
+          return;
+        }
+      }
+
+      if (event.code === "Space") {
+        if (target && (target.tagName === "BUTTON" || target.tagName === "A")) {
+          return;
+        }
+        event.preventDefault();
+        if (event.repeat) {
+          return;
+        }
+        autoScrollInteractionAtRef.current = Date.now();
+        consecutiveAutoAdvancesRef.current = 0;
+
+        if (autoScrollStatusRef.current === "playing") {
+          spaceHeldBrakeRef.current = false;
+          pauseAutoScroll("paused_hold");
+          spaceHoldTimerRef.current = setTimeout(() => {
+            spaceHeldBrakeRef.current = true;
+          }, 240);
+        } else if (
+          autoScrollStatusRef.current === "paused_user" ||
+          autoScrollStatusRef.current === "paused_away" ||
+          autoScrollStatusRef.current === "paused_idle"
+        ) {
+          startAutoScroll("resume");
+        }
+      }
+    }
+
+    function onKeyUp(event: KeyboardEvent) {
+      if (event.code !== "Space") {
+        return;
+      }
+      if (spaceHoldTimerRef.current) {
+        clearTimeout(spaceHoldTimerRef.current);
+        spaceHoldTimerRef.current = null;
+      }
+      if (autoScrollStatusRef.current === "paused_hold") {
+        if (spaceHeldBrakeRef.current) {
+          spaceHeldBrakeRef.current = false;
+          startAutoScroll("resume");
+        } else {
+          setAutoScrollState(true, "paused_user");
+          setAnnouncement("Auto-scroll paused.");
+        }
+      }
+    }
+
+    function onVisibilityChange() {
+      if (document.visibilityState !== "visible") {
+        if (
+          autoScrollStatusRef.current === "playing" ||
+          autoScrollStatusRef.current === "countdown"
+        ) {
+          setCountdownSeconds(0);
+          pauseAutoScroll("paused_away");
+        }
+      }
+    }
+
+    window.addEventListener("wheel", onWheel, { passive: true });
+    window.addEventListener("touchstart", onTouchStart, { passive: true });
+    window.addEventListener("touchmove", onTouchMove, { passive: true });
+    window.addEventListener("keydown", onKeyDown);
+    window.addEventListener("keyup", onKeyUp);
+    document.addEventListener("visibilitychange", onVisibilityChange);
+
+    return () => {
+      window.removeEventListener("wheel", onWheel);
+      window.removeEventListener("touchstart", onTouchStart);
+      window.removeEventListener("touchmove", onTouchMove);
+      window.removeEventListener("keydown", onKeyDown);
+      window.removeEventListener("keyup", onKeyUp);
+      document.removeEventListener("visibilitychange", onVisibilityChange);
+      if (spaceHoldTimerRef.current) {
+        clearTimeout(spaceHoldTimerRef.current);
+        spaceHoldTimerRef.current = null;
+      }
+    };
+  }, [
+    activeSheet,
+    autoScrollVisible,
+    isBookLayout,
+    pauseAutoScroll,
+    preferences.autoScrollAdaptive,
+    preferences.autoScrollWpm,
+    setAutoScrollState,
+    startAutoScroll,
+    updatePreferences,
+  ]);
+
+  // Release screen wake lock on unmount.
+  useEffect(() => {
+    return () => {
+      releaseWakeLock();
+      if (touchHoldTimerRef.current) {
+        clearTimeout(touchHoldTimerRef.current);
+      }
+    };
+  }, [releaseWakeLock]);
+
   const progressBanner = useMemo(() => {
     if (currentChapterIndex < 0) {
       return null;
@@ -1186,6 +1862,19 @@ export function ReaderView({
               </Button>
 
               <Button
+                variant={autoScrollVisible ? "secondary" : "ghost"}
+                size="compact"
+                aria-pressed={autoScrollVisible}
+                aria-label={
+                  autoScrollVisible ? "Toggle auto-scroll controls" : "Start hands-free auto-scroll"
+                }
+                onClick={toggleAutoScrollFeature}
+              >
+                <AutoScrollIcon className="h-4 w-4" />
+                <span>{autoScrollStatus === "playing" ? "Scrolling" : "Auto"}</span>
+              </Button>
+
+              <Button
                 variant="ghost"
                 size="compact"
                 onClick={() => setActiveSheet("settings")}
@@ -1332,6 +2021,53 @@ export function ReaderView({
       )}
 
       <div
+        onPointerDown={(event) => {
+          if (!autoScrollVisibleRef.current || autoScrollStatusRef.current !== "playing") {
+            return;
+          }
+          const target = event.target as HTMLElement | null;
+          if (
+            target?.closest(
+              "a, button, summary, details, input, textarea, select, [role='button'], nav, aside",
+            )
+          ) {
+            return;
+          }
+          if (touchHoldTimerRef.current) {
+            clearTimeout(touchHoldTimerRef.current);
+          }
+          touchHoldActiveRef.current = false;
+          touchHoldTimerRef.current = setTimeout(() => {
+            if (autoScrollStatusRef.current === "playing") {
+              touchHoldActiveRef.current = true;
+              pauseAutoScroll("paused_hold");
+            }
+          }, 180);
+        }}
+        onPointerUp={() => {
+          if (touchHoldTimerRef.current) {
+            clearTimeout(touchHoldTimerRef.current);
+            touchHoldTimerRef.current = null;
+          }
+          if (touchHoldActiveRef.current) {
+            touchHoldActiveRef.current = false;
+            if (autoScrollStatusRef.current === "paused_hold") {
+              startAutoScroll("resume");
+            }
+          }
+        }}
+        onPointerCancel={() => {
+          if (touchHoldTimerRef.current) {
+            clearTimeout(touchHoldTimerRef.current);
+            touchHoldTimerRef.current = null;
+          }
+          if (touchHoldActiveRef.current) {
+            touchHoldActiveRef.current = false;
+            if (autoScrollStatusRef.current === "paused_hold") {
+              startAutoScroll("resume");
+            }
+          }
+        }}
         className={
           isBookLayout
             ? "relative z-10 flex min-h-0 flex-1 flex-col pb-[53px] md:pb-0 lg:flex-row"
@@ -1376,6 +2112,19 @@ export function ReaderView({
                 void persistProgress(currentAnchorRef.current, { skipDedupe: true })
               }
               onNextChapterClick={handleNextChapterNavigation}
+              onManualScreenTurn={(direction) => {
+                autoScrollInteractionAtRef.current = Date.now();
+                consecutiveAutoAdvancesRef.current = 0;
+                bookPageElapsedMsRef.current = 0;
+                if (autoScrollVisibleRef.current && preferences.autoScrollAdaptive) {
+                  updatePreferences({
+                    autoScrollWpm: adjustWpmFromNudge(
+                      preferences.autoScrollWpm,
+                      direction === "next" ? "faster" : "slower",
+                    ),
+                  });
+                }
+              }}
             />
           </main>
         ) : (
@@ -1429,6 +2178,7 @@ export function ReaderView({
 
             {parsedSummary ? (
               <section
+                ref={summarySectionRef}
                 aria-labelledby="chapter-summary-toggle"
                 className="mt-12 rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-elevated)]"
               >
@@ -1537,12 +2287,31 @@ export function ReaderView({
       ) : null}
     </div>
 
+      <AutoScrollBar
+        visible={autoScrollVisible}
+        status={autoScrollStatus}
+        wpm={preferences.autoScrollWpm}
+        adaptive={preferences.autoScrollAdaptive}
+        countdownSeconds={countdownSeconds}
+        nextChapterNumber={nextChapterNumber}
+        distractionFree={distractionFree}
+        isBookLayout={isBookLayout}
+        onTogglePlayPause={toggleAutoScrollPlayPause}
+        onAdjustWpm={handleAdjustAutoScrollWpm}
+        onCancelCountdown={() => {
+          setCountdownSeconds(0);
+          pauseAutoScroll("paused_user");
+        }}
+        onGoNextNow={() => executeChapterAdvance(true)}
+        onStop={() => stopAutoScroll()}
+      />
+
       {!distractionFree ? (
         <nav
           aria-label="Reader mobile toolbar"
           className="fixed inset-x-0 bottom-0 z-30 border-t border-[var(--border-subtle)] bg-[var(--bg-elevated)] pb-[env(safe-area-inset-bottom)] md:hidden"
         >
-          <div className="mx-auto grid max-w-md grid-cols-5">
+          <div className="mx-auto grid max-w-md grid-cols-6">
             {prevHref ? (
               <Link
                 href={prevHref}
@@ -1570,6 +2339,20 @@ export function ReaderView({
               className="flex min-h-[52px] items-center justify-center text-[var(--text-primary)] hover:bg-[var(--bg-surface)]"
             >
               <ListIcon className="h-5 w-5" />
+            </button>
+
+            <button
+              type="button"
+              aria-pressed={autoScrollVisible}
+              aria-label={autoScrollVisible ? "Toggle auto-scroll" : "Start auto-scroll"}
+              onClick={toggleAutoScrollFeature}
+              className={`flex min-h-[52px] items-center justify-center transition-colors ${
+                autoScrollVisible
+                  ? "bg-[var(--bg-surface)] text-[var(--accent-text)]"
+                  : "text-[var(--text-primary)] hover:bg-[var(--bg-surface)]"
+              }`}
+            >
+              <AutoScrollIcon className="h-5 w-5" />
             </button>
 
             <button
