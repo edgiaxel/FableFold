@@ -1,0 +1,3056 @@
+{
+  "map": {
+    "title": "Fukuoka Seiryo Campus & City Map",
+    "subtitle": "Dorm corridors, campus halls, and Fukuoka transit stops unlocked across four academic years.",
+    "terrainPaths": [
+      {
+        "d": "M 4 4 L 96 4 L 96 64 L 4 64 Z",
+        "kind": "border"
+      },
+      {
+        "d": "M 4 4 L 96 4 L 96 17 Q 65 21 38 17 Q 18 14 4 19 Z",
+        "kind": "water"
+      },
+      {
+        "d": "M 4 19 Q 18 14 38 17 Q 65 21 96 17 L 96 64 L 4 64 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 30 16 Q 32 39 29 64",
+        "kind": "current"
+      },
+      {
+        "d": "M 8 44 Q 46 42 92 46",
+        "kind": "current"
+      }
+    ],
+    "locations": [
+      {
+        "id": "seiryo-ryo",
+        "name": "Seiryo-ryo Student Residence",
+        "x": 24,
+        "y": 48,
+        "unlockChapter": 1,
+        "kind": "capital",
+        "faction": "Muromi Corridor",
+        "summary": "Four-story South and North Wing student dormitory ten minutes west of campus, anchored by shared kitchens, coin laundry, and Dorm Manager Fujisaki's ground-floor lobby.",
+        "lockedLabel": "Student Residence",
+        "updates": [
+          {
+            "chapter": 11,
+            "summary": "Hosts all thirteen household women around the second-floor oak table for Yuume's Leap Day twentieth celebration."
+          },
+          {
+            "chapter": 21,
+            "summary": "Second-floor kitchenette becomes the site of a painful December confrontation until Yuunagi restores quiet order."
+          },
+          {
+            "chapter": 24,
+            "summary": "Junior-year moves shift Yuurei, Yuusei, and Yuumi into off-campus apartments while remaining peers stay anchored on South and North Wings."
+          },
+          {
+            "chapter": 26,
+            "summary": "Rainy-night study lounge meeting exposes Yuurei's black book and transfers shared storage lists cleanly to Yuume."
+          },
+          {
+            "chapter": 35,
+            "summary": "Rooftop drying terrace brings all thirteen women back together without cliques on the eve of senior April."
+          },
+          {
+            "chapter": 44,
+            "summary": "Final communal curry supper, rooftop quote readings, and lights-out farewell ahead of Graduation Day."
+          }
+        ]
+      },
+      {
+        "id": "zelkova-gate",
+        "name": "Zelkova Promenade & Main Gate",
+        "x": 38,
+        "y": 42,
+        "unlockChapter": 2,
+        "kind": "landmark",
+        "faction": "Seiryo Campus",
+        "summary": "Stone campus entrance shaded by cherry and zelkova trees where freshmen stream into Entrance Ceremony and club flyers fill every April morning.",
+        "lockedLabel": "Campus Entrance",
+        "updates": [
+          {
+            "chapter": 45,
+            "summary": "Framed by early white cherry blossoms on Graduation Day as the Class of 2031 steps outward together."
+          }
+        ]
+      },
+      {
+        "id": "building-5",
+        "name": "Building 5 (Health & Life Sciences)",
+        "x": 44,
+        "y": 28,
+        "unlockChapter": 2,
+        "kind": "landmark",
+        "faction": "Health & Life Sciences",
+        "summary": "Clinical practice halls and ecology benches where Yuuri and Shiori pair up on freshman Nursing orientation drills.",
+        "lockedLabel": "Campus Academic Hall",
+        "updates": [
+          {
+            "chapter": 39,
+            "summary": "Second-floor seminar room where Yuuri and Shiori celebrate top national mock exam marks with midnight fried chicken."
+          }
+        ]
+      },
+      {
+        "id": "campus-lawn",
+        "name": "Campus Lawn & Track",
+        "x": 38,
+        "y": 56,
+        "unlockChapter": 2,
+        "kind": "landmark",
+        "faction": "Seiryo Campus",
+        "summary": "West campus grass hosting spring welcome club booths, string lights, and outdoor gatherings.",
+        "lockedLabel": "Central Campus Grounds",
+        "updates": [
+          {
+            "chapter": 9,
+            "summary": "First Seiryosai outdoor stage is hit by a driving coastal storm squall that shorts audio monitors."
+          },
+          {
+            "chapter": 19,
+            "summary": "Year Two festival booths keep polite public distance following October's fallout."
+          },
+          {
+            "chapter": 34,
+            "summary": "Sunny graduation lawn celebration as senior peers and friends prepare to scatter after March."
+          },
+          {
+            "chapter": 41,
+            "summary": "Clear autumn sunshine frames Stray Wire's triumphant final Seiryosai encore."
+          }
+        ]
+      },
+      {
+        "id": "kuko-line",
+        "name": "Subway Kuko Line & Nishijin Station",
+        "x": 50,
+        "y": 74,
+        "unlockChapter": 2,
+        "kind": "port",
+        "faction": "Fukuoka Transit",
+        "summary": "East-west subway corridor linking Meinohama, Muromi, Nishijin, Tenjin, and Hakata for commutes, errands, and late-night rides home.",
+        "lockedLabel": "Local Rail Corridor",
+        "updates": [
+          {
+            "chapter": 36,
+            "summary": "Crowded morning black-suit express line carrying seniors between interviews across Tenjin and Hakata."
+          },
+          {
+            "chapter": 46,
+            "summary": "Saturday afternoon commuter train where working graduates meet naturally on their way to Muromi."
+          }
+        ]
+      },
+      {
+        "id": "muromi-river",
+        "name": "Muromi River Path & Flower Shop",
+        "x": 30,
+        "y": 32,
+        "unlockChapter": 3,
+        "kind": "sea",
+        "faction": "Muromi Corridor",
+        "summary": "Breezy riverside walkway running north toward the bay beside Muromi Flower & Greenhouse Shop where Yuuri works afternoon stock shifts.",
+        "lockedLabel": "Coastal River Path",
+        "updates": [
+          {
+            "chapter": 10,
+            "summary": "Frosty winter walk where Shiori gently guesses Yuuri's unspoken admiration."
+          },
+          {
+            "chapter": 27,
+            "summary": "Concrete river steps where Ryosuke sets down cold melon soda so Yuura can drop her cheerful mask."
+          },
+          {
+            "chapter": 33,
+            "summary": "Windy Muromi Bridge walk turns middle-school loyalty into an honest beginning."
+          },
+          {
+            "chapter": 36,
+            "summary": "Quiet twenty-minute embankment detour marks an unspoken shift between Langley and Shuhei."
+          }
+        ]
+      },
+      {
+        "id": "marushoku-nishijin",
+        "name": "Nishijin Arcade & Marushoku",
+        "x": 66,
+        "y": 72,
+        "unlockChapter": 3,
+        "kind": "port",
+        "faction": "Nishijin Shotengai",
+        "summary": "Covered neighborhood shopping corridor housing Nishijin Marushoku Supermarket and Kuroki PC & Appliance Repair.",
+        "lockedLabel": "Neighborhood Market District",
+        "updates": [
+          {
+            "chapter": 10,
+            "summary": "Haruto meets Yuume outside the loading dock in December drizzle with hot corn soup and a black umbrella."
+          },
+          {
+            "chapter": 17,
+            "summary": "Loading dock chill brings steady reassurance from Haruto before his Oita track camp."
+          },
+          {
+            "chapter": 29,
+            "summary": "Pouring rain outside Kuroki's metal shutter clears years of misunderstanding between Yuuna and Sosuke."
+          },
+          {
+            "chapter": 42,
+            "summary": "Yuume closes out nearly four years of evening register shifts beside Shift Manager Ogata."
+          }
+        ]
+      },
+      {
+        "id": "hakata-station-district",
+        "name": "Hakata Station & Juku Wing",
+        "x": 90,
+        "y": 56,
+        "unlockChapter": 3,
+        "kind": "capital",
+        "faction": "Hakata Ward",
+        "summary": "Eastern rail hub and nearby cram-school corridor where Yuuko and senior Law tutor Kazuo prepare evening math lessons.",
+        "lockedLabel": "Eastern City Terminal",
+        "updates": [
+          {
+            "chapter": 20,
+            "summary": "Chikushi Exit café street becomes the site of an unsettling evening sighting checked against Yuurei's ledger."
+          },
+          {
+            "chapter": 22,
+            "summary": "Quiet Hakata café conversation exposes duplicate receipts and ends an overlapping tie."
+          },
+          {
+            "chapter": 23,
+            "summary": "Shinkansen Platform 14 sees Kazuo depart for Tokyo while Yuurei keeps her pride intact."
+          },
+          {
+            "chapter": 42,
+            "summary": "Hakata corporate lobby where Yuuka signs her post-graduation regional finance placement."
+          }
+        ]
+      },
+      {
+        "id": "club-wing",
+        "name": "Club Wing & Basement Studio",
+        "x": 36,
+        "y": 70,
+        "unlockChapter": 4,
+        "kind": "landmark",
+        "faction": "Student Union",
+        "summary": "Cramped student circle rooms and concrete basement practice studio where Stray Wire rehearses beneath rattling radiator pipes.",
+        "lockedLabel": "Student Activity Wing",
+        "updates": [
+          {
+            "chapter": 25,
+            "summary": "Concrete stairs outside the wing where Karin rejects premature Day 3 apologies on Yuusha's sober Day One."
+          }
+        ]
+      },
+      {
+        "id": "building-4",
+        "name": "Building 4 (Engineering & Architecture)",
+        "x": 56,
+        "y": 32,
+        "unlockChapter": 4,
+        "kind": "landmark",
+        "faction": "Engineering & Informatics",
+        "summary": "Concrete metal-shop bays, drafting lofts, and computer labs hosting Applied Systems, Informatics, and Architecture studios.",
+        "lockedLabel": "Technical Lab Building",
+        "updates": [
+          {
+            "chapter": 15,
+            "summary": "Architecture Lab drafting table sees custom-milled brass hinges left amid sharp summer misunderstanding."
+          },
+          {
+            "chapter": 28,
+            "summary": "Beside the foam-core cutting mats, Sosuke kindly declines Yuzu's dinner confession."
+          },
+          {
+            "chapter": 38,
+            "summary": "Empty summer studio bench hosts an honest comparison of Kumamoto and Hakata career paths."
+          },
+          {
+            "chapter": 43,
+            "summary": "Senior engineering thesis defenses clear cleanly before graduation packing begins."
+          }
+        ]
+      },
+      {
+        "id": "meinohama-district",
+        "name": "Meinohama Home Center & Flats",
+        "x": 12,
+        "y": 62,
+        "unlockChapter": 4,
+        "kind": "port",
+        "faction": "Meinohama / Nishi Ward",
+        "summary": "Western suburb hardware aisles, wooden udon stalls, and quiet residential blocks beyond Muromi.",
+        "lockedLabel": "Western Suburb Corridor",
+        "updates": [
+          {
+            "chapter": 19,
+            "summary": "Station-side wooden noodle counter hosts Langley's calm twentieth birthday dinner with Shuhei."
+          },
+          {
+            "chapter": 24,
+            "summary": "Adjacent one-room apartments 201 and 202 become junior-year homes for Yuusei and Yuurei."
+          },
+          {
+            "chapter": 37,
+            "summary": "Apartment 201 becomes a late-night refuge with hot ramen when Yuuki trusts Yuusei first with her job offer."
+          }
+        ]
+      },
+      {
+        "id": "livehouse-gekko",
+        "name": "Livehouse Gekko (Daimyo)",
+        "x": 76,
+        "y": 68,
+        "unlockChapter": 4,
+        "kind": "port",
+        "faction": "Daimyo / Tenjin",
+        "summary": "Gritty downtown basement music club where Yuusha washes dishes and Stray Wire aims for live opener sets.",
+        "lockedLabel": "Downtown Night Venue",
+        "updates": [
+          {
+            "chapter": 5,
+            "summary": "Hosts Yuusha's legal twentieth birthday celebration and reckless bar spending."
+          },
+          {
+            "chapter": 15,
+            "summary": "Hot back-alley stairwell becomes the site of a drunken late-night mistake."
+          },
+          {
+            "chapter": 33,
+            "summary": "Nine months sober, Yuusha plays a steady guest bass slot alongside Karin and Daiki."
+          }
+        ]
+      },
+      {
+        "id": "central-library",
+        "name": "Seiryo Central Library",
+        "x": 48,
+        "y": 38,
+        "unlockChapter": 6,
+        "kind": "landmark",
+        "faction": "Campus Study Core",
+        "summary": "Four-story campus library housing the 1F student IT Helpdesk bay where Langley and Shuhei run backups and fourth-floor study carrels.",
+        "lockedLabel": "Campus Study Building",
+        "updates": [
+          {
+            "chapter": 14,
+            "summary": "Fourth-floor carrels anchor a four-night study lockdown pulling Yuuki clear of probation."
+          },
+          {
+            "chapter": 31,
+            "summary": "Server bay and Terminal A anchor the quiet intervention keeping Langley from packing out alone."
+          },
+          {
+            "chapter": 40,
+            "summary": "Midnight thesis debugging on Floor 4 reveals quiet coordination between Langley and Shuhei."
+          }
+        ]
+      },
+      {
+        "id": "furuhon-kawa",
+        "name": "Furuhon Kawa Used Bookstore",
+        "x": 66,
+        "y": 58,
+        "unlockChapter": 6,
+        "kind": "landmark",
+        "faction": "Nishijin Cultural Lane",
+        "summary": "Cedar-scented secondhand bookshop off Nishijin arcade stocked with local transit pamphlets and manned by Hayakawa Toma.",
+        "lockedLabel": "Nishijin Side-Street Shop",
+        "updates": [
+          {
+            "chapter": 26,
+            "summary": "Rainy doorway departure turns into a quiet walk beneath Toma's umbrella after Yuurei drops her black ledger."
+          },
+          {
+            "chapter": 32,
+            "summary": "January sleet and counter coffee bring honest plainspoken closeness between Yuurei and Toma."
+          }
+        ]
+      },
+      {
+        "id": "momochihama-bay",
+        "name": "Momochihama Boardwalk & Cafe",
+        "x": 46,
+        "y": 16,
+        "unlockChapter": 6,
+        "kind": "sea",
+        "faction": "Hakata Bayfront",
+        "summary": "Breezy coastal seawall overlooking Hakata Bay and site of Midori-no-Naka Coffee where Yuunagi works barista shifts.",
+        "lockedLabel": "Northern Waterfront",
+        "updates": [
+          {
+            "chapter": 12,
+            "summary": "Midori-no-Naka Coffee counter where newly twenty Yuunagi gently declines a regular's dinner invite."
+          }
+        ]
+      },
+      {
+        "id": "building-2",
+        "name": "Building 2 (Economics & Career Center)",
+        "x": 48,
+        "y": 56,
+        "unlockChapter": 6,
+        "kind": "landmark",
+        "faction": "Economics & Business",
+        "summary": "Seminar classrooms, Student Council finance offices, and the ground-floor Career Center.",
+        "lockedLabel": "Campus Commerce Wing",
+        "updates": [
+          {
+            "chapter": 9,
+            "summary": "Finance audit standoff and post-teardown courtyard moments reveal diverging standards."
+          },
+          {
+            "chapter": 18,
+            "summary": "Covered west bicycle sheds host a calm comparison of dates that ends a hidden overlap."
+          },
+          {
+            "chapter": 27,
+            "summary": "Career Center booth delivers sharp summer internship feedback urging Yuuko to listen first."
+          },
+          {
+            "chapter": 30,
+            "summary": "West stairwell landing sees Yuuka refuse a belated apology calmly before walking back into sunlight."
+          },
+          {
+            "chapter": 36,
+            "summary": "Career Center bench steadies Yuume after a second-round legal rejection."
+          }
+        ]
+      },
+      {
+        "id": "tenjin-dori",
+        "name": "Tenjin Select Shop & Downtown",
+        "x": 78,
+        "y": 50,
+        "unlockChapter": 7,
+        "kind": "capital",
+        "faction": "Tenjin / Chuo Ward",
+        "summary": "Fukuoka's polished downtown retail district housing Tenjin Select Shop, bistro kitchens, and accounting offices.",
+        "lockedLabel": "Central Shopping District",
+        "updates": [
+          {
+            "chapter": 17,
+            "summary": "Station concourse outside the boutique where Yuumi receives a slate silk-wool scarf on her twentieth."
+          },
+          {
+            "chapter": 38,
+            "summary": "Yuumi turns down an Aoyama Tokyo screening in favor of Tenjin's regional visual merchandising desk."
+          },
+          {
+            "chapter": 39,
+            "summary": "Tenjin Garden Wedding Hall courtyard hosts warm alumni closure under summer lanterns."
+          }
+        ]
+      },
+      {
+        "id": "west-atelier",
+        "name": "West Atelier & Shokudo Bakery",
+        "x": 56,
+        "y": 46,
+        "unlockChapter": 7,
+        "kind": "landmark",
+        "faction": "Design & Campus Dining",
+        "summary": "North-lit design studio lofts beside Seiryo Shokudo's busy midday cafeteria and bakery lunch benches.",
+        "lockedLabel": "Campus Studio & Dining",
+        "updates": [
+          {
+            "chapter": 12,
+            "summary": "Courtyard showcase where freshman Takumi critiques Yuumi's header alignment without hesitation."
+          },
+          {
+            "chapter": 19,
+            "summary": "Year Two runway pavilion runs calmly behind Reina and Takumi's steady technical support."
+          },
+          {
+            "chapter": 41,
+            "summary": "Graduation storm-coat showcase earns honest praise backstage from former floor critics."
+          }
+        ]
+      },
+      {
+        "id": "kaze-no-oka",
+        "name": "Kaze-no-oka Bakery & Cafe",
+        "x": 64,
+        "y": 44,
+        "unlockChapter": 7,
+        "kind": "port",
+        "faction": "Nishijin Bakery",
+        "summary": "Warm Nishijin corner bakery run by Manager Nakamura where Yuura pulls early morning baking shifts.",
+        "lockedLabel": "Neighborhood Bakery",
+        "updates": [
+          {
+            "chapter": 11,
+            "summary": "Yellow bakery awning where Haruto brings a marked-down strawberry cake and wool scarf on Leap Day."
+          },
+          {
+            "chapter": 33,
+            "summary": "Afternoon swatch stop opens the quiet walk back to Seiryo-ryo that heals Yuura and Yuumi's rift."
+          }
+        ]
+      },
+      {
+        "id": "fukuoka-civic-hall",
+        "name": "Fukuoka Civic Hall Plaza",
+        "x": 78,
+        "y": 32,
+        "unlockChapter": 11,
+        "kind": "capital",
+        "faction": "Tenjin / Civic Plaza",
+        "summary": "Wide granite courtyard hosting January Coming-of-Age Day ceremonies and furisode family photographs.",
+        "lockedLabel": "Municipal Ceremony Plaza",
+        "updates": [
+          {
+            "chapter": 22,
+            "summary": "Second Coming-of-Age Day ceremony where Maya catches careless whispers while working the coat counter."
+          }
+        ]
+      },
+      {
+        "id": "building-3",
+        "name": "Building 3 (Law & Policy)",
+        "x": 56,
+        "y": 58,
+        "unlockChapter": 12,
+        "kind": "landmark",
+        "faction": "Law & Public Policy",
+        "summary": "Quiet academic wing housing civil law seminars and Law Circle conference halls.",
+        "lockedLabel": "Western Academic Wing",
+        "updates": [
+          {
+            "chapter": 30,
+            "summary": "Alumni compliance panel closes out lingering sophomore tension without a trace of sting."
+          }
+        ]
+      },
+      {
+        "id": "sawara-clinic",
+        "name": "Sawara Clinic",
+        "x": 24,
+        "y": 80,
+        "unlockChapter": 25,
+        "kind": "landmark",
+        "faction": "Medical / Sawara Ward",
+        "summary": "Local neighborhood medical clinic handling emergency walk-in drips and ongoing elder rehabilitation.",
+        "lockedLabel": "Local Medical Clinic"
+      },
+      {
+        "id": "university-hospital",
+        "name": "Fukuoka Teaching Hospital",
+        "x": 38,
+        "y": 86,
+        "unlockChapter": 29,
+        "kind": "landmark",
+        "faction": "Medical Practicum",
+        "summary": "Major teaching hospital where Yuuri and Shiori complete clinical recovery rotations across surgical wards.",
+        "lockedLabel": "Regional Medical Center",
+        "updates": [
+          {
+            "chapter": 37,
+            "summary": "Clinical evaluation marks recommend both partners strongly toward Fukuoka City General surgical intake."
+          }
+        ]
+      },
+      {
+        "id": "fukuoka-archive",
+        "name": "Fukuoka Prefectural Museum Archive",
+        "x": 88,
+        "y": 34,
+        "unlockChapter": 38,
+        "kind": "capital",
+        "faction": "Hakata Cultural Core",
+        "summary": "Climate-controlled archival reading annex holding Meiji port customs ledgers and Kyushu historical records.",
+        "lockedLabel": "Regional Heritage Institution"
+      },
+      {
+        "id": "kamome-coffee",
+        "name": "Kamome Coffee (Nishijin)",
+        "x": 58,
+        "y": 82,
+        "unlockChapter": 40,
+        "kind": "port",
+        "faction": "Nishijin Side Street",
+        "summary": "Small brick-walled coffee counter near Nishijin Station chosen as a Friday evening table past graduation.",
+        "lockedLabel": "Quiet Neighborhood Cafe"
+      },
+      {
+        "id": "muromi-flat",
+        "name": "Muromi Rooftop Apartment",
+        "x": 18,
+        "y": 28,
+        "unlockChapter": 46,
+        "kind": "capital",
+        "faction": "Post-Grad Muromi",
+        "summary": "Fourth-floor two-bedroom apartment shared by Yuuka and Yuunagi with transplanted rooftop herbs and space for Saturday reunions.",
+        "lockedLabel": "Post-Graduation Residence"
+      }
+    ],
+    "routes": [
+      {
+        "id": "route-dorm-gate",
+        "from": "seiryo-ryo",
+        "to": "zelkova-gate",
+        "label": "Morning Walk",
+        "dashed": false,
+        "unlockChapter": 2
+      },
+      {
+        "id": "route-gate-bldg5",
+        "from": "zelkova-gate",
+        "to": "building-5",
+        "label": "Health Wing",
+        "dashed": false,
+        "unlockChapter": 2
+      },
+      {
+        "id": "route-gate-lawn",
+        "from": "zelkova-gate",
+        "to": "campus-lawn",
+        "label": "Quad Path",
+        "dashed": false,
+        "unlockChapter": 2
+      },
+      {
+        "id": "route-kuko-nishijin",
+        "from": "kuko-line",
+        "to": "marushoku-nishijin",
+        "label": "Nishijin Exit",
+        "dashed": false,
+        "unlockChapter": 3
+      },
+      {
+        "id": "route-kuko-hakata",
+        "from": "kuko-line",
+        "to": "hakata-station-district",
+        "label": "Kuko Line East",
+        "dashed": false,
+        "unlockChapter": 3
+      },
+      {
+        "id": "route-dorm-river",
+        "from": "seiryo-ryo",
+        "to": "muromi-river",
+        "label": "River Embankment",
+        "dashed": true,
+        "unlockChapter": 3
+      },
+      {
+        "id": "route-kuko-west",
+        "from": "meinohama-district",
+        "to": "kuko-line",
+        "label": "Kuko Line West",
+        "dashed": true,
+        "unlockChapter": 4
+      },
+      {
+        "id": "route-lawn-club",
+        "from": "campus-lawn",
+        "to": "club-wing",
+        "label": "Circle Path",
+        "dashed": false,
+        "unlockChapter": 4
+      },
+      {
+        "id": "route-gate-bldg4",
+        "from": "zelkova-gate",
+        "to": "building-4",
+        "label": "Tech Corridor",
+        "dashed": false,
+        "unlockChapter": 4
+      },
+      {
+        "id": "route-river-bay",
+        "from": "muromi-river",
+        "to": "momochihama-bay",
+        "label": "Bike Path to Bay",
+        "dashed": true,
+        "unlockChapter": 6
+      },
+      {
+        "id": "route-gate-lib",
+        "from": "zelkova-gate",
+        "to": "central-library",
+        "label": "Library Steps",
+        "dashed": false,
+        "unlockChapter": 6
+      },
+      {
+        "id": "route-dorm-bldg2",
+        "from": "seiryo-ryo",
+        "to": "building-2",
+        "label": "South Gate Walk",
+        "dashed": false,
+        "unlockChapter": 6
+      },
+      {
+        "id": "route-nishijin-tenjin",
+        "from": "marushoku-nishijin",
+        "to": "tenjin-dori",
+        "label": "Tenjin Commute",
+        "dashed": false,
+        "unlockChapter": 7
+      },
+      {
+        "id": "route-tenjin-gekko",
+        "from": "tenjin-dori",
+        "to": "livehouse-gekko",
+        "label": "Daimyo Alley",
+        "dashed": true,
+        "unlockChapter": 7
+      },
+      {
+        "id": "route-bldg2-atelier",
+        "from": "building-2",
+        "to": "west-atelier",
+        "label": "Courtyard Walk",
+        "dashed": false,
+        "unlockChapter": 7
+      },
+      {
+        "id": "route-nishijin-books",
+        "from": "kaze-no-oka",
+        "to": "furuhon-kawa",
+        "label": "Nishijin Arcade",
+        "dashed": false,
+        "unlockChapter": 7
+      },
+      {
+        "id": "route-tenjin-civic",
+        "from": "tenjin-dori",
+        "to": "fukuoka-civic-hall",
+        "label": "Ceremony Walk",
+        "dashed": true,
+        "unlockChapter": 11
+      },
+      {
+        "id": "route-bldg2-bldg3",
+        "from": "building-2",
+        "to": "building-3",
+        "label": "Seminar Wing",
+        "dashed": false,
+        "unlockChapter": 12
+      },
+      {
+        "id": "route-dorm-clinic",
+        "from": "seiryo-ryo",
+        "to": "sawara-clinic",
+        "label": "Clinic Run",
+        "dashed": true,
+        "unlockChapter": 25
+      },
+      {
+        "id": "route-river-hospital",
+        "from": "muromi-river",
+        "to": "university-hospital",
+        "label": "Ward Shift Route",
+        "dashed": true,
+        "unlockChapter": 29
+      },
+      {
+        "id": "route-hakata-archive",
+        "from": "hakata-station-district",
+        "to": "fukuoka-archive",
+        "label": "Archive Transit",
+        "dashed": true,
+        "unlockChapter": 38
+      },
+      {
+        "id": "route-kuko-kamome",
+        "from": "kuko-line",
+        "to": "kamome-coffee",
+        "label": "Friday Table",
+        "dashed": true,
+        "unlockChapter": 40
+      },
+      {
+        "id": "route-dorm-flat",
+        "from": "seiryo-ryo",
+        "to": "muromi-flat",
+        "label": "New Muromi Key",
+        "dashed": true,
+        "unlockChapter": 46
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "yuuka",
+      "name": "Kanzaki Yuuka",
+      "role": "Economics Freshman (Room 204)",
+      "faction": "Yuu-kai (Kanzaki)",
+      "accentIndex": 0,
+      "x": 20,
+      "y": 54,
+      "unlockChapter": 1,
+      "summary": "Composed, methodical younger sister of Yuuna who keeps Floor 2 organized and checks every shared rule cleanly.",
+      "updates": [
+        {
+          "chapter": 9,
+          "role": "Economics Freshman & Finance Audit Lead",
+          "summary": "Stands firm in a festival budget audit and works evenings at a Tenjin tax office while beginning to date Nishimura Keigo privately."
+        },
+        {
+          "chapter": 11,
+          "summary": "Shares publicly with Floor 2 that she and Keigo have been dating since November."
+        },
+        {
+          "chapter": 21,
+          "role": "Economics Sophomore & Finance Lead",
+          "summary": "Learns of Keigo's hidden overlap, suffers a painful kitchen fallout with Yuuna, blocks Keigo permanently, and apologizes honestly to Yuunagi."
+        },
+        {
+          "chapter": 23,
+          "summary": "Deletes Keigo's old message thread completely before entering junior year independent and clear-eyed."
+        },
+        {
+          "chapter": 30,
+          "role": "Economics Junior",
+          "summary": "Hands active festival finance tallies to sophomores and turns down Keigo's belated apology without bitterness."
+        },
+        {
+          "chapter": 34,
+          "summary": "Presses Yuuna's rumpled interview collar on her sister's birthday and heals their fifteen-month rift cleanly."
+        },
+        {
+          "chapter": 42,
+          "role": "Economics Senior (Kyushu Regional Finance)",
+          "summary": "Signs a Fukuoka regional corporate credit placement and plans a two-bedroom Muromi flat with Yuunagi."
+        },
+        {
+          "chapter": 46,
+          "role": "Kyushu Regional Finance Trainee",
+          "summary": "Hosts the household's post-graduation Saturday supper on her Muromi rooftop deck and renames their chat Fukuoka Saturdays."
+        }
+      ]
+    },
+    {
+      "id": "yuunagi",
+      "name": "Shiraishi Yuunagi",
+      "role": "Health & Life Sciences Freshman (Room 204)",
+      "faction": "Yuu-kai (Shiraishi)",
+      "accentIndex": 1,
+      "x": 12,
+      "y": 64,
+      "unlockChapter": 1,
+      "summary": "Warm, calm roommate of Yuuka who tends potted rosemary on her windowsill and keeps Floor 2 welcoming.",
+      "updates": [
+        {
+          "chapter": 12,
+          "role": "Ecology Sophomore & Momochi Barista",
+          "summary": "Turns twenty in April, politely declines a coffee-shop regular without leading him on, and anchors South Wing."
+        },
+        {
+          "chapter": 21,
+          "summary": "Stops a bitter December kitchen blowout in a quiet whisper and guides Yuuka toward steady accountability."
+        },
+        {
+          "chapter": 26,
+          "role": "Ecology Junior",
+          "summary": "Shuts Yuurei's tea tin during a tense lounge meeting and insists her cousin set aside secret scorekeeping."
+        },
+        {
+          "chapter": 32,
+          "summary": "Listens calmly to Langley's canceled move and places a sage-green mug for her beside Room 204's herbs."
+        },
+        {
+          "chapter": 40,
+          "role": "Ecology Senior",
+          "summary": "Completes her coastal roof-ecology thesis and passes the campus greenhouse keys smoothly to juniors Yuzu and Takumi."
+        },
+        {
+          "chapter": 46,
+          "role": "Municipal Coastal Greenery Planner",
+          "summary": "Transplants Seiryo-ryo's herb pots onto her new Muromi flat's deck for Saturday reunions."
+        }
+      ]
+    },
+    {
+      "id": "yuura",
+      "name": "Minase Yuura",
+      "role": "Humanities Freshman (Room 211)",
+      "faction": "Yuu-kai (Minase)",
+      "accentIndex": 2,
+      "x": 28,
+      "y": 68,
+      "unlockChapter": 1,
+      "summary": "Bright, talkative roommate of Mahiro who carries pots of homemade curry upstairs and knows Nishijin's best snacks.",
+      "updates": [
+        {
+          "chapter": 7,
+          "role": "Humanities Freshman & Bakery Worker",
+          "summary": "Brings warm Kaze-no-oka Bakery scones to Tuesday campus lunch benches with Takahashi Ren."
+        },
+        {
+          "chapter": 18,
+          "role": "Humanities Sophomore",
+          "summary": "Discovers Ren split attention with Yuumi, returns his Event Ops clipboard cleanly, and ends ties."
+        },
+        {
+          "chapter": 27,
+          "role": "Humanities Junior",
+          "summary": "Drops her bright public mask beside childhood friend Ryosuke after bruising summer internship pitches."
+        },
+        {
+          "chapter": 33,
+          "summary": "Reconciles sincerely with Yuumi in the kitchen and starts dating Ryosuke openly on Muromi Bridge."
+        },
+        {
+          "chapter": 42,
+          "role": "Humanities Senior (Culinary Co-op PR)",
+          "summary": "Secures a Nishijin culinary co-op PR post ahead of graduation."
+        },
+        {
+          "chapter": 46,
+          "role": "Nishijin Culinary Co-op PR",
+          "summary": "Rides the Kuko Line cheerfully beside Ryosuke carrying fresh bakery rolls to Muromi."
+        }
+      ]
+    },
+    {
+      "id": "yuume",
+      "name": "Minase Yuume",
+      "role": "Law Freshman (Room 214)",
+      "faction": "Yuu-kai (Minase)",
+      "accentIndex": 3,
+      "x": 16,
+      "y": 78,
+      "unlockChapter": 1,
+      "summary": "Frugal gap-year freshman in heavy lace-up work boots who tracks supermarket discount hours and puts on tough-girl swagger.",
+      "updates": [
+        {
+          "chapter": 11,
+          "role": "Law Freshman & Marushoku Cashier",
+          "summary": "Turns twenty on Leap Day, tears up over a marked-down cake and wool scarf from Haruto, and learns to accept care."
+        },
+        {
+          "chapter": 26,
+          "role": "Law Junior",
+          "summary": "Takes over Seiryo-ryo's shared storage and inventory sheets transparently after Yuurei steps back."
+        },
+        {
+          "chapter": 32,
+          "summary": "Cooks hot ginger chicken soup in North Wing 302 after Haruto sprains his ankle before qualifiers."
+        },
+        {
+          "chapter": 42,
+          "role": "Law Senior (Municipal Civic Admin)",
+          "summary": "Wraps nearly four years at Marushoku and confirms a Fukuoka municipal legal administration post alongside Haruto."
+        },
+        {
+          "chapter": 46,
+          "role": "Fukuoka Municipal Legal Clerk",
+          "summary": "Hunts down bulk party skewers with Haruto on Saturday afternoon before meeting friends in Muromi."
+        }
+      ]
+    },
+    {
+      "id": "yuuna",
+      "name": "Kanzaki Yuuna",
+      "role": "Applied Systems Freshman (Room 312)",
+      "faction": "Yuu-kai (Kanzaki)",
+      "accentIndex": 4,
+      "x": 38,
+      "y": 32,
+      "unlockChapter": 1,
+      "summary": "Blunt, dependable twenty-year-old who worked two years at Kuroki PC & Appliance Repair before college and fixes everything on Floor 3.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Teams seamlessly with Sosuke in storm rain to lash tarps and spots troubling signs on Building 2 Plaza."
+        },
+        {
+          "chapter": 15,
+          "role": "Applied Systems Sophomore",
+          "summary": "Pulls back stiffly after spotting freshman Yuzu bring Sosuke lunch in Architecture Lab."
+        },
+        {
+          "chapter": 21,
+          "summary": "Clashes bitterly with Yuuka during December's kitchen crisis, beginning a fifteen-month sister estrangement."
+        },
+        {
+          "chapter": 29,
+          "role": "Applied Systems Junior",
+          "summary": "Hears Sosuke's full Kumamoto truth in pouring rain outside Kuroki's and begins dating him steadily."
+        },
+        {
+          "chapter": 34,
+          "summary": "Heals her sister rift with Yuuka on her twenty-third birthday over a freshly pressed collar and taiyaki."
+        },
+        {
+          "chapter": 43,
+          "role": "Applied Systems Senior",
+          "summary": "Passes thesis defense cleanly and wraps her final Kuroki shift beside Sosuke."
+        },
+        {
+          "chapter": 46,
+          "role": "Industrial Maintenance Engineer",
+          "summary": "Hauls a camp table up to Yuuka and Yuunagi's Muromi flat with Sosuke."
+        }
+      ]
+    },
+    {
+      "id": "yuuki",
+      "name": "Fujimoto Yuuki",
+      "role": "Computer Science Freshman (Room 312)",
+      "faction": "Yuu-kai (Fujimoto)",
+      "accentIndex": 5,
+      "x": 46,
+      "y": 24,
+      "unlockChapter": 1,
+      "summary": "Sleepy blanket-wrapped coder who guards the window Ethernet port and trades salted crackers with Langley.",
+      "updates": [
+        {
+          "chapter": 14,
+          "role": "Computer Science Sophomore",
+          "summary": "Clears an academic probation scare through library camp with Langley and Shuhei and catches exhausted Yuusei on Floor 4."
+        },
+        {
+          "chapter": 31,
+          "role": "Computer Science Junior",
+          "summary": "Camps outside Room 303 with hot corn soup until Langley unpacks her Meinohama moving crates."
+        },
+        {
+          "chapter": 37,
+          "role": "Computer Science Senior",
+          "summary": "Receives the circle's first software developer offer from Kyushu Cloud Systems and shares it privately with Yuusei first."
+        },
+        {
+          "chapter": 46,
+          "role": "Kyushu Cloud Systems Developer",
+          "summary": "Survives week one of early work mornings and guards chicken skewers behind Yuunagi's herbs."
+        }
+      ]
+    },
+    {
+      "id": "yuuko",
+      "name": "Tachibana Yuuko",
+      "role": "Information Networks Freshman (Room 309)",
+      "faction": "Yuu-kai (Tachibana)",
+      "accentIndex": 6,
+      "x": 54,
+      "y": 38,
+      "unlockChapter": 1,
+      "summary": "Structured, eager student who pushes up imaginary glasses while fixing dorm routers and kettle switches.",
+      "updates": [
+        {
+          "chapter": 3,
+          "role": "Information Networks Freshman & Juku Tutor",
+          "summary": "Begins tutoring prep at Hakata juku under Law senior Fujita Kazuo."
+        },
+        {
+          "chapter": 13,
+          "role": "Information Networks Sophomore",
+          "summary": "Stung by Kazuo's quiet distance and outings with Yuurei, retreating behind brisk analytical talk."
+        },
+        {
+          "chapter": 27,
+          "role": "Information Networks Junior",
+          "summary": "Receives harsh internship feedback calling her rehearsed and begins practicing real silence and listening."
+        },
+        {
+          "chapter": 31,
+          "summary": "Apologizes plainly to Langley for careless surname-only chat remarks without making excuses."
+        },
+        {
+          "chapter": 36,
+          "role": "Information Networks Senior",
+          "summary": "Waits five silent seconds to let a nervous teammate speak during Hakata Harbor InfoTech panels."
+        },
+        {
+          "chapter": 46,
+          "role": "Hakata Harbor InfoTech Engineer",
+          "summary": "Joins the Muromi rooftop reunion straight off her first coastal sensor team week."
+        }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "name": "Tachibana Yuumi",
+      "role": "Design Freshman (Room 306)",
+      "faction": "Yuu-kai (Tachibana)",
+      "accentIndex": 7,
+      "x": 62,
+      "y": 46,
+      "unlockChapter": 1,
+      "summary": "Poised, exacting design student who lines up garment bags with ruler precision and clashes immediately with roommate Reina.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "Hurts Yuume and Yuuko over standards before finding rare unguarded relief with Takahashi Ren after rain-soaked prep."
+        },
+        {
+          "chapter": 18,
+          "role": "Design Sophomore",
+          "summary": "Compares dates with Yuura beneath the bike sheds and cuts ties with Ren cleanly."
+        },
+        {
+          "chapter": 24,
+          "role": "Design Junior (Tenjin Studio)",
+          "summary": "Moves out of Room 306 into a solo Tenjin studio."
+        },
+        {
+          "chapter": 33,
+          "summary": "Takes the chipped blue mug in the second-floor kitchen and apologizes honestly to Yuura."
+        },
+        {
+          "chapter": 38,
+          "role": "Design Senior",
+          "summary": "Quietly turns down a Tokyo showroom screening in favor of Tenjin Select Shop's regional merchandising desk."
+        },
+        {
+          "chapter": 46,
+          "role": "Tenjin Select Shop Merchandiser",
+          "summary": "Meets Yuura and Yuume naturally aboard the Kuko Line after week one on Tenjin's floor."
+        }
+      ]
+    },
+    {
+      "id": "langley",
+      "name": "Langley Verica",
+      "role": "Systems & HCI Freshman (Room 303)",
+      "faction": "Honorary 13th Member",
+      "accentIndex": 0,
+      "x": 40,
+      "y": 46,
+      "unlockChapter": 1,
+      "summary": "Dry, minimalist Fukuoka native with a silver cat pin on her bag who watches the twelve cousins closely from her doorway.",
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "Covers Obon IT backups beside Okada Shuhei and shares chilled udon with Yuuna in the empty dining hall."
+        },
+        {
+          "chapter": 14,
+          "role": "Systems & HCI Sophomore",
+          "summary": "Leads a four-night library camp with Shuhei to keep Yuuki off academic probation."
+        },
+        {
+          "chapter": 19,
+          "summary": "Marks her twentieth birthday quietly over Meinohama tempura udon and a cat-etched travel mug from Shuhei."
+        },
+        {
+          "chapter": 26,
+          "role": "Systems & HCI Junior",
+          "summary": "Exposes Yuurei's black notebook across the study lounge table."
+        },
+        {
+          "chapter": 31,
+          "summary": "Cancels a secret apartment tour after Yuuki, Shuhei, and Yuuko pull her back from drifting outward."
+        },
+        {
+          "chapter": 36,
+          "role": "Systems & HCI Senior",
+          "summary": "Walks the long river embankment path with Shuhei and begins dating him quietly."
+        },
+        {
+          "chapter": 40,
+          "summary": "Confirms dating Shuhei openly at Kamome Coffee and commits to Friday evenings past graduation."
+        },
+        {
+          "chapter": 45,
+          "summary": "Pulled squarely into the front row of the Mizuno graduation photo before stepping onward with the circle."
+        },
+        {
+          "chapter": 46,
+          "role": "Tenjin HCI Engineer",
+          "summary": "Shares warm tea with Shuhei on Muromi's deck after week one in Tenjin."
+        }
+      ]
+    },
+    {
+      "id": "yuurei",
+      "name": "Shiraishi Yuurei",
+      "role": "Archival History Freshman (Room 402)",
+      "faction": "Yuu-kai (Shiraishi)",
+      "accentIndex": 1,
+      "x": 62,
+      "y": 24,
+      "unlockChapter": 1,
+      "summary": "Vintage-clad, measured archivist who records train fares and move-in favors in a thin black pocket notebook.",
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "Trades transit provenance banter with clerk Hayakawa Toma at Furuhon Kawa bookstore."
+        },
+        {
+          "chapter": 16,
+          "role": "Archival History Sophomore",
+          "summary": "Turns twenty at Hakata Bay and records Kazuo's Tokyo lease alongside Room 408's sudden split."
+        },
+        {
+          "chapter": 20,
+          "summary": "Cross-references Black Book dates with Yuuri before briefing Yuuka privately after midterms."
+        },
+        {
+          "chapter": 23,
+          "summary": "Sees Kazuo off on Hakata Shinkansen Platform 14 without bending her pride."
+        },
+        {
+          "chapter": 24,
+          "role": "Archival History Junior (Meinohama 202)",
+          "summary": "Moves into a Meinohama one-room apartment beside Yuusei."
+        },
+        {
+          "chapter": 26,
+          "summary": "Retires her black book from campus tracking after Langley and Yuunagi dismantle its scope."
+        },
+        {
+          "chapter": 32,
+          "summary": "Drops formal distance over sleet-night bookstore coffee and laces hands with Toma."
+        },
+        {
+          "chapter": 38,
+          "role": "Archival History Senior",
+          "summary": "Declines Kyoto's fellowship to pursue Fukuoka Prefectural Archive's registrar track."
+        },
+        {
+          "chapter": 46,
+          "role": "Fukuoka Prefectural Archive Registrar",
+          "summary": "Arrives beside Toma on Muromi's rooftop deck with pickled plums and unguarded ease."
+        }
+      ]
+    },
+    {
+      "id": "yuusei",
+      "name": "Kurose Yuusei",
+      "role": "Supply Chain Freshman (Room 405)",
+      "faction": "Yuu-kai (Kurose)",
+      "accentIndex": 2,
+      "x": 76,
+      "y": 16,
+      "unlockChapter": 1,
+      "summary": "Brisk, punctual younger sister of Yuusha who runs on 05:30 shifts, espresso, and two-line summaries.",
+      "updates": [
+        {
+          "chapter": 10,
+          "summary": "Overworked before winter break until Yuuki locks her laptop with a rest timer."
+        },
+        {
+          "chapter": 16,
+          "role": "Supply Chain Sophomore",
+          "summary": "Stops bailing Yuusha out financially outside Room 405."
+        },
+        {
+          "chapter": 23,
+          "summary": "Becomes the final household member to turn twenty with Mizuki and Yuuki in Room 405."
+        },
+        {
+          "chapter": 24,
+          "role": "Supply Chain Junior (Meinohama 201)",
+          "summary": "Moves into Meinohama Apartment 201 next door to Yuurei."
+        },
+        {
+          "chapter": 25,
+          "summary": "Rushes collapsed Yuusha to Sawara Clinic and enforces strict tough love."
+        },
+        {
+          "chapter": 37,
+          "role": "Supply Chain Senior",
+          "summary": "Entrusted first by Yuuki with her early offer while weathering three logistics rejections."
+        },
+        {
+          "chapter": 42,
+          "summary": "Confirms a Hakata Port cold-chain logistics offer with capped weekend lockouts."
+        },
+        {
+          "chapter": 46,
+          "role": "Genkai Cold-Chain Logistics Coordinator",
+          "summary": "Calls in from the Kuko Line after visiting Mizuki on her way to buzzer 404."
+        }
+      ]
+    },
+    {
+      "id": "yuusha",
+      "name": "Kurose Yuusha",
+      "role": "Music & Culture Freshman (Room 408)",
+      "faction": "Yuu-kai (Kurose)",
+      "accentIndex": 3,
+      "x": 86,
+      "y": 24,
+      "unlockChapter": 1,
+      "summary": "Warm, broad-shouldered bassist carrying Onikoro upstairs while dodging unpaid debts to Yuuka.",
+      "updates": [
+        {
+          "chapter": 5,
+          "summary": "Turns twenty at Livehouse Gekko, burns through owed money on drinks, and bumps Karin's pedal cable."
+        },
+        {
+          "chapter": 15,
+          "role": "Music Sophomore",
+          "summary": "Shares a reckless stairwell kiss with Daiki after a livehouse argument and bolts in dread."
+        },
+        {
+          "chapter": 24,
+          "role": "Music Junior",
+          "summary": "Pawns her bass Onikoro in Nishijin on a ninety-day hold to clear venue shortages."
+        },
+        {
+          "chapter": 25,
+          "summary": "Suffers alcoholic gastritis at dawn, pours leftover sake down the sink, and starts Sober Day One."
+        },
+        {
+          "chapter": 33,
+          "summary": "Nine months sober and with Onikoro redeemed, plays a tight guest bass set for Karin and Daiki."
+        },
+        {
+          "chapter": 41,
+          "role": "Music Senior",
+          "summary": "Nearly eighteen months sober, plays a joyful final Seiryosai lawn encore."
+        },
+        {
+          "chapter": 46,
+          "role": "Livehouse Gekko Assistant Venue Logistics",
+          "summary": "Nearly two years sober, brings chilled yuzu sodas to Muromi before evening soundcheck."
+        }
+      ]
+    },
+    {
+      "id": "yuuri",
+      "name": "Fujimoto Yuuri",
+      "role": "Nursing Freshman (Room 207)",
+      "faction": "Yuu-kai (Fujimoto)",
+      "accentIndex": 4,
+      "x": 12,
+      "y": 40,
+      "unlockChapter": 2,
+      "summary": "Soft-spoken older sister of Yuuki who tucks cold hands into long cardigan sleeves and panics during crowded Nursing drills.",
+      "updates": [
+        {
+          "chapter": 3,
+          "role": "Nursing Freshman & Florist Assistant",
+          "summary": "Turns twenty on May 8 to zero-alcohol rooftop strawberry cake after working at Muromi Flower Shop."
+        },
+        {
+          "chapter": 12,
+          "role": "Nursing Sophomore",
+          "summary": "Quietly lets go of unspoken admiration for Toma to steady her clinical focus."
+        },
+        {
+          "chapter": 20,
+          "summary": "Spots Keigo and Maya near Hakata Chikushi Exit and checks dates privately with Yuurei."
+        },
+        {
+          "chapter": 29,
+          "role": "Nursing Junior",
+          "summary": "Handles a post-op Ward 4 crisis calmly without freezing, earning top practicum marks."
+        },
+        {
+          "chapter": 44,
+          "role": "Nursing Senior",
+          "summary": "Passes national nursing licensing exams cleanly alongside Shiori."
+        },
+        {
+          "chapter": 46,
+          "role": "Fukuoka City General Surgical Nurse",
+          "summary": "Connects by breakroom video in pale blue scrubs alongside Shiori during Muromi's Saturday supper."
+        }
+      ]
+    },
+    {
+      "id": "f02-reina",
+      "name": "Kato Reina",
+      "role": "Film Media Freshman (Room 306)",
+      "faction": "Design & Film Circle",
+      "accentIndex": 5,
+      "x": 70,
+      "y": 54,
+      "unlockChapter": 1,
+      "summary": "Relaxed, paint-smudged roommate of Yuumi who clutters her desk with camera gear and refuses tight vanity rules.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Films festival B-roll, catches the unspoken overlap around Ren, and offers Yuumi a quiet warning."
+        },
+        {
+          "chapter": 12,
+          "role": "Film Media Sophomore",
+          "summary": "Bonds warmly over Film Circle reels and coffee with incoming Design freshman Takumi."
+        },
+        {
+          "chapter": 27,
+          "role": "Film Media Junior",
+          "summary": "Steadily dating Takumi across darkroom projects and summer river walks."
+        },
+        {
+          "chapter": 43,
+          "role": "Film Media Senior",
+          "summary": "Packs tripods for a March Kyoto post-production studio post while keeping warm ties with Yuumi and Takumi."
+        }
+      ]
+    },
+    {
+      "id": "f04-mahiro",
+      "name": "Aoki Mahiro",
+      "role": "Elementary Education Freshman (Room 211)",
+      "faction": "Cooking Circle",
+      "accentIndex": 6,
+      "x": 30,
+      "y": 78,
+      "unlockChapter": 1,
+      "summary": "Cheerful, chatty roommate of Yuura who brings a 24-hole takoyaki pan to Floor 2.",
+      "updates": [
+        {
+          "chapter": 17,
+          "role": "Education Sophomore",
+          "summary": "Unwittingly exposes Ren outside Tenjin Select Shop during kitchen chatter over a campus rumor thread."
+        },
+        {
+          "chapter": 19,
+          "summary": "Works quietly beside Yuura during festival cleanup to make gentle amends."
+        },
+        {
+          "chapter": 44,
+          "role": "Education Senior",
+          "summary": "Plugs in her 24-hole takoyaki pan one last time for Seiryo-ryo's farewell supper."
+        }
+      ]
+    },
+    {
+      "id": "f05-riko",
+      "name": "Tanaka Riko",
+      "role": "Law Sophomore (Room 215)",
+      "faction": "Law & Public Policy",
+      "accentIndex": 7,
+      "x": 8,
+      "y": 86,
+      "unlockChapter": 1,
+      "summary": "Pragmatic sophomore next door to Yuume who knows exact Nishijin fish-counter markdown schedules.",
+      "updates": [
+        {
+          "chapter": 34,
+          "role": "Graduating Law Senior",
+          "summary": "Graduates in March 2030 bound for Fukuoka municipal work with a tearful hug from Yuume."
+        },
+        {
+          "chapter": 39,
+          "role": "Municipal Alumna",
+          "summary": "Reunites warmly with Toma, Mio, and Mizuki at a summer Tenjin alumni wedding."
+        }
+      ]
+    },
+    {
+      "id": "f07-hina",
+      "name": "Sakurai Hina",
+      "role": "English Studies Freshman (Room 304)",
+      "faction": "Volunteer Guides & Tea",
+      "accentIndex": 0,
+      "x": 46,
+      "y": 54,
+      "unlockChapter": 1,
+      "summary": "Gentle Floor 3 neighbor who hands Langley lemon candies on move-in evening.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Remembers Ren's medium work-glove size from April and lingers politely while he dashes toward Yuura's stall."
+        },
+        {
+          "chapter": 18,
+          "role": "English Studies Sophomore",
+          "summary": "Brings volunteer printouts gently to Ren during his lonely October week."
+        }
+      ]
+    },
+    {
+      "id": "fujisaki",
+      "name": "Dorm Manager Fujisaki",
+      "role": "Seiryo-ryo Lobby Manager",
+      "faction": "Residence Admin",
+      "accentIndex": 1,
+      "x": 32,
+      "y": 50,
+      "unlockChapter": 1,
+      "summary": "Calm, by-the-book residence manager running Seiryo-ryo's 1F desk, mail lockers, and curfew inspections.",
+      "updates": [
+        {
+          "chapter": 25,
+          "summary": "Grants Yuusha a nineteen-day utility grace window before logging her full cash payment."
+        },
+        {
+          "chapter": 45,
+          "summary": "Hands out safety pins and farewell waves on Graduation Day."
+        }
+      ]
+    },
+    {
+      "id": "f01-shiori",
+      "name": "Morimoto Shiori",
+      "role": "Nursing Freshman (Room 208)",
+      "faction": "Health & Life Sciences",
+      "accentIndex": 2,
+      "x": 8,
+      "y": 28,
+      "unlockChapter": 2,
+      "summary": "Outspoken next-door neighbor who steadies Yuuri through Building 5 pulse checks and lab prep.",
+      "updates": [
+        {
+          "chapter": 10,
+          "summary": "Gently guesses Yuuri's quiet crush along Muromi Path without teasing or pressing."
+        },
+        {
+          "chapter": 29,
+          "role": "Nursing Junior",
+          "summary": "Earns top clinical composure marks alongside Yuuri in University Hospital Ward 4."
+        },
+        {
+          "chapter": 39,
+          "role": "Nursing Senior",
+          "summary": "Sneaks midnight fried chicken into Building 5 after both partners ace national licensing mock exams."
+        },
+        {
+          "chapter": 46,
+          "role": "Hospital Ward Nurse",
+          "summary": "Waves in surgical scrubs beside Yuuri from the hospital breakroom."
+        }
+      ]
+    },
+    {
+      "id": "m05-ryosuke",
+      "name": "Aoyama Ryosuke",
+      "role": "Computer Science Freshman (North Wing 206)",
+      "faction": "Engineering & Informatics",
+      "accentIndex": 3,
+      "x": 38,
+      "y": 78,
+      "unlockChapter": 2,
+      "summary": "Teasing Sawara Middle School classmate of Yuura and Yuume who reconnects cheerfully on the Kuko Line.",
+      "updates": [
+        {
+          "chapter": 19,
+          "role": "CS Sophomore",
+          "summary": "Steadies Yuura with warm milk tea on the river path after festival teardown with zero stale jokes."
+        },
+        {
+          "chapter": 24,
+          "role": "CS Junior (Meinohama Share-House)",
+          "summary": "Moves out of North Wing into a Meinohama share-house."
+        },
+        {
+          "chapter": 27,
+          "summary": "Silently watches out for Yuura's exhaustion and gives her cold melon soda on Muromi steps."
+        },
+        {
+          "chapter": 33,
+          "summary": "Drops his teasing mask on Muromi Bridge, confesses his feelings, and begins dating Yuura openly."
+        },
+        {
+          "chapter": 46,
+          "role": "Hakata Tech Engineer",
+          "summary": "Rides the Kuko Line cheerfully beside Yuura toward Muromi's Saturday deck."
+        }
+      ]
+    },
+    {
+      "id": "f06-mio",
+      "name": "Hasegawa Mio",
+      "role": "Economics Junior & Council Lead (Room 401)",
+      "faction": "Student Council",
+      "accentIndex": 4,
+      "x": 68,
+      "y": 14,
+      "unlockChapter": 2,
+      "summary": "Driven third-year Student Council organizer who runs shinkan logistics strictly and expects freshmen to keep pace.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Clashes with Yuuka over moving stage tarp reserves during Seiryosai."
+        },
+        {
+          "chapter": 22,
+          "role": "Graduating Senior",
+          "summary": "Repeats South Wing whispers outside Civic Hall before exiting cleanly."
+        },
+        {
+          "chapter": 23,
+          "summary": "Parts amicably with Toma and graduates toward a Tokyo banking track in March 2029."
+        },
+        {
+          "chapter": 39,
+          "role": "Tokyo Banking Alumna",
+          "summary": "Returns warmly for Sawada-senpai's wedding in Tenjin with zero leftover campus edge."
+        }
+      ]
+    },
+    {
+      "id": "m04-daiki",
+      "name": "Morishita Daiki",
+      "role": "Humanities Freshman (North Wing 410)",
+      "faction": "Light Music Circle",
+      "accentIndex": 5,
+      "x": 92,
+      "y": 32,
+      "unlockChapter": 2,
+      "summary": "Easygoing Telecaster guitarist who starts jamming with Yuusha and Karin at the Light Music booth.",
+      "updates": [
+        {
+          "chapter": 15,
+          "role": "Media Sophomore",
+          "summary": "Fights with Karin behind Livehouse Gekko and shares a reckless stairwell kiss with Yuusha."
+        },
+        {
+          "chapter": 16,
+          "summary": "Confesses the mistake to Karin, losing both the relationship and Stray Wire."
+        },
+        {
+          "chapter": 33,
+          "role": "Media Junior",
+          "summary": "Plays a steady indie showcase with Karin and sober Yuusha."
+        },
+        {
+          "chapter": 41,
+          "role": "Media Senior",
+          "summary": "Shares a joyful final Seiryosai encore on Campus Lawn."
+        }
+      ]
+    },
+    {
+      "id": "f03-karin",
+      "name": "Endo Karin",
+      "role": "Literature Freshman (Room 408)",
+      "faction": "Light Music Circle",
+      "accentIndex": 6,
+      "x": 90,
+      "y": 14,
+      "unlockChapter": 2,
+      "summary": "Sharp-tongued keyboardist and vocalist paired with Yuusha in Room 408 who demands clean timing in Stray Wire.",
+      "updates": [
+        {
+          "chapter": 16,
+          "role": "Literature Sophomore (Room 314)",
+          "summary": "Ends Stray Wire and transfers into Room 314 after learning of Daiki and Yuusha's July mistake."
+        },
+        {
+          "chapter": 25,
+          "role": "Literature Junior",
+          "summary": "Rejects premature Day 3 apologies outside Club Wing, demanding genuine accountability."
+        },
+        {
+          "chapter": 33,
+          "summary": "Invites nine-month-sober Yuusha onto Gekko's stage and offers cautious adult respect."
+        },
+        {
+          "chapter": 41,
+          "role": "Literature Senior",
+          "summary": "Closes Stray Wire's final Seiryosai encore together and asks Yuusha to book a December Gekko gig."
+        }
+      ]
+    },
+    {
+      "id": "m08-kazuo",
+      "name": "Fujita Kazuo",
+      "role": "Law Junior (Hakata)",
+      "faction": "Law Circle",
+      "accentIndex": 7,
+      "x": 58,
+      "y": 12,
+      "unlockChapter": 2,
+      "summary": "Sharp, composed third-year Law upperclassman spotted beside Yuuna and Mio at the shinkan mixer.",
+      "updates": [
+        {
+          "chapter": 3,
+          "summary": "Trains freshman Yuuko patiently at Hakata juku prep."
+        },
+        {
+          "chapter": 12,
+          "role": "Law Senior",
+          "summary": "Starts sharp municipal zoning banter with Yuurei outside Seminar Room 304."
+        },
+        {
+          "chapter": 16,
+          "summary": "Books a Tokyo Shinagawa apartment for post-grad consulting even while seeing Yuurei in Hakata."
+        },
+        {
+          "chapter": 23,
+          "role": "Tokyo-Bound Graduate",
+          "summary": "Graduates in March 2029 and boards the Tokyo Shinkansen from Platform 14."
+        },
+        {
+          "chapter": 30,
+          "role": "Tokyo Consulting Alumnus",
+          "summary": "Visits Seiryo cleanly for the Year Three Law alumni panel."
+        }
+      ]
+    },
+    {
+      "id": "m07-haruto",
+      "name": "Kobayashi Haruto",
+      "role": "Sports Science Freshman (North Wing 302)",
+      "faction": "Track & Field Club",
+      "accentIndex": 0,
+      "x": 10,
+      "y": 88,
+      "unlockChapter": 3,
+      "summary": "Plainspoken Track Club stock clerk at Nishijin Marushoku who bags Yuume's groceries carefully and respects her boots.",
+      "updates": [
+        {
+          "chapter": 10,
+          "summary": "Waits outside Marushoku in December drizzle with hot corn soup and walks Yuume home."
+        },
+        {
+          "chapter": 11,
+          "summary": "Marks Yuume's Leap Day twentieth with a half-price strawberry cake and thick wool scarf."
+        },
+        {
+          "chapter": 32,
+          "role": "Sports Science Junior",
+          "summary": "Sprains his ankle before winter qualifiers and lets Yuume care for him inside Room 302."
+        },
+        {
+          "chapter": 42,
+          "role": "Sports Science Senior",
+          "summary": "Signs with Hakata Athletic Nutrition Center to guide runner conditioning and rehab."
+        },
+        {
+          "chapter": 46,
+          "role": "Athletic Nutrition Specialist",
+          "summary": "Carries yakitori skewers to Muromi beside Yuume."
+        }
+      ]
+    },
+    {
+      "id": "m02-sosuke",
+      "name": "Watanabe Sosuke",
+      "role": "Architecture Freshman (North Wing 315)",
+      "faction": "Engineering & Informatics",
+      "accentIndex": 1,
+      "x": 30,
+      "y": 24,
+      "unlockChapter": 4,
+      "summary": "Quiet, sawdust-dusted Architecture student working Meinohama Home Center who spots shop wear on Yuuna's cuffs.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Matches Yuuna knot for knot rigging storm tarps during Year One festival squalls."
+        },
+        {
+          "chapter": 28,
+          "role": "Architecture Junior",
+          "summary": "Wires therapy funds to Kumamoto, cuts his palm at work, and kindly declines Yuzu's dinner invitation."
+        },
+        {
+          "chapter": 29,
+          "summary": "Clears Yuuna's misunderstandings in pouring rain outside Kuroki's and begins dating her honestly."
+        },
+        {
+          "chapter": 38,
+          "role": "Architecture Senior",
+          "summary": "Chooses Hakata Structural Design Office honestly over Kumamoto once aunt Fumie covers clinic drives."
+        },
+        {
+          "chapter": 46,
+          "role": "Hakata Structural Designer",
+          "summary": "Carries a red cooler to Muromi's rooftop deck beside Yuuna."
+        }
+      ]
+    },
+    {
+      "id": "m01-ren",
+      "name": "Takahashi Ren",
+      "role": "Economics Freshman (North Wing 218)",
+      "faction": "Event Ops & Tennis",
+      "accentIndex": 2,
+      "x": 46,
+      "y": 72,
+      "unlockChapter": 5,
+      "summary": "Effortlessly warm dorm fixture and Tenjin bistro waiter who remembers coffee orders and brings leftovers during exam cramming.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Struggles to set clear boundaries between Yuura and Yuumi, postponing talks past festival teardown."
+        },
+        {
+          "chapter": 18,
+          "role": "Economics Sophomore",
+          "summary": "Confronted cleanly by Yuumi at the bike sheds and Yuura in Room 218 over his people-pleasing cowardice."
+        },
+        {
+          "chapter": 30,
+          "role": "Economics Junior",
+          "summary": "Keeps respectful campus distance coiling audio cables."
+        },
+        {
+          "chapter": 44,
+          "role": "Economics Senior",
+          "summary": "Helps scrub communal curry pots peacefully on the final night at Seiryo-ryo."
+        }
+      ]
+    },
+    {
+      "id": "m09-shuhei",
+      "name": "Okada Shuhei",
+      "role": "Networks Freshman (Kasuga Commuter)",
+      "faction": "Open-Source Study Group",
+      "accentIndex": 3,
+      "x": 48,
+      "y": 46,
+      "unlockChapter": 6,
+      "summary": "Dry, literal Networks student who shares Obon library shifts and chilled udon calmly beside Langley.",
+      "updates": [
+        {
+          "chapter": 12,
+          "role": "Networks Sophomore (North Wing 319)",
+          "summary": "Moves into Seiryo-ryo North Wing after commuting from Kasuga freshman year."
+        },
+        {
+          "chapter": 19,
+          "summary": "Marks Langley's twentieth quietly over Meinohama udon and gifts her a cat-etched travel mug."
+        },
+        {
+          "chapter": 31,
+          "role": "Networks Junior",
+          "summary": "Leaves a local terminal prompt alerting Langley before she locks an apartment move."
+        },
+        {
+          "chapter": 36,
+          "role": "Networks Senior",
+          "summary": "Invites Langley along the long Muromi embankment path and begins dating her quietly."
+        },
+        {
+          "chapter": 40,
+          "summary": "Confirmed openly beside Langley at Kamome Coffee and schedules weekly Friday coffees past March."
+        },
+        {
+          "chapter": 46,
+          "role": "Hakata Network Engineer",
+          "summary": "Brings warm roasted tea for Langley onto the Muromi rooftop deck."
+        }
+      ]
+    },
+    {
+      "id": "m03-toma",
+      "name": "Hayakawa Toma",
+      "role": "Literature Sophomore (Nishijin 1K)",
+      "faction": "Furuhon Kawa & Literary Zine",
+      "accentIndex": 4,
+      "x": 66,
+      "y": 34,
+      "unlockChapter": 6,
+      "summary": "Unhurried used-bookstore clerk at Furuhon Kawa who trades tram-map provenance banter with Yuurei while dating Hasegawa Mio.",
+      "updates": [
+        {
+          "chapter": 23,
+          "role": "Literature Senior",
+          "summary": "Concludes his relationship with Tokyo-bound Mio amicably ahead of her graduation."
+        },
+        {
+          "chapter": 26,
+          "summary": "Walks Yuurei home beneath his umbrella without lecturing after her black ledger is dismantled."
+        },
+        {
+          "chapter": 32,
+          "summary": "Confirms staying in Nishijin for local imprint work and asks Yuurei to speak plainly over sleet-night coffee."
+        },
+        {
+          "chapter": 34,
+          "role": "Nishijin Bookshop Editor",
+          "summary": "Graduates in March 2030 and stays in Fukuoka beside Yuurei."
+        },
+        {
+          "chapter": 39,
+          "summary": "Submits his editorial portfolio to Genkai Literary Press and hears Yuurei chose Fukuoka too."
+        },
+        {
+          "chapter": 46,
+          "role": "Genkai Literary Press Assistant Editor",
+          "summary": "Joins Yuurei on Muromi's deck after week one at Tenjin's editorial desk."
+        }
+      ]
+    },
+    {
+      "id": "m06-keigo",
+      "name": "Nishimura Keigo",
+      "role": "Economics Sophomore (Momochihama)",
+      "faction": "Economics Seminar",
+      "accentIndex": 5,
+      "x": 28,
+      "y": 54,
+      "unlockChapter": 6,
+      "summary": "Polished upperclassman who anchors Yuuka's fluttering festival ledgers on Momochihama Boardwalk.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Asks Yuuka out privately behind Building 2 before crossing the plaza smoothly beside Maya."
+        },
+        {
+          "chapter": 21,
+          "role": "Economics Junior",
+          "summary": "Blocked permanently by Yuuka after Hakata sightings expose conflicting Kumamoto timelines."
+        },
+        {
+          "chapter": 22,
+          "summary": "Confronted with an October 24 dinner receipt by Maya and blocked by both women."
+        },
+        {
+          "chapter": 30,
+          "role": "Economics Senior",
+          "summary": "Attempts a polished stairwell apology before graduation, which Yuuka refuses calmly."
+        },
+        {
+          "chapter": 34,
+          "role": "Graduating Senior",
+          "summary": "Graduates silently in March 2030 apart from the Floor 2 circle."
+        }
+      ]
+    },
+    {
+      "id": "f08-maya",
+      "name": "Kurosawa Maya",
+      "role": "Economics Sophomore (Nishijin)",
+      "faction": "Economics Seminar",
+      "accentIndex": 6,
+      "x": 22,
+      "y": 42,
+      "unlockChapter": 9,
+      "summary": "Poised Economics student spotted stepping out onto Building 2 Plaza under a clear umbrella beside Keigo after festival teardown.",
+      "updates": [
+        {
+          "chapter": 20,
+          "role": "Economics Junior",
+          "summary": "Seen arm in arm with Keigo near Hakata Station café street on a night Yuuka thought he was out of town."
+        },
+        {
+          "chapter": 22,
+          "summary": "Pulls an October 24 receipt from Keigo's coat, ends their tie coldly, and delivers honest clarity to Yuuka."
+        },
+        {
+          "chapter": 34,
+          "role": "Graduating Senior",
+          "summary": "Exchanges warm smiles with Yuuka on the graduation lawn in March 2030."
+        },
+        {
+          "chapter": 42,
+          "role": "Hakata Corporate Alumna",
+          "summary": "Greets Yuuka warmly outside Hakata Station upon seeing her Kyushu Regional Finance folder."
+        }
+      ]
+    },
+    {
+      "id": "f10-yuzu",
+      "name": "Inoue Yuzu",
+      "role": "Architecture Freshman (Room 209)",
+      "faction": "Engineering & Garden Circle",
+      "accentIndex": 7,
+      "x": 22,
+      "y": 14,
+      "unlockChapter": 12,
+      "summary": "Earnest incoming freshman from Nagasaki who immediately seeks out Sosuke's woodshop hours and Yuunagi's Garden Circle.",
+      "updates": [
+        {
+          "chapter": 28,
+          "role": "Architecture Sophomore",
+          "summary": "Confesses her feelings honestly in Building 4 and accepts Sosuke's gentle refusal with quiet pride."
+        },
+        {
+          "chapter": 35,
+          "summary": "Matures steadily on the terrace beside Yuuri and Yuuna."
+        },
+        {
+          "chapter": 40,
+          "role": "Architecture Junior",
+          "summary": "Receives Seiryo Greenhouse Shed Two master keys from Yuunagi alongside Takumi."
+        }
+      ]
+    },
+    {
+      "id": "m10-takumi",
+      "name": "Hasebe Takumi",
+      "role": "Graphic Design Freshman (North Wing 211)",
+      "faction": "Design & Film Circle",
+      "accentIndex": 0,
+      "x": 74,
+      "y": 48,
+      "unlockChapter": 12,
+      "summary": "Candid incoming freshman unfazed by upperclassman rank who critiques Yuumi's poster alignment and clicks immediately with Reina.",
+      "updates": [
+        {
+          "chapter": 27,
+          "role": "Design Sophomore",
+          "summary": "Steadily dating Reina across Film Circle projects and river walks."
+        },
+        {
+          "chapter": 40,
+          "role": "Design Junior",
+          "summary": "Supports Reina's graduation documentary and helps Yuzu manage Garden Circle cold frames."
+        },
+        {
+          "chapter": 43,
+          "summary": "Helps pack Reina's Kyoto crates while staying behind for senior year in Fukuoka."
+        }
+      ]
+    },
+    {
+      "id": "f09-mizuki",
+      "name": "Ogawa Mizuki",
+      "role": "Sports Science Junior (Room 406)",
+      "faction": "Track & Field Club",
+      "accentIndex": 1,
+      "x": 78,
+      "y": 8,
+      "unlockChapter": 14,
+      "summary": "Disciplined Track & Field runner living next door to Yuusei in South Wing Room 406.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Supports Yuusei's strict Floor 4 boundaries during tense late-night stairwell encounters."
+        },
+        {
+          "chapter": 23,
+          "summary": "Celebrates Yuusei's twentieth birthday in Room 405 with cushioned running socks and edamame."
+        },
+        {
+          "chapter": 25,
+          "summary": "Flags a dawn taxi beside Yuusei when Yuusha collapses on the stairwell."
+        },
+        {
+          "chapter": 34,
+          "role": "Graduating Track Senior",
+          "summary": "Graduates in March 2030 into a Canal City sports retail post while staying close to Yuusei."
+        },
+        {
+          "chapter": 46,
+          "role": "Canal City Sports Alumna",
+          "summary": "Hangs out with Yuusei on Saturday afternoon before Yuusei heads to Muromi."
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-yuuna-yuuka",
+      "from": "yuuna",
+      "to": "yuuka",
+      "label": "Biological sisters (oldest and younger Kanzaki)",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 9,
+          "label": "Growing friction over committee polish vs. shop grit"
+        },
+        {
+          "chapter": 21,
+          "label": "Estranged after a painful December kitchen blowout"
+        },
+        {
+          "chapter": 29,
+          "label": "Civil courtyard greetings without forcing warmth"
+        },
+        {
+          "chapter": 34,
+          "label": "Reconciled cleanly over an ironing board and taiyaki"
+        },
+        {
+          "chapter": 45,
+          "label": "Steady sisters walking side by side on Graduation Day"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuri-yuuki",
+      "from": "yuuri",
+      "to": "yuuki",
+      "label": "Fujimoto sisters (calm nursing major and sleepy coder)",
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 14,
+          "label": "Quiet mutual backing during Yuuki's midterm recovery"
+        },
+        {
+          "chapter": 37,
+          "label": "Proud sisters celebrating Yuuki's early software offer"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuusha-yuusei",
+      "from": "yuusha",
+      "to": "yuusei",
+      "label": "Kurose sisters (easygoing bassist and punctual runner)",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 5,
+          "label": "Strain over Yuusha's post-20 bar spending and unpaid loans"
+        },
+        {
+          "chapter": 16,
+          "label": "Yuusei stops bailing Yuusha out financially"
+        },
+        {
+          "chapter": 25,
+          "label": "Clinic crisis forces tough love and Sober Day One"
+        },
+        {
+          "chapter": 33,
+          "label": "Nine months sober; steady sisterly check-ins return"
+        },
+        {
+          "chapter": 44,
+          "label": "Quiet late-night reconciliation outside bare Room 408"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuunagi-yuurei",
+      "from": "yuunagi",
+      "to": "yuurei",
+      "label": "Shiraishi cousins (warm gardener and poised archivist)",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 26,
+          "label": "Yuunagi halts Yuurei's notebook control and demands honesty"
+        },
+        {
+          "chapter": 35,
+          "label": "Warm rooftop peace with secret ledgers left behind"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuura-yuume",
+      "from": "yuura",
+      "to": "yuume",
+      "label": "Minase cousins (warm baker and frugal law student)",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuumi-yuuko",
+      "from": "yuumi",
+      "to": "yuuko",
+      "label": "Tachibana cousins (fashion perfectionist and tech planner)",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 7,
+          "label": "Sharp clash over West Atelier chalk grid lines"
+        },
+        {
+          "chapter": 41,
+          "label": "Warm backstage respect at Yuumi's senior runway"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuka-yuunagi",
+      "from": "yuuka",
+      "to": "yuunagi",
+      "label": "Room 204 roommates (tidy planner and herb grower)",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 21,
+          "label": "Yuunagi anchors Yuuka without soft illusions after December's clash"
+        },
+        {
+          "chapter": 42,
+          "label": "Touring a shared two-bedroom flat in Muromi for post-grad life"
+        },
+        {
+          "chapter": 46,
+          "label": "Roommates hosting the household's Saturday rooftop supper"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuna-yuuki",
+      "from": "yuuna",
+      "to": "yuuki",
+      "label": "Room 312 roommates (12-kg toolbox vs. blanket cocoon)",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 14,
+          "label": "Quiet support packing salmon bentos during library camp"
+        },
+        {
+          "chapter": 43,
+          "label": "Packing Room 312 together after four steady years"
+        }
+      ]
+    },
+    {
+      "id": "rel-langley-yuuki",
+      "from": "langley",
+      "to": "yuuki",
+      "label": "Floor 3 allies trading crackers and dry honesty",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 14,
+          "label": "Four-night library lockdown clearing Yuuki off probation"
+        },
+        {
+          "chapter": 31,
+          "label": "Yuuki camps outside 303 with corn soup to anchor Langley"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuumi-reina",
+      "from": "yuumi",
+      "to": "f02-reina",
+      "label": "Room 306 roommates clashing over film gear vs. vanity order",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 19,
+          "label": "Steady creative allies during Year Two runway prep"
+        },
+        {
+          "chapter": 41,
+          "label": "Trusted confidantes filming Yuumi's senior coat showcase"
+        },
+        {
+          "chapter": 43,
+          "label": "Warm hallway farewell ahead of Reina's Kyoto studio move"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuura-mahiro",
+      "from": "yuura",
+      "to": "f04-mahiro",
+      "label": "Room 211 roommates sharing takoyaki batter and laughter",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 19,
+          "label": "Quiet remorse and teamwork after September's careless kitchen slip"
+        },
+        {
+          "chapter": 44,
+          "label": "Firing up the 24-hole takoyaki pan one last time"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuume-riko",
+      "from": "yuume",
+      "to": "f05-riko",
+      "label": "Room 214/215 Law neighbors trading Nishijin discount tips",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 34,
+          "label": "Tearful graduation hug sending Riko to municipal work"
+        }
+      ]
+    },
+    {
+      "id": "rel-langley-yuunagi",
+      "from": "langley",
+      "to": "yuunagi",
+      "label": "Quietly attentive neighbors across Floor 2 and Floor 3",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 32,
+          "label": "Honest check-in leaves a sage-green mug beside Room 204's herbs"
+        }
+      ]
+    },
+    {
+      "id": "rel-langley-yuurei",
+      "from": "langley",
+      "to": "yuurei",
+      "label": "Sharp-eyed peers in the thirteen-member circle",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 26,
+          "label": "Langley confronts Yuurei directly over tracking friends in her Black Book"
+        },
+        {
+          "chapter": 35,
+          "label": "Easy rooftop peace once the secret notebook stays locked away"
+        }
+      ]
+    },
+    {
+      "id": "rel-langley-yuuko",
+      "from": "langley",
+      "to": "yuuko",
+      "label": "Floor 3 Engineering peers",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 27,
+          "label": "Dry honesty outside Building 2 helps Yuuko reflect on listening"
+        },
+        {
+          "chapter": 31,
+          "label": "Yuuko apologizes cleanly at 1F library terminals"
+        },
+        {
+          "chapter": 40,
+          "label": "Midnight thesis debugging on Central Library 4F"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuumi-yuura",
+      "from": "yuumi",
+      "to": "yuura",
+      "label": "Fukuoka cousins moving between Floor 2 and Floor 3",
+      "unlockChapter": 1,
+      "updates": [
+        {
+          "chapter": 13,
+          "label": "Chilly courtyard distance as unspoken tension builds"
+        },
+        {
+          "chapter": 18,
+          "label": "Compare dates at the bike sheds and uncover Ren's split lies"
+        },
+        {
+          "chapter": 30,
+          "label": "Unforced corn-soup truce beside closing festival booths"
+        },
+        {
+          "chapter": 33,
+          "label": "Honest kitchen apology heals years of cousin distance"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuri-shiori",
+      "from": "yuuri",
+      "to": "f01-shiori",
+      "label": "Room 207/208 neighbors and Building 5 Nursing lab partners",
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 29,
+          "label": "Handle a Ward 4 patient crisis cleanly together"
+        },
+        {
+          "chapter": 39,
+          "label": "Celebrate state mock exam scores with midnight fried chicken"
+        },
+        {
+          "chapter": 46,
+          "label": "Surgical ward partners at Fukuoka City General Hospital"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuusha-karin",
+      "from": "yuusha",
+      "to": "f03-karin",
+      "label": "Room 408 roommates and Stray Wire rhythm partners",
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 16,
+          "label": "Room 408 breaks apart after July's mistake comes to light"
+        },
+        {
+          "chapter": 25,
+          "label": "Karin refuses quick Day 3 penance outside Club Wing"
+        },
+        {
+          "chapter": 33,
+          "label": "Cautious respect returns after sober Yuusha's tight guest set"
+        },
+        {
+          "chapter": 41,
+          "label": "Final Seiryosai lawn encore together"
+        }
+      ]
+    },
+    {
+      "id": "rel-daiki-karin",
+      "from": "m04-daiki",
+      "to": "f03-karin",
+      "label": "Stray Wire bandmates sparking around the Light Music booth",
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 4,
+          "label": "Bandmates and young couple rehearsing in Basement Room B"
+        },
+        {
+          "chapter": 16,
+          "label": "Broken up after Daiki confesses the July stairwell mistake"
+        },
+        {
+          "chapter": 41,
+          "label": "Steady mutual respect on stage for their final encore"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuura-ryosuke",
+      "from": "yuura",
+      "to": "m05-ryosuke",
+      "label": "Former Sawara Middle School classmates reconnecting on the Kuko Line",
+      "unlockChapter": 2,
+      "updates": [
+        {
+          "chapter": 19,
+          "label": "Ryosuke steadies Yuura quietly with milk tea after festival cleanup"
+        },
+        {
+          "chapter": 27,
+          "label": "Drops joking armor over cold melon soda on Muromi steps"
+        },
+        {
+          "chapter": 33,
+          "label": "Confesses honestly on Muromi Bridge and starts dating Yuura"
+        },
+        {
+          "chapter": 46,
+          "label": "Steady Fukuoka couple riding the subway into post-grad life"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuko-kazuo",
+      "from": "yuuko",
+      "to": "m08-kazuo",
+      "label": "Hakata prep-school tutor mentor and diligent trainee",
+      "unlockChapter": 3,
+      "updates": [
+        {
+          "chapter": 13,
+          "label": "Quiet sting as Yuuko steps back from Kazuo's polite distance"
+        },
+        {
+          "chapter": 30,
+          "label": "Easy alumni greeting with zero lingering ache"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuume-haruto",
+      "from": "yuume",
+      "to": "m07-haruto",
+      "label": "Nishijin Marushoku coworkers sharing bruised-fruit tips",
+      "unlockChapter": 3,
+      "updates": [
+        {
+          "chapter": 10,
+          "label": "Haruto walks Yuume home in winter drizzle with hot corn soup"
+        },
+        {
+          "chapter": 11,
+          "label": "Quiet bond marked by a wool scarf and Leap Day cake"
+        },
+        {
+          "chapter": 32,
+          "label": "Yuume nurses Haruto's sprained ankle with ginger chicken soup"
+        },
+        {
+          "chapter": 42,
+          "label": "Steady couple celebrating matching Fukuoka post-grad contracts"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuna-sosuke",
+      "from": "yuuna",
+      "to": "m02-sosuke",
+      "label": "Practical engineering peers meeting over Aisle 11 hardware",
+      "unlockChapter": 4,
+      "updates": [
+        {
+          "chapter": 9,
+          "label": "Synchronized tarp rigging during Year One storm squalls"
+        },
+        {
+          "chapter": 15,
+          "label": "Yuuna pulls back stiffly after spotting Yuzu at Sosuke's studio"
+        },
+        {
+          "chapter": 29,
+          "label": "Honest rain confrontation outside Kuroki's begins steady dating"
+        },
+        {
+          "chapter": 38,
+          "label": "Choosing Hakata and Fukuoka careers openly without guilt"
+        },
+        {
+          "chapter": 45,
+          "label": "Walking hand in hand past Building 4 on Graduation Day"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuusei-yuuki",
+      "from": "yuusei",
+      "to": "yuuki",
+      "label": "Pragmatic allies collaborating on dorm laundry alerts",
+      "unlockChapter": 4,
+      "updates": [
+        {
+          "chapter": 14,
+          "label": "Yuusei pushes Yuuki past probation before Yuuki forces her to sleep"
+        },
+        {
+          "chapter": 23,
+          "label": "Cozy twentieth birthday celebration in Room 405"
+        },
+        {
+          "chapter": 37,
+          "label": "Yuuki cooks ramen and entrusts Yuusei first with her early job offer"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuura-ren",
+      "from": "yuura",
+      "to": "m01-ren",
+      "label": "Friendly late-night exam study partners in Common Hall",
+      "unlockChapter": 5,
+      "updates": [
+        {
+          "chapter": 7,
+          "label": "Tuesday bakery-bench lunch companions at Seiryo Shokudo"
+        },
+        {
+          "chapter": 17,
+          "label": "Yuura suspects hidden overlap after Mahiro's kitchen slip"
+        },
+        {
+          "chapter": 18,
+          "label": "Yuura returns Ren's clipboard cleanly and ends ties"
+        },
+        {
+          "chapter": 41,
+          "label": "Ordinary healed campus greeting beside closing stalls"
+        }
+      ]
+    },
+    {
+      "id": "rel-langley-shuhei",
+      "from": "langley",
+      "to": "m09-shuhei",
+      "label": "Library IT colleagues working calm Obon shifts together",
+      "unlockChapter": 6,
+      "updates": [
+        {
+          "chapter": 14,
+          "label": "Allies guiding Yuuki through fourth-floor library camp"
+        },
+        {
+          "chapter": 19,
+          "label": "Warm Meinohama udon dinner and silver-cat travel mug"
+        },
+        {
+          "chapter": 31,
+          "label": "Shuhei leaves a terminal prompt helping keep Langley anchored"
+        },
+        {
+          "chapter": 36,
+          "label": "Quietly begin dating along the long Muromi embankment walk"
+        },
+        {
+          "chapter": 40,
+          "label": "Confirmed openly at Kamome Coffee with Friday tables planned past March"
+        },
+        {
+          "chapter": 46,
+          "label": "Steady post-grad partners across Tenjin and Hakata offices"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuurei-toma",
+      "from": "yuurei",
+      "to": "m03-toma",
+      "label": "Archive customer and dry used-bookstore clerk",
+      "unlockChapter": 6,
+      "updates": [
+        {
+          "chapter": 26,
+          "label": "Quiet umbrella walk after Yuurei's black notebook is dismantled"
+        },
+        {
+          "chapter": 32,
+          "label": "Drop formality over sleet-night coffee and begin dating honestly"
+        },
+        {
+          "chapter": 39,
+          "label": "Share Fukuoka career commitments over Nishijin peaches"
+        },
+        {
+          "chapter": 45,
+          "label": "Walking openly hand in hand across the graduation lawn"
+        }
+      ]
+    },
+    {
+      "id": "rel-toma-mio",
+      "from": "m03-toma",
+      "to": "f06-mio",
+      "label": "Quiet senior couple balancing Nishijin and Student Council",
+      "unlockChapter": 6,
+      "updates": [
+        {
+          "chapter": 10,
+          "label": "Strained winter talks over Tokyo careers vs. grandfather's clinic"
+        },
+        {
+          "chapter": 23,
+          "label": "Part amicably before Mio leaves for Tokyo banking"
+        },
+        {
+          "chapter": 39,
+          "label": "Warm, easy alumni reunion at Sawada-senpai's wedding"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuri-toma",
+      "from": "yuuri",
+      "to": "m03-toma",
+      "label": "Shy floral courier holding silent admiration for gentle upperclassman",
+      "unlockChapter": 6,
+      "updates": [
+        {
+          "chapter": 12,
+          "label": "Yuuri quietly steps back and releases her unspoken crush"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuka-keigo",
+      "from": "yuuka",
+      "to": "m06-keigo",
+      "label": "Committee peers trading warm evening LINE check-ins",
+      "unlockChapter": 6,
+      "updates": [
+        {
+          "chapter": 9,
+          "label": "Begin dating quietly behind Building 2 after festival teardown"
+        },
+        {
+          "chapter": 11,
+          "label": "Confirm publicly on Floor 2 they have dated since November"
+        },
+        {
+          "chapter": 21,
+          "label": "Yuuka blocks Keigo permanently after learning of his overlap"
+        },
+        {
+          "chapter": 30,
+          "label": "Yuuka refuses Keigo's stairwell apology calmly before his graduation"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuumi-ren",
+      "from": "yuumi",
+      "to": "m01-ren",
+      "label": "Private late-night understanding after rain-soaked festival prep",
+      "unlockChapter": 7,
+      "updates": [
+        {
+          "chapter": 17,
+          "label": "Ren brings a slate silk scarf outside Tenjin Select Shop"
+        },
+        {
+          "chapter": 18,
+          "label": "Yuumi confronts Ren by the bike sheds and ends ties cleanly"
+        },
+        {
+          "chapter": 30,
+          "label": "Cordial campus distance with old tension faded"
+        }
+      ]
+    },
+    {
+      "id": "rel-keigo-maya",
+      "from": "m06-keigo",
+      "to": "f08-maya",
+      "label": "Economics seminar classmates spotted walking together across the wet plaza",
+      "unlockChapter": 9,
+      "updates": [
+        {
+          "chapter": 20,
+          "label": "Spotted sharing close gestures outside a Hakata café"
+        },
+        {
+          "chapter": 22,
+          "label": "Maya exposes Keigo's duplicate dates with receipts and blocks him"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuurei-kazuo",
+      "from": "yuurei",
+      "to": "m08-kazuo",
+      "label": "Law Circle allies trading sharp municipal footnote banter",
+      "unlockChapter": 12,
+      "updates": [
+        {
+          "chapter": 16,
+          "label": "Dating quietly at Hakata Waterfront even as Kazuo plans Tokyo"
+        },
+        {
+          "chapter": 23,
+          "label": "Part cleanly on Hakata Platform 14 as Kazuo moves north"
+        },
+        {
+          "chapter": 30,
+          "label": "Cordial alumni greeting at Year Three Seiryosai"
+        }
+      ]
+    },
+    {
+      "id": "rel-reina-takumi",
+      "from": "f02-reina",
+      "to": "m10-takumi",
+      "label": "West Atelier darkroom and Film Circle creative partners",
+      "unlockChapter": 12,
+      "updates": [
+        {
+          "chapter": 27,
+          "label": "Steadily dating over camera reels and river walks"
+        },
+        {
+          "chapter": 41,
+          "label": "Filming Yuumi's senior runway seamlessly together"
+        },
+        {
+          "chapter": 43,
+          "label": "Warm send-off ahead of Reina's March move to Kyoto"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuunagi-yuzu",
+      "from": "yuunagi",
+      "to": "f10-yuzu",
+      "label": "Garden Circle mentor welcoming Nagasaki freshman into Room 209",
+      "unlockChapter": 12,
+      "updates": [
+        {
+          "chapter": 40,
+          "label": "Yuunagi passes Seiryo Greenhouse master keys smoothly to Yuzu"
+        }
+      ]
+    },
+    {
+      "id": "rel-sosuke-yuzu",
+      "from": "m02-sosuke",
+      "to": "f10-yuzu",
+      "label": "Architecture senior helping freshman Yuzu with woodshop frames",
+      "unlockChapter": 12,
+      "updates": [
+        {
+          "chapter": 28,
+          "label": "Sosuke gently and clearly declines Yuzu's dinner confession"
+        },
+        {
+          "chapter": 45,
+          "label": "Warm, matured senior-junior farewell beside Building 4"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuusei-mizuki",
+      "from": "yuusei",
+      "to": "f09-mizuki",
+      "label": "Room 405 and 406 neighbors on South Wing Floor 4",
+      "unlockChapter": 14,
+      "updates": [
+        {
+          "chapter": 16,
+          "label": "Calm morning track confidante backing Yuusei's boundaries"
+        },
+        {
+          "chapter": 23,
+          "label": "Celebrate Yuusei's twentieth together in Room 405"
+        },
+        {
+          "chapter": 46,
+          "label": "Continuing post-grad friendship around Canal City and Muromi"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuka-maya",
+      "from": "yuuka",
+      "to": "f08-maya",
+      "label": "Honest courtyard exchange clearing away Keigo's lies without spite",
+      "unlockChapter": 22,
+      "updates": [
+        {
+          "chapter": 30,
+          "label": "Warm mutual respect across campus seminar tables"
+        },
+        {
+          "chapter": 42,
+          "label": "Friendly Hakata street greeting celebrating Yuuka's finance offer"
+        }
+      ]
+    }
+  ],
+  "codex": [
+    {
+      "id": "seiryo-ryo-rules",
+      "title": "Seiryo-ryo Dormitory Rules",
+      "category": "term",
+      "unlockChapter": 1,
+      "summary": "South Wing (women) and North Wing (men) enforce a 23:30 wing lockout, 22:00 visitor cutoff, 23:00 to 07:00 quiet hours, and Sunday 20:00 unlabeled fridge clearouts."
+    },
+    {
+      "id": "yuu-kai-circle",
+      "title": "Yuu-kai + Floor 3 (The Thirteen)",
+      "category": "faction",
+      "unlockChapter": 1,
+      "summary": "Twelve first cousins across six Fukuoka family branches alongside honorary thirteenth member Langley Verica, arriving at Seiryo together in April 2027.",
+      "updates": [
+        {
+          "chapter": 11,
+          "summary": "All thirteen gather around Floor 2's oak table for Yuume's Leap Day twentieth birthday."
+        },
+        {
+          "chapter": 31,
+          "summary": "Confronts surname-only holiday defaults so nobody treats the thirteenth chair as an afterthought."
+        },
+        {
+          "chapter": 35,
+          "summary": "Reunites smoothly on Seiryo-ryo's drying roof before black job-hunting suits open final April."
+        },
+        {
+          "chapter": 46,
+          "summary": "Renamed Fukuoka Saturdays as thirteen working graduates stay close across six city wards."
+        }
+      ]
+    },
+    {
+      "id": "yuurei-ledger",
+      "title": "Yuurei's Pocket Notebook",
+      "category": "clue",
+      "unlockChapter": 1,
+      "summary": "A slim black leather notebook where Shiraishi Yuurei records family train fares, favors, and move-in dates.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Logs Room 408's sudden split and Kazuo's Tokyo lease plans quietly in dark sepia ink."
+        },
+        {
+          "chapter": 20,
+          "summary": "Referred to as the Black Book; cross-references November and December Hakata sightings."
+        },
+        {
+          "chapter": 26,
+          "summary": "Exposed across the second-floor study table, stripped of dorm storage sheets, and retired permanently from tracking friends."
+        }
+      ]
+    },
+    {
+      "id": "legal-twenty-rule",
+      "title": "Age 20 Legal Milestone",
+      "category": "term",
+      "unlockChapter": 2,
+      "summary": "Strict Japanese age-twenty legal drinking rule observed across every mixer and birthday: only Yuuna starts twenty in April 2027 while younger peers stick to tea and ginger ale.",
+      "updates": [
+        {
+          "chapter": 5,
+          "summary": "Yuusha turns twenty on July 23, 2027, following Yuuri's quiet twentieth in May."
+        },
+        {
+          "chapter": 11,
+          "summary": "Yuume reaches twenty on Leap Day, February 29, 2028."
+        },
+        {
+          "chapter": 23,
+          "summary": "Yuusei turns twenty on March 21, 2029, marking all thirteen women legally adult."
+        }
+      ]
+    },
+    {
+      "id": "onikoro-bass",
+      "title": "Onikoro (Yuusha's Bass)",
+      "category": "term",
+      "unlockChapter": 2,
+      "summary": "Kurose Yuusha's scarred tobacco-sunburst four-string bass carried up South Wing stairs inside a worn black gig bag.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Anchors Stray Wire's low groove in Club Wing Basement Room B."
+        },
+        {
+          "chapter": 24,
+          "summary": "Pawned on a ninety-day Nishijin hold in April 2029 to cover overdue venue shortages."
+        },
+        {
+          "chapter": 33,
+          "summary": "Redeemed sober from Hakata kitchen wages and played cleanly at Livehouse Gekko."
+        },
+        {
+          "chapter": 41,
+          "summary": "Drives Stray Wire's triumphant final Seiryosai lawn encore."
+        }
+      ]
+    },
+    {
+      "id": "baito-culture",
+      "title": "Student Baito (Part-Time Shifts)",
+      "category": "term",
+      "unlockChapter": 3,
+      "summary": "Part-time student jobs across Nishijin supermarkets, bakeries, flower shops, cram schools, repair counters, and downtown cafés funding rent and independence."
+    },
+    {
+      "id": "stray-wire",
+      "title": "Stray Wire (Light Music Trio)",
+      "category": "faction",
+      "unlockChapter": 4,
+      "summary": "Freshman band uniting Endo Karin on vocals and synth, Morishita Daiki on Telecaster, and Kurose Yuusha on bass.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Debut Seiryosai set cuts off abruptly when storm runoff shorts stage-left monitors."
+        },
+        {
+          "chapter": 16,
+          "summary": "Dissolves when Karin leaves Room 408 after Daiki confesses the July stairwell mistake."
+        },
+        {
+          "chapter": 33,
+          "summary": "Reunites cleanly for a sober February guest showcase at Livehouse Gekko."
+        },
+        {
+          "chapter": 41,
+          "summary": "Plays a joyful final Seiryosai lawn encore in front of all twelve household friends."
+        }
+      ]
+    },
+    {
+      "id": "seiryosai-festival",
+      "title": "Seiryosai Autumn Festival",
+      "category": "faction",
+      "unlockChapter": 6,
+      "summary": "Seiryo University's annual November festival uniting outdoor stages, West Atelier design showcases, food stalls, and Student Council finance audits.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Year One faces a driving Saturday squall saved by storm-tarp reserves."
+        },
+        {
+          "chapter": 19,
+          "summary": "Year Two proceeds politely around quiet dorm fractures."
+        },
+        {
+          "chapter": 30,
+          "summary": "Year Three settles old sophomore ghosts and opens a quiet cousin truce."
+        },
+        {
+          "chapter": 41,
+          "summary": "Year Four closes beneath bright autumn sky with runways, encores, and steamed buns."
+        }
+      ]
+    },
+    {
+      "id": "coming-of-age-day",
+      "title": "Coming-of-Age Day (Seijin-shiki)",
+      "category": "term",
+      "unlockChapter": 11,
+      "summary": "January municipal ceremony celebrated in silk furisode across two school cohorts in January 2028 and January 2029.",
+      "updates": [
+        {
+          "chapter": 22,
+          "summary": "The 2008 cohort gathers outside Civic Hall while Kurosawa Maya works the bridal cloak desk."
+        }
+      ]
+    },
+    {
+      "id": "whisper-board",
+      "title": "Unofficial Dorm Whisper Thread",
+      "category": "clue",
+      "unlockChapter": 17,
+      "summary": "Anonymous campus message-board screenshots exposing Room 408's split alongside a Tenjin boutique blind item that alerts Yuura."
+    },
+    {
+      "id": "bike-shed-dates",
+      "title": "October 24 Timeline Comparison",
+      "category": "clue",
+      "unlockChapter": 18,
+      "summary": "Exact May, June, and September dates compared beneath Building 2's bike sheds confirming Takahashi Ren split attention between Yuura and Yuumi."
+    },
+    {
+      "id": "two-receipts",
+      "title": "November & October Receipts",
+      "category": "clue",
+      "unlockChapter": 20,
+      "summary": "Hakata sightings paired with Yuurei's cross-check revealing Keigo lied about being in Kumamoto.",
+      "updates": [
+        {
+          "chapter": 22,
+          "summary": "An October 24 Tenjin Osteria dinner receipt pulled from Keigo's wool coat proves both halves of his deception."
+        }
+      ]
+    },
+    {
+      "id": "meinohama-apartments",
+      "title": "Junior Year Off-Campus Split",
+      "category": "faction",
+      "unlockChapter": 24,
+      "summary": "April 2029 moves place Yuusei and Yuurei in adjacent Meinohama 1K flats, Yuumi in a Tenjin studio, and Ryosuke in a share-house."
+    },
+    {
+      "id": "sobriety-day-one",
+      "title": "May 5 Sober Turning Point",
+      "category": "clue",
+      "unlockChapter": 25,
+      "summary": "After a dawn Sawara Clinic collapse and Karin's refusal of quick penance, Yuusha pours leftover sake down Room 408's sink to start sobriety.",
+      "updates": [
+        {
+          "chapter": 33,
+          "summary": "Marks nine clean months sober with debts repaid and Onikoro back in hand."
+        },
+        {
+          "chapter": 41,
+          "summary": "Reaches nearly eighteen steady months sober on the senior festival stage."
+        }
+      ]
+    },
+    {
+      "id": "langley-incident-log",
+      "title": "Private System Log & Floor Quotes",
+      "category": "clue",
+      "unlockChapter": 31,
+      "summary": "Langley's private log documenting recurring outsider friction and her canceled Meinohama apartment tour.",
+      "updates": [
+        {
+          "chapter": 44,
+          "summary": "Replaced on Seiryo-ryo's final night by floor_quotes.txt, reading back four years of dorm comedy under rooftop string lights."
+        }
+      ]
+    },
+    {
+      "id": "shukatsu-naitei",
+      "title": "Shukatsu & Naitei Season",
+      "category": "term",
+      "unlockChapter": 34,
+      "summary": "Black-suit job hunting starting March 1, 2030, linking morning Kuko Line sprints, tough rejections, and official naitei placements.",
+      "updates": [
+        {
+          "chapter": 37,
+          "summary": "Yuuki lands the circle's first software offer from Kyushu Cloud Systems in May."
+        },
+        {
+          "chapter": 42,
+          "summary": "All thirteen women map out April 2031 careers across six Fukuoka wards."
+        }
+      ]
+    },
+    {
+      "id": "fukuoka-saturdays",
+      "title": "Fukuoka Saturdays Group Chat",
+      "category": "clue",
+      "unlockChapter": 46,
+      "summary": "Renamed from Yuu-kai + Floor 3 on April 5, 2031 as eleven working graduates gather on Muromi's deck alongside Yuuri and Yuusei on video."
+    }
+  ]
+}
