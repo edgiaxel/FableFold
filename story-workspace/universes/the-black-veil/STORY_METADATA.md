@@ -1,9 +1,9 @@
 ---
 title: "The Black Veil"
 slug: "the-black-veil"
-publication_status: "draft"
+publication_status: "published"
 completion_status: "completed"
-publication_readiness: "ready-for-reader-approval"
+publication_readiness: "published"
 canon_packs:
   - "yuu-household"
 original_cast: true

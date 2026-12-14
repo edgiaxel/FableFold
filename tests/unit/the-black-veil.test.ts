@@ -20,7 +20,7 @@ const STORY_DIR = path.resolve(
 const CHAPTER_COUNT = 28;
 
 describe("The Black Veil (Chapters 1 to 28)", () => {
-  it("declares valid spoiler-free AU metadata ready for reader approval", () => {
+  it("declares valid spoiler-free AU metadata for published release", () => {
     const metadataPath = path.join(STORY_DIR, "STORY_METADATA.md");
     const raw = fs.readFileSync(metadataPath, "utf8");
 
@@ -28,8 +28,9 @@ describe("The Black Veil (Chapters 1 to 28)", () => {
     expect(raw).not.toMatch(/(?<!-)--(?!-)/);
     expect(raw).not.toMatch(/<[a-zA-Z][^>]*>/);
     expect(raw).toContain('slug: "the-black-veil"');
-    expect(raw).toContain('publication_status: "draft"');
+    expect(raw).toContain('publication_status: "published"');
     expect(raw).toContain('completion_status: "completed"');
+    expect(raw).toContain('publication_readiness: "published"');
     expect(raw).toContain('continuity_category: "AU"');
     expect(raw).toContain('continuity_track: "standalone-au"');
     expect(raw).toContain('langley_form: "human-au"');
