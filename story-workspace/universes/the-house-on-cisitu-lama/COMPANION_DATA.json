@@ -1,7 +1,7 @@
 {
   "map": {
     "title": "Cisitu Lama & House No. 19B Layout",
-    "subtitle": "Walkable North Bandung student corridor and key interior spaces mapped through Act I.",
+    "subtitle": "Walkable North Bandung student corridor and key interior spaces mapped through Act II.",
     "terrainPaths": [
       {
         "d": "M 8 8 L 92 8 L 92 92 L 8 92 Z",
@@ -30,6 +30,10 @@
           {
             "chapter": 5,
             "summary": "Site of Pak Dedi's dusk magrib warning and Yuume's late-night thirteen-pair sandal count."
+          },
+          {
+            "chapter": 11,
+            "summary": "Outer wicket padlock found unhooked without scratches while its key stayed inside the kitchen."
           }
         ]
       },
@@ -50,6 +54,14 @@
           {
             "chapter": 3,
             "summary": "Step 7 clicks dry, Step 11 sounds hollow, and pale lime dust keeps settling near the lower stair edge."
+          },
+          {
+            "chapter": 10,
+            "summary": "Taped-off seventh breaker radiated dry heat during an October storm while Room 4's baseboard turned wet and cold."
+          },
+          {
+            "chapter": 11,
+            "summary": "Burst photos caught a pale-shirted figure near the lower stair treads casting no shadow as Room 4 opened."
           }
         ]
       },
@@ -70,6 +82,14 @@
           {
             "chapter": 4,
             "summary": "Stands directly below Room 13's floorboards where Yuusha heard two upward knocks."
+          },
+          {
+            "chapter": 8,
+            "summary": "Acoustic test revealed a 1.8-meter hidden ground-floor discrepancy and deep stone resonance behind the padlocked door."
+          },
+          {
+            "chapter": 10,
+            "summary": "Freezing white lime blisters and padlock condensation formed along its lower frame before October rains hit the interior."
           }
         ]
       },
@@ -94,6 +114,10 @@
           {
             "chapter": 4,
             "summary": "Yuusei saw a silent dark figure vanish under the kitchen arch at 04:42 AM."
+          },
+          {
+            "chapter": 12,
+            "summary": "During an October 28 blackout, the kitchen corridor door latched itself as three familiar voices called from separate rooms."
           }
         ]
       },
@@ -118,6 +142,10 @@
           {
             "chapter": 6,
             "summary": "Teh Nadia noted Room 13's upper wall overhangs two meters beyond the visible downstairs masonry."
+          },
+          {
+            "chapter": 9,
+            "summary": "Overnight audio recorder caught 14 ascending steps and three zero-reverb voice clips right outside the landing wall."
           }
         ]
       },
@@ -216,6 +244,10 @@
         {
           "chapter": 6,
           "summary": "Ordered all thirteen sisters to gather downstairs with lights on after witnessing the 02:15 AM upstairs bathroom incident."
+        },
+        {
+          "chapter": 11,
+          "summary": "Enforced exterior wooden wedges on all ground-floor bedrooms while sleeping in the front hall during midterms."
         }
       ]
     },
@@ -237,6 +269,14 @@
         {
           "chapter": 6,
           "summary": "Discovered the upstairs bathroom wall switch was already off moments after fluorescent light vanished inside."
+        },
+        {
+          "chapter": 8,
+          "summary": "Mapped hollow stone resonance behind Gudang Belakang using an engineering mallet and Yuusha's bass."
+        },
+        {
+          "chapter": 12,
+          "summary": "Helped force open the latched kitchen door during the October 28 storm blackout to pull Yuusei clear."
         }
       ]
     },
@@ -326,6 +366,14 @@
         {
           "chapter": 4,
           "summary": "Felt two deliberate upward knocks answer her unplugged bass strings from underneath Room 13's floor."
+        },
+        {
+          "chapter": 8,
+          "summary": "Used her unplugged bass pressed flat on Room 13's planks to verify the hidden resonance behind Gudang Belakang."
+        },
+        {
+          "chapter": 12,
+          "summary": "Stood sober watch at the dining arch after breaking open the latched kitchen door during the blackout."
         }
       ]
     },
@@ -343,6 +391,14 @@
         {
           "chapter": 4,
           "summary": "Logged Teh Nadia's story about prior tenants turning down House 19B's rigid four-month rule."
+        },
+        {
+          "chapter": 7,
+          "summary": "Shared contract receipts with the house and agreed to stop keeping private archive notes sealed away."
+        },
+        {
+          "chapter": 12,
+          "summary": "Laid out Bandung tax records and survey copies on October 30 to investigate the sealed back room actively."
         }
       ]
     },
@@ -364,6 +420,14 @@
         {
           "chapter": 6,
           "summary": "First witness at the upstairs bathroom door alongside Yuuri during the 02:15 AM voice loop."
+        },
+        {
+          "chapter": 9,
+          "summary": "Analyzed the zero-reverb 02:03 AM audio waveform alongside Yuuko and dropped casual skepticism completely."
+        },
+        {
+          "chapter": 11,
+          "summary": "Preserved Yuura's raw October 22 burst photos showing a shadowless figure near the bottom stairs."
         }
       ]
     },
@@ -376,7 +440,13 @@
       "x": 16,
       "y": 50,
       "unlockChapter": 1,
-      "summary": "Retired Sundanese clerk living in Antapani who insists on locking the gate by midnight, keeping shoes outward, and leaving Gudang Belakang shut."
+      "summary": "Retired Sundanese clerk living in Antapani who insists on locking the gate by midnight, keeping shoes outward, and leaving Gudang Belakang shut.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "Brushed off electrical and tape concerns over the phone while reiterating no prepaid rent refund."
+        }
+      ]
     },
     {
       "id": "yuuko",
@@ -392,6 +462,14 @@
         {
           "chapter": 6,
           "summary": "Measured the exterior rear footprint and confirmed the upstairs bathroom fluorescent bulb was dead cold."
+        },
+        {
+          "chapter": 9,
+          "summary": "Captured zero-reverb voice playback on the stair landing phone recorder at 02:03 AM."
+        },
+        {
+          "chapter": 11,
+          "summary": "Verified 800-millisecond EXIF spacing and missing floor shadows in Yuura's burst photos."
         }
       ]
     },
@@ -409,6 +487,14 @@
         {
           "chapter": 3,
           "summary": "Noticed abnormal dry-season condensation and sour soil rot around the capped stone well."
+        },
+        {
+          "chapter": 7,
+          "summary": "Confronted Yuurei firmly in the courtyard to stop hiding useful records from the household."
+        },
+        {
+          "chapter": 10,
+          "summary": "Discovered freezing white lime blisters creeping eighteen inches up the ground-floor corridor beside Gudang Belakang."
         }
       ]
     },
@@ -437,6 +523,10 @@
         {
           "chapter": 3,
           "summary": "Counted thirteen stair treads plus a fourteenth quiet step pausing outside Room 4's door."
+        },
+        {
+          "chapter": 10,
+          "summary": "Moved her mattress out of Room 4 after cold damp seeped beneath the stairwell baseboard."
         }
       ]
     },
@@ -454,6 +544,10 @@
         {
           "chapter": 4,
           "summary": "Saw a silent figure under the dark kitchen arch at 04:42 AM that vanished under fluorescent glare."
+        },
+        {
+          "chapter": 12,
+          "summary": "Barely escaped a blackout trap in the rear kitchen when three mimic voices called while the door latched itself."
         }
       ]
     },
@@ -471,6 +565,10 @@
         {
           "chapter": 6,
           "summary": "Spotted an impossible two-meter overhang between House 19B's upstairs rear annex and lower walls."
+        },
+        {
+          "chapter": 9,
+          "summary": "Shared 1970s Bandung hillside retaining-stone blueprints explaining buried cavities under rear stairs."
         }
       ]
     },
@@ -494,7 +592,13 @@
       "x": 18,
       "y": 38,
       "unlockChapter": 5,
-      "summary": "Practical local neighborhood coordinator three doors uphill who warned the students not to sit across doorways at dusk."
+      "summary": "Practical local neighborhood coordinator three doors uphill who warned the students not to sit across doorways at dusk.",
+      "updates": [
+        {
+          "chapter": 10,
+          "summary": "Reluctantly revealed that four engineering students abandoned House 19B six weeks into October 2022."
+        }
+      ]
     }
   ],
   "relationships": [
@@ -546,6 +650,27 @@
       "to": "langley",
       "label": "02:15 AM landing witnesses",
       "unlockChapter": 6
+    },
+    {
+      "id": "rel-yuunagi-yuurei",
+      "from": "yuunagi",
+      "to": "yuurei",
+      "label": "Courtyard accountability pact",
+      "unlockChapter": 7
+    },
+    {
+      "id": "rel-yuuko-langley",
+      "from": "yuuko",
+      "to": "langley",
+      "label": "Audio & EXIF log partners",
+      "unlockChapter": 9
+    },
+    {
+      "id": "rel-yuuna-yuusei",
+      "from": "yuuna",
+      "to": "yuusei",
+      "label": "Blackout rescue breach",
+      "unlockChapter": 12
     }
   ],
   "codex": [
@@ -568,7 +693,13 @@
       "title": "Taped Rear Breaker Switch",
       "category": "clue",
       "unlockChapter": 2,
-      "summary": "A seventh breaker taped OFF in the hallway panel carries faded ink reading Belakang / Bawah yet registers steady trickle draw."
+      "summary": "A seventh breaker taped OFF in the hallway panel carries faded ink reading Belakang / Bawah yet registers steady trickle draw.",
+      "updates": [
+        {
+          "chapter": 10,
+          "summary": "Plastic switch casing turned measurably hot during the October 7 storm without advancing the digital token meter."
+        }
+      ]
     },
     {
       "id": "codex-five-mugs",
@@ -603,7 +734,48 @@
       "title": "Two-Meter Upper Wall Overhang",
       "category": "clue",
       "unlockChapter": 6,
-      "summary": "Teh Nadia noticed Room 13 extends two meters past the ground-floor exterior wall line without visible supporting columns."
+      "summary": "Teh Nadia noticed Room 13 extends two meters past the ground-floor exterior wall line without visible supporting columns.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Yuuko measured 14.2 meters on the ground exterior versus 16.0 meters upstairs, pointing to 1.8 meters of unaccounted enclosed depth."
+        }
+      ]
+    },
+    {
+      "id": "codex-cileuncang",
+      "title": "Cileuncang & Slope Cisterns",
+      "category": "term",
+      "unlockChapter": 8,
+      "summary": "Sundanese term for fast rainwater runoff surging down steep Bandung streets; Teh Nadia linked 1970s slope houses to buried stone retaining chambers."
+    },
+    {
+      "id": "codex-zero-reverb-recording",
+      "title": "Zero-Reverb Staircase Recording",
+      "category": "clue",
+      "unlockChapter": 9,
+      "summary": "The 02:03 AM upper-landing phone capture recorded verbatim older phrases by Yuura, Yuume, and Yuuri with zero hallway room echo."
+    },
+    {
+      "id": "codex-2022-tenants",
+      "title": "October 2022 Tenant Walkout",
+      "category": "clue",
+      "unlockChapter": 10,
+      "summary": "Four engineering students abandoned House 19B after six weeks in October 2022 over locked doors and rear-stair knocking."
+    },
+    {
+      "id": "codex-burst-photos",
+      "title": "23:54 Burst Photos (No Shadow)",
+      "category": "clue",
+      "unlockChapter": 11,
+      "summary": "Two photos captured 800 milliseconds apart show a pale-shirted figure near Room 4 moving without casting a floor shadow."
+    },
+    {
+      "id": "codex-blackout-latch",
+      "title": "Self-Latching Kitchen Corridor",
+      "category": "clue",
+      "unlockChapter": 12,
+      "summary": "During the October 28 power outage, the rear kitchen door clicked shut alone while three mimicked voices called from different halls."
     }
   ]
 }

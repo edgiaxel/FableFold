@@ -46,3 +46,43 @@
 - All 13 sisters are now awake to the shared anomaly after Sept 5; no one can dismiss it as solo fatigue or pranks anymore.
 - Financial lock (`Rp 37M` non-refundable Aug–Sept payment + 4-month lease) vs. panic to move out sets up Chapter 7's morning household debate.
 - Unresolved technical/physical threads ready for Act II: Yuuko's exterior wall measurement discrepancy, taped-off MCB breaker (`Belakang / Bawah`), torn masking tape on `Gudang Belakang`, Yuurei's withheld contract notes, Langley's private Aug 30 phone log, and Yuusha's silent knowledge of the knocking beneath Room 13.
+
+---
+
+## Act II State Updates (Chapters 7 to 12)
+
+### Chapter 7 (`2026-09-05` to `2026-09-12`)
+- Sept 5 morning: All 13 put cards on the table (`Langley`'s Aug 31 key note, `Yuusei`'s Aug 20 kitchen figure, `Yuusha`'s Aug 22 Room 13 knocking, `Yuurei`'s receipt printout showing `Rp 37M` non-refundable terms & Ibu Ratna's husband passing 6 years ago vs paint seal 3 weeks before arrival).
+- Sept 8: Yuuka, Yuurei, and Yuuko called Ibu Ratna in Antapani; she brushed off electrical/tape concerns and reiterated no early-exit refund. Yuuko disclosed ground-floor exterior (`14.2m`) vs upper-floor (`16.0m`) = `1.8m` missing depth.
+- Sept 12: Yuunagi confronted Yuurei privately by the courtyard ferns; Yuurei agreed to stop withholding notes.
+
+### Chapter 8 (`2026-09-16` to `2026-09-20`)
+- Sept 16: First scattered late-dry drops with Raka on Cisitu Lama; Raka noted hillside *cileuncang* runoff flows behind Cisitu alleys toward the ravine.
+- Sept 18 (`21:30`): Acoustic mapping by Yuuna (mallet), Yuuko (frequency analyzer + tape measure), Yuusha (bass flat on Room 13 floor), and Langley (landing watch). Bass E string bloomed an octave lower inside *Gudang Belakang* for 5 full seconds after muting; kitchen back wall behind fridge rang solid while *Gudang Belakang* hid an unseen `1.8m` drop below ground level.
+- Sept 20 (`01:40` AM): First light midnight rain; while Yuuna slept upstairs in Room 11, her exact Aug 11 ramen-sorting rant played cleanly down through the ceiling/louver near the kitchen arch.
+
+### Chapter 9 (`2026-09-25` to `2026-09-29`)
+- Sept 25: Yuuko and Langley set up a spare phone audio logger inside a cardboard baffle on the upper landing shelf (and logged 5 GHz Wi-Fi dead zones above *Gudang Belakang* and Step 11).
+- Sept 27: Teh Nadia brought 1970s Bandung slope-house blueprints, explaining stone hillside retaining cavities (*pondasi batu kali*) sometimes built under rear stairs and repurposed beneath added timber upstairs rooms; warned about October storm seepage.
+- Sept 29 (`02:03` AM): Recording captured 14 ascending barefoot treads plus 3 verbatim voice clips (Yuura Aug 16, Yuume Aug 19, Yuuri Sept 5) with **zero room reverb**, meaning sound emitted directly from within the drywall/stairwell cavity. Household banned solo stair/back-room trips and began quietly scouting emergency rooms in Tubagus Ismail / Dago.
+
+### Chapter 10 (`2026-10-02` to `2026-10-07`)
+- Oct 2: Courtyard terracotta pots near *sumur tua* rotted black at the roots; cold moisture ringed the well lid and white lime blisters (`18 inches` off floor) plus cold condensation on the brass padlocks appeared beside *Gudang Belakang*. Yuuri moved bedding out of back/ground area.
+- Oct 5: Storm shelter at *Warung Teh Yani*; Pak Dedi quietly revealed 4 engineering students broke House 19B's lease in **October 2022** after 6 weeks due to midnight exterior door-locking accusations and wet knocking behind the back stairs.
+- Oct 7 (`20:50` PM): First heavy October thunderstorm; lights dipped; Yuume and Yuuko discovered the taped-OFF seventh MCB breaker (`Belakang / Bawah`) radiating dry heat while the digital token meter barely moved. Yuuki moved her mattress out of Room 4 into the front hall.
+
+### Chapter 11 (`2026-10-19` to `2026-10-24`)
+- Oct 19–22: UTS midterm exams; Nadia and Raka stopped by with review sheets (`12` sleeping mats explained off as roof leak).
+- Oct 22 (`23:54:12`–`23:54:13`): Yuura took 2 candid burst photos of the 7 sisters downstairs while the other 6 were upstairs in Rooms 7/8. Photo 1 showed an eighth pale-shirted figure perched on the 3rd bottom stair tread; Photo 2 (0.8s later) showed it standing by Room 4's threshold, Room 4's door opened 3 inches wider despite pine wedges, and zero floor shadow cast beneath the overhead lamp. Yuuko archived raw files on encrypted flash drive.
+- Oct 24 (`15:00` PM): Yuuna, Yuume, and Yuusei found the outer green iron wicket padlock hanging unlocked without scratches while its key remained on the kitchen pegboard.
+
+### Chapter 12 (`2026-10-26` to `2026-10-30`) — Act II Climax
+- Oct 26 (`17:50` PM): At dusk before *Magrib*, Yuura and Yuusei in the back kitchen heard Yuuka's voice from the empty front hall (while Yuuka was upstairs in Room 7) and Yuuki's voice from behind wedged Room 4 (while Yuuki was still at ITB).
+- Oct 28 (`21:15` PM): Thunderstorm tripped neighborhood power across Gang Cempaka. Yuusei stepped into the dark kitchen alone for 5 seconds to grab her lab power bank; 3 distinct familiar voices called simultaneously from the front door, *KM-1* corridor, and directly behind *Gudang Belakang* (`"Sei-chan, kocchi da yo..."`) as the kitchen corridor door swung shut and latched itself. Yuusei resisted and pounded until Yuuna, Yuusha, and Yuunagi ("Quiet Wrath" stare down the dark hall) broke the latch open.
+- Oct 30: All 13 agreed to stay together under full light; Yuurei opened her black notebook with lease papers, Nadia's 1970s survey copy, and an old Bandung street tax record obtained from campus archives, committing Act III to actively investigating what sits behind *Gudang Belakang*.
+
+## Open Hooks Entering Act III (Chapter 13+)
+- Yuurei's newly revealed yellowed Bandung tax/deed record (setup for Chapter 13).
+- Ground-floor Room 4 (`Yuuki`'s spreading damp blotch) and Room 13 (`Yuusha`'s painted-over number plate / sub-floor resonance).
+- Heated taped-off MCB breaker (`Belakang / Bawah`) vs. minimal token meter draw.
+- Escalation into full November Northwest Monsoon rains and active mimicry/memory manipulation.

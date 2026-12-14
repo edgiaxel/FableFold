@@ -32,7 +32,11 @@
 
 ## Acts II to IV Overview (Chapters 7 to 20 — Planned Private Schedule)
 
-- **Chapters 7 to 10 (`2026-09-08` to `2026-10-12`):** Escalating September acoustic echoes, Langley & Yuuko's quiet phone-audio measurements, Teh Nadia sketching old Cisitu parcel layouts, Pak Dedi letting slip why the 2022 tenants broke their lease early.
-- **Chapters 11 to 14 (`2026-10-18` to `2026-11-08`):** First heavy transition storms, UTS midterm exhaustion, photo/tally disappearance scares, water staining around the sealed `Gudang Belakang` door, Yuurei obtaining original 1978 house registration slips.
-- **Chapters 15 to 17 (`2026-11-12` to `2026-11-25`):** Monsoon isolation, active mimicry separating sisters during power outages, discovering what lies behind the double-padlocked door.
-- **Chapters 18 to 20 (`2026-11-27` to `2026-11-30`):** Breaking the house's count deliberately on the final nights of the lease, confronting the ledger beneath the stairwell, rescuing everyone across the threshold before midnight on Nov 30, and walking up Gang Cempaka in morning sunlight.
+- **Chapter 7 (`2026-09-05` to `2026-09-12`):** Morning living-room confrontation over the non-refundable `Rp 37M` lease vs safety; Ibu Ratna's smooth Antapani phone call; Yuuko's `16.0m` vs `14.2m` exterior discrepancy; Yuunagi holding Yuurei accountable.
+- **Chapter 8 (`2026-09-16` to `2026-09-20`):** First September drops with Raka on Cisitu Lama; acoustic bass/mallet test tracing the hidden `1.8m` drop behind *Gudang Belakang*; `01:40` AM ceiling mimicry of Yuuna's August rant.
+- **Chapter 9 (`2026-09-25` to `2026-09-29`):** Upper-landing voice logger and 5 GHz Wi-Fi dead zones; Teh Nadia's 1970s slope-foundation blueprint context; `02:03` AM zero-reverb playback of three older sister lines.
+- **Chapter 10 (`2026-10-02` to `2026-10-07`):** Sour *sumur tua* rot and freezing blistered plaster beside *Gudang Belakang*; Pak Dedi revealing the October 2022 tenant walkout at *Warung Teh Yani*; first thunderstorm heating the taped-OFF seventh breaker.
+- **Chapter 11 (`2026-10-19` to `2026-10-24`):** UTS midterms with Nadia & Raka visiting; Oct 22 `23:54` burst photos catching an eighth pale-shirted figure near Room 4 casting no floor shadow; outer iron wicket unlocked from inside without key scratch.
+- **Chapter 12 (`2026-10-26` to `2026-10-30`):** Dusk mimicry in the back kitchen (`Yuuka` & `Yuuki`); Oct 28 `21:15` blackout squall trapping Yuusei briefly behind a self-latching kitchen door while three voices call from three corners; Yuurei laying out Bandung tax/deed slips on Oct 30 to launch Act III.
+- **Chapters 13 to 16 (`2026-11-01` to `2026-11-20`):** Heavy November rains, Yuurei and Teh Nadia uncovering old 1978 Bandung parcel/deed ties, Room 13's painted-over plate, balcony count discrepancies, and early memory drift.
+- **Chapters 17 to 20 (`2026-11-22` to `2026-11-30`):** Monsoon blackout isolation, forcing the padlocks on *Gudang Belakang*, breaking the house's count deliberately together on the final nights of the lease, and walking out up Gang Cempaka on November 30 morning.

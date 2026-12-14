@@ -24,8 +24,8 @@ cover_url: null
 pov_and_tense: "Third-person limited (controlled rotating POV across household members by scene), past tense"
 dialogue_style: "speaker-labeled"
 planned_chapters: 20
-chapter_count: 6
-word_count: 11420
+chapter_count: 12
+word_count: 22075
 publication_readiness: "published"
 continuity_category: "AU"
 continuity_track: "standalone-au"
@@ -55,5 +55,5 @@ Thirteen young Japanese women relocate from Japan to Bandung in August 2026 to b
 - **Self-Insert Exclusion:** Zero Edgi Axel, zero Axel Zeed, zero user-avatar characters (`user_is_in_story: false`).
 - **Cast Form:** All thirteen Yuu Household members (`Yuuna, Yuuri, Yuuka, Yuuki, Yuura, Yuumi, Yuusei, Yuuko, Yuume, Yuusha, Yuurei, Yuunagi, Langley Verica`) are reinterpreted as human first-year university students from Japan (`langley_form: "human-au"`), all strictly `she/her`.
 - **Style Standard:** Accessible Cinematic Novel Style (`WRITING_STANDARDS.md`), zero em dashes, zero en dashes, zero raw HTML, short 1-to-3-sentence paragraphs, natural multilingual dialogue (English narration/dialogue, contemporary Gen Z Bandung Indonesian, grounded Sundanese, and Japanese formatted with script + italicized Romaji + English translation).
-- **Current Draft Scope:** Full private 20-chapter architecture prepared; Chapters 1 through 6 published to Supabase (`vgsrlpbheqhlvblaclmh`) as an active `ongoing` release while keeping work isolated on `story/the-house-on-cisitu-lama` until completion.
+- **Current Draft Scope:** Full private 20-chapter architecture prepared; Chapters 1 through 6 published to Supabase (`vgsrlpbheqhlvblaclmh`) as an active `ongoing` release, and Chapters 7 through 12 (Act II) drafted and validated locally on `story/the-house-on-cisitu-lama` awaiting user approval before publication.
 - **Speaker Label Convention:** Period-free bold speaker tags compatible with `src/lib/reader/blocks.ts` (`**Yuuka:**`, `**Langley:**`, `**Ibu Ratna:**`, `**Pak Dedi:**`, `**Teh Nadia:**`, etc.).
