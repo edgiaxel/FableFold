@@ -2,13 +2,13 @@
 
 ## Identity & Basics
 
-- **Full Name:** Yuunagi
-- **Nickname:** Nagi-chan
-- **Cohort:** 3rd Gen (Twelfth member)
+- **Name / Nickname:** Yuunagi / Nagi-chan
+- **Legal Name:** **Shiraishi Yuunagi** *(retains Shiraishi surname; "Yuu Household" is a collective identity, not a legal surname)*
 - **Gender / Pronouns:** Female (`she/her`)
 - **Archetype:** The Zen Peacekeeper / The Silent Berserker
-- **Birthday:** 22 April 2006 (Earth Day)
-- **Height:** 164 cm
+- **Age (2026 Sacred Timeline):** **19** *(as of 13 December 2026, `APPROVED`)*
+- **Birthday:** **22 April 2007** *(Earth Day, `CONFIRMED` fixed Sacred Timeline birth year)*
+- **Height / Appearance:** 164 cm; warm, serene aura—contrast with dead-eyed glare when triggered (`CONFIRMED`). Hair/eye colors: `UNRESOLVED`
 - **Zodiac:** Taurus (The Grounded Earth)
 - **Mentor:** Unspecified
 
@@ -55,3 +55,14 @@ The remaining ten percent reveals her unforgettable contrast: the "Silent Berser
 ## Narrative Notes
 
 - Reserve Yuunagi's "Silent Berserker" shift for earned moments of escalation so its contrast stays chilling and memorable rather than turning routine.
+
+## Continuity Placement
+
+### Sacred Timeline (`SACRED-TIMELINE` — Main Canon)
+- **Family Branch:** **Shiraishi Yuunagi** (age 19), daughter of **Shiraishi Haruki** and **Shiraishi Natsumi** (Mizuno sibling) and biological sister of **Shiraishi Yuurei**; raised as one of twelve first-cousin sisters (*Yuu-kai*) descended from **Mizuno Shigeru** and **Mizuno Fumiko** in Fukuoka Prefecture, Japan. Settled in the **Fukuoka City, Nishi Ward** mansion by end of 2026.
+- **Proposed Residence Space:** Outdoor greenhouse and gardening area (`PROPOSED` in `MANSION_LAYOUT.md`).
+- **Role in the Household:** Safeguards the household's emotional peace, air quality, and botanical sanctuary.
+- **Unresolved Details (`UNRESOLVED`):** Childhood schools, external friendships, and 2026 career/study path.
+
+### Alternate Universes (`AU`)
+- Consistently cast as maritime warden, green-zone arbitrator, botanical toxicologist, medical peacekeeper, or base vibe controller.

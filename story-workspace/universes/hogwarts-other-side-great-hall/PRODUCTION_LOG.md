@@ -19,7 +19,7 @@
 | Book 1: The First Years | Published | 18 / 18 | 45,808 | Complete | QA passed; Story Guide built & verified Ch 1..18; End-State locked in CONTINUITY.md; published to Supabase. |
 | Book 2: The Chamber Beneath the Castle | Published | 18 / 18 | 44,774 | Complete | QA passed; Ch 12->13 May 14 curfew seam aligned; Story Guide built & verified Ch 1..18; End-State locked in CONTINUITY.md; published to Supabase. |
 | Book 3: Shadows of Azkaban | Published | 18 / 18 | 45,758 | Complete | QA passed; Story Guide built & verified Ch 1..18; End-State locked in CONTINUITY.md; published to Supabase. |
-| Book 4: The Tournament Year | Pending | 0 / 20 | 0 | Pending | - |
+| Book 4: The Tournament Year | Published | 20 / 20 | 49,655 | Complete | QA passed; all 13 girls reach age 15; Story Guide built & verified Ch 1..20; CHAPTER_SUMMARIES.json created; End-State locked in CONTINUITY.md; published to Supabase (`054657ff`). |
 | Book 5: The Year of the High Inquisitor | Pending | 0 / 20 | 0 | Pending | - |
 | Book 6: The Half-Blood Prince Year | Pending | 0 / 18 | 0 | Pending | - |
 | Book 7: The School Under Shadow | Pending | 0 / 18 | 0 | Pending | - |

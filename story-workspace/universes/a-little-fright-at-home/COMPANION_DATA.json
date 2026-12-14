@@ -1,0 +1,511 @@
+{
+  "map": {
+    "title": "Nishi Ward Halloween Night Map (2026-10-31)",
+    "subtitle": "Spaces across the partially settled Nishi Ward mansion and Imajuku errand loop on Saturday, October 31, 2026.",
+    "terrainPaths": [
+      {
+        "d": "M 8 14 Q 44 10 90 18 L 92 40 Q 54 38 8 42 Z",
+        "kind": "water"
+      },
+      {
+        "d": "M 8 40 Q 50 38 92 40 L 92 92 Q 48 94 8 90 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 14 48 L 86 48 L 86 88 L 14 88 Z",
+        "kind": "border"
+      }
+    ],
+    "locations": [
+      {
+        "id": "ground-kitchen",
+        "name": "Ground-Floor Kitchen & Oak Dining Table",
+        "x": 38,
+        "y": 66,
+        "unlockChapter": 1,
+        "kind": "capital",
+        "faction": "Nishi Ward Mansion",
+        "summary": "Warm culinary heart of the house where Yuura declares Halloween and Yuuka maps out the Saturday team split.",
+        "updates": [
+          {
+            "chapter": 3,
+            "summary": "Prep counter steaming with kabocha puree, red-toothpick spicy puffs, and safe pumpkin-oat dog biscuits."
+          },
+          {
+            "chapter": 5,
+            "summary": "Lit by glass hurricane LEDs for the full household kabocha dinner and ghost-story circle."
+          },
+          {
+            "chapter": 8,
+            "summary": "Quiet midnight island where Yuume leaves the last tartlet for Yuuka as November begins."
+          }
+        ]
+      },
+      {
+        "id": "foyer-living",
+        "name": "Main Foyer & Living Room Rug",
+        "x": 26,
+        "y": 56,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "Nishi Ward Mansion",
+        "summary": "Pale-oak entry still holding a few taped October boxes by the mudroom wall, soon to host dried autumn branches and paper bats.",
+        "updates": [
+          {
+            "chapter": 4,
+            "summary": "Amber smart-bulb glow catches thirteen distinct costumes and Yve's plaid bandana for the sunset photo."
+          },
+          {
+            "chapter": 7,
+            "summary": "Converted into a cozy floor-cushion movie fort running cleanly off a ground-floor surge strip."
+          }
+        ]
+      },
+      {
+        "id": "imajuku-run",
+        "name": "Imajuku Road & Supermarket",
+        "x": 78,
+        "y": 58,
+        "unlockChapter": 2,
+        "kind": "port",
+        "faction": "Fukuoka West",
+        "summary": "Saturday grocery loop driven by Yuusei in the Toyota Innova Zenix, yielding kabocha, oats, and thirty-percent-off chestnut pastries.",
+        "lockedLabel": "Morning Errand Route"
+      },
+      {
+        "id": "garden-greenhouse",
+        "name": "Greenhouse & Fenced Dog Garden",
+        "x": 18,
+        "y": 78,
+        "unlockChapter": 2,
+        "kind": "landmark",
+        "faction": "Nishi Ward Mansion",
+        "summary": "Rosemary border, dried hydrangeas, and cool autumn lawn where Yve tests her loose orange-and-charcoal plaid bandana.",
+        "lockedLabel": "Outdoor Grounds"
+      },
+      {
+        "id": "second-floor-stairs",
+        "name": "Second-Floor Landing & Linen Closet",
+        "x": 48,
+        "y": 52,
+        "unlockChapter": 3,
+        "kind": "landmark",
+        "faction": "Nishi Ward Mansion",
+        "summary": "Dim upper stairwell where Yuurei and Yuuki quietly coordinate clear nylon line and a Bluetooth timer behind the linen door.",
+        "lockedLabel": "Upper Hallway",
+        "updates": [
+          {
+            "chapter": 6,
+            "summary": "Plunged into pitch darkness at 20:45 as a white cotton sheet drifts across Yuumi's flashlight beam."
+          },
+          {
+            "chapter": 7,
+            "summary": "Restored to warm sconce light and calmed instantly by Yuunagi's Quiet Wrath."
+          }
+        ]
+      },
+      {
+        "id": "third-floor-echo",
+        "name": "Unfinished Third-Floor Music Room",
+        "x": 62,
+        "y": 26,
+        "unlockChapter": 6,
+        "kind": "reef",
+        "faction": "Nishi Ward Mansion",
+        "summary": "Bare drywall room awaiting next week's soundproofing; its shared fifteen-amp wall outlet triggers the Halloween blackout.",
+        "lockedLabel": "Echoing Upper Floor"
+      },
+      {
+        "id": "basement-panel",
+        "name": "Basement Utility & Breaker Panel",
+        "x": 54,
+        "y": 76,
+        "unlockChapter": 7,
+        "kind": "landmark",
+        "faction": "Nishi Ward Mansion",
+        "summary": "Steel distribution cabinet where Yuuna and Yuuko verify a clean thermal trip on Spur Four before restoring upper power.",
+        "lockedLabel": "Lower Utility Room"
+      }
+    ],
+    "routes": [
+      {
+        "id": "route-errands",
+        "from": "foyer-living",
+        "to": "imajuku-run",
+        "label": "Innova Zenix Run",
+        "dashed": true,
+        "unlockChapter": 2
+      },
+      {
+        "id": "route-garden",
+        "from": "ground-kitchen",
+        "to": "garden-greenhouse",
+        "label": "Herb & Gourd Harvest",
+        "dashed": false,
+        "unlockChapter": 2
+      },
+      {
+        "id": "route-stairs",
+        "from": "foyer-living",
+        "to": "second-floor-stairs",
+        "label": "Dusk Parade",
+        "dashed": false,
+        "unlockChapter": 4
+      },
+      {
+        "id": "route-nerve-climb",
+        "from": "second-floor-stairs",
+        "to": "third-floor-echo",
+        "label": "Night Nerve Climb",
+        "dashed": true,
+        "unlockChapter": 6
+      },
+      {
+        "id": "route-breaker-dash",
+        "from": "second-floor-stairs",
+        "to": "basement-panel",
+        "label": "Flashlight Panel Reset",
+        "dashed": true,
+        "unlockChapter": 7
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "yuuka",
+      "name": "Kanzaki Yuuka",
+      "role": "Household Coordinator (Age 20)",
+      "faction": "Kanzaki Branch",
+      "accentIndex": 0,
+      "x": 38,
+      "y": 54,
+      "unlockChapter": 1,
+      "summary": "Turns Yuura's sudden Halloween demand into a clean Saturday team plan while guiding kitchen prep.",
+      "updates": [
+        {
+          "chapter": 5,
+          "summary": "Confiscates Yuusha's emergency sake pouch calmly at dinner so everyone shares safe spiced apple juice."
+        },
+        {
+          "chapter": 8,
+          "summary": "Closes out October at the quiet kitchen island with Yuuna and Yuume's saved tartlet."
+        }
+      ]
+    },
+    {
+      "id": "yuura",
+      "name": "Minase Yuura",
+      "role": "Halloween Instigator & Cook (Age 20)",
+      "faction": "Minase Branch",
+      "accentIndex": 1,
+      "x": 26,
+      "y": 64,
+      "unlockChapter": 1,
+      "summary": "Sparks the mansion's first Halloween party and takes charge of kabocha gratin and spicy curry puffs.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Wears a bright orange pumpkin apron and mismatched socks while snapping the foyer group photo."
+        }
+      ]
+    },
+    {
+      "id": "yuume",
+      "name": "Minase Yuume",
+      "role": "Budget Enforcer & Night Watch (Age 18)",
+      "faction": "Minase Branch",
+      "accentIndex": 2,
+      "x": 50,
+      "y": 66,
+      "unlockChapter": 1,
+      "summary": "Locks discretionary Halloween spending at five thousand yen and hunts grocery markdown stickers.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Shows off a handmade three-hundred-eighty-yen patched cape pinned with thirty-percent-off stickers."
+        },
+        {
+          "chapter": 8,
+          "summary": "Begins midnight watch with knitting needles and quietly gives Yuuka the last expiring tartlet."
+        }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "name": "Tachibana Yuumi",
+      "role": "Aesthetic Director (Age 20)",
+      "faction": "Tachibana Branch",
+      "accentIndex": 3,
+      "x": 20,
+      "y": 46,
+      "unlockChapter": 1,
+      "summary": "Rejects cheap neon plastic decor in favor of dried hydrangeas, paper bats, and warm amber lighting.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Wears a tailored dark-velvet coat and quietly adjusts the collar seam on Yuume's homemade cape."
+        },
+        {
+          "chapter": 8,
+          "summary": "Drapes a warm cream wool throw smoothly over Yuume's knees during the late movie."
+        }
+      ]
+    },
+    {
+      "id": "yuuki",
+      "name": "Fujimoto Yuuki",
+      "role": "Blanket Ghost & Scripter (Age 18)",
+      "faction": "Fujimoto Branch",
+      "accentIndex": 4,
+      "x": 60,
+      "y": 44,
+      "unlockChapter": 1,
+      "summary": "Argues her gray fleece blanket already qualifies as a Victorian ghost while quietly agreeing to help Yuurei.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Completes her zero-yen costume with two cutout paper eyes taped to her blanket hood."
+        },
+        {
+          "chapter": 7,
+          "summary": "Makes up for the fishing-line sound cue by launching a safe ground-floor movie fort."
+        }
+      ]
+    },
+    {
+      "id": "yuuna",
+      "name": "Kanzaki Yuuna",
+      "role": "Electrical & Hardware Lead (Age 21)",
+      "faction": "Kanzaki Branch",
+      "accentIndex": 5,
+      "x": 42,
+      "y": 38,
+      "unlockChapter": 1,
+      "summary": "Pulls cracked extension strips out of circulation and warns everyone off the unfinished third-floor outlet.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Dons mechanic coveralls and a cardboard wrench scythe as the household breaker guardian."
+        },
+        {
+          "chapter": 7,
+          "summary": "Resets tripped sub-breaker four in the basement and traces the fifteen-amp spike with Yuuko."
+        }
+      ]
+    },
+    {
+      "id": "yuuko",
+      "name": "Tachibana Yuuko",
+      "role": "Smart-Lighting Engineer (Age 21)",
+      "faction": "Tachibana Branch",
+      "accentIndex": 6,
+      "x": 30,
+      "y": 36,
+      "unlockChapter": 1,
+      "summary": "Programs amber smart-dimmer scenes and LED microcontrollers while negotiating wire hiding with Yuumi.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "Verifies the 20:45 wattage overload spike on her tablet telemetry log."
+        }
+      ]
+    },
+    {
+      "id": "yuusei",
+      "name": "Kurose Yuusei",
+      "role": "Errand Driver & Office Ghost (Age 21)",
+      "faction": "Kurose Branch",
+      "accentIndex": 7,
+      "x": 74,
+      "y": 62,
+      "unlockChapter": 1,
+      "summary": "Drives the morning Imajuku loop in the Innova Zenix while dropping dry pumpkin jokes and blocking hard cider.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Appears as an Overworked Office Ghost in a work vest with zero costume cost."
+        },
+        {
+          "chapter": 8,
+          "summary": "Falls asleep sideways onto Yuuki's blanket-wrapped shoulder mid-movie."
+        }
+      ]
+    },
+    {
+      "id": "yuuri",
+      "name": "Fujimoto Yuuri",
+      "role": "Kitchen & Pet Caretaker (Age 20)",
+      "faction": "Fujimoto Branch",
+      "accentIndex": 0,
+      "x": 28,
+      "y": 74,
+      "unlockChapter": 1,
+      "summary": "Checks kabocha quality carefully, bakes safe oat-pumpkin treats for Yve, and wears shy felt rabbit ears.",
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "Navigates the chilly basement rack clue safely beside Yuuna's coveralls."
+        }
+      ]
+    },
+    {
+      "id": "yuusha",
+      "name": "Kurose Yuusha",
+      "role": "Rockstar Vampire & Game Host (Age 20)",
+      "faction": "Kurose Branch",
+      "accentIndex": 1,
+      "x": 66,
+      "y": 30,
+      "unlockChapter": 1,
+      "summary": "Carries heavy squashes, borrows Yuurei's vintage coat without asking, and hosts the Night Nerve Test.",
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "Plugs an old hot clamp lamp into the unfinished third-floor spur and trips the upper sub-breaker."
+        }
+      ]
+    },
+    {
+      "id": "yuurei",
+      "name": "Shiraishi Yuurei",
+      "role": "Archivist & Prank Architect (Age 21)",
+      "faction": "Shiraishi Branch",
+      "accentIndex": 2,
+      "x": 58,
+      "y": 54,
+      "unlockChapter": 1,
+      "summary": "Chills the dining room with an old typhoon story and partners with Yuuki on a quiet stairwell surprise.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "Calmly unhooks her fishing-line cotton bedsheet once upper hallway lights return."
+        }
+      ]
+    },
+    {
+      "id": "yuunagi",
+      "name": "Shiraishi Yuunagi",
+      "role": "Botanical Lead & Peacekeeper (Age 19)",
+      "faction": "Shiraishi Branch",
+      "accentIndex": 3,
+      "x": 18,
+      "y": 66,
+      "unlockChapter": 1,
+      "summary": "Forages autumn herbs and gourds for Yuumi and fits Yve with a comfortable woven plaid bandana.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "Silences a three-floor shouting match in one whisper with Quiet Wrath when barking distresses Yve."
+        }
+      ]
+    },
+    {
+      "id": "langley",
+      "name": "Langley Verica",
+      "role": "Household Droid Monitor",
+      "faction": "13th Household Member",
+      "accentIndex": 4,
+      "x": 46,
+      "y": 24,
+      "unlockChapter": 1,
+      "summary": "Audits wattage draw, keeps bat headbands forty centimeters off her sensors, and switches to twelve-percent amber eyes.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Logs one tripped breaker and zero paranormal anomalies before resetting her eyes to calm teal."
+        }
+      ]
+    },
+    {
+      "id": "yve",
+      "name": "Yve",
+      "role": "Household German Shepherd",
+      "faction": "Nishi Ward Mansion",
+      "accentIndex": 5,
+      "x": 16,
+      "y": 80,
+      "unlockChapter": 1,
+      "summary": "Enjoys a loose orange-and-charcoal autumn bandana, safe pumpkin-oat bone biscuits, and hearthside naps."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-prank",
+      "from": "yuurei",
+      "to": "yuuki",
+      "label": "Stairwell Surprise Co-Conspirators",
+      "unlockChapter": 3
+    },
+    {
+      "id": "rel-decor-compromise",
+      "from": "yuumi",
+      "to": "yuuko",
+      "label": "Cable-Hiding Truce",
+      "unlockChapter": 3
+    },
+    {
+      "id": "rel-cape-stitch",
+      "from": "yuumi",
+      "to": "yuume",
+      "label": "Quiet Couture Respect",
+      "unlockChapter": 4,
+      "updates": [
+        {
+          "chapter": 8,
+          "label": "Silent Wool-Throw Care"
+        }
+      ]
+    },
+    {
+      "id": "rel-breaker-team",
+      "from": "yuuna",
+      "to": "yuuko",
+      "label": "Basement Panel Diagnostics",
+      "unlockChapter": 7
+    },
+    {
+      "id": "rel-sleep-protect",
+      "from": "yuuki",
+      "to": "yuusei",
+      "label": "Sleep-Mode Shoulder Rest",
+      "unlockChapter": 8
+    }
+  ],
+  "codex": [
+    {
+      "id": "budget-cap",
+      "title": "Five-Thousand-Yen Halloween Cap",
+      "category": "term",
+      "unlockChapter": 1,
+      "summary": "Yuume's strict leftover October spending limit, finished at 4,420 yen with 580 yen left over for November."
+    },
+    {
+      "id": "yve-bandana",
+      "title": "Yve's Safe Halloween Setup",
+      "category": "clue",
+      "unlockChapter": 2,
+      "summary": "A loose two-finger cotton plaid bandana, battery LED hurricanes instead of open candles, and plain pumpkin-oat biscuits."
+    },
+    {
+      "id": "spooky-mode",
+      "title": "Langley's 12% Spooky Mode",
+      "category": "term",
+      "unlockChapter": 4,
+      "summary": "Amber jack-o'-lantern eye triangles calibrated strictly at twelve percent to avoid encouraging indoor screaming."
+    },
+    {
+      "id": "spur-four",
+      "title": "Spur Four Overload (20:45)",
+      "category": "clue",
+      "unlockChapter": 7,
+      "summary": "Yuusha's borrowed 500-watt tungsten lamp plus Yuuki's smart-dimmer pulse exceeded the 15-amp unfinished third-floor spur."
+    },
+    {
+      "id": "fishing-ghost",
+      "title": "The Fishing-Line Bedsheet",
+      "category": "clue",
+      "unlockChapter": 7,
+      "summary": "Grandma's spare white cotton sheet hung from a wire coat hanger along clear nylon line with a scheduled three-knock speaker cue."
+    }
+  ]
+}

@@ -2,13 +2,13 @@
 
 ## Identity & Basics
 
-- **Full Name:** Yuusha
-- **Nickname:** Sasha-chan
-- **Cohort:** 2nd Gen (Tenth member)
+- **Name / Nickname:** Yuusha / Sasha-chan
+- **Legal Name:** **Kurose Yuusha** *(retains Kurose surname; "Yuu Household" is a collective identity, not a legal surname)*
 - **Gender / Pronouns:** Female (`she/her`)
 - **Archetype:** The Happiness Spiral
-- **Birthday:** 23 July 2003
-- **Height:** 174 cm
+- **Age (2026 Sacred Timeline):** **20** *(as of 13 December 2026, `APPROVED`)*
+- **Birthday:** **23 July 2006** *(`CONFIRMED` fixed Sacred Timeline birth year)*
+- **Height / Appearance:** 174 cm; messy rockstar bassist carrying her bass `Onikoro` (`CONFIRMED`). Exact hair/eye color: `UNRESOLVED`
 - **Zodiac:** Leo (The Rockstar)
 - **Mentor:** Yuuka
 
@@ -26,7 +26,7 @@ Behind the messy bravado lies sharp, unsettling depth. Yuusha drinks because sob
 
 ## Household Responsibilities
 
-- **Primary:** Heavy lifting and moving (hauling heavy furniture for Yuumi, carrying bulk groceries for Yuuri, lugging equipment up five flights of stairs), plus event and morale management (organizing house parties, curating household playlists, and keeping the refrigerator stocked with beverages).
+- **Primary:** Heavy lifting and moving (hauling heavy furniture for Yuumi, carrying bulk groceries for Yuuri, lugging heavy equipment across the house), plus event and morale management (organizing house parties, curating household playlists, and keeping the refrigerator stocked with beverages).
 - **Secondary:** Unspecified.
 
 ## Strengths & Weaknesses
@@ -60,3 +60,14 @@ Behind the messy bravado lies sharp, unsettling depth. Yuusha drinks because sob
 ## Narrative Notes
 
 - Use Yuusha's sober moments sparingly so they carry real dramatic weight; her underlying anxiety gives her genuine emotional stakes beyond comic relief.
+
+## Continuity Placement
+
+### Sacred Timeline (`SACRED-TIMELINE` — Main Canon)
+- **Family Branch:** **Kurose Yuusha** (age 20 on 2026-12-13), daughter of **Kurose Masaki** and **Kurose Chihiro** (Mizuno sibling) and biological sister of **Kurose Yuusei**; raised as one of twelve first-cousin sisters (*Yuu-kai*) descended from **Mizuno Shigeru** and **Mizuno Fumiko** in Fukuoka Prefecture, Japan. Settled in the **Fukuoka City, Nishi Ward** mansion by end of 2026.
+- **Proposed Residence Space:** Music room and soundproof rehearsal studio on the 3rd floor (`PROPOSED` in `MANSION_LAYOUT.md`).
+- **Role in the Household:** Brings chaotic rockstar morale, heavy-lifting muscle, and sudden sober clarity to her sisters.
+- **Unresolved Details (`UNRESOLVED`):** Childhood schools, external friendships, and 2026 band/music career path.
+
+### Alternate Universes (`AU`)
+- Commonly cast as Marine marshal, wasteland warlord, salvage captain, demolitionist, or partisan leader.

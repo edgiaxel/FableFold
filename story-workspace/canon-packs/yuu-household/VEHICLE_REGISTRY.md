@@ -1,29 +1,25 @@
-# Yuu Household Vehicle Registry
+# Yuu Household Vehicle & Pet Registry
 
-Authoritative vehicle roster for **Track A (`main-canon`)**.
-
-Only the three vehicle models below are confirmed canon. Colors, model years, trims, modifications, registration plates, and fixed primary-driver assignments must **not** be invented until confirmed.
+Authoritative asset roster for the **Sacred Timeline** (`SACRED-TIMELINE`).
 
 ---
 
-## 1. Confirmed Household Fleet
+## 1. Confirmed Household Vehicles (`CONFIRMED`)
 
-| # | Vehicle | Type / Role | Confirmed Details | Pending Details (`[Pending user canon]`) |
+Only the three four-wheel vehicle models below are confirmed Sacred Timeline household assets. Exact colors, model years, trims, modifications, license plates, and permanent parking/driver assignments remain `UNRESOLVED` (do **not** invent unless confirmed or scoped to an AU).
+
+| # | Vehicle | Type / Role | Status & Confirmed Notes | `UNRESOLVED` Details |
 |---|---|---|---|---|
-| 1 | **Toyota Innova Zenix Hybrid** | 7-seat Family MPV / Daily Errands & Market Runs | Confirmed as the household's primary family MPV; silver exterior (*December at the Yuu Household* Ch. 10, 19); frequently driven by **Yuusei** for mall, market, and parcel errands; holds 6–7+ sisters comfortably for group outings. | Exact model year, trim (G/V/Q), registration plate, interior specs, permanent parking bay. |
-| 2 | **BMW M3 Touring** | Performance Estate / Fast Trips & Enthusiast Drive | Confirmed as part of the household garage. Not yet featured by model name in published chapters. | Color, model year, trim/specs, any modifications, registration plate, primary driver(s), parking bay. |
-| 3 | **Ford Raptor** | Heavy-Duty Pickup / Rough Roads, Cargo & Outdoor Trips | Confirmed as part of the household garage. Ideal for heavy cargo, beach/mountain trips, or storm-flooded roads, though not yet featured by name in published chapters. | Generation/engine (Ranger Raptor vs. F-150 Raptor), color, model year, registration plate, modifications, primary driver(s), parking bay. |
+| 1 | **BMW M3 Touring** | Performance Estate | Confirmed household vehicle (`CONFIRMED`). | Color, model year, trim/specs, plates, primary driver(s) |
+| 2 | **Toyota Innova Zenix** | Multi-Purpose Family Vehicle (MPV) | Confirmed household vehicle (`CONFIRMED`). | Variant/hybrid trim, color, model year, plates, primary driver(s) |
+| 3 | **Ford Raptor** | Heavy-Duty Pickup Truck | Confirmed household vehicle (`CONFIRMED`). | Generation (Ranger vs. F-150), color, model year, plates, primary driver(s) |
+
+### Maintenance & Driving Roles (`CONFIRMED`)
+- **Fujimoto Yuuki:** Light vehicle washing and scripted tire-pressure checks.
+- **Kanzaki Yuuna:** Mechanical diagnostics, fluid checks, and heavier engine maintenance.
 
 ---
 
-## 2. Maintenance & Care Baseline (Confirmed Household Roles)
+## 2. Household Pet (`CONFIRMED`)
 
-- **Yuuki (`04`):** Routine vehicle washing, simple scripted tire-pressure checks, and basic exterior/wash upkeep (`CANON_OVERVIEW.md`).
-- **Yuuna (`01`):** Mechanical diagnostics, fluid checks, and heavier engine/bracket maintenance in the carport workshop (`CANON_OVERVIEW.md`, *December* Ch. 10).
-- **Yuusei (`07`):** Most frequent daily errand driver for the family MPV (`December` Ch. 10).
-
----
-
-## 3. Excluded Non-Canon Vehicles
-
-- **Honda Beat (2010 motorcycle):** Appeared in early private reference notes tied to Axel; **excluded** from the independent Yuu Household Main Canon unless explicitly reintroduced by the user.
+- **Yve:** Household **German Shepherd** dog (`CONFIRMED`). In the `PROPOSED` mansion layout, Yve has a dedicated outdoor dog garden and exercise area. *(Exact age, coat specifics, and collar details remain flexible/`UNRESOLVED` outside story-local context.)*

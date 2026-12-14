@@ -1,0 +1,648 @@
+{
+  "map": {
+    "title": "Nishi Ward Move-In Map (2026)",
+    "subtitle": "From six separate Fukuoka family homes to the shared Nishi Ward mansion across spring, summer, and autumn 2026.",
+    "terrainPaths": [
+      {
+        "d": "M 8 16 Q 42 10 88 20 L 92 44 Q 54 40 8 46 Z",
+        "kind": "water"
+      },
+      {
+        "d": "M 8 44 Q 48 40 92 44 L 92 92 Q 46 94 8 90 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 12 52 L 88 52 L 88 88 L 12 88 Z",
+        "kind": "border"
+      }
+    ],
+    "locations": [
+      {
+        "id": "mansion-ground",
+        "name": "Mansion Ground Floor & Living Room",
+        "x": 38,
+        "y": 64,
+        "unlockChapter": 1,
+        "kind": "capital",
+        "faction": "Nishi Ward Mansion",
+        "summary": "Bare echoing floorboards, tall garden windows, folding camping stools, and the household's first electric kettle.",
+        "updates": [
+          {
+            "chapter": 2,
+            "summary": "Cleared briefly for twelve cotton floor futons during the household's first shared Golden Week weekend."
+          },
+          {
+            "chapter": 4,
+            "summary": "Outfitted with the pale-oak dining table, slate sofa, wool rug, and Yuuko's temporary taped Ethernet lines."
+          },
+          {
+            "chapter": 12,
+            "summary": "Warm, fully lived-in dining heart hosting all thirteen residents and afternoon tea for Mizuno Shigeru and Fumiko."
+          }
+        ]
+      },
+      {
+        "id": "second-floor",
+        "name": "Second-Floor Bedrooms & Corridor",
+        "x": 30,
+        "y": 54,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "Nishi Ward Mansion",
+        "summary": "Twelve empty upstairs doors plus one spare corner room by the landing awaiting future hardware.",
+        "updates": [
+          {
+            "chapter": 2,
+            "summary": "All twelve sisters claim their rooms and Yuuna assembles twelve sliding wardrobes until two in the morning."
+          },
+          {
+            "chapter": 7,
+            "summary": "Adapted corner room receives Langley Verica's perch pad and spare dust filters."
+          },
+          {
+            "chapter": 11,
+            "summary": "Every doorway reflects its resident cleanly, from Yuumi's oak symmetry to Yuuki's charcoal blanket cocoon."
+          }
+        ]
+      },
+      {
+        "id": "basement-bay",
+        "name": "Basement Utility & Storage Alcove",
+        "x": 48,
+        "y": 56,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "Nishi Ward Mansion",
+        "summary": "Main breaker cabinet, fiber conduit entry, and raw concrete storage space beneath the stairs.",
+        "updates": [
+          {
+            "chapter": 5,
+            "summary": "Organized with Yuume's heavy-duty plastic storage bins below stair level."
+          },
+          {
+            "chapter": 7,
+            "summary": "Diagnostic bay and silver charging pad go live for Langley Verica."
+          },
+          {
+            "chapter": 10,
+            "summary": "Sealed November seasonal crates stacked neatly on steel racks beside archival drawers."
+          }
+        ]
+      },
+      {
+        "id": "fujimoto-home",
+        "name": "Fujimoto Family Home",
+        "x": 76,
+        "y": 56,
+        "unlockChapter": 3,
+        "kind": "port",
+        "faction": "Six Family Branches",
+        "summary": "Fukuoka home of Fujimoto Naoto and Akiko where Yuuri and Yuuki pack up for Wave One right after Yuuri's twentieth birthday.",
+        "lockedLabel": "First Family Departure"
+      },
+      {
+        "id": "garden-patio",
+        "name": "Backyard Lawn & Garden Terrace",
+        "x": 22,
+        "y": 76,
+        "unlockChapter": 3,
+        "kind": "landmark",
+        "faction": "Nishi Ward Mansion",
+        "summary": "Patio wall and irrigation lines where Yuuki's Zone Three test accidentally drenches Yuuna's work boots.",
+        "updates": [
+          {
+            "chapter": 4,
+            "summary": "Yuunagi begins setting out greenhouse trays and drainage channels during June rains."
+          },
+          {
+            "chapter": 6,
+            "summary": "Perimeter fence and side gate are secured for Yve, plus a lavender hedge hiding one rock-hard honey biscuit."
+          }
+        ]
+      },
+      {
+        "id": "minase-home",
+        "name": "Minase Family Home",
+        "x": 82,
+        "y": 70,
+        "unlockChapter": 5,
+        "kind": "port",
+        "faction": "Six Family Branches",
+        "summary": "Lively Fukuoka home of Minase Kenta and Sayaka, sending Yuura's baking mixers and Yuume's storage crates off in July.",
+        "lockedLabel": "Summer Departure Home"
+      },
+      {
+        "id": "shiraishi-kurose-homes",
+        "name": "Shiraishi & Kurose Family Homes",
+        "x": 74,
+        "y": 82,
+        "unlockChapter": 8,
+        "kind": "port",
+        "faction": "Six Family Branches",
+        "summary": "Fukuoka homes of the Shiraishi and Kurose branches, marking the final autumn wave of trunks, archives, and bass amps.",
+        "lockedLabel": "Autumn Departure Homes"
+      },
+      {
+        "id": "third-floor-music",
+        "name": "Third-Floor Music Room",
+        "x": 38,
+        "y": 46,
+        "unlockChapter": 8,
+        "kind": "landmark",
+        "faction": "Nishi Ward Mansion",
+        "summary": "Upper corner space stacked with Yuusha's amplifiers, pedalboard, and record crates.",
+        "lockedLabel": "Upper Floor Space",
+        "updates": [
+          {
+            "chapter": 10,
+            "summary": "Lined with charcoal acoustic foam panels and rubber door seals passing Yuuko's forty-one-decibel isolation check."
+          }
+        ]
+      },
+      {
+        "id": "covered-garage",
+        "name": "Covered Three-Bay Garage",
+        "x": 54,
+        "y": 78,
+        "unlockChapter": 11,
+        "kind": "landmark",
+        "faction": "Household Fleet",
+        "summary": "Cleared of moving pallets to park the Toyota Innova Zenix, Ford Raptor, and BMW M3 Touring side by side.",
+        "lockedLabel": "Driveway & Parking"
+      }
+    ],
+    "routes": [
+      {
+        "id": "wave-1-route",
+        "from": "fujimoto-home",
+        "to": "mansion-ground",
+        "label": "Wave 1 (May)",
+        "dashed": true,
+        "unlockChapter": 3
+      },
+      {
+        "id": "wave-2-route",
+        "from": "minase-home",
+        "to": "mansion-ground",
+        "label": "Wave 2B (July)",
+        "dashed": true,
+        "unlockChapter": 5
+      },
+      {
+        "id": "wave-3-route",
+        "from": "shiraishi-kurose-homes",
+        "to": "mansion-ground",
+        "label": "Wave 3 (Autumn)",
+        "dashed": true,
+        "unlockChapter": 8
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "yuuka",
+      "name": "Kanzaki Yuuka",
+      "role": "Setup Lead & Coordinator (19 -> 20)",
+      "faction": "Wave 1",
+      "accentIndex": 0,
+      "x": 45,
+      "y": 28,
+      "unlockChapter": 1,
+      "summary": "Receives the keys from Mizuno Shigeru and opens the first household ledger to organize the phased move-in.",
+      "updates": [
+        {
+          "chapter": 9,
+          "role": "Household Coordinator (20)",
+          "summary": "Turns twenty on October 24 and turns her birthday dinner into a calm house meeting locking down shared routines."
+        }
+      ]
+    },
+    {
+      "id": "yuuna",
+      "name": "Kanzaki Yuuna",
+      "role": "Hardware & Setup Lead (21)",
+      "faction": "Wave 1",
+      "accentIndex": 1,
+      "x": 28,
+      "y": 24,
+      "unlockChapter": 1,
+      "summary": "Inspects house hardware, stays overnight on a camping mat before fiber install, and builds twelve wardrobes until two AM.",
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "Finishes securing the perimeter fence and dog gate so Yve can move safely into the yard."
+        },
+        {
+          "chapter": 10,
+          "summary": "Installs acoustic foam in the third-floor music room with Yuusha."
+        }
+      ]
+    },
+    {
+      "id": "yuuko",
+      "name": "Tachibana Yuuko",
+      "role": "Network & Systems Lead (21)",
+      "faction": "Wave 1",
+      "accentIndex": 2,
+      "x": 62,
+      "y": 24,
+      "unlockChapter": 1,
+      "summary": "Maps basement fiber conduit and sleeps on the bare living room floor to meet the Sunday morning technician.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "Brings floating cat-droid Langley Verica into the mansion and connects her basement telemetry dock."
+        }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "name": "Tachibana Yuumi",
+      "role": "Interior & Aesthetics Planner (19 -> 20)",
+      "faction": "Wave 2A",
+      "accentIndex": 3,
+      "x": 76,
+      "y": 34,
+      "unlockChapter": 1,
+      "summary": "Measures doorways with painter's tape before moving boxes arrive.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Moves in permanently alongside the oak dining table and immediately objects to Yuuko's blue-taped hallway cables."
+        },
+        {
+          "chapter": 10,
+          "summary": "Approves matte cream cord channels for the living room corner."
+        }
+      ]
+    },
+    {
+      "id": "shigeru",
+      "name": "Mizuno Shigeru",
+      "role": "Maternal Grandfather",
+      "faction": "Mizuno Extended Family",
+      "accentIndex": 4,
+      "x": 84,
+      "y": 18,
+      "unlockChapter": 1,
+      "summary": "Hands over the Nishi Ward house keys in April and checks the breaker panel before stepping back.",
+      "updates": [
+        {
+          "chapter": 12,
+          "summary": "Returns on December 1 with Mizuno Fumiko as an afternoon tea guest carrying crates of winter mandarins."
+        }
+      ]
+    },
+    {
+      "id": "yuuri",
+      "name": "Fujimoto Yuuri",
+      "role": "Detailed Care & Dishware (19 -> 20)",
+      "faction": "Wave 1",
+      "accentIndex": 5,
+      "x": 20,
+      "y": 46,
+      "unlockChapter": 2,
+      "summary": "Guards fragile bowls during the Golden Week haul and holds the flashlight while Yuuna finishes the twelfth wardrobe.",
+      "updates": [
+        {
+          "chapter": 3,
+          "role": "Wave 1 Resident (20)",
+          "summary": "Moves in May 9 right after her twentieth birthday and cares quietly for the pantry and mugs."
+        },
+        {
+          "chapter": 6,
+          "summary": "Sits patiently beside Yve on the mudroom mat through the dog's first night in the house."
+        }
+      ]
+    },
+    {
+      "id": "yuuki",
+      "name": "Fujimoto Yuuki",
+      "role": "Automation & Blanket Burrito (18 -> 19)",
+      "faction": "Wave 1",
+      "accentIndex": 6,
+      "x": 16,
+      "y": 66,
+      "unlockChapter": 2,
+      "summary": "Claims the dark back corner bedroom far from morning sunlight.",
+      "updates": [
+        {
+          "chapter": 3,
+          "summary": "Moves in with Yuuri and accidentally drenches Yuuna's boots during the May 12 Zone Three sprinkler test."
+        },
+        {
+          "chapter": 12,
+          "role": "Wave 1 Resident (19)",
+          "summary": "Turns nineteen on November 30 and receives warm miso broth and a birthday reprieve from Yuusei."
+        }
+      ]
+    },
+    {
+      "id": "yuunagi",
+      "name": "Shiraishi Yuunagi",
+      "role": "Garden & Peacekeeper (19)",
+      "faction": "Wave 2A",
+      "accentIndex": 7,
+      "x": 42,
+      "y": 54,
+      "unlockChapter": 2,
+      "summary": "Claims the sunny bedroom above the garden border.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Moves in during June rains to rescue the garden beds and makes Yuuna apologize to a bruised Boston fern."
+        },
+        {
+          "chapter": 9,
+          "summary": "Stops a loud October morning hallway clash instantly with one dead-calm whisper."
+        }
+      ]
+    },
+    {
+      "id": "yuurei",
+      "name": "Shiraishi Yuurei",
+      "role": "Archivist & Planner (20 -> 21)",
+      "faction": "Wave 3A",
+      "accentIndex": 0,
+      "x": 62,
+      "y": 52,
+      "unlockChapter": 2,
+      "summary": "Starts a slim brown 2026 move-in notebook during the Golden Week sleepover.",
+      "updates": [
+        {
+          "chapter": 8,
+          "role": "Wave 3A Resident (21)",
+          "summary": "Moves in mid-September after turning twenty-one, bringing vintage trunks and the Black Book."
+        }
+      ]
+    },
+    {
+      "id": "yuura",
+      "name": "Minase Yuura",
+      "role": "Cooking & Laundry (19 -> 20)",
+      "faction": "Wave 2B",
+      "accentIndex": 1,
+      "x": 34,
+      "y": 76,
+      "unlockChapter": 2,
+      "summary": "Brings bright energy to the Golden Week campout.",
+      "updates": [
+        {
+          "chapter": 5,
+          "role": "Wave 2B Resident (20)",
+          "summary": "Moves in late July with her stand mixer and cooks her first dinner for nine."
+        },
+        {
+          "chapter": 6,
+          "summary": "Bakes August 19 honey biscuits in Celsius instead of Fahrenheit, delighting Yve."
+        }
+      ]
+    },
+    {
+      "id": "yuume",
+      "name": "Minase Yuume",
+      "role": "Budget Enforcer & Night Watch (18)",
+      "faction": "Wave 2B",
+      "accentIndex": 2,
+      "x": 54,
+      "y": 78,
+      "unlockChapter": 2,
+      "summary": "Claims the bedroom above the front driveway gate during Golden Week.",
+      "updates": [
+        {
+          "chapter": 5,
+          "summary": "Moves in during late July, guards basement discount bins, and bonds with Yuuna at two-thirty AM."
+        },
+        {
+          "chapter": 11,
+          "summary": "Ties the final flat bundle of moving cardboard for recycling pickup."
+        }
+      ]
+    },
+    {
+      "id": "yuusei",
+      "name": "Kurose Yuusei",
+      "role": "Errands & Morning Patrol (21)",
+      "faction": "Wave 3B",
+      "accentIndex": 3,
+      "x": 76,
+      "y": 64,
+      "unlockChapter": 2,
+      "summary": "Hauls stacked totes during Golden Week between double espressos.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Moves in with Yuusha in early October and admits the huge living room feels like a museum at four AM."
+        },
+        {
+          "chapter": 9,
+          "summary": "Claims the seven-o'clock morning wake-up sweep and courier schedule."
+        }
+      ]
+    },
+    {
+      "id": "yuusha",
+      "name": "Kurose Yuusha",
+      "role": "Heavy Lifting & Bassist (19 -> 20)",
+      "faction": "Wave 3B",
+      "accentIndex": 4,
+      "x": 78,
+      "y": 80,
+      "unlockChapter": 2,
+      "summary": "Claims the room below the third-floor stairs so she will not haul amps far.",
+      "updates": [
+        {
+          "chapter": 8,
+          "role": "Wave 3B Resident (20)",
+          "summary": "Moves in October 4 via Ford Raptor and breaks one ceramic mug on the foyer tile."
+        },
+        {
+          "chapter": 10,
+          "summary": "Finishes acoustic padding in the music room and owes fifty thousand yen on the ledger."
+        }
+      ]
+    },
+    {
+      "id": "yve",
+      "name": "Yve",
+      "role": "Household German Shepherd",
+      "faction": "Household Pet",
+      "accentIndex": 5,
+      "x": 22,
+      "y": 84,
+      "unlockChapter": 6,
+      "summary": "Settles into the newly fenced dog garden in early August and adopts Yuura's rock-hard honey biscuit."
+    },
+    {
+      "id": "langley",
+      "name": "Langley Verica (L.A.N.G.L.E.Y.)",
+      "role": "Floating Cat-Droid (13th Member)",
+      "faction": "Droid",
+      "accentIndex": 6,
+      "x": 58,
+      "y": 38,
+      "unlockChapter": 7,
+      "summary": "Arrives September 5 via Yuuko and Yuuna's technical link, auditing energy draw and glaring at appliance jokes.",
+      "updates": [
+        {
+          "chapter": 10,
+          "summary": "Files a binding ordinance on page forty-two banning tinsel on floating hardware."
+        }
+      ]
+    },
+    {
+      "id": "fumiko",
+      "name": "Mizuno Fumiko",
+      "role": "Maternal Grandmother",
+      "faction": "Mizuno Extended Family",
+      "accentIndex": 7,
+      "x": 84,
+      "y": 28,
+      "unlockChapter": 12,
+      "summary": "Visits on December 1 with Shigeru to see all twelve granddaughters settled into their own home."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-tech-pair",
+      "from": "yuuna",
+      "to": "yuuko",
+      "label": "First-night hardware & fiber partners",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-wardrobes",
+      "from": "yuuna",
+      "to": "yuuri",
+      "label": "2 AM wardrobe & flashlight team",
+      "unlockChapter": 2
+    },
+    {
+      "id": "rel-zone3",
+      "from": "yuuki",
+      "to": "yuuna",
+      "label": "Zone 3 sprinkler test rivalry",
+      "unlockChapter": 3
+    },
+    {
+      "id": "rel-cables",
+      "from": "yuumi",
+      "to": "yuuko",
+      "label": "Form vs. Function cable standoff",
+      "unlockChapter": 4,
+      "updates": [
+        {
+          "chapter": 10,
+          "label": "Matte-cream cord channel truce"
+        }
+      ]
+    },
+    {
+      "id": "rel-nightwatch",
+      "from": "yuume",
+      "to": "yuuna",
+      "label": "2:30 AM kitchen barley-tea alliance",
+      "unlockChapter": 5
+    },
+    {
+      "id": "rel-dog-calm",
+      "from": "yuuri",
+      "to": "yve",
+      "label": "Quiet evening comfort",
+      "unlockChapter": 6
+    },
+    {
+      "id": "rel-deadpan",
+      "from": "langley",
+      "to": "yuuki",
+      "label": "Deadpan sarcastic wavelength",
+      "unlockChapter": 7
+    },
+    {
+      "id": "rel-museum-dawn",
+      "from": "yuusei",
+      "to": "langley",
+      "label": "4 AM living room reassurance",
+      "unlockChapter": 8
+    },
+    {
+      "id": "rel-ledger-debt",
+      "from": "yuuka",
+      "to": "yuusha",
+      "label": "50,000 Yen acoustic foam ledger",
+      "unlockChapter": 10
+    },
+    {
+      "id": "rel-tinsel-ban",
+      "from": "langley",
+      "to": "yuurei",
+      "label": "Page 42 anti-tinsel ordinance",
+      "unlockChapter": 10
+    }
+  ],
+  "codex": [
+    {
+      "id": "innova-zenix",
+      "title": "Toyota Innova Zenix",
+      "category": "ship",
+      "unlockChapter": 1,
+      "summary": "Multi-purpose family vehicle carrying tools, routers, baking mixers, and early moving boxes across Nishi Ward."
+    },
+    {
+      "id": "move-in-notebook",
+      "title": "Yuurei's 2026 Move-In Notebook",
+      "category": "clue",
+      "unlockChapter": 2,
+      "summary": "A slim dark-brown cloth notebook begun during the Golden Week sleepover to preserve funny household memories separately from the Black Book."
+    },
+    {
+      "id": "zone-three",
+      "title": "Zone Three Sprinkler Incident (May 12)",
+      "category": "term",
+      "unlockChapter": 3,
+      "summary": "Yuuki's bedroom Python irrigation test that accidentally soaked Yuuna's leather work boots by the patio wall."
+    },
+    {
+      "id": "honey-biscuit",
+      "title": "August 19 Honey Biscuits",
+      "category": "term",
+      "unlockChapter": 6,
+      "summary": "Yuura's Celsius-versus-Fahrenheit baking mishap in the secondary oven, producing oak-hard biscuits prized by Yve."
+    },
+    {
+      "id": "langley-specs",
+      "title": "L.A.N.G.L.E.Y. (Langley Verica)",
+      "category": "term",
+      "unlockChapter": 7,
+      "summary": "Floating female cat-droid connected through a Fukuoka robotics link via Yuuko and Yuuna; monitors systems and despises appliance jokes."
+    },
+    {
+      "id": "ford-raptor",
+      "title": "Ford Raptor",
+      "category": "ship",
+      "unlockChapter": 8,
+      "summary": "Heavy-duty pickup truck used by Yuuna and Yuusei in early October to haul Yuusha's amplifiers and Onikoro."
+    },
+    {
+      "id": "black-book",
+      "title": "The Black Book",
+      "category": "clue",
+      "unlockChapter": 8,
+      "summary": "Yuurei's locked leather household archive tracking broken mugs, overdue debts, and memorable blunders."
+    },
+    {
+      "id": "page-42-ordinance",
+      "title": "Page 42 Tinsel Ordinance",
+      "category": "term",
+      "unlockChapter": 10,
+      "summary": "Langley's formal November complaint recorded in Yuurei's minutes forbidding tinsel, antlers, and bows on floating hardware."
+    },
+    {
+      "id": "bmw-m3-touring",
+      "title": "BMW M3 Touring",
+      "category": "ship",
+      "unlockChapter": 11,
+      "summary": "Performance estate parked cleanly beside the Innova Zenix and Ford Raptor once the three-bay garage clears."
+    }
+  ]
+}

@@ -26,7 +26,9 @@ dialogue_style: "speaker-labeled"
 planned_chapters: 20
 chapter_count: 0
 word_count: 0
+continuity_category: "AU"
 continuity_track: "standalone-au"
+langley_form: "human-au"
 shared_continuity_with:
   - "hogwarts-other-side-great-hall-book-1"
   - "hogwarts-other-side-great-hall-book-2"

@@ -2,19 +2,19 @@
 
 ## Identity & Basics
 
-- **Full Name:** Yuura
-- **Nickname:** Rara-chan
-- **Cohort:** 1st Gen (Fifth member)
+- **Name / Nickname:** Yuura / Rara-chan
+- **Legal Name:** **Minase Yuura** *(retains Minase surname; "Yuu Household" is a collective identity, not a legal surname)*
 - **Gender / Pronouns:** Female (`she/her`)
 - **Archetype:** Chaos Sugar
-- **Birthday:** 1 June 2007
-- **Height:** 155 cm
+- **Age (2026 Sacred Timeline):** **20** *(as of 13 December 2026, `APPROVED`)*
+- **Birthday:** **1 June 2006** *(`CONFIRMED` fixed Sacred Timeline birth year)*
+- **Height / Appearance:** 155 cm *(shortest sister)*; petite, bouncy energy (`CONFIRMED`). Exact hair/eye color & wardrobe: `UNRESOLVED`
 - **Zodiac:** Gemini
 - **Mentor:** Unspecified
 
 ## Core Personality
 
-Yuura is pure, kinetic warmth and curiosity. She talks fast, moves fast, thinks fast, and bounces through the five-story house spreading unfiltered excitement over even the smallest everyday discoveries. Endlessly inquisitive, she dives headfirst into anything that catches her eye, asking rapid chains of questions and teasing her sisters playfully to brighten their moods.
+Yuura is pure, kinetic warmth and curiosity. She talks fast, moves fast, thinks fast, and bounces through the household spreading unfiltered excitement over even the smallest everyday discoveries. Endlessly inquisitive, she dives headfirst into anything that catches her eye, asking rapid chains of questions and teasing her sisters playfully to brighten their moods.
 
 Behind her sugar-rush energy, Yuura is sincere, direct, and deeply affectionate. She genuinely wants the people around her to feel happy and energized, pouring enthusiasm into cooking meals for the household and keeping morale light when tension builds.
 
@@ -57,3 +57,14 @@ Behind her sugar-rush energy, Yuura is sincere, direct, and deeply affectionate.
 ## Narrative Notes
 
 - Yuura works best when her bright curiosity reveals quiet emotional insight or bridges tensions between more guarded sisters.
+
+## Continuity Placement
+
+### Sacred Timeline (`SACRED-TIMELINE` — Main Canon)
+- **Family Branch:** **Minase Yuura** (age 20 on 2026-12-13), daughter of **Minase Kenta** and **Minase Sayaka** (Mizuno sibling) and older biological sister of **Minase Yuume**; raised as one of twelve first-cousin sisters (*Yuu-kai*) descended from **Mizuno Shigeru** and **Mizuno Fumiko** in Fukuoka Prefecture, Japan. Settled in the **Fukuoka City, Nishi Ward** mansion by end of 2026.
+- **Proposed Residence Space:** Dedicated ground-floor cooking/baking space (`PROPOSED` in `MANSION_LAYOUT.md`).
+- **Role in the Household:** Directs her boundless warmth and curiosity into daily cooking, laundry, and connecting sisters across generations.
+- **Unresolved Details (`UNRESOLVED`):** Childhood schools, external friendships, and 2026 career/study path.
+
+### Alternate Universes (`AU`)
+- Typically cast as demolitionist, high-speed flanker/scout, propulsion engineer, or hyperactive courier/journalist.

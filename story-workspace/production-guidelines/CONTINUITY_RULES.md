@@ -2,38 +2,61 @@
 
 Long-form fiction stays immersive when settings, chronology, and character knowledge remain coherent from Chapter 1 to the finale.
 
-## 1. Canon Layering & Isolation
+---
 
-- **Canon packs are read-only baselines.** A story using a canon pack must never mutate files inside `canon-packs/` to reflect events from a single story unless a completed **Main Canon (`continuity_track: "main-canon"`)** story explicitly promotes permanent timeline updates.
-- **Separate Main Canon vs. Standalone AU tracks.** Every story referencing a canon pack declares `continuity_track` in `STORY_METADATA.md`:
-  - `main-canon`: Shares a single continuous timeline across life eras (for `yuu-household`, governed by `canon-packs/yuu-household/MAIN_CANON_TIMELINE.md` and `HOUSEHOLD_CANON_DETAILS.md`). Events, relationships, vehicles, pets, and friends carry forward chronologically.
-  - `standalone-au`: Independent AU or crossover world. Never alters the main canon timeline, though it may borrow harmless character nods or household references when noted in `STORY_BIBLE.md`.
-- **Universe-local canon lives in the universe folder.** Every story records its own world rules, local setting adaptations, character developments, and continuity decisions inside `universes/<story-slug>/`.
-- **No cross-universe bleed.** Events, injuries, secrets, or relationship shifts from Story A do not carry into Story B unless both share `continuity_track: "main-canon"` or Story B explicitly declares itself a sequel in `shared_continuity_with`.
-- **Standalone universes remain self-contained.** A standalone story must make complete sense without knowledge of any canon pack or other Fablefold story.
+## 1. Fundamental Two-Category Continuity System
 
-## 2. Required Universe Continuity Documents
+Fablefold has **exactly two continuity categories**:
 
-Every active story universe should maintain:
+1. **`SACRED-TIMELINE` — Main Canon (`main-canon`):**
+   - The single continuous, authoritative Earth timeline of the **Yuu Household** in **Fukuoka Prefecture, Japan** (`story-workspace/canon-packs/yuu-household/`).
+   - Features the **thirteen household members** (`12` human first-cousin sisters across six Mizuno family branches retaining their legal surnames + female floating cat-droid **Langley Verica** / `L.A.N.G.L.E.Y.`), their living Mizuno grandparents and parents, and their shared mansion in Fukuoka City, Nishi Ward.
+   - Main-canon stories may take place earlier or later (childhood *Yuu-kai*, high school, family gatherings, move-in, December/seasonal events, daily life, future chapters), but every story **must fit the established Sacred Timeline chronology** and never contradict prior events, relationships, or canon facts.
+2. **`AU` — Alternate Universes (`standalone-au` or `standalone-original`):**
+   - Independent, self-contained worlds (fantasy, horror, age of sail, school magic, cyberpunk, sci-fi, or completely original stories with `canon_packs: []`).
+   - An AU may reinterpret characters, ages, eras, and settings cleanly inside its own `STORY_BIBLE.md` and `CHARACTERS.md`, **but AU events never silently modify or feed back into the Sacred Timeline**.
 
-- `STORY_BIBLE.md`: Premise, tone, core themes, genre rules, setting rules, POV/tense, and any universe-specific adaptation of imported canon packs.
-- `WORLDBUILDING.md`: Locations, geography/layout, technology or magic rules, institutions, daily economics, and sensory details that stay fixed across chapters.
-- `TIMELINE.md`: Chronological sequence of major story events (dates, days of week, time of day, weather, travel duration, and chapter numbers).
-- `OUTLINE.md`: Arc-level and chapter-by-chapter beats, kept updated when drafts diverge from early plans.
-- `CONTINUITY_LOG.md`: Running ledger updated after every completed chapter tracking:
-  - What each key character now knows or believes.
-  - Physical state (injuries, fatigue, lost/acquired objects, money/debts).
-  - Relationship shifts and unresolved promises.
-  - Open plot threads and foreshadowing planted for later payoff.
+Do **not** create extra continuity categories, parallel main timelines, or split household branches.
 
-## 3. Timeline & Logistics Discipline
+---
 
-- **Track elapsed time explicitly.** Verify that morning, afternoon, night, sleep cycles, and calendar dates align across consecutive chapters.
-- **Track character whereabouts.** Know where active characters are during multi-location scenes so nobody teleports between rooms, floors, or districts without movement being shown or implied.
-- **Track information asymmetry.** A character cannot react to a secret or conversation they did not witness unless another character told them on or off screen (and off-screen relays must be noted in `CONTINUITY_LOG.md`).
+## 2. Mandatory Self-Insert Exclusion (No Axel in Fablefold Fiction)
 
-## 4. Handling Ambiguous or Unspecified Canon
+- **Edgi Axel and Axel Zeed are permanently excluded from all Fablefold fictional stories**, the Sacred Timeline, the Yuu Household canon pack, new story prompts, and future AUs.
+- Never add Axel-present modes, standalone-vs-Axel household branches, older-cousin/brother-figure roles, researcher/scientist creator backstories, or user narrator avatars.
+- Never replace Axel with a renamed substitute character performing the same self-insert role. If a story needs a viewpoint or supporting role, use an appropriate existing household character or an independent supporting character.
+- The user is strictly **the reader**, never an in-story character or interactive roleplay participant.
 
-- If a canon pack leaves an attribute `Unspecified` (for example, a household's origin, city name, or an absent detail), the story universe may choose either to keep it unspecified or to define a universe-local answer inside `STORY_BIBLE.md`.
-- Universe-local choices apply only to that story universe unless explicitly promoted to the canon pack after human review.
-- Never silently contradict a canon pack's explicit facts (such as character names, gender/pronouns, core temperaments, or recorded birthdays) without recording an intentional Alternate Universe (AU) note in `STORY_METADATA.md` and `STORY_BIBLE.md`.
+---
+
+## 3. Mandatory Pre-Generation Continuity Declaration
+
+Before outlining or drafting any story, **ChatGPT** (creative authority) and **Greg** (production & QA) must declare these fields explicitly in `STORY_METADATA.md` and `STORY_BIBLE.md`:
+
+1. **Continuity Category:** `SACRED-TIMELINE` or `AU`.
+2. **Selected Canon Pack(s):** Exact folder names under `canon-packs/` (e.g., `["yuu-household"]`), or `[]` for an original AU.
+3. **Timeline Placement:** Specific era/calendar placement on the Sacred Timeline, or AU-specific chronological baseline.
+4. **Character Interpretations & Support Cast:** Human sisters in Fukuoka (`SACRED-TIMELINE`), AU-adapted forms (`AU`), or standalone original cast.
+5. **Langley Verica's Physical Form:** Mandatory `droid` (floating cat-droid) on `SACRED-TIMELINE`; `droid`, `human-au`, or `omitted` (or `not-applicable` for original stories) in `AU`.
+6. **Story-Specific Restrictions & Adaptations:** Local setting rules and explicit list of anything intentionally adapted for an AU.
+
+**Strict Isolation Guardrails:**
+- Do **not** assume all stories share the Sacred Timeline.
+- Do **not** allow AU events, deaths, injuries, or secrets to leak into the Sacred Timeline or another unrelated AU.
+- Do **not** publish any story or chapter without passing all continuity and quality verification checks in `WRITING_STANDARDS.md` and `PUBLISHING_GUIDELINES.md`.
+
+---
+
+## 4. Canon Layering, Roles & Publishing Gate
+
+- **Canon packs are read-only during story production.** Never modify `canon-packs/yuu-household/` to reflect single-story AU twists.
+- **Authoring Role Split:** **ChatGPT** develops the story concept, canon selection, character/world design, and chapter-by-chapter outline; **Greg** executes file creation, manuscript production, revision, continuity validation, and Supabase publication faithfully without overriding approved creative direction (`STORY_CREATION_WORKFLOW.md`).
+- **Required Universe Documents:** Every active universe maintains `STORY_METADATA.md`, `STORY_BIBLE.md`, `CHARACTERS.md`, `WORLD_BUILDING.md` (or `WORLDBUILDING.md`), `TIMELINE.md`, `STORY_OUTLINE.md`, `CONTINUITY.md`, and `chapters/*.md`.
+
+---
+
+## 5. Timeline Discipline & Unresolved Details
+
+- **Track elapsed time, whereabouts, and information asymmetry** across chapters in `CONTINUITY.md`.
+- **Handle `UNRESOLVED` canon details properly:** Respect explicitly unresolved boundaries on the Sacred Timeline (such as parents' exact workplaces, childhood schools, street address, or external careers) rather than inventing contradicting answers silently. Inside an isolated `AU`, define local details cleanly inside `STORY_BIBLE.md`.
+- **Preserve core traits without contradicting `she/her` pronouns:** Keep all twelve sisters (especially **Yuusei**) and **Langley Verica** `she/her` across all stories unless an intentional original character is independently created outside `yuu-household`.

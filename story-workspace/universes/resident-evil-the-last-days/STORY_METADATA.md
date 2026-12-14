@@ -28,7 +28,9 @@ planned_chapters: 21
 chapter_count: 21
 word_count: 86381
 publication_readiness: "published"
+continuity_category: "AU"
 continuity_track: "standalone-au"
+langley_form: "droid"
 shared_continuity_with: []
 ---
 
@@ -39,7 +41,7 @@ September 1998 begins like any ordinary autumn in Raccoon City. Behind brick por
 ## Production Notes (Never Publish)
 
 - Style standard: Simple Conversational Novel Style (`production-guidelines/WRITING_STANDARDS.md`) combined with `antislop` + `antislop-copywriting` rules: zero em dashes, zero en dashes, everyday B1/B2 English, natural contractions, ~45 to 55% dialogue / ~45 to 55% narration overall, short mobile-friendly paragraphs (1 to 3 sentences, max <= 85 words).
-- AU / Canon Pack Adaptation: Uses `yuu-household` as a September 1998 Resident Evil alternate-timeline AU. All twelve sisters are adapted to young-adult ages 18 to 25 living together in a remodeled four-story house at 418 Cedar Ridge Lane in Raccoon City while preserving all core temperaments, mentor pairings, nicknames, and strict `she/her` pronouns (explicitly enforced for Yuusei and L.A.N.G.L.E.Y., with zero Axel character).
+- AU / Canon Pack Adaptation: Uses `yuu-household` as a September 1998 Resident Evil alternate-timeline AU. All twelve sisters are adapted to young-adult ages 18 to 25 living together in a remodeled four-story house at 418 Cedar Ridge Lane in Raccoon City while preserving all core temperaments, mentor pairings, nicknames, and strict `she/her` pronouns (explicitly enforced for Yuusei and L.A.N.G.L.E.Y., as a self-governed thirteen-member ensemble).
 - Hardware constraint (1998): L.A.N.G.L.E.Y. is adapted as a compact 14-inch portable/rolling 1998 prototype household companion unit with dual antenna cat-ears, monochrome CRT/LCD eye screen, 2.1 GB IDE drive, 56k modem, serial port, and swappable rechargeable battery packs. She obeys 1998 infrastructure limits strictly.
 - Speaker label convention: `**LANGLEY:**` (without periods) in dialogue blocks so `src/lib/reader/blocks.ts` classifies her speech cleanly; prose refers to her as `L.A.N.G.L.E.Y.`.
 - Chapter numbering: Chapters 1 through 20 (`01-an-ordinary-evening.md` to `20-the-last-days.md`) plus Chapter 21 Epilogue (`21-epilogue-another-morning.md`).

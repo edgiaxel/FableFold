@@ -2,19 +2,19 @@
 
 ## Identity & Basics
 
-- **Full Name:** Yuusei
-- **Nickname:** Sei-chan
-- **Cohort:** 2nd Gen (Seventh member)
-- **Gender / Pronouns:** Female (`she/her` - mandatory canon boundary)
+- **Name / Nickname:** Yuusei / Sei-chan
+- **Legal Name:** **Kurose Yuusei** *(retains Kurose surname; "Yuu Household" is a collective identity, not a legal surname)*
+- **Gender / Pronouns:** Female (`she/her` — mandatory canon boundary)
 - **Archetype:** The Caffeine Corpse
-- **Birthday:** 21 March 2006
-- **Height:** 160 cm (aerodynamic build)
+- **Age (2026 Sacred Timeline):** **21** *(as of 13 December 2026, `APPROVED`)*
+- **Birthday:** **21 March 2005** *(`CONFIRMED` fixed Sacred Timeline birth year)*
+- **Height / Appearance:** 160 cm (aerodynamic build); perpetually half-asleep, living-corpse-on-caffeine energy (`CONFIRMED`). Hair/eye colors: `UNRESOLVED`
 - **Zodiac:** Aries
 - **Mentor:** Yuuki
 
 ## Core Personality
 
-Yuusei is an unstoppable, chronically sleep-deprived workaholic who operates permanently on the razor edge between wide awake and collapsing mid-sentence. Fueled by alarming amounts of coffee and energy shots (even surpassing Yuuna), she treats every errand, chore, and technical task as an urgent hurdle that must be cleared immediately. Leaving work unfinished triggers deep guilt, driving her to multitask frantically while running up and down all five floors.
+Yuusei is an unstoppable, chronically sleep-deprived workaholic who operates permanently on the razor edge between wide awake and collapsing mid-sentence. Fueled by alarming amounts of coffee and energy shots (even surpassing Yuuna), she treats every errand, chore, and technical task as an urgent hurdle that must be cleared immediately. Leaving work unfinished triggers deep guilt, driving her to multitask frantically across the entire house.
 
 When she actually slows down or steps off the clock, Yuusei is surprisingly chill, approachable, and easygoing. She enjoys cracking dry, deadpan, mostly unfunny dad jokes, and sometimes slips into groggy, half-asleep rambling that resembles Yuusha's looseness without a drop of alcohol.
 
@@ -27,7 +27,7 @@ When she actually slows down or steps off the clock, Yuusei is surprisingly chil
 
 ## Household Responsibilities
 
-- **Primary:** External errands and rapid courier runs (stores, post office drops, hauling items across floors 1 through 5), plus morning routine optimization (waking by 03:00 to get everyone else out of bed by 07:00, pulling blankets off stragglers).
+- **Primary:** External errands and rapid courier runs (stores, post office drops, multi-floor fetching), plus morning routine optimization (waking by 03:00 to get everyone else out of bed by 07:00, pulling blankets off stragglers).
 - **Secondary:** Unspecified.
 
 ## Strengths & Weaknesses
@@ -58,3 +58,13 @@ When she actually slows down or steps off the clock, Yuusei is surprisingly chil
 
 - Always maintain female pronouns (`she/her`) for Yuusei across every story universe.
 - Balance her slapstick caffeine burnout with sincere moments showing why she pushes herself so hard and how easygoing she becomes when her sisters convince her to rest.
+
+## Continuity Placement
+
+### Sacred Timeline (`SACRED-TIMELINE` — Main Canon)
+- **Family Branch:** **Kurose Yuusei** (age 21), daughter of **Kurose Masaki** and **Kurose Chihiro** (Mizuno sibling) and biological sister of **Kurose Yuusha**; raised as one of twelve first-cousin sisters (*Yuu-kai*) descended from **Mizuno Shigeru** and **Mizuno Fumiko** in Fukuoka Prefecture, Japan. Settled in the **Fukuoka City, Nishi Ward** mansion by end of 2026.
+- **Role in the Household:** Relentlessly drives the mansion's errands, logistics, and `07:00` morning schedule while fighting chronic sleep deprivation.
+- **Unresolved Details (`UNRESOLVED`):** Childhood schools, external friendships, and 2026 career/study path.
+
+### Alternate Universes (`AU`)
+- Commonly cast as vanguard logistics runner, COO, transit VP, combat mechanic, or industrial minister.

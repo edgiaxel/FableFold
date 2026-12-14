@@ -1,42 +1,41 @@
 # Yuu Household Daily Routines & Individual Lives
 
-This guide ensures every member of the Yuu Household feels like an independent person with her own schedule, hobbies, and outside life—never a one-note household worker or walking catchphrase.
-
-Historical task labels from early notes are reconciled here as **natural house-sharing habits** alongside each sister's personal life.
+This guide ensures every member of the **Yuu Household** on the **Sacred Timeline** (Fukuoka late-2026 baseline) feels like an independent adult with her own schedule, habits, and personal life—never a one-note chore worker or walking catchphrase.
 
 ---
 
-## 1. Shared Household Rhythm (Baseline)
+## 1. Shared Household Rhythm (Late-2026 Baseline)
 
-- **03:00 – 06:00 (Early Pre-Dawn):** Yuume patrols and locks up through 06:00 before sleeping or catching morning deals; Yuusei often wakes ridiculously early to knock out errands/work.
-- **06:30 – 08:30 (Morning Kitchen & Wake-Up):** Yuuka or Yuura starts breakfast (miso soup, tamagoyaki, rice); Yuusei runs 07:00 wake-up sweeps (dragging blankets off Yuuki when needed); Yve Saint Laurent gets breakfast and garden air.
-- **09:00 – 17:00 (Daytime Independent Lives):** Sisters scatter across personal errands, study/work, outside hobbies, mall/market trips, or quiet projects across the five floors. Only 2–6 sisters normally cross paths in any daytime scene.
-- **18:00 – 22:00 (Dinner & Wind-Down):** Shared meals around the 12-seat dining table, living room TV/gaming, greenhouse care, basement tinkering, or acoustic music.
-- **00:00 – 06:00 (Night Watch):** Yuume's quiet night owl hours (knitting, reading, checking locks).
+- **00:00 – 06:00 (Night Watch & Early Pre-Dawn):** **Yuume** runs quiet night patrol (checking doors/windows while knitting, hunting deals) before sleeping; **Yuusei** wakes absurdly early (`~03:00`) to clear errands and workloads.
+- **06:30 – 08:30 (Morning Kitchen & Wake-Up):** **Yuuka** or **Yuura** starts breakfast (e.g., miso soup, tamagoyaki, rice); **Yuusei** conducts `07:00` wake-up sweeps (pulling blankets off sleeping sisters like **Yuuki**); **Yve** gets breakfast and morning garden exercise.
+- **09:00 – 17:00 (Independent Daytime Lives):** Sisters pursue their individual studies, emerging careers, errands, hobbies, and Fukuoka outings. Only 2–6 members typically cross paths in any daytime scene unless a family dinner or household meeting gathers them.
+- **18:00 – 22:00 (Evening & Wind-Down):** Shared meals, garden/greenhouse care, basement tinkering, lounge gaming, music practice, and quiet check-ins with **Langley**'s dry commentary.
 
 ---
 
-## 2. Member Routines, Interests & Confirmed vs. Pending Outside Lives
+## 2. Member Routines, Interests & Unresolved External Lives
 
-| # | Member | Household Share (Natural Role) | Personal Interests & Inside-House Spaces | Outside Life / Study / Work (`[Pending]` where unconfirmed) |
+*(Household responsibilities are primary domestic roles, never limits on external careers or personal ambitions.)*
+
+| Member | Legal Name | Household Responsibility | Personal Interests & Mansion Spaces (`PROPOSED` Layout) | External Study / Career (`UNRESOLVED` — Do Not Fabricate) |
 |---|---|---|---|---|
-| 01 | **Yuuna** | Repairs, wiring/appliances, trash sorting, heavy car maintenance | Basement B1 workbench, stress cleaning, spicy food, black coffee | `[Pending user canon: outside job/trade/major]` |
-| 02 | **Yuuri** | Tidying, dishware care, grocery inventory, pantry notes | Quiet reading, warm tea, careful detail work, comforting Yve | `[Pending user canon: outside study/work]` |
-| 03 | **Yuuka** | Macro-finances, utility bills, overall schedule coordination | Strategic planning, dark chocolate, herbal tea, mentoring | Neighborhood bank/admin errands (*December* Ch. 10); `[Pending external job]` |
-| 04 | **Yuuki** | Light car washing, sprinkler/chore automation scripts | Sleeping ("blanket burrito"), low-effort gaming, Python shortcuts, instant noodles | `[Pending user canon: remote/freelance work or study]` |
-| 05 | **Yuura** | Main meals, 5th-floor laundry, uplifting house energy | Trying recipes, fast ideas, dancing, sweet snacks | `[Pending user canon: school/college/club life]` |
-| 06 | **Yuumi** | Interior styling, seasonal aesthetics, quality checks | Fashion/decor curation, loose-leaf tea, careful presentation | `[Pending user canon: design study or freelance creative work]` |
-| 07 | **Yuusei** | External errands, fast courier runs, morning wake-ups | Coffee/espresso, efficiency hacks, dry tired jokes | Local deliveries/post runs (*December* Ch. 10); `[Pending external job/major]` |
-| 08 | **Yuuko** | 5-story Wi-Fi mesh, smart lights/locks, tech diagnostics | Data/manuals, tinkering, desk moss terrarium, long explanations | `[Pending user canon: IT/engineering study or work]` |
-| 09 | **Yuume** | Night security watch, coupon hunting, storage organization | Knitting, sewing/repairs, bargain tracking, discounted bento | Regular local market/supermarket scouting; `[Pending school/college track]` |
-| 10 | **Yuusha** | Heavy lifting, house music/playlists, morale & events | Bass guitar (*"Onikoro"*), vinyl records, late-night hanging out | Street/plaza busking (*December* Ch. 10, 19); `[Pending band/music work]` |
-| 11 | **Yuurei** | Household archives, long-term planning, social etiquette | Bound ledgers, vintage fashion, matcha, quiet Floor 4 porch | `[Pending user canon: external study/career/social circles]` |
-| 12 | **Yuunagi** | Garden, greenhouse, bonsai, calm conflict resolution | Bonsai, meditation, acoustic duets, herbal tea | `[Pending user canon: botany/wellness study or outside community]` |
-| 13 | **L.A.N.G.L.E.Y.** | Smart-home monitoring, dry commentary, accountability snitching | Hovering across floors, energy telemetry, sarcastic eye-rolls | Purely household-bound companion in default canon |
+| **Yuuna** | Kanzaki Yuuna | Maintenance & repairs, IT hardware, appliances, trash sorting, heavy car engine/fluid checks; Langley repairs (`PROPOSED`) | Basement mechanical workshop, spicy food, black coffee, stress cleaning | `UNRESOLVED` *(pending household canon)* |
+| **Yuuri** | Fujimoto Yuuri | Detailed cleaning, dusting, tidying, washing dishes (protects nice mugs), grocery inventory | Quiet reading, warm miso/tea, plant care, comforting **Yve** | `UNRESOLVED` *(pending household canon)* |
+| **Yuuka** | Kanzaki Yuuka | Macro-finance, household bills, budgeting, savings, overall coordination, complex recipe guidance | Strategic planning, dark chocolate, herbal tea, mentoring | `UNRESOLVED` *(pending household canon)* |
+| **Yuuki** | Fujimoto Yuuki | Light vehicle washing & tire checks, automated sprinkler/chore scripts | Sleeping ("blanket burrito"), low-effort gaming, Python shortcuts, instant noodles | `UNRESOLVED` *(pending household canon)* |
+| **Yuura** | Minase Yuura | Major daily meals & cooking, household laundry (washing, drying, folding) | Ground-floor cooking/baking space, trying recipes, fast chats, sweets | `UNRESOLVED` *(pending household canon)* |
+| **Yuumi** | Tachibana Yuumi | Interior design, seasonal decor, "White Glove" inspections, wardrobe styling | Aesthetic curation, loose-leaf Earl Grey, flower arranging | `UNRESOLVED` *(pending household canon)* |
+| **Yuusei** | Kurose Yuusei | External errands, rapid logistics, courier runs, `07:00` wake-up enforcement | Double espresso, multitasking, dry tired dad jokes | `UNRESOLVED` *(pending household canon)* |
+| **Yuuko** | Tachibana Yuuko | Network admin, Wi-Fi mesh, smart lights/locks, server balancing, pre-repair diagnostics; Langley maintenance (`PROPOSED`) | Basement server room, manuals/wikis, appliance disassembly | `UNRESOLVED` *(pending household canon)* |
+| **Yuume** | Minase Yuume | Night security watch (`12:00 AM–6:00 AM`), cost-cutting, coupons, storage organization | Knitting on patrol, sewing/duct-tape repairs, late-night bento | `UNRESOLVED` *(pending household canon)* |
+| **Yuusha** | Kurose Yuusha | Heavy lifting & moving, house events/parties, music playlists, beverage stocking | 3rd-floor music room (`PROPOSED`), bass guitar (*"Onikoro"*), street busking | `UNRESOLVED` *(pending household canon)* |
+| **Yuurei** | Shiraishi Yuurei | 5-year household planning, archives & **"Black Book"**, PR & social etiquette | Bound records, vintage fashion, matcha, quiet strategy | `UNRESOLVED` *(pending household canon)* |
+| **Yuunagi** | Shiraishi Yuunagi | Greenhouse, indoor/outdoor plants, air quality, household peace & vibe control | Outdoor greenhouse (`PROPOSED`), bonsai, meditation, chamomile tea | `UNRESOLVED` *(pending household canon)* |
+| **Langley Verica** | Langley Verica (`Droid`) | Systems monitoring, telemetry, technical support, dry critique & accountability snitching | 2nd-floor droid bedroom & basement diagnostic/docking bay (`PROPOSED`) | Household droid (`PROPOSED` Fukuoka robotics origin; legal status `UNRESOLVED`) |
 
 ---
 
 ## 3. Character Nuance Guardrail
 
-- **Avoid flanderization:** Yuuna is blunt yet caring; Yuuka is poised yet gets exhausted; Yuuki is lazy yet steps up cleanly when someone relies on her; Yuusha is playful yet grounded when sober; Yuurei is calculating yet genuinely sentimental; Yuunagi is gentle unless pushed past her limit.
-- **Solo lives matter:** Chapters should regularly mention sisters returning from or heading out to personal plans without needing to force all thirteen into every room.
+- **Avoid flanderization:** Yuuna is blunt yet caring; Yuuka is poised yet gets exhausted; Yuuki is lazy yet steps up cleanly when needed; Yuusha is playful yet terrifyingly sharp when sober; Yuurei is calculating yet genuinely invested in the family; Yuunagi is gentle unless pushed past her limit; Langley is cynical yet protective of the sisters.
+- **Independent adult agency:** Scenes should naturally acknowledge sisters heading out to or returning from personal classes, work, errands, or Fukuoka outings without forcing all thirteen into every room.

@@ -29,7 +29,9 @@ pov_and_tense: "Third-person limited (rotating focus among the thirteen protagon
 dialogue_style: "speaker-labeled"
 planned_books: 8
 planned_chapters: 148
+continuity_category: "AU"
 continuity_track: "standalone-au"
+langley_form: "human-au"
 shared_continuity_with: []
 ---
 

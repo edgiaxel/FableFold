@@ -1,41 +1,63 @@
-# Yuu Household Canon Index & Continuity Tiers
+# Yuu Household Canon Index & Continuity Governance
 
-Master index for **Track A (`main-canon`)** shared lore. Detailed registries live in focused documents so nothing is duplicated:
+Master index for the **Yuu Household Sacred Timeline** (`SACRED-TIMELINE`). Detailed registries live in focused documents so nothing is duplicated:
 
-- **Timeline & Life Eras:** [`MAIN_CANON_TIMELINE.md`](./MAIN_CANON_TIMELINE.md)
-- **Mansion Architecture:** [`MANSION_LAYOUT.md`](./MANSION_LAYOUT.md)
-- **Vehicle Fleet:** [`VEHICLE_REGISTRY.md`](./VEHICLE_REGISTRY.md)
-- **Daily Routines & Individual Lives:** [`DAILY_ROUTINES.md`](./DAILY_ROUTINES.md)
-- **Supporting Cast:** [`SUPPORTING_CHARACTERS.md`](./SUPPORTING_CHARACTERS.md)
-- **Neighborhood & Places:** [`LOCATIONS.md`](./LOCATIONS.md)
+- **Timeline & Origin Eras:** [`MAIN_CANON_TIMELINE.md`](./MAIN_CANON_TIMELINE.md)
+- **Mansion & Residence:** [`MANSION_LAYOUT.md`](./MANSION_LAYOUT.md)
+- **Vehicle Fleet & Pet:** [`VEHICLE_REGISTRY.md`](./VEHICLE_REGISTRY.md)
+- **Daily Routines & Independent Lives:** [`DAILY_ROUTINES.md`](./DAILY_ROUTINES.md)
+- **Extended Family & Supporting Cast:** [`SUPPORTING_CHARACTERS.md`](./SUPPORTING_CHARACTERS.md)
+- **Geography & Locations:** [`LOCATIONS.md`](./LOCATIONS.md)
 
 ---
 
-## 1. Three-Tier Continuity Discipline
+## 1. Mizuno Family Foundation & *Yuu-kai* Identity (`APPROVED`)
 
-Not every detail inside a daily-life story carries equal weight. Writers and editors separate household state into three tiers:
+- **Maternal Grandparents:** **Mizuno Shigeru (水野 茂)** (practical, disciplined, technically minded) and **Mizuno Fumiko (水野 文子)** (warm, socially perceptive, emotional center of the family), rooted in **Fukuoka Prefecture, Japan**.
+- **Six Family Branches (`APPROVED`):** Shigeru and Fumiko's six children married and formed six Fukuoka branches; **the six mothers are the six Mizuno siblings**, and **all twelve parents are alive and supportive**:
+  1. **Kanzaki:** Tatsuya & Eri — **Kanzaki Yuuna**, **Kanzaki Yuuka**
+  2. **Fujimoto:** Naoto & Akiko — **Fujimoto Yuuri**, **Fujimoto Yuuki**
+  3. **Minase:** Kenta & Sayaka — **Minase Yuura**, **Minase Yuume**
+  4. **Tachibana:** Shinya & Reiko — **Tachibana Yuumi**, **Tachibana Yuuko**
+  5. **Kurose:** Masaki & Chihiro — **Kurose Yuusei**, **Kurose Yuusha**
+  6. **Shiraishi:** Haruki & Natsumi — **Shiraishi Yuurei**, **Shiraishi Yuunagi**
+- **First Cousins, Legal Surnames & *Yuu-kai*:** The twelve sisters are **first cousins raised into genuine sisterhood** through frequent gatherings, holidays, festivals, and overnight stays at their Mizuno grandparents' home in Fukuoka. They retain their respective legal surnames; **Yuu-kai (ゆう会)** began as their playful childhood circle name and evolved into **Yuu Household** (a collective identity, never a shared legal surname).
+- **Financial Standing & Proposed Enterprise:** Comfortably **upper-middle-class to wealthy** (`APPROVED`; not billionaires), able to maintain the shared mansion, vehicles, education, hobbies, and travel while expecting the sisters to build personal careers and savings. **Mizuno Development & Engineering Co., Ltd.** is the `PROPOSED` family enterprise founded through Mizuno Shigeru.
+- **Gradual Transition & 2026 Settlement (`APPROVED`):** Supported by their parents and grandparents (never a tragedy-driven split), the sisters gradually transitioned toward adult independence, with **all twelve settled together in the shared Nishi Ward mansion by the end of 2026**.
+
+---
+
+## 2. Three-Tier Continuity Discipline (Inside Sacred Timeline)
+
+Writers and editors separate Sacred Timeline state into three disciplined tiers:
 
 | Tier | What Belongs Here | Rule |
 |---|---|---|
-| **1. Permanent Canon** | 13 member identities/birthdays/pronouns, core personalities, mentor bonds, 5-story mansion structure, 3 confirmed vehicles (`BMW M3 Touring`, `Toyota Innova Zenix Hybrid`, `Ford Raptor`), Yve Saint Laurent, signature items (`Onikoro`, `Black Book`), confirmed recurring cast (`Ibu Ratna`, `Mbak Sari`), and established street/places (`Jalan Kenanga`, `Pasar Segar`, `Grand Atrium Mall`, `Taman Senja`). | Must stay consistent across all `main-canon` stories; never contradicted silently. |
-| **2. Ongoing Continuity** | Current projects, travel/vacation plans, active injuries or broken items awaiting repair, debt tallies (e.g., Yuusha's Black Book balance), Yve's age progression across months/years, recent acquaintances, and upcoming scheduled dates (e.g., Yuuko's Jan 20 birthday). | Tracked in each story's `HOUSEHOLD_STATE.md` / `CONTINUITY.md` and handed off to the next chronological Main Canon installment. |
-| **3. Flexible Everyday Details** | Ordinary weekday meals, snack brands, background weather, minor jokes, small grocery errands, and background chatter. | Keep realistic and consistent within a single scene/chapter without locking every casual meal into permanent lore. |
+| **1. Permanent Canon** | 13 member identities, legal surnames, 2026 human ages (`18–21`), preserved day/month birthdays, `she/her` pronouns, core personalities, Mizuno grandparents & 6 branches (12 living parents), Fukuoka Prefecture / Nishi Ward setting, *Yuu-kai* origin, 3 vehicles (`BMW M3 Touring`, `Toyota Innova Zenix`, `Ford Raptor`), German Shepherd **Yve**, signature items (`Onikoro`, `Black Book`), and Langley's floating cat-droid form. | Must stay consistent across all Sacred Timeline stories; never contradicted silently. |
+| **2. Ongoing Story Continuity** | Story-specific arcs, active injuries, broken items awaiting repair, personal savings/debt shifts, seasonal plans, and newly introduced local friends that advance the household timeline chronologically. | Tracked inside that story's `CONTINUITY.md` (and promoted to canon pack only if ratified). |
+| **3. Flexible Everyday Details** | Ordinary weekday meals, minor errands, casual weather, background jokes, and everyday chatter. | Keep realistic for Fukuoka, Japan (`Yen` currency) within a scene without locking trivial choices as rigid lore. |
 
 ---
 
-## 2. Shared Household Pet & Signature Items
+## 3. Confirmed Household Pet & Signature Items (`CONFIRMED`)
 
-- **Yve Saint Laurent (`he/him`):** Male German Shepherd, born ~April 2026 (`8 months old` in Dec 2026). Calm, polite, waits cleanly at doorways, naps on a ground-floor woven mat near the garden sliding doors, wears an engraved silver nameplate collar tag and cotton red-green bandana (Dec 2026), and keeps a braided tug rope and safe liver-oat biscuit jar. *Age and size should progress naturally in stories set after Jan 2027.*
-- **Yuusha's Bass (`"Onikoro"`):** Core instrument used for busking and home music nights, fitted with a braided leather strap (Dec 24, 2026).
-- **Yuurei's Archives:** Locked Floor B1 archive cabinet, the household `"Black Book"`, and the stitched *Yuu Household - 2026* Memory Ledger shelved in the living room.
-- **Confirmed Persistent Gifts from Dec 2026:** Yuuri's oak bedside caddy, Yuuna's black/red leather tool roll, Yuuko's desk moss terrarium, Yuume's pocket barcode scanner, Yuura's neon-yellow knit headband/socks, Yuumi's glazed tea saucer, Yuusei's insulated steel coffee flask, Yuuki's heavy charcoal weighted blanket, Yuunagi's waterproof fern gardening apron, and L.A.N.G.L.E.Y.'s subtle matte-gold ear-rim accent.
+- **Yve:** Household **German Shepherd** dog (`CONFIRMED`; exact age and coat specifics remain flexible/`UNRESOLVED` outside story-local context).
+- **Onikoro:** Yuusha's beloved bass guitar (also shares a name with her favorite cheap carton sake brand).
+- **The Black Book:** Yuurei's meticulous written archive tracking every household mistake, debt, and embarrassing incident (`CONFIRMED`).
 
 ---
 
-## 3. Unresolved Decisions Waiting for User Confirmation
+## 4. `PROPOSED` & `UNRESOLVED` Canon Register (Do Not Fabricate)
 
-Before locking these as permanent canon in future stories, user confirmation is needed on:
-1. **Vehicle specifics** (colors, model years, trims, mods, primary drivers, and garage bay layout for the `BMW M3 Touring`, `Toyota Innova Zenix Hybrid`, and `Ford Raptor` — beyond the silver MPV color used in *December*).
-2. **Mansion room-by-room floor plan** (exact bedroom order on Floors 2–3, private vs. shared bathrooms, washer location, and 3-car garage footprint proposed in [`MANSION_LAYOUT.md`](./MANSION_LAYOUT.md)).
-3. **City / District & Schools / Careers** (exact city name, schools/colleges attended, and outside jobs/majors in [`DAILY_ROUTINES.md`](./DAILY_ROUTINES.md) and [`LOCATIONS.md`](./LOCATIONS.md)).
-4. **External supporting cast** (childhood/school friends, mechanics, coworkers) from external notes/chatbots.
+| Item | Status | Notes |
+|---|---|---|
+| **Mizuno Development & Engineering Co., Ltd.** | `PROPOSED` | Regional Fukuoka property development, engineering, logistics & maintenance company; founding date, ownership & management `UNRESOLVED`. |
+| **Mansion Architectural Design (`MANSION_LAYOUT.md`)** | `PROPOSED` | Contemporary warm luxury design with tropical influence (basement + 3 floors + outdoor grounds); awaits final creative ratification. |
+| **Langley Verica's Fukuoka Origin & Human AU** | `PROPOSED` | Autonomous droid from a Fukuoka robotics project maintained by Yuuko & Yuuna (`PROPOSED`); Human AU profile age 20 for AU stories only (`PROPOSED`). |
+| **Grandparents' & Siblings' Full Histories** | `UNRESOLVED` | Shigeru & Fumiko's ages/occupations, and the six Mizuno siblings' birth order & pre-marriage histories. |
+| **Twelve Parents' Professions & Biographies** | `UNRESOLVED` | Specific careers, workplaces, and marriage stories (only approved character directions exist). |
+| **Childhood Timeline, Schools & Incidents** | `UNRESOLVED` | Specific elementary/middle/high schools, external childhood friends, and concrete childhood incidents. |
+| **2026 Careers, Majors, Dating & Budget Splits** | `UNRESOLVED` | Individual sisters' university majors, jobs, outside friends/partners, exact move-in dates, and monthly budget splits. |
+| **Mansion Street Address & Acquisition History** | `UNRESOLVED` | Precise street address inside Nishi Ward (Imajuku–Itoshima side) and how/when the mansion was acquired or built. |
+| **Langley Activation Date & Creators** | `UNRESOLVED` | Exact arrival date, creators/research lab, legal status, and exact dimensions. |
+| **Sisters' Visual Specifics** | `UNRESOLVED` | Canonical hair colors, eye colors, facial details, and daily outfits beyond confirmed heights and sparse cues. |

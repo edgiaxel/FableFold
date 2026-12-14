@@ -2,13 +2,13 @@
 
 ## Identity & Basics
 
-- **Full Name:** Yuuna
-- **Nickname:** Nana-chan
-- **Cohort:** 1st Gen (First member)
+- **Name / Nickname:** Yuuna / Nana-chan
+- **Legal Name:** **Kanzaki Yuuna** *(retains Kanzaki surname; "Yuu Household" is a collective identity, not a legal surname)*
 - **Gender / Pronouns:** Female (`she/her`)
 - **Archetype:** The Hammer
-- **Birthday:** 12 March 2003
-- **Height:** 175 cm
+- **Age (2026 Sacred Timeline):** **21** *(as of 13 December 2026, `APPROVED`)*
+- **Birthday:** **12 March 2005** *(`CONFIRMED` fixed Sacred Timeline birth year)*
+- **Height / Appearance:** 175 cm; tomboy office-lady energy (`CONFIRMED`). Exact hair/eye color & daily wardrobe: `UNRESOLVED`
 - **Zodiac:** Pisces (hates anyone laughing about it)
 - **Mentor:** Unspecified (mentors Yuumi; co-mentors Yuume behaviorally)
 
@@ -61,3 +61,14 @@ Beneath her abrasive exterior, Yuuna carries deep loyalty toward her sisters. Sh
 ## Narrative Notes
 
 - Aggression and volume are Yuuna's default armor, not a requirement for every scene; quiet competence, restraint, awkward tenderness, and dry exasperation give her outbursts real weight and leave room for growth.
+
+## Continuity Placement
+
+### Sacred Timeline (`SACRED-TIMELINE` — Main Canon)
+- **Family Branch:** **Kanzaki Yuuna** (age 21), daughter of **Kanzaki Tatsuya** and **Kanzaki Eri** (Mizuno sibling) and biological sister of **Kanzaki Yuuka**; raised as one of twelve first-cousin sisters (*Yuu-kai*) descended from **Mizuno Shigeru** and **Mizuno Fumiko** in Fukuoka Prefecture, Japan. Settled with all twelve sisters in the **Fukuoka City, Nishi Ward** mansion by end of 2026.
+- **Mansion Space & Langley (`PROPOSED`):** Dedicated mechanical workshop in the mansion basement (`PROPOSED`); assists **Tachibana Yuuko** with **Langley Verica**'s maintenance and repairs (`PROPOSED`).
+- **Role in the Household:** Directs her fierce protective drive and blunt competence toward keeping the mansion, fleet, and sisters running.
+- **Unresolved Details (`UNRESOLVED`):** Childhood schools, external friendships, and 2026 career/study path.
+
+### Alternate Universes (`AU`)
+- Typically cast as frontline breacher, door-kicker, heavy mechanic, lone wolf, artillery officer, or blunt detective.

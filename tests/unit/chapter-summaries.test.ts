@@ -11,19 +11,24 @@ interface SummaryEntry {
 
 const PUBLISHED_SUMMARIES = [
   {
-    slug: "december-at-the-yuu-household",
-    dir: "story-workspace/universes/december-at-the-yuu-household",
-    expectedCount: 32,
+    slug: "a-house-full-of-december",
+    dir: "story-workspace/universes/a-house-full-of-december",
+    expectedCount: 12,
+  },
+  {
+    slug: "the-first-boxes",
+    dir: "story-workspace/universes/the-first-boxes",
+    expectedCount: 12,
+  },
+  {
+    slug: "a-little-fright-at-home",
+    dir: "story-workspace/universes/a-little-fright-at-home",
+    expectedCount: 8,
   },
   {
     slug: "the-four-crowns",
     dir: "story-workspace/universes/the-four-crowns",
     expectedCount: 32,
-  },
-  {
-    slug: "ito-college",
-    dir: "story-workspace/universes/ito-college",
-    expectedCount: 33,
   },
   {
     slug: "resident-evil-the-last-days",
@@ -84,7 +89,7 @@ describe("chapter summary parsing and formatting", () => {
 });
 
 describe("published chapter summaries corpus integrity", () => {
-  it("covers all 196 published chapters matching markdown manuscripts on disk", () => {
+  it("covers all 163 published chapters matching markdown manuscripts on disk", () => {
     let totalChapters = 0;
 
     for (const story of PUBLISHED_SUMMARIES) {
@@ -138,6 +143,6 @@ describe("published chapter summaries corpus integrity", () => {
       });
     }
 
-    expect(totalChapters).toBe(196);
+    expect(totalChapters).toBe(163);
   });
 });

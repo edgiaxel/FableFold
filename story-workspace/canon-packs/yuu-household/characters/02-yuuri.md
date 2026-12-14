@@ -2,13 +2,13 @@
 
 ## Identity & Basics
 
-- **Full Name:** Yuuri
-- **Nickname:** Riri-chan
-- **Cohort:** 1st Gen (Second member)
+- **Name / Nickname:** Yuuri / Riri-chan
+- **Legal Name:** **Fujimoto Yuuri** *(retains Fujimoto surname; "Yuu Household" is a collective identity, not a legal surname)*
 - **Gender / Pronouns:** Female (`she/her`)
 - **Archetype:** The Glass Rabbit
-- **Birthday:** 8 May 2004
-- **Height:** 162 cm
+- **Age (2026 Sacred Timeline):** **20** *(as of 13 December 2026, `APPROVED`)*
+- **Birthday:** **8 May 2006** *(`CONFIRMED` fixed Sacred Timeline birth year)*
+- **Height / Appearance:** 162 cm; fragile presence, hides behind sleeves (`CONFIRMED`). Exact hair/eye color & wardrobe: `UNRESOLVED`
 - **Zodiac:** Taurus
 - **Mentor:** Unspecified (mentors Yuuko)
 
@@ -61,3 +61,13 @@ Despite her timidity and low confidence, Yuuri is intelligent, attentive, and de
 ## Narrative Notes
 
 - Shyness does not prevent Yuuri from acting bravely when someone she cares about is at risk; her quiet observations and unexpected courage can anchor mysteries, emotional turning points, and genuine personal growth.
+
+## Continuity Placement
+
+### Sacred Timeline (`SACRED-TIMELINE` — Main Canon)
+- **Family Branch:** **Fujimoto Yuuri** (age 20), daughter of **Fujimoto Naoto** and **Fujimoto Akiko** (Mizuno sibling) and biological sister of **Fujimoto Yuuki**; raised as one of twelve first-cousin sisters (*Yuu-kai*) descended from **Mizuno Shigeru** and **Mizuno Fumiko** in Fukuoka Prefecture, Japan. Settled in the **Fukuoka City, Nishi Ward** mansion by end of 2026.
+- **Role in the Household:** Gentle behind-the-scenes caretaker anchored by Yuuka, Yuunagi, and her sisters, bringing quiet observation and unexpected bravery during household crises.
+- **Unresolved Details (`UNRESOLVED`):** Childhood schools, external friendships, and 2026 career/study path.
+
+### Alternate Universes (`AU`)
+- Often cast as stealth scout, medic/physician, forensics analyst, or quiet moral anchor.

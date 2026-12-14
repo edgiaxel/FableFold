@@ -2,13 +2,13 @@
 
 ## Identity & Basics
 
-- **Full Name:** Yuuki
-- **Nickname:** Kii-chan
-- **Cohort:** 1st Gen (Fourth member)
+- **Name / Nickname:** Yuuki / Kii-chan
+- **Legal Name:** **Fujimoto Yuuki** *(retains Fujimoto surname; "Yuu Household" is a collective identity, not a legal surname)*
 - **Gender / Pronouns:** Female (`she/her`)
 - **Archetype:** The Blanket Burrito
-- **Birthday:** 30 November 2006
-- **Height:** 158 cm
+- **Age (2026 Sacred Timeline):** **19** *(as of 13 December 2026, `APPROVED`)*
+- **Birthday:** **30 November 2007** *(`CONFIRMED` fixed Sacred Timeline birth year)*
+- **Height / Appearance:** 158 cm; messy hair, half-open eyes, perpetually wrapped in a blanket burrito (`CONFIRMED`). Hair/eye colors: `UNRESOLVED`
 - **Zodiac:** Sagittarius
 - **Mentor:** Unspecified (mentors Yuusei)
 
@@ -58,5 +58,16 @@ Despite her chronic procrastination, Yuuki possesses razor-sharp technical creat
 
 ## Narrative Notes
 
-- Yuuki's description as "the youngest" refers to her family role, temperament, and household dynamic (dodging responsibility and leaning on older-sister structure), not literal chronological age; her recorded birthday (`30 November 2006`) stays unchanged.
+- Yuuki's description as "the youngest" in legacy notes refers to her family temperament and chore-dodging habit, not literal chronological age; on the Sacred Timeline she is **19** as of 13 December 2026 (while **Yuume** is **18**).
 - Laziness is her default baseline, not a ceiling: when a problem, person, or goal genuinely matters to her, she can become unexpectedly focused and fiercely determined.
+
+## Continuity Placement
+
+### Sacred Timeline (`SACRED-TIMELINE` — Main Canon)
+- **Family Branch:** **Fujimoto Yuuki** (age 19), daughter of **Fujimoto Naoto** and **Fujimoto Akiko** (Mizuno sibling) and biological sister of **Fujimoto Yuuri**; raised as one of twelve first-cousin sisters (*Yuu-kai*) descended from **Mizuno Shigeru** and **Mizuno Fumiko** in Fukuoka Prefecture, Japan. Settled in the **Fukuoka City, Nishi Ward** mansion by end of 2026.
+- **Vehicle Care Note:** Light vehicle washing and scripted tire-pressure checks apply to the shared household fleet (`BMW M3 Touring`, `Toyota Innova Zenix`, `Ford Raptor`; `VEHICLE_REGISTRY.md`).
+- **Role in the Household:** Automated shortcut specialist who relies on Yuuka and Yuusei (`07:00` wake-up patrols) while stepping up cleanly when technical problems matter.
+- **Unresolved Details (`UNRESOLVED`):** Childhood schools, external friendships, and 2026 career/study path.
+
+### Alternate Universes (`AU`)
+- Commonly cast as long-range sniper, autopilot navigator, automated systems coder, or sleeper agent.

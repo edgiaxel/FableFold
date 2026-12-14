@@ -2,13 +2,13 @@
 
 ## Identity & Basics
 
-- **Full Name:** Yuurei
-- **Nickname:** Rei-chan
-- **Cohort:** 3rd Gen (Eleventh member)
+- **Name / Nickname:** Yuurei / Rei-chan
+- **Legal Name:** **Shiraishi Yuurei** *(retains Shiraishi surname; "Yuu Household" is a collective identity, not a legal surname)*
 - **Gender / Pronouns:** Female (`she/her`)
 - **Archetype:** The Grudge-Holding Archivist / Legacy Architect
-- **Birthday:** 9 September 2005
-- **Height:** 167 cm
+- **Age (2026 Sacred Timeline):** **21** *(as of 13 December 2026, `APPROVED`)*
+- **Birthday:** **9 September 2005** *(`CONFIRMED` fixed Sacred Timeline birth year)*
+- **Height / Appearance:** 167 cm; vintage aesthetics, ladylike posture (`CONFIRMED`). Exact hair/eye color: `UNRESOLVED`
 - **Zodiac:** Virgo (The Analyst)
 - **Mentor:** Unspecified
 
@@ -43,7 +43,7 @@ Beneath her courteous veneer sits a cold, calculating historian who treats house
 - **Favorite Drink:** Ceremonial-grade matcha, aged wine.
 - **Favorite Color:** Antique sepia.
 - **Hobbies:** Archiving household records, modeling vintage outfits, psychological chess.
-- **Fun Fact:** Maintains meticulously indexed, encrypted household archives of her sisters' most embarrassing blunders as quiet leverage for keeping order.
+- **Fun Fact:** Maintains meticulously indexed, encrypted household archives of her sisters' embarrassing blunders and broken promises as quiet leverage for keeping order.
 
 ## Key Household Dynamics
 
@@ -57,3 +57,13 @@ Beneath her courteous veneer sits a cold, calculating historian who treats house
 ## Narrative Notes
 
 - Yuurei becomes most compelling when genuinely unpredictable events shatter her models, forcing her to improvise or trust her sisters without leverage.
+
+## Continuity Placement
+
+### Sacred Timeline (`SACRED-TIMELINE` — Main Canon)
+- **Family Branch:** **Shiraishi Yuurei** (age 21 on 2026-12-13), daughter of **Shiraishi Haruki** and **Shiraishi Natsumi** (Mizuno sibling) and biological sister of **Shiraishi Yuunagi**; raised as one of twelve first-cousin sisters (*Yuu-kai*) descended from **Mizuno Shigeru** and **Mizuno Fumiko** in Fukuoka Prefecture, Japan. Settled in the **Fukuoka City, Nishi Ward** mansion by end of 2026.
+- **Role in the Household:** Serves as the household's social strategist, historian/archivist ("Black Book"), and diplomatic shadow coordinator.
+- **Unresolved Details (`UNRESOLVED`):** Childhood schools, external friendships, and 2026 career/study path.
+
+### Alternate Universes (`AU`)
+- Consistently cast as Grand Chancellor, shadow archivist, legacy architect, political liaison, or information broker.

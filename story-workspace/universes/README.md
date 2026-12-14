@@ -2,11 +2,9 @@
 
 Every Fablefold story lives in its own independent production directory under `story-workspace/universes/<story-slug>/`.
 
-No story is required to use any canon pack. A universe may:
-- Run as a completely standalone story with an original cast.
-- Create a brand-new original household or ensemble inside its own folder.
-- Opt into a single canon pack (for example, `yuu-household`), with or without additional original characters.
-- Combine multiple canon packs inside one crossover universe.
+No story is required to use any canon pack. A universe may belong to either:
+1. **`SACRED-TIMELINE` (`main-canon`):** Follows the single authoritative Yuu Household timeline in Fukuoka, Japan (`canon-packs/yuu-household/`).
+2. **`AU` (`standalone-au` / `standalone-original`):** An independent Alternate Universe (adapting canon-pack characters, blending packs, or creating an entirely original cast with `canon_packs: []`).
 
 If an original cast created inside a universe folder is later reused across other stories, promote its baseline character profiles into a new folder under `story-workspace/canon-packs/<pack-name>/`.
 
@@ -16,17 +14,17 @@ If an original cast created inside a universe folder is later reused across othe
 
 ```text
 story-workspace/universes/<story-slug>/
-├── STORY_METADATA.md      # Required: title, slug, statuses, canon packs, cast mode, genres, synopsis
-├── STORY_BIBLE.md         # Premise, themes, tone, POV/tense, local canon rules or AU notes
+├── STORY_METADATA.md      # Required: title, slug, statuses, continuity category, canon packs, genres, synopsis
+├── STORY_BIBLE.md         # Premise, themes, tone, POV/tense, continuity rules or AU adaptations
 ├── WORLDBUILDING.md       # Setting geography, rules, institutions, daily details
 ├── TIMELINE.md            # Chronological tracker across chapters
-├── OUTLINE.md             # Arc and chapter-by-chapter beats
-├── CONTINUITY_LOG.md      # Running chapter-by-chapter ledger of state, secrets, and shifts
-├── characters/            # Local character profiles (original cast and/or story-specific adaptations)
+├── STORY_OUTLINE.md       # Arc and chapter-by-chapter beats
+├── CONTINUITY.md          # Running chapter-by-chapter ledger of state, secrets, and shifts
+├── characters/            # Local character profiles (or CHARACTERS.md)
 └── chapters/              # Finished chapter Markdown files (01-slug.md, 02-slug.md, ...)
 ```
 
-Only reader-facing metadata from `STORY_METADATA.md` and approved files from `chapters/` are ever eligible for publication into Supabase.
+Only reader-facing metadata from `STORY_METADATA.md` (`title`, `slug`, `synopsis`, `genres`, `tags`, statuses) and approved chapter Markdown + summaries are ever eligible for publication into Supabase.
 
 ---
 
@@ -51,9 +49,11 @@ Every story universe must contain a `STORY_METADATA.md` file using YAML frontmat
 | `pov_and_tense` | Yes | String | Production guide (e.g. `Third-person limited, past tense`) |
 | `dialogue_style` | Yes | `literary-prose` \| `speaker-labeled` \| `mixed` | Matches formatting rules in `WRITING_STANDARDS.md` |
 | `planned_chapters` | No | Integer or `unspecified` | Estimated chapter count for pacing |
-| `continuity_track` | No | `main-canon` \| `standalone-au` | Distinguishes shared main-canon timeline stories from standalone AU/crossover worlds |
-| `canon_era` | No | String (e.g. `childhood`, `high-school`, `college-young-adulthood`, `adulthood`) | Era anchor for `main-canon` stories |
-| `shared_continuity_with` | No | Array of story slugs or `[]` | Only populated for intentional sequels or direct companion stories |
+| `continuity_category` | Yes | `SACRED-TIMELINE` \| `AU` | Explicitly places the story on the Sacred Timeline or in an independent Alternate Universe |
+| `continuity_track` | Yes | `main-canon` \| `standalone-au` \| `standalone-original` | Distinguishes Sacred Timeline stories (`main-canon`) from independent AUs |
+| `langley_form` | Recommended | `droid` \| `human-au` \| `omitted` \| `not-applicable` | Physical interpretation for Langley Verica (`L.A.N.G.L.E.Y.`); must be `droid` on `SACRED-TIMELINE` |
+| `timeline_placement` | No | String (e.g. `childhood`, `late-2026-december`, `post-2026`) | Explicit chronological placement for `SACRED-TIMELINE` or AU era anchor |
+| `shared_continuity_with` | No | Array of story slugs or `[]` | Only populated for intentional sequels or multi-book series |
 
 ### Copy-Ready Template (`STORY_METADATA.md`)
 
@@ -76,7 +76,9 @@ cover_url: null
 pov_and_tense: "Third-person limited, past tense"
 dialogue_style: "literary-prose"
 planned_chapters: 12
-continuity_track: "standalone-au"
+continuity_category: "AU"
+continuity_track: "standalone-original"
+langley_form: "not-applicable"
 shared_continuity_with: []
 ---
 

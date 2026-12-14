@@ -2,13 +2,13 @@
 
 ## Identity & Basics
 
-- **Full Name:** Yuume
-- **Nickname:** Me-chan
-- **Cohort:** 2nd Gen (Ninth member)
+- **Name / Nickname:** Yuume / Me-chan
+- **Legal Name:** **Minase Yuume** *(retains Minase surname; "Yuu Household" is a collective identity, not a legal surname)*
 - **Gender / Pronouns:** Female (`she/her`)
 - **Archetype:** The Budget Tsundere
-- **Birthday:** 29 February 2008
-- **Height:** 160 cm (wears boots to appear taller)
+- **Age (2026 Sacred Timeline):** **18** *(sole youngest sister as of 13 December 2026, `APPROVED`)*
+- **Birthday:** **29 February 2008** *(Leap-year birthday, `CONFIRMED` fixed Sacred Timeline birth year)*
+- **Height / Appearance:** 160 cm (wears boots to appear taller, `CONFIRMED`). Hair/eye colors & wardrobe: `UNRESOLVED`
 - **Zodiac:** Pisces (Sensitive soul hiding behind a budget spreadsheet)
 - **Mentors:** Yuuka (Finance) and Yuuna (Behavioral)
 
@@ -36,7 +36,7 @@ Her true passion is defending the household budget with fierce resourcefulness. 
 
 ## Personal Details
 
-- **Likes:** 50% Off Stickers, "Buy 1 Get 1 Free" offers, duct tape, bargains.
+- **Likes:** Discount stickers *(Note: historical source notes read `"0% Off Stickers"`, flagged as a likely typo for `50%` or `20% Off Stickers`)*, "Buy 1 Get 1 Free" offers, duct tape, bargains.
 - **Dislikes:** Full retail price (MSRP), delivery fees, Yuusha's bar tabs, being called "cute."
 - **Favorite Food:** Late-night discounted convenience store bento, leftovers ("never waste food"), tap water.
 - **Favorite Drink:** Cheap bulk instant coffee, vending machine drinks (only with a coupon).
@@ -56,3 +56,13 @@ Her true passion is defending the household budget with fierce resourcefulness. 
 ## Narrative Notes
 
 - Yuume's combination of 12:00 AM to 6:00 AM solitary night patrols, quiet knitting, and fierce budget loyalty gives her rich quiet moments beyond slapstick tsundere comedy.
+
+## Continuity Placement
+
+### Sacred Timeline (`SACRED-TIMELINE` — Main Canon)
+- **Family Branch:** **Minase Yuume** (age 18), daughter of **Minase Kenta** and **Minase Sayaka** (Mizuno sibling) and biological sister of **Minase Yuura**; raised as one of twelve first-cousin sisters (*Yuu-kai*) descended from **Mizuno Shigeru** and **Mizuno Fumiko** in Fukuoka Prefecture, Japan. Settled in the **Fukuoka City, Nishi Ward** mansion by end of 2026.
+- **Role in the Household:** Protects the mansion's everyday household budget fiercely and runs night security patrol (`12:00 AM–6:00 AM`).
+- **Unresolved Details (`UNRESOLVED`):** Childhood schools, external friendships, and 2026 career/study path.
+
+### Alternate Universes (`AU`)
+- Commonly cast as quartermaster, treasury/procurement head, intelligence budget officer, or scavenger scout.

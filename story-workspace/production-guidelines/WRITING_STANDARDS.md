@@ -17,6 +17,7 @@ The goal is to write engaging, complete novels for entertainment that are effort
 - Readers should always know what is happening on the first read, without stopping to decode hard vocabulary or reread tangled sentences.
 - Avoid chat-roleplay artifacts: no out-of-character brackets, stat boxes, ASCII art, system prompts, or meta notes to the reader.
 - Maintain a consistent point of view and narrative tense within each scene, documented in `STORY_METADATA.md` and `STORY_BIBLE.md`.
+- **Canon & Authorship Boundaries (`CONTINUITY_RULES.md`, `STORY_CREATION_WORKFLOW.md`):** Follow the approved continuity category (`SACRED-TIMELINE` for the single authoritative Yuu Household timeline, or `AU` for self-contained alternate universes without feeding AU events back into main canon). The user is strictly the **reader**—never insert Edgi Axel, Axel Zeed, or a user-avatar protagonist. **ChatGPT** supplies the approved concept and chapter outline; **Greg** produces and revises the manuscript cleanly without altering approved direction, and must never publish before all quality and continuity checks pass.
 
 ---
 

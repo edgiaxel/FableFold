@@ -37,7 +37,7 @@ This is a novel about **surviving** the collapse, not defeating an apocalypse wi
 
 ## 4. Canon Pack Adaptation Rules (`yuu-household`)
 
-1. **Zero Axel Rule:** Axel does not exist in this universe. The household is completely self-governed.
+1. **Self-Governed Household Ensemble:** The household consists strictly of the thirteen members and is completely self-governed.
 2. **Strict `she/her` Pronouns:** All 13 members (12 sisters + L.A.N.G.L.E.Y.) are female, with special verification on Yuusei and L.A.N.G.L.E.Y.
 3. **1998 Age & Setting Adaptation:** Ages adjusted to 18 to 25 in Sept 1998 so the twelve young women legitimately hold jobs, driver's licenses, leases, medical training, and trade skills while preserving every canon-pack birth-month, temperament, mentor tie, and nickname (`Nana-chan`, `Riri-chan`, `Kaa-chan`, `Kii-chan`, `Rara-chan`, `Mii-chan`, `Sei-chan`, `Ko-chan`, `Me-chan`, `Sasha-chan`, `Rei-chan`, `Nagi-chan`, `Ley-chan`).
 4. **L.A.N.G.L.E.Y. 1998 Hardware Spec:**

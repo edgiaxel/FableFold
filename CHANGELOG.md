@@ -2,6 +2,51 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [0.3.5] - 2026-12-13
+
+### Added
+- **Third Published Sacred Timeline Novel (`a-little-fright-at-home`)**: Authored and published *A Little Fright at Home* (`8` chapters, `14,262` words, `SACRED-TIMELINE`, Saturday `2026-10-31` Halloween celebration before full settlement `HOME-0005`), complete with `CHAPTER_SUMMARIES.json`, chapter-gated `COMPANION_DATA.json`, `CONTINUITY_AND_QUALITY_REPORT.md`, and unit validation tests (`tests/unit/a-little-fright-at-home.test.ts`, `tests/unit/chapter-summaries.test.ts` updated to `163` published chapters).
+
+### Changed
+- **Sacred Timeline Canon Update (`v1.2.0` -> `v1.3.0`)**: Executed `CANON_TIMELINE_UPDATE_PROTOCOL.md` following Project Owner approval, inserting `HOME-0008` (`2026-10-31`, `EXACT`, `CONFIRMED`) chronologically before `HOME-0005` in `MASTER_EVENT_LEDGER.md` without modifying `HOME-0007`, and updating `MAIN_CANON_TIMELINE.md` and `CURRENT-TIMELINE-HANDOFF.md` (`v1.3.0`, `3` active published Sacred Timeline stories, chronological frontier `2026-12-26`).
+
+## [0.3.4] - 2026-12-13
+
+### Added
+- **Second Published Sacred Timeline Novel (`the-first-boxes`)**: Authored and published *The First Boxes* (`12` chapters, `19,983` words, `SACRED-TIMELINE`, `2026-04-18` to `2026-12-01` prequel to *A House Full of December*), complete with `TIMELINE.md` chronology proposal, `CHAPTER_SUMMARIES.json`, chapter-gated `COMPANION_DATA.json`, `CONTINUITY_AND_QUALITY_REPORT.md`, and unit validation tests (`tests/unit/the-first-boxes.test.ts`, `tests/unit/chapter-summaries.test.ts` updated to `155` published chapters).
+
+### Changed
+- **Sacred Timeline Canon Update (`v1.1.0` -> `v1.2.0`)**: Executed `CANON_TIMELINE_UPDATE_PROTOCOL.md` following Project Owner approval, registering `PROVISIONAL` phased move-in events `HOME-0003A`–`HOME-0003G`, `HOME-0004A`, and `DROID-0002` date proposal in `MASTER_EVENT_LEDGER.md`, updating `MAIN_CANON_TIMELINE.md`, `CHARACTER_LIFECOURSE_REGISTER.md`, and `CURRENT-TIMELINE-HANDOFF.md` (`v1.2.0`, `2` active published Sacred Timeline stories, chronological frontier `2026-12-26`).
+
+## [0.3.3] - 2026-12-13
+
+### Added
+- **First Published Sacred Timeline Novel (`a-house-full-of-december`)**: Authored and published *A House Full of December* (`12` chapters, `19,957` words, `SACRED-TIMELINE`, `2026-12-19` to `2026-12-26`), complete with `CHAPTER_SUMMARIES.json`, chapter-gated `COMPANION_DATA.json`, `CONTINUITY_AND_QUALITY_REPORT.md`, and unit validation tests (`tests/unit/a-house-full-of-december.test.ts`, `tests/unit/chapter-summaries.test.ts` updated to `143` published chapters).
+
+### Changed
+- **Sacred Timeline Canon Update (`v1.0.0` -> `v1.1.0`)**: Executed `CANON_TIMELINE_UPDATE_PROTOCOL.md` following Project Owner approval, recording `HOME-0007` in `MASTER_EVENT_LEDGER.md`, advancing `MAIN_CANON_TIMELINE.md` and `CURRENT-TIMELINE-HANDOFF.md` (`v1.1.0`, chronological frontier `2026-12-26`, `1` active published Sacred Timeline story).
+
+## [0.3.2] - 2026-12-13
+
+### Added
+- **Living Sacred Timeline System (`story-workspace/canon-packs/yuu-household/`, `story-workspace/production-guidelines/`)**: Added `TIMELINE_FOUNDATION_AUDIT.md`, `MASTER_EVENT_LEDGER.md` (with `EXACT`/`MONTH`/`YEAR`/`RANGE`/`PROVISIONAL`/`UNKNOWN` date confidence and `CONFIRMED`/`PROVISIONAL`/`UNRESOLVED`/`SUPERSEDED` statuses), `CHARACTER_LIFECOURSE_REGISTER.md` (dynamic age calculation and Japanese School Education Act April–March progression), `CURRENT-TIMELINE-HANDOFF.md` (`v1.0.0`, anchored to `2026-12-13`), `REAL_WORLD_HISTORICAL_REFERENCES.md`, `TIMELINE_DECISIONS_REQUIRED.md`, and `CANON_TIMELINE_UPDATE_PROTOCOL.md`.
+
+### Changed
+- **Fixed Birth-Year Reconciliation & Workflow Integration**: Locked single fixed Sacred Timeline birth years (`2005–2008`, resolving biological sibling gaps across all six Mizuno branches while keeping day/month birthdays and `2008-02-29` for Yuume) across `MAIN_CANON_TIMELINE.md`, `CANON_OVERVIEW.md`, `CHARACTER_ROSTER.md`, `README.md`, and `characters/01-yuuna.md`–`12-yuunagi.md`; updated `STORY_CREATION_WORKFLOW.md` and `STORY_PRODUCTION_PROMPT_TEMPLATE.md` to require explicit story dates, handoff loading, and post-approval ledger updates.
+
+## [0.3.1] - 2026-12-13
+
+### Changed
+- **Sacred Timeline Consolidation & Axel Exclusion (`story-workspace/canon-packs/yuu-household/`)**: Consolidated Fablefold fiction onto **two continuity categories only** (`SACRED-TIMELINE` and independent `AU`), eliminating `C1-VTUBER` / `Axel-Present vs. Standalone` splits and removing Edgi Axel / Axel Zeed from Fablefold canon (`13` female members in Fukuoka Prefecture / Nishi Ward across 6 Mizuno branches with retained legal surnames, *Yuu-kai* identity origin, reconciled 2026 ages `18–21`, and **Langley Verica** `L.A.N.G.L.E.Y.` as floating cat-droid).
+- **Production Guidelines & Templates (`story-workspace/production-guidelines/`)**: Updated `CONTINUITY_RULES.md`, `CHARACTER_DESIGN_GUIDELINES.md`, `WRITING_STANDARDS.md`, `PUBLISHING_GUIDELINES.md`, `STORY_CREATION_WORKFLOW.md`, `STORY_PRODUCTION_PROMPT_TEMPLATE.md`, and workspace/canon/universe `README.md` guides to enforce Sacred Timeline vs. AU separation, zero self-insert characters, and ChatGPT -> Greg workflow ownership.
+- **Universe Metadata Alignment**: Tagged preserved AU metadata (`hogwarts-other-side-great-hall` Books 1–8, `resident-evil-the-last-days`, `the-four-crowns`) with `continuity_category: "AU"` without altering chapters; preserved `the-sprite-a-world-divided` completely untouched as an owner-approved exclusion.
+
+### Removed
+- **Retired Superseded Stories (`december-at-the-yuu-household`, `ito-college`)**: Removed obsolete `december-at-the-yuu-household` (`fafe8ec1-b5c7-46e3-ac86-e1dd2f1b4831`, 32 chapters) and `ito-college` (`55498714-4e37-443c-b94a-8812bd9aba09`, 33 chapters) from active `story-workspace/universes/` and live Supabase; deleted `tests/unit/ito-college-companion.test.ts` and updated `tests/unit/chapter-summaries.test.ts` to validate the remaining `6` published stories (`131` chapters).
+
+### Audited
+- Added root consolidation and audit reports: `FABLEFOLD-CANON-CONSOLIDATION-REPORT.md`, `STORY-WORKSPACE-AUDIT.md`, `STORY-CONTINUITY-AUDIT.md`, and `SUPABASE-PUBLISHING-AUDIT.md` (confirming no application or database schema changes were required).
+
 ## [0.3.0] - 2026-12-13
 
 ### Added

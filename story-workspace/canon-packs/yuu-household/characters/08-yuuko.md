@@ -2,13 +2,13 @@
 
 ## Identity & Basics
 
-- **Full Name:** Yuuko
-- **Nickname:** Ko-chan
-- **Cohort:** 2nd Gen (Eighth member)
+- **Name / Nickname:** Yuuko / Ko-chan
+- **Legal Name:** **Tachibana Yuuko** *(retains Tachibana surname; "Yuu Household" is a collective identity, not a legal surname)*
 - **Gender / Pronouns:** Female (`she/her`)
 - **Archetype:** The Walking Encyclopedia
-- **Birthday:** 20 January 2005
-- **Height:** 165 cm
+- **Age (2026 Sacred Timeline):** **21** *(as of 13 December 2026, `APPROVED`)*
+- **Birthday:** **20 January 2005** *(`CONFIRMED` fixed Sacred Timeline birth year)*
+- **Height / Appearance:** 165 cm; signature habit of pushing up **imaginary glasses** (`CONFIRMED`). Hair/eye colors & wardrobe: `UNRESOLVED`
 - **Zodiac:** Aquarius (The Intellect)
 - **Mentor:** Yuuri
 
@@ -26,8 +26,8 @@ She is socially perceptive and can read the atmosphere of a room, adjusting comf
 
 ## Household Responsibilities
 
-- **Primary:** Managing the five-story Wi-Fi mesh, configuring smart lights and locks, and balancing household network/server performance.
-- **Secondary:** Pre-repair appliance diagnostics (identifying root causes before Yuuna steps in with tools).
+- **Primary:** Managing the household Wi-Fi mesh, configuring smart lights and locks, and balancing household network/server performance.
+- **Secondary:** Pre-repair appliance diagnostics (identifying root causes before Yuuna steps in with tools); assists **Kanzaki Yuuna** with **Langley Verica**'s maintenance and repairs (`PROPOSED`).
 
 ## Strengths & Weaknesses
 
@@ -56,3 +56,14 @@ She is socially perceptive and can read the atmosphere of a room, adjusting comf
 ## Narrative Notes
 
 - Yuuko shines when her intellect collides with messy human emotions that cannot be fixed with a manual, showing the vulnerable, caring side behind her know-it-all pride.
+
+## Continuity Placement
+
+### Sacred Timeline (`SACRED-TIMELINE` — Main Canon)
+- **Family Branch:** **Tachibana Yuuko** (age 21 on 2026-12-13), daughter of **Tachibana Shinya** and **Tachibana Reiko** (Mizuno sibling) and biological sister of **Tachibana Yuumi**; raised as one of twelve first-cousin sisters (*Yuu-kai*) descended from **Mizuno Shigeru** and **Mizuno Fumiko** in Fukuoka Prefecture, Japan. Settled in the **Fukuoka City, Nishi Ward** mansion by end of 2026.
+- **Langley Technical Connection (`PROPOSED`):** Involved alongside **Kanzaki Yuuna** in maintaining and repairing **Langley Verica** under Langley's `PROPOSED` Fukuoka robotics research origin.
+- **Role in the Household:** Serves as the mansion's chief network/systems engineer and encyclopedic troubleshooting authority.
+- **Unresolved Details (`UNRESOLVED`):** Childhood schools, external friendships, and 2026 career/study path.
+
+### Alternate Universes (`AU`)
+- Commonly cast as CTO, chief scientist, Chancellor, systems architect, or forensics hacker.

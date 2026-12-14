@@ -1,28 +1,28 @@
-# Yuu Household Locations & Surroundings
+# Yuu Household Locations & Geography
 
-Established neighborhood, local businesses, and recurring destinations for **Track A (`main-canon`)**.
-
----
-
-## 1. Confirmed Neighborhood & Regular Places
-
-### Residential Setting
-- **Region / Climate:** Tropical Indonesian metropolitan suburb (`Rupiah` currency, 25–32 C daily temperatures, bright humid mornings and sudden afternoon monsoon showers).
-- **City / District Name:** `[Pending user canon]` *(kept unnamed in published chapters so far; `December` production notes roughly framed it as Greater Jakarta / West Java metropolitan scale without locking a city name inside story text).*
-- **Jalan Kenanga (Home Street):** Quiet residential lane shaded by mango and rain trees, concrete storm drains, corner security post, paved driveway, and neighboring homes (including Ibu Ratna two doors down).
-
-### Frequent Errands & Hangouts (from *December at the Yuu Household*)
-- **Pasar Segar (~10 min drive):** Early-morning wet market and craft alleys where Yuuri and Yuume know exact poultry, spice, and fruit stalls.
-- **Jaya Hardware:** Local hardware and electrical supply shop (LED spools, surge strips, tools, brackets).
-- **Grand Atrium Mall (~25 min drive):** Multi-level air-conditioned mall with a four-story central atrium, stationery/gift shops, electronics counters, and coffee kiosks.
-- **Taman Senja Night Market (~20 min drive):** Weekend evening open-air market under banyan trees with street food stalls (*martabak*), craft booths, string lights, and a live busker stage.
-- **Local Park Plaza:** Public plaza where Yuusha occasionally busks with `"Onikoro"`.
+Authoritative geographic baseline for the **Sacred Timeline** (`Fukuoka Prefecture, Japan`).
 
 ---
 
-## 2. Pending External Locations (To Be Populated When Confirmed)
+## 1. Approved Geographic Setting (`APPROVED`)
 
-- **Exact City / Exact Street Address (if ever locked):** `[Pending user canon]`
-- **Schools / High School / University Campuses:** `[Pending user canon]`
-- **Favorite Beach / Mountain / Vacation Destinations:** `[Pending user canon]`
-- **Preferred Car Wash / Auto Workshop (for M3 Touring, Zenix Hybrid, Ford Raptor):** `[Pending user canon]`
+- **Country & Region:** **Fukuoka Prefecture, Japan** (northern Kyushu).
+- **Shared Mansion District (`APPROVED`):** **Fukuoka City, Nishi Ward** — specifically in the residential area toward the **Imajuku / Itoshima** side.
+- **Precise Street Address (`UNRESOLVED`):** Intentionally unassigned. Do **not** invent a street name, block number, or lot boundary until approved for Sacred Timeline canon.
+- **Everyday Cultural & Economic Grounding (`APPROVED`):** Contemporary Japanese life in northern Kyushu — seasonal climate, Japanese **Yen (¥)** currency, regional transit, local markets, convenience stores, and family gatherings across Fukuoka Prefecture.
+
+---
+
+## 2. Distinct Family Locations in Fukuoka (`APPROVED` / `UNRESOLVED`)
+
+- **Mizuno Grandparents' Home (`APPROVED` Concept / Exact District `UNRESOLVED`):** The Fukuoka residence of **Mizuno Shigeru** and **Mizuno Fumiko**, which served as the childhood hub where the twelve cousins formed **Yuu-kai (ゆう会)** during weekends, holidays, summer festivals, and New Year gatherings.
+- **The Six Branches' Family Homes (`APPROVED` Concept / Exact Districts `UNRESOLVED`):** Separate parental homes across the Fukuoka metropolitan area where the twelve girls grew up before settling into the Nishi Ward mansion by the end of 2026.
+- **The Shared Nishi Ward Mansion (`APPROVED` Setting / `PROPOSED` Design):** See [`MANSION_LAYOUT.md`](./MANSION_LAYOUT.md).
+
+---
+
+## 3. Unresolved Sacred Timeline Locations (`UNRESOLVED` — Do Not Fabricate)
+
+- Specific elementary, middle, and high schools attended by each sister.
+- Specific university campuses, workplaces, or regular commercial hangouts.
+- Precise street address, lot size, and acquisition history of the Nishi Ward mansion.

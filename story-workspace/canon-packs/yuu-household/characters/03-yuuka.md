@@ -2,13 +2,13 @@
 
 ## Identity & Basics
 
-- **Full Name:** Yuuka
-- **Nickname:** Kaa-chan
-- **Cohort:** 1st Gen (Third member)
+- **Name / Nickname:** Yuuka / Kaa-chan
+- **Legal Name:** **Kanzaki Yuuka** *(retains Kanzaki surname; "Yuu Household" is a collective identity, not a legal surname)*
 - **Gender / Pronouns:** Female (`she/her`)
 - **Archetype:** The Mother Figure
-- **Birthday:** 24 October 2005
-- **Height:** 168 cm
+- **Age (2026 Sacred Timeline):** **20** *(as of 13 December 2026, `APPROVED`)*
+- **Birthday:** **24 October 2006** *(`CONFIRMED` fixed Sacred Timeline birth year)*
+- **Height / Appearance:** 168 cm; mature, composed, elegant presence (`CONFIRMED`). Exact hair/eye color & wardrobe: `UNRESOLVED`
 - **Zodiac:** Scorpio
 - **Mentor:** Unspecified (mentors Yuusha; co-mentors Yuume in finance)
 
@@ -59,3 +59,13 @@ Beneath her steady exterior, Yuuka quietly buries her own exhaustion and longs f
 ## Narrative Notes
 
 - Composure is Yuuka's habitual shield, not an unbreakable shell; under sustained pressure she can lose control, snap, or finally lean on her sisters, making stories about the cost of always being the dependable caretaker resonate.
+
+## Continuity Placement
+
+### Sacred Timeline (`SACRED-TIMELINE` — Main Canon)
+- **Family Branch:** **Kanzaki Yuuka** (age 20 on 2026-12-13), daughter of **Kanzaki Tatsuya** and **Kanzaki Eri** (Mizuno sibling) and biological sister of **Kanzaki Yuuna**; raised as one of twelve first-cousin sisters (*Yuu-kai*) descended from **Mizuno Shigeru** and **Mizuno Fumiko** in Fukuoka Prefecture, Japan. Settled in the **Fukuoka City, Nishi Ward** mansion by end of 2026.
+- **Role in the Household:** Primary household coordinator, macro-financial anchor, and stabilizing leader alongside her sisters.
+- **Unresolved Details (`UNRESOLVED`):** Childhood schools, external friendships, and 2026 career/study path.
+
+### Alternate Universes (`AU`)
+- Consistently cast as Captain, Supreme Commander, CFO, Sovereign, or Chief Investigator.

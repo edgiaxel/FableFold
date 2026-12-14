@@ -1,0 +1,528 @@
+{
+  "map": {
+    "title": "Nishi Ward & Fukuoka Holiday Map",
+    "subtitle": "Spaces inside the Yuu Household mansion and the Fukuoka errands unlocked across December 19 to 26, 2026.",
+    "terrainPaths": [
+      {
+        "d": "M 8 18 Q 38 10 88 20 L 92 48 Q 52 44 10 50 Z",
+        "kind": "water"
+      },
+      {
+        "d": "M 8 46 Q 48 42 92 46 L 92 92 Q 46 94 8 90 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 14 54 L 86 54 L 86 86 L 14 86 Z",
+        "kind": "border"
+      }
+    ],
+    "locations": [
+      {
+        "id": "mansion-living",
+        "name": "Mansion Living Room & Kitchen",
+        "x": 36,
+        "y": 66,
+        "unlockChapter": 1,
+        "kind": "capital",
+        "faction": "Nishi Ward Mansion",
+        "summary": "The bright ground-floor heart of the shared home, anchored by the long dining table, kitchen island, and tall garden windows.",
+        "updates": [
+          {
+            "chapter": 2,
+            "summary": "The evergreen tree goes up in the northeast corner with Yuuko's smart relay tucked neatly inside a matte cream box."
+          },
+          {
+            "chapter": 8,
+            "summary": "Hosts all thirteen household members around the long table for Christmas Eve roast chicken, fried chicken, and soft bass music."
+          },
+          {
+            "chapter": 12,
+            "summary": "Returns to relaxed winter-break routines with the tree lights staying up until Sunday before year-end cleaning."
+          }
+        ]
+      },
+      {
+        "id": "greenhouse-yard",
+        "name": "Greenhouse & Garden Yard",
+        "x": 22,
+        "y": 78,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "Yuunagi & Yve's Domain",
+        "summary": "Warm glass greenhouse filled with ferns, rosemary, and potted citrus overlooking Yve's frosty lawn.",
+        "updates": [
+          {
+            "chapter": 4,
+            "summary": "Supplies fresh yuzu fruit for the household's Winter Solstice bath and lights up with Yuuki's automated eaves timer."
+          },
+          {
+            "chapter": 6,
+            "summary": "Serves as a quiet evening sanctuary where Yuunagi reassures Yuuri over chamomile tea."
+          }
+        ]
+      },
+      {
+        "id": "garage-workshop",
+        "name": "Covered Garage & Basement Workshop",
+        "x": 48,
+        "y": 78,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "Fleet & Maintenance",
+        "summary": "Houses the BMW M3 Touring, Toyota Innova Zenix, and Ford Raptor above Yuuna's tool benches and Langley's diagnostic bay.",
+        "updates": [
+          {
+            "chapter": 5,
+            "summary": "Yuuna and Yuuki finish winter fluid and tire-pressure checks across all three household vehicles."
+          },
+          {
+            "chapter": 6,
+            "summary": "Yuuna and Yuuko calibrate Langley's cold-weather hover sensors ahead of Christmas Eve."
+          }
+        ]
+      },
+      {
+        "id": "imajuku-market",
+        "name": "Imajuku Road Supermarkets",
+        "x": 28,
+        "y": 54,
+        "unlockChapter": 3,
+        "kind": "port",
+        "faction": "Nishi Ward Errands",
+        "summary": "Local grocery and supply stops on the Nishi Ward coastal side where Yuusei handles rapid errand runs and Yuume hunts markdown stickers.",
+        "lockedLabel": "Local Nishi Ward Shops",
+        "updates": [
+          {
+            "chapter": 12,
+            "summary": "Featured in Yuume's post-Christmas supermarket flyers ahead of Monday's year-end grocery run."
+          }
+        ]
+      },
+      {
+        "id": "hakata-tenjin",
+        "name": "Central Fukuoka (Hakata & Tenjin)",
+        "x": 76,
+        "y": 58,
+        "unlockChapter": 7,
+        "kind": "capital",
+        "faction": "Fukuoka City Center",
+        "summary": "Glowing winter illuminations, Christmas market stalls, bakeries, and the pastry shop holding the household's Amaou strawberry Christmas cake.",
+        "lockedLabel": "Central Fukuoka Districts"
+      },
+      {
+        "id": "grandparents-home",
+        "name": "Mizuno Grandparents' Residence",
+        "x": 84,
+        "y": 76,
+        "unlockChapter": 10,
+        "kind": "landmark",
+        "faction": "Mizuno Extended Family",
+        "summary": "Fukuoka home of Mizuno Shigeru and Fumiko, childhood birthplace of Yuu-kai and destination for the upcoming New Year's Day visit.",
+        "lockedLabel": "Extended Family Residence"
+      }
+    ],
+    "routes": [
+      {
+        "id": "route-yard",
+        "from": "mansion-living",
+        "to": "greenhouse-yard",
+        "label": "Garden Path",
+        "dashed": false,
+        "unlockChapter": 1
+      },
+      {
+        "id": "route-garage",
+        "from": "mansion-living",
+        "to": "garage-workshop",
+        "label": "Utility Stairs",
+        "dashed": false,
+        "unlockChapter": 1
+      },
+      {
+        "id": "route-imajuku",
+        "from": "garage-workshop",
+        "to": "imajuku-market",
+        "label": "Innova Zenix Run",
+        "dashed": true,
+        "unlockChapter": 3
+      },
+      {
+        "id": "route-hakata",
+        "from": "garage-workshop",
+        "to": "hakata-tenjin",
+        "label": "Christmas Eve Cake Pickup",
+        "dashed": true,
+        "unlockChapter": 7
+      },
+      {
+        "id": "route-grandparents",
+        "from": "mansion-living",
+        "to": "grandparents-home",
+        "label": "Video Call & Shogatsu Plan",
+        "dashed": true,
+        "unlockChapter": 10
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "yuuka",
+      "name": "Kanzaki Yuuka",
+      "role": "Household Coordinator & Macro-Finance (Age 20)",
+      "faction": "Kanzaki Branch",
+      "accentIndex": 0,
+      "x": 50,
+      "y": 24,
+      "unlockChapter": 1,
+      "summary": "Calm, organized anchor of the mansion who manages budgets, oversees holiday cooking with Yuura, and quietly carries everyone's stress until Yuuri makes her rest.",
+      "updates": [
+        {
+          "chapter": 2,
+          "summary": "Draws up the December working budget capping extra decor at 8,000 yen."
+        },
+        {
+          "chapter": 11,
+          "summary": "Finally steps back from the sink when Yuuri brings her herbal tea and dark chocolate on Christmas night."
+        }
+      ]
+    },
+    {
+      "id": "yuuna",
+      "name": "Kanzaki Yuuna",
+      "role": "Maintenance, Repairs & Heavy Vehicle Care (Age 21)",
+      "faction": "Kanzaki Branch",
+      "accentIndex": 1,
+      "x": 28,
+      "y": 24,
+      "unlockChapter": 1,
+      "summary": "Blunt, dependable mechanic who discards unsafe extension cords, repairs the hallway shelf and patio lights, and watches out for her sisters without fuss.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Shares quiet roasted barley tea with Yuume during a sleepless solstice night."
+        },
+        {
+          "chapter": 6,
+          "summary": "Calibrates Langley's hover stabilizers before Christmas Eve dinner service."
+        }
+      ]
+    },
+    {
+      "id": "yuusei",
+      "name": "Kurose Yuusei",
+      "role": "Errand Logistics & 07:00 Wake-Up Patrol (Age 21)",
+      "faction": "Kurose Branch",
+      "accentIndex": 2,
+      "x": 72,
+      "y": 26,
+      "unlockChapter": 1,
+      "summary": "Sleep-deprived workhorse who runs morning sweeps and drives the Toyota Innova Zenix on rapid errands across Nishi Ward and central Fukuoka.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Shares quiet five-thirty espresso with Yuuki on Christmas morning and lets her sleep past seven."
+        },
+        {
+          "chapter": 11,
+          "summary": "Admits to Yuusha on the terrace that October mornings felt strange too until the house became home."
+        }
+      ]
+    },
+    {
+      "id": "yuusha",
+      "name": "Kurose Yuusha",
+      "role": "Heavy Lifting, Music & Morale (Age 20)",
+      "faction": "Kurose Branch",
+      "accentIndex": 3,
+      "x": 82,
+      "y": 42,
+      "unlockChapter": 1,
+      "summary": "Laid-back bassist carrying her battered bass Onikoro and a 50,000-yen debt, hiding quiet warmth under jokes.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Plays a gentle acoustic bass melody beneath the tree lights on Christmas Eve."
+        },
+        {
+          "chapter": 11,
+          "summary": "Shares an honest, sober conversation with Yuusei on the cold terrace about settling into the big house."
+        }
+      ]
+    },
+    {
+      "id": "yuuri",
+      "name": "Fujimoto Yuuri",
+      "role": "Detailed Cleaning, Dishware & Inventory (Age 20)",
+      "faction": "Fujimoto Branch",
+      "accentIndex": 4,
+      "x": 20,
+      "y": 54,
+      "unlockChapter": 1,
+      "summary": "Soft-spoken, attentive caretaker who guards good mugs, tracks pantry counts, and notices when Yuuka or Yuuko needs quiet comfort.",
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "Finds reassurance in Yuunagi's greenhouse and persuades Yuuko to turn off her speaker diagnostics."
+        }
+      ]
+    },
+    {
+      "id": "yuuki",
+      "name": "Fujimoto Yuuki",
+      "role": "Python Automation & Light Vehicle Care (Age 19)",
+      "faction": "Fujimoto Branch",
+      "accentIndex": 5,
+      "x": 64,
+      "y": 46,
+      "unlockChapter": 1,
+      "summary": "Blanket-wrapped minimalist coder who automates chores in Python rather than walking into cold wind twice a day.",
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "Automates the exterior eave lights to switch on cleanly at 17:15 sunset."
+        },
+        {
+          "chapter": 9,
+          "summary": "Codes a forty-line pixel snow screensaver for Langley's idle face display before dawn."
+        }
+      ]
+    },
+    {
+      "id": "yuura",
+      "name": "Minase Yuura",
+      "role": "Main Cooking & Household Laundry (Age 20)",
+      "faction": "Minase Branch",
+      "accentIndex": 6,
+      "x": 38,
+      "y": 44,
+      "unlockChapter": 1,
+      "summary": "Energetic, warm-hearted cook who turns solstice kabocha, Christmas Eve chicken, and Boxing Day eggs into cheerful family gatherings."
+    },
+    {
+      "id": "yuume",
+      "name": "Minase Yuume",
+      "role": "Night Watch (00:00-06:00) & Budget Guard (Age 18)",
+      "faction": "Minase Branch",
+      "accentIndex": 7,
+      "x": 16,
+      "y": 38,
+      "unlockChapter": 1,
+      "summary": "Sole youngest sister who defends the budget against full retail prices and quietly knits gifts during her midnight security rounds.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Leaves hand-knitted mug sleeves, winter socks, a toy for Yve, and a lens cloth for Langley under the tree."
+        }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "name": "Tachibana Yuumi",
+      "role": "Interior Aesthetics & Seasonal Decor (Age 20)",
+      "faction": "Tachibana Branch",
+      "accentIndex": 0,
+      "x": 32,
+      "y": 64,
+      "unlockChapter": 1,
+      "summary": "Refined aesthetic perfectionist determined to turn the sleek modern living room into a warm, tasteful December home."
+    },
+    {
+      "id": "yuuko",
+      "name": "Tachibana Yuuko",
+      "role": "Network Admin, Smart Home & Diagnostics (Age 21)",
+      "faction": "Tachibana Branch",
+      "accentIndex": 1,
+      "x": 46,
+      "y": 64,
+      "unlockChapter": 1,
+      "summary": "Enthusiastic systems engineer who compromises on a matte cream cord box for Yuumi and keeps Langley's winter sensors tuned."
+    },
+    {
+      "id": "yuurei",
+      "name": "Shiraishi Yuurei",
+      "role": "Household Archives, PR & Planning (Age 21)",
+      "faction": "Shiraishi Branch",
+      "accentIndex": 2,
+      "x": 66,
+      "y": 66,
+      "unlockChapter": 1,
+      "summary": "Poised historian of the household who keeps tabs on overdue debts while preserving fond move-in memories separately from the Black Book.",
+      "updates": [
+        {
+          "chapter": 10,
+          "summary": "Reads warm 2026 move-in notebook entries aloud during Christmas afternoon tea."
+        }
+      ]
+    },
+    {
+      "id": "yuunagi",
+      "name": "Shiraishi Yuunagi",
+      "role": "Greenhouse, Air Quality & Peacekeeper (Age 19)",
+      "faction": "Shiraishi Branch",
+      "accentIndex": 3,
+      "x": 20,
+      "y": 76,
+      "unlockChapter": 1,
+      "summary": "Calm, grounded gardener who tends winter yuzu and greens while offering steady emotional refuge for her sisters."
+    },
+    {
+      "id": "langley",
+      "name": "Langley Verica (L.A.N.G.L.E.Y.)",
+      "role": "13th Household Member (Floating Cat-Droid)",
+      "faction": "Household Systems",
+      "accentIndex": 4,
+      "x": 52,
+      "y": 48,
+      "unlockChapter": 1,
+      "summary": "Dry, sarcastic floating cat-droid who logs domestic drama as system incidents while quietly protecting her twelve human housemates.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Keeps Yuuki's tiny drifting pixel snow running behind her screen eyes throughout Christmas Day."
+        },
+        {
+          "chapter": 11,
+          "summary": "Closes December 25 by logging the house's inefficient warmth as an acceptable margin of error."
+        }
+      ]
+    },
+    {
+      "id": "yve",
+      "name": "Yve",
+      "role": "Household German Shepherd",
+      "faction": "Yuu Household",
+      "accentIndex": 5,
+      "x": 36,
+      "y": 82,
+      "unlockChapter": 1,
+      "summary": "Loyal family dog who joins morning garden runs, supervises garage work, and guards the hearth rug for holiday biscuits."
+    },
+    {
+      "id": "grandparents",
+      "name": "Mizuno Shigeru & Fumiko",
+      "role": "Maternal Grandparents",
+      "faction": "Mizuno Extended Family",
+      "accentIndex": 6,
+      "x": 82,
+      "y": 82,
+      "unlockChapter": 10,
+      "summary": "Warm, steady Fukuoka elders whose home birthed Yuu-kai and who check in via video call ahead of New Year's Day."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-kanzaki",
+      "from": "yuuna",
+      "to": "yuuka",
+      "label": "Kanzaki sisters: blunt protector & calm coordinator",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-fujimoto",
+      "from": "yuuri",
+      "to": "yuuki",
+      "label": "Fujimoto sisters: gentle quiet comfort",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-minase",
+      "from": "yuura",
+      "to": "yuume",
+      "label": "Minase sisters: warm kitchen energy & strict thrift",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-tachibana",
+      "from": "yuumi",
+      "to": "yuuko",
+      "label": "Tachibana sisters: form vs. function truce",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-kurose",
+      "from": "yuusei",
+      "to": "yuusha",
+      "label": "Kurose sisters: tireless runner & laid-back bassist",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-shiraishi",
+      "from": "yuurei",
+      "to": "yuunagi",
+      "label": "Shiraishi sisters: poised archivist & zen gardener",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-langley-tech",
+      "from": "langley",
+      "to": "yuuko",
+      "label": "Smart-home monitoring & cold-weather calibration",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuuki-yuusei",
+      "from": "yuuki",
+      "to": "yuusei",
+      "label": "07:00 blanket sweeps & rare quiet morning cocoa",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-grandparents-yuuka",
+      "from": "grandparents",
+      "to": "yuuka",
+      "label": "Fukuoka elders & New Year's Day planning",
+      "unlockChapter": 10
+    }
+  ],
+  "codex": [
+    {
+      "id": "yuu-kai",
+      "title": "Yuu-kai & Shared Mansion",
+      "category": "faction",
+      "unlockChapter": 1,
+      "summary": "Twelve first cousins across six Mizuno family branches who grew up like sisters in Fukuoka and settled into their Nishi Ward home in late 2026."
+    },
+    {
+      "id": "household-fleet",
+      "title": "Household Vehicle Fleet",
+      "category": "ship",
+      "unlockChapter": 1,
+      "summary": "The household's three vehicles: BMW M3 Touring, Toyota Innova Zenix (errand workhorse), and Ford Raptor."
+    },
+    {
+      "id": "black-book",
+      "title": "The Black Book & Tab",
+      "category": "clue",
+      "unlockChapter": 2,
+      "summary": "Yuurei's formal record of household debts and blunders, including Yuusha's 50,000-yen balance and two broken mugs."
+    },
+    {
+      "id": "toji-yuzu",
+      "title": "Toji (Winter Solstice Traditions)",
+      "category": "term",
+      "unlockChapter": 4,
+      "summary": "Observed on December 22 with simmering sweet-savory kabocha squash and fragrant hot yuzu-yu citrus baths."
+    },
+    {
+      "id": "onikoro",
+      "title": "Onikoro (Yuusha's Bass)",
+      "category": "term",
+      "unlockChapter": 2,
+      "summary": "Yuusha's battered bass guitar, used for gentle Christmas Eve melodies under the living room tree lights."
+    },
+    {
+      "id": "amaou-cake",
+      "title": "Fukuoka Amaou Christmas Cake",
+      "category": "term",
+      "unlockChapter": 7,
+      "summary": "Pre-ordered Hakata sponge cake topped with glossy Fukuoka Amaou strawberries and Chantilly cream."
+    },
+    {
+      "id": "pixel-snow",
+      "title": "Langley's Pixel Snow",
+      "category": "clue",
+      "unlockChapter": 9,
+      "summary": "A 40-line Python idle-screen gift coded by Yuuki at five-thirty on Christmas morning so tiny snowflakes drift behind Langley's eyes."
+    }
+  ]
+}
