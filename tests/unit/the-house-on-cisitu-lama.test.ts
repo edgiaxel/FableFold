@@ -173,9 +173,9 @@ describe("The House on Cisitu Lama (Chapters 1 to 6)", () => {
     expect(ch6?.stats.unlockedCodex).toBe(companionData.codex?.length);
   });
 
-  it("declares strict draft AU metadata with human-au Langley and 20 planned chapters", () => {
+  it("declares ongoing published AU metadata with human-au Langley and 20 planned chapters", () => {
     const metadata = fs.readFileSync(path.join(STORY_DIR, "STORY_METADATA.md"), "utf8");
-    expect(metadata).toContain('publication_status: "draft"');
+    expect(metadata).toContain('publication_status: "published"');
     expect(metadata).toContain('completion_status: "ongoing"');
     expect(metadata).toContain('continuity_category: "AU"');
     expect(metadata).toContain('langley_form: "human-au"');
