@@ -68,7 +68,7 @@ Langley paused, fingers resting lightly against the cool edge of her own door fr
 
 She pushed Room 10's door open just wide enough to slip sideways onto the upper hall landing.
 
-From behind the closed white door of the upper bathroom came the faint rustle of cotton fabric, followed instantly by a soft, hesitant voice she recognized instantly.
+From behind the closed white door of the upper bathroom came the faint rustle of cotton fabric, followed at once by a soft, hesitant voice she recognized immediately.
 
 **Yuuri:** 「……ごめんなさい。すぐ出ますから……」  
 *...Gomen nasai. Sugu demasu kara...*  
@@ -100,7 +100,7 @@ Neither of them spoke for three endless seconds.
 
 From behind the shut bathroom door directly behind Langley's back, the light stayed calmly lit, and Yuuri's soft voice whispered a third time through the wooden louver slats above the frame:
 
-**Yuuri:** 「……ごめんなさい。すぐ出ますから……」  
+**Voice Inside:** 「……ごめんなさい。すぐ出ますから……」  
 *...Gomen nasai. Sugu demasu kara...*  
 "...I'm sorry. I'll come right out..."
 
@@ -126,7 +126,7 @@ The door swung cleanly inward on dry hinges.
 
 White tiled floor. Dry blue plastic *gayung* resting neatly upside down on the rim of the empty water tub. Dry porcelain sink. Closed frosted louver window overlooking the pitch-black bamboo slope behind Gang Cempaka.
 
-Nothing moved inside. Not a drop of water clung to the tap, and the air pouring calmly outward onto their faces smelled sharply of cold wet stone and stale lime plaster, far colder than any dry August night had any right to be.
+Nothing moved inside. Not a drop of water clung to the tap, and the air pouring calmly outward onto their faces smelled sharply of cold wet stone and stale lime plaster, far colder than any dry September night had any right to be.
 
 **Yuuna:** "What the hell?" Yuuna snapped softly, pushing past Yuuka's shoulder in rumpled track pants with her hair sticking straight up at the crown. She flicked the exterior plastic wall switch beside the doorframe down and back up twice. The overhead fluorescent tube buzzed faintly, flickered once, and lit up bright white. "Wait. The switch was already set to OFF."
 

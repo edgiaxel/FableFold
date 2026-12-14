@@ -30,7 +30,7 @@ By noon, the August sun sat directly overhead, turning the asphalt along Jalan G
 
 **Yuuna:** "See? Climbing back up past Dago is fine if you don't carry twenty liters of bottled water on foot like an idiot."
 
-**Yuusei:** "Say that after walking uphill to Gang Cempaka with two bags of laundry detergent, detergent pods, and a frying pan," Yuusei answered flatly, shifting a bright-blue Indomaret plastic bag from her right wrist to her left. "Also, why did the cashier ask if we wanted to top up our electricity token? I thought the meter was full."
+**Yuusei:** "Say that after walking uphill to Gang Cempaka with two bags of laundry powder, dish soap, and a frying pan," Yuusei answered flatly, shifting a bright-blue Indomaret plastic bag from her right wrist to her left. "Also, why did the cashier ask if we wanted to top up our electricity token? I thought the meter was full."
 
 **Yuuko:** "Half-empty already, actually. Me-chan checked the digital screen before we left this morning. One hundred twelve kilowatt-hours left on the meter, which sounds decent until thirteen laptops and a fridge start running."
 
@@ -144,7 +144,7 @@ Yuuri stood very still while the small gas flame hissed steadily beside the fryi
 
 Yuuri stared at the fifth white cup for one quiet second, watching how the late afternoon light slanted thinly across the dry porcelain bottom. No water droplets clung to the tray beneath it. Not even a ring of steam.
 
-**Yuuri:** "N-nothing! I just thought I miscounted the cups from earlier. Must have put one down earlier without thinking."
+**Yuuri:** "N-nothing! I just thought I miscounted the cups. Must have set one down earlier without thinking."
 
 **Yuura:** "Wait, grab me that extra cup then! Nagi-chan looks like she needs water after hauling potting soil."
 

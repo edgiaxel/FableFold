@@ -16,7 +16,7 @@ Tachibana Yuumi walked slowly down the central terrazzo hall at three in the aft
 
 **Yuumi:** "No. Look right along the baseboard under Step Eleven and along the bottom gap of that locked back storage door."
 
-Yuuri stepped quietly up beside Yuumi, drying her hands on her apron before kneeling down close to the dark-painted storage door (`Gudang Belakang`).
+Yuuri stepped quietly up beside Yuumi, drying her hands on her apron before kneeling down close to the dark-painted storage door (*Gudang Belakang*).
 
 A thin, neat ribbon of pale gray-white dust lay settled across the smooth gray floor tiles, stretching precisely along the rubber shadow under the locked door and trailing six inches toward the bottom stair tread. It wasn't muddy shoe dirt or blown alley grit. It looked finely ground, like dry lime plaster shaken loose from inside a wall cavity.
 
@@ -132,7 +132,7 @@ At seven-thirty the next morning, when Yuusei ripped Yuuki's gray blanket clean 
 
 **Yuusei:** "At one-twenty? Nobody, idiot," Yuusei muttered, tossing two clean socks onto Yuuki's foot. "Me-chan was locked in Room Two with ear plugs before one, and I didn't get up until four-thirty. Maybe Sasha dropped a bottle upstairs and you dreamed the rest."
 
-**Yuuki:** "A dropped bottle doesn't hit Step Seven, hit Step Eleven, and walk past my door in slippers, Sei-chan."
+**Yuuki:** "A dropped bottle doesn't hit Step Seven, hit Step Eleven, and walk barefoot past my door, Sei-chan."
 
 **Yuusei:** "You half-asleep idiots mix up hallway echoes every single night," Yuusei answered already halfway back into the corridor, balancing three empty thermal tumblers under one arm. "Two nights ago I swore Kaa-chan was talking behind Room Four while she was actually rinsing rice in the back sink. Stop drinking soda past midnight and grab a toothbrush."
 

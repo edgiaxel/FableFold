@@ -159,7 +159,7 @@ Yuuri set her plastic cup down carefully on the drying mat so it wouldn't clatte
 
 She turned off the dim kitchen bulb and hurried quietly back into Room 3, pulling the wooden latch shut without letting it click loudly.
 
-Two floors up in narrow Room 13, Kurose Yuusha sat cross-legged on her unpacked quilt with her unplugged dark-red bass resting across her knees. She hadn't plugged in any amp; she only plucked the thick low E string gently with her thumb to check whether the Jakarta flight had warped the neck.
+One floor up in narrow Room 13, Kurose Yuusha sat cross-legged on her unpacked quilt with her unplugged dark-red bass resting across her knees. She hadn't plugged in any amp; she only plucked the thick low E string gently with her thumb to check whether the Jakarta flight had warped the neck.
 
 The string hummed low and warm against her ribs.
 
