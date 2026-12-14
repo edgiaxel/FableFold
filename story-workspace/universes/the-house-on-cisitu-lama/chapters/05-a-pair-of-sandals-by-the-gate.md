@@ -132,9 +132,9 @@ Instead, she picked the cool brass key off her pillow, wiped her thumb lightly a
 
 ```fablefold-document
 {
-  "title": "Phone Note: Aug 30",
+  "title": "Phone Note: Aug 31",
   "subtitle": "Langley Verica (Room 10)",
-  "date": "August 30, 2026 - 00:22",
+  "date": "August 31, 2026 - 00:22",
   "lines": [
     "1. Front shoe rack: Me-chan swore 13 pairs pointed inward; 11 pairs counted under porch light with Nana-chan + Ko-chan holding theirs.",
     "2. Foyer tile: narrow barefoot chalk print 2m inside main door pointing toward stairs.",

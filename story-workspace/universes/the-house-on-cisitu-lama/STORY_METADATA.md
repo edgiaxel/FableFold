@@ -25,7 +25,7 @@ pov_and_tense: "Third-person limited (controlled rotating POV across household m
 dialogue_style: "speaker-labeled"
 planned_chapters: 20
 chapter_count: 6
-word_count: 11421
+word_count: 11420
 publication_readiness: "draft"
 continuity_category: "AU"
 continuity_track: "standalone-au"
