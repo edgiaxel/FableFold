@@ -3,7 +3,7 @@
 ### Thursday Late Afternoon, April 8, 1993, Gravel Path & Entrance Hall Steps
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Cold Coats on the Gravel Path", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Cold Coats on the Gravel Path","effect":"none","locationId":"great-hall","activeCharacters":["yuume","caspian-flint-vane","tamsin-abbott-crane","oliver-finch","yuuri","yuunagi"]}
 ```
 
 Gray April drizzle hung over the castle lawn as Professor Sprout marched her Hufflepuff and Slytherin second-years up the gravel path from the greenhouses. Damp wool smelled strongly of wet peat and green compost.
@@ -53,7 +53,7 @@ Professor Sprout's cheerful round face looked grim and tight beneath her crooked
 ### Thursday Evening, April 8, 1993, The Great Hall
 
 ```fablefold-scene
-{"mood": "night", "label": "The High Gold Chair Stands Empty", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"The High Gold Chair Stands Empty","effect":"none","locationId":"great-hall","activeCharacters":["tamsin-abbott-crane","oliver-finch","yuusha","yuunagi","yuuri","mcgonagall"]}
 ```
 
 Dinner that night sounded like a sickroom. Hundreds of forks tapped lightly against pewter plates beneath an enchanted ceiling smeared with heavy black rain clouds.
@@ -111,7 +111,7 @@ Yuunagi didn't argue with either of them. She reached calmly for the warm copper
 ### Tuesday Afternoon, April 13, 1993, Greenhouse Three
 
 ```fablefold-scene
-{"mood": "interior", "label": "Columns Across the Glass", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Columns Across the Glass","effect":"none","locationId":"greenhouse-three","activeCharacters":["sprout","tamsin-abbott-crane","yuusha","oliver-finch","yuuri","yuunagi"]}
 ```
 
 Warm earthy mist steamed down the glass roof of Greenhouse Three on Tuesday afternoon, carrying the sharp bitter scent of damp peat moss and boiled nettle water.
@@ -224,7 +224,7 @@ Yuuri laid her cloth-bound notebook flat against an upturned clay pot while Oliv
 ### Thursday Evening, April 22, 1993, Hufflepuff Basement
 
 ```fablefold-scene
-{"mood": "interior", "label": "Rosemary for Thirteen Years", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Rosemary for Thirteen Years","effect":"glow","locationId":"hufflepuff-basement","activeCharacters":["yuusha","yuunagi","tamsin-abbott-crane","oliver-finch","yuuri","bea-holloway"]}
 ```
 
 Warm copper lantern light glowed across the low Hufflepuff cellar on Thursday evening, smelling sweetly of cinnamon butter and dried lavender. Through the grass-level round windows, pale twilight faded across the empty lawn toward Hagrid's cold, smokeless chimney.

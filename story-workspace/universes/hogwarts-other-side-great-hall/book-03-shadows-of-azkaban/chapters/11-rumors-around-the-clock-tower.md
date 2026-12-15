@@ -3,7 +3,7 @@
 ### Tuesday Afternoon, April 12, 1994, Clock Tower Courtyard & Library
 
 ```fablefold-scene
-{"mood": "day", "label": "Troll Guards and Rain-Gauge Rumors", "effect": "none"}
+{"mood":"day","atmosphere":"vignette","tension":2,"label":"Troll Guards and Rain-Gauge Rumors","effect":"none","locationId":"clock-tower-courtyard","activeCharacters":["yuuko","alistair-vance","yuurei"]}
 ```
 
 Pale April sunlight finally dried the Clock Tower Courtyard flagstones, though nobody lingered long beside the fountain. Overhead, the great brass pendulum swung behind tall arched glass, marking each second with a steady metallic thud that made third-years glance behind their shoulders.
@@ -104,7 +104,7 @@ Yuurei blotted her fresh ink dry and hooked the leather strap neatly back around
 ### Thursday Afternoon, April 14, 1994, Broom-Shed & Quidditch Edge
 
 ```fablefold-scene
-{"mood": "day", "label": "Green Thread on Split Leather", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Green Thread on Split Leather","effect":"none","locationId":"quidditch-pitch","activeCharacters":["yuumi","yuuki","rowan-fawley","yuume"]}
 ```
 
 Gray mist drifted across the Quidditch lawn on Thursday afternoon, soaking the clover around the weathered oak broom-shed. Inside, shelves smelled sharply of pine varnish, linseed oil, and wet turf.
@@ -174,7 +174,7 @@ Yuumi hid a warm smile behind her spotless cuff and passed Yuume a clean cloth.
 ### Monday Evening, April 18, 1994, Slytherin Dungeons
 
 ```fablefold-scene
-{"mood": "interior", "label": "Ink Margins Under Green Lake Water", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Ink Margins Under Green Lake Water","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["yuumi","yuume","yuuki","caspian-flint-vane","imogen-ashby"]}
 ```
 
 By Monday evening, dark Black Lake water pressed heavily against the tall leaded windows of the Slytherin common room, washing green ripples over cold slate walls.
@@ -238,7 +238,7 @@ Yuumi smiled faintly down at the pale wood grain and drew a clean, steady stroke
 ### Friday Dusk, April 22, 1994, Library Alcove & Clock Tower Gallery
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Rosemary Tea for Fourteen Years", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Rosemary Tea for Fourteen Years","effect":"glow","locationId":"clock-tower-courtyard","activeCharacters":["alistair-vance","yuunagi","yuurei","yuume","yuuki","yuumi"]}
 ```
 
 Golden dusk spilled across the arched windows of the Clock Tower gallery on Friday evening, warming pale stone pillars before curfew bells rang.

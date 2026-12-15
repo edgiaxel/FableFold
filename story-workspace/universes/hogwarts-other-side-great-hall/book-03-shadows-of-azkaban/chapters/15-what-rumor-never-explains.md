@@ -3,7 +3,7 @@
 ### Thursday Afternoon, June 9, 1994, Hogwarts Library
 
 ```fablefold-scene
-{"mood": "day", "label": "End of Exam Papers and Crystal Fog", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"End of Exam Papers and Crystal Fog","effect":"none","locationId":"great-hall","activeCharacters":["priya-patel-choudhury","yuuko","langley","alistair-vance","yuusei","yuuka"]}
 ```
 
 Warm June sun slanted through the tall library windows on Thursday afternoon, lighting dust above the oak tables without a trace of frost left on the glass.
@@ -61,7 +61,7 @@ Yuuko tapped her cedar wand lightly on the closed cover of her Divination textbo
 ### Saturday Morning, June 11, 1994, Clock Tower Courtyard
 
 ```fablefold-scene
-{"mood": "day", "label": "Missing Hippogriff and Empty Tower", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Missing Hippogriff and Empty Tower","effect":"none","locationId":"clock-tower-courtyard","activeCharacters":["yuuna","yuume","yuusei","caspian-flint-vane","yuuko","priya-patel-choudhury"]}
 ```
 
 By Saturday morning, third-year exams were officially over. Sunshine warmed the Clock Tower Courtyard as students crowded the benches without satchels or spare quills weighing down their arms.
@@ -129,7 +129,7 @@ Yuuko stared hard at the paper edges, her brow drawing tight until she pushed up
 ### Saturday Afternoon, June 11, 1994, Ravenclaw Study Lounge
 
 ```fablefold-scene
-{"mood": "interior", "label": "Arrows Colliding on Parchment", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Arrows Colliding on Parchment","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["yuuko","priya-patel-choudhury","alistair-vance","langley"]}
 ```
 
 An hour after lunch, cool shadows filled the Ravenclaw study lounge off the turret stairs while most students drifted outside into the sun.
@@ -216,7 +216,7 @@ Yuuko groaned softly and dropped her forehead lightly onto the open margin of Al
 ### Saturday Early Evening, June 11, 1994, Ravenclaw Study Lounge
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Closed Ledgers and Unanswered Doors", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Closed Ledgers and Unanswered Doors","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["alistair-vance","priya-patel-choudhury","yuurei","yuuko","langley"]}
 ```
 
 Amber evening light slanted through the west turret windows, softening the harsh ink lines across Yuuko's parchment.
@@ -276,7 +276,7 @@ Yuurei stood smoothly, resting one hand on Yuuko's shoulder while Langley pocket
 ### Sunday Afternoon, June 12, 1994, Great Hall & Castle Lawn
 
 ```fablefold-scene
-{"mood": "day", "label": "Scarlet Lightning Across Sunday Grass", "effect": "glow"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Scarlet Lightning Across Sunday Grass","effect":"glow","locationId":"great-hall","activeCharacters":["yuume","yuumi","yuuna","caspian-flint-vane","yuuko","langley"]}
 ```
 
 Sunday sunshine poured through the Great Hall's clear ceiling at lunch, warming all four long tables.

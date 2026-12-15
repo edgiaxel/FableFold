@@ -3,7 +3,7 @@
 ### Wednesday Morning, May 5, 1993, Great Hall & Slytherin Table
 
 ```fablefold-scene
-{"mood": "day", "label": "Feathers Over Morning Porridge", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Feathers Over Morning Porridge","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["caspian-flint-vane","yuumi","imogen-ashby","yuume","yuuki","yuurei"]}
 ```
 
 Bright May sunlight poured sideways through the tall Great Hall windows, yet breakfast sounded tighter and thinner than any autumn rainstorm. Half the first-years ate staring toward the empty gold chair on the high dais.
@@ -66,7 +66,7 @@ Cinder clicked her beak once over the crumbs, ruffled her dusty wing feathers, a
 ### Wednesday Afternoon, May 5, 1993, Empty Classroom Beside Courtyard Steps
 
 ```fablefold-scene
-{"mood": "interior", "label": "Votes Around an Inkwell", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Votes Around an Inkwell","effect":"none","locationId":"great-hall","activeCharacters":["yuuka","yuume","yuumi","yuurei"]}
 ```
 
 After afternoon Transfiguration, Professor Flitwick stood patiently outside an empty ground-floor classroom grading essays in the sunlit arch so Yuuka could meet her three Slytherin sisters safely for ten minutes without breaking staff escort rules.
@@ -116,7 +116,7 @@ Yuuka let out a long, quiet breath and nodded once toward the open door where Pr
 ### Thursday Afternoon, May 6, 1993, The Windy Owlery
 
 ```fablefold-scene
-{"mood": "day", "label": "Parchment Against Sea Wind", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Parchment Against Sea Wind","effect":"none","locationId":"owlery","activeCharacters":["yuume","imogen-ashby","caspian-flint-vane","yuurei"]}
 ```
 
 Cold sea-scented May wind whistled straight through the unglazed stone arches of the Owlery Thursday afternoon, stirring straw and grey feathers across the flagged floor.
@@ -172,7 +172,7 @@ Yuurei turned the small ruled page briefly toward the afternoon light. Across th
 ### Friday Night, May 14, 1993, Slytherin Dungeon Common Room
 
 ```fablefold-scene
-{"mood": "tension", "label": "Silence Before the Storm", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Silence Before the Storm","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["yuume","yuumi","caspian-flint-vane","yuurei","yuuki","imogen-ashby"]}
 ```
 
 By the second week of May, evening silence beneath the Black Lake felt thicker than stone. Six days earlier, on May eighth, Yuuri had quietly turned thirteen in Hufflepuff with warm lemon biscuits from Tamsin and a neat leather apron strap Yuume had darned cleanly between herbals.

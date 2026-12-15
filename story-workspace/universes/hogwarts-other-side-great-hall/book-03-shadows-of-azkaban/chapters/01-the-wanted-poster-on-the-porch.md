@@ -3,7 +3,7 @@
 ### Friday Morning, August 20, 1993, Alderwick Porch and Kitchen
 
 ```fablefold-scene
-{"mood": "storm", "label": "Wet Newsprint on the Porch Table", "effect": "none"}
+{"mood":"storm","atmosphere":"vignette","tension":2,"label":"Wet Newsprint on the Porch Table","effect":"none","locationId":"alderwick-house","activeCharacters":["yuusei","yuuka","langley","yuume","yuura","yuuri"]}
 ```
 
 Cold August rain drummed steadily against Alderwick House, rattling the porch glass while gray waves broke loudly over the pebble shore below. Inside the warm kitchen, Yuuka balanced her brown leather ledger beside a bowl of thyme and a scrap of waxed paper from July twenty-third, when all thirteen sisters had crowded the table to eat Yuusha's thirteenth birthday sponge baked from Tamsin Abbott-Crane's plain raspberry jam recipe.
@@ -83,7 +83,7 @@ Yuuka closed her brown ledger calmly over the screaming black-and-white face, th
 ### Tuesday Afternoon, August 24, 1993, Diagon Alley
 
 ```fablefold-scene
-{"mood": "day", "label": "Heavy Wool and Snapping Teeth", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Heavy Wool and Snapping Teeth","effect":"none","locationId":"diagon-alley","activeCharacters":["yuuna","yuume","yuumi","yuura","yuusha","yuuri"]}
 ```
 
 Four days later, heavy humid heat sat over the cobbles behind the Leaky Cauldron. Inside the dim pub corner, wizards murmured low over mugs while two stiff men in dark plum cloaks watched the courtyard arch with hands tucked near their pockets.
@@ -153,7 +153,7 @@ None of them knew the calm spine-stroking trick yet. Working fast with tough knu
 ### Tuesday Evening, August 31, 1993, Alderwick Hallway and Kitchen
 
 ```fablefold-scene
-{"mood": "interior", "label": "Thirteen Trunks Before Dawn", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Thirteen Trunks Before Dawn","effect":"none","locationId":"alderwick-house","activeCharacters":["yuusei","yuura","yuuko","yuuki","yuumi","yuurei"]}
 ```
 
 Steady rain tapped against Alderwick's attic gables on the last night of August, washing sea mist quietly down the limestone drains. Downstairs along the wood hallway, thirteen open trunks stood packed two deep from the kitchen arch to the stairs.
@@ -207,7 +207,7 @@ Langley tapped Yuuka's elbow gently with her knuckle and offered a brief crooked
 ### Wednesday Morning, September 1, 1993, King's Cross Platform Nine and Three-Quarters
 
 ```fablefold-scene
-{"mood": "storm", "label": "Rain Over the Scarlet Engine", "effect": "none"}
+{"mood":"storm","atmosphere":"vignette","tension":2,"label":"Rain Over the Scarlet Engine","effect":"none","locationId":"kings-cross","activeCharacters":["yuuna","yuuri","yuusha","yuuki","yuurei","yuume"]}
 ```
 
 Cold September rain lashed the glass roofs above King's Cross at ten thirty-five Wednesday morning, blowing chill mist straight under the brick arch onto Platform Nine and Three-Quarters.

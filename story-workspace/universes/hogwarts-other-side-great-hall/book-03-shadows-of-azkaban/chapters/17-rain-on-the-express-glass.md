@@ -3,7 +3,7 @@
 ### Friday Morning, June 17, 1994, Hogsmeade Station Platform
 
 ```fablefold-scene
-{"mood": "day", "label": "Soft Summer Rain on the Platform", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Soft Summer Rain on the Platform","effect":"none","locationId":"hogsmeade-station","activeCharacters":["yuume","yuumi","imogen-ashby","caspian-flint-vane","yuuki","priya-patel-choudhury"]}
 ```
 
 Soft summer rain specked the tall windows of the Hogwarts Express on Friday morning, washing Hogsmeade Station's slate roof in light gray mist. Unlike anxious first-year arrivals or the tense departures after second year's petrifications, nobody huddled under Yuuka's coat hem.
@@ -79,7 +79,7 @@ As the platform lights faded past wet carriage windows, Yuumi smoothed her dark 
 ### Friday Afternoon, June 17, 1994, Hogwarts Express Corridor & Compartment
 
 ```fablefold-scene
-{"mood": "interior", "label": "Rain Streaks and Summer Mailing Slips", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Rain Streaks and Summer Mailing Slips","effect":"none","locationId":"kings-cross","activeCharacters":["oliver-finch","yuuri","yuumi","cal-mercer","yuuna","yuura"]}
 ```
 
 By two o'clock, pale afternoon sun pierced high rain clouds over rolling Scottish pastures, glinting off warm droplets streaking the train's corridor glass.
@@ -155,7 +155,7 @@ Yuume hopped briskly up, dusted pastry crumbs from her cardigan, and stepped bac
 ### Friday Late Afternoon, June 17, 1994, Slytherin Express Aisle
 
 ```fablefold-scene
-{"mood": "day", "label": "Beeswax and Autumn Tryout Challenges", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Beeswax and Autumn Tryout Challenges","effect":"none","locationId":"kings-cross","activeCharacters":["rowan-fawley","yuume","yuumi","yuuki"]}
 ```
 
 Ten minutes later, Yuume edged carefully back down the rocking Slytherin aisle clutching two wrapped Pumpkin Pasties and a cold bottle of ginger beer. Rain tapped briskly against the corridor windows as northern valleys flattened into wide green fields.
@@ -211,7 +211,7 @@ Yuume dropped comfortably beside Yuusha, tossed a warm pasty into Yuuna's waitin
 ### Friday Evening, 5:00 PM, June 17, 1994, King's Cross Platform Nine and Three-Quarters
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Nobody Looks Eleven Anymore", "effect": "glow"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Nobody Looks Eleven Anymore","effect":"glow","locationId":"kings-cross","activeCharacters":["yuuna","yuura","tamsin-abbott-crane","yuusha","yuunagi","yuume"]}
 ```
 
 At five o'clock sharp, the scarlet engine rolled smoothly to a stop beneath the iron arches of Platform Nine and Three-Quarters. Warm late-afternoon sun sliced cleanly through high soot-darkened glass, turning cooling steam into pale amber mist.

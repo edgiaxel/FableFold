@@ -3,7 +3,7 @@
 ### Friday Evening, January 20, 1995, Hogwarts Library & Ravenclaw Table
 
 ```fablefold-scene
-{"mood": "interior", "label": "Warm Cider Between Arithmancy Rolls", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Warm Cider Between Arithmancy Rolls","effect":"none","locationId":"hogwarts-library","activeCharacters":["yuuka","yuuko","priya-patel-choudhury","alistair-vance","langley","yuusei"]}
 ```
 
 January sleet tapped steadily against tall library panes, blurring the black hills behind thick castle glass. At the rear oak table, Yuusei flattened a smudged revision sheet beside her brass pocket watch and counted three overdue rune translations in her head.
@@ -69,7 +69,7 @@ Yuusei glanced quickly at her brass pocket watch, tucked her flashcards firmly i
 ### Friday Morning, February 24, 1995, Middle Wooden Watchtower on the Black Lake
 
 ```fablefold-scene
-{"mood": "storm", "label": "Biting Spray Over Gray Water", "effect": "none"}
+{"mood":"tension","atmosphere":"waterline","tension":2,"label":"Biting Spray Over Gray Water","effect":"none","locationId":"black-lake-towers","activeCharacters":["nikolai-volkov","yuurei","yuume","yuuki","yuusha","bea-holloway"]}
 ```
 
 By half past nine on February twenty-fourth, raw wind tore white crests off the Black Lake, whipping freezing mist straight across three towering wooden watchtowers built out over deep water.
@@ -189,7 +189,7 @@ Around Yuurei, impatient murmurs stirred almost at once as students leaned hard 
 ### Midday, February 24, 1995, Freezing Watchtower Planks
 
 ```fablefold-scene
-{"mood": "tension", "label": "Forty Minutes Over Blank Waves", "effect": "rumble"}
+{"mood":"tension","atmosphere":"waterline","tension":2,"label":"Forty Minutes Over Blank Waves","effect":"shiver","locationId":"black-lake-towers","activeCharacters":["yuusei","langley","alistair-vance","yuurei","yuume","yuuka"]}
 ```
 
 Twenty minutes crawled past under flat gray clouds, then thirty, then thirty-five.
@@ -247,7 +247,7 @@ A sharp burst of white foam broke violently twenty yards beyond the middle watch
 ### Early Afternoon, February 24, 1995, Lake Jetty & Slytherin Passage
 
 ```fablefold-scene
-{"mood": "day", "label": "Blankets on the Jetty and Spring Whispering", "effect": "glow"}
+{"mood":"day","atmosphere":"snow","tension":0,"label":"Blankets on the Jetty and Spring Whispering","effect":"glow","locationId":"black-lake-towers","activeCharacters":["yuusha","yuurei","nikolai-volkov","yuumi","aurelia-montclair","yuuna"]}
 ```
 
 Cheers exploded out of three hundred frozen throats, shattering gray mist across the Black Lake.

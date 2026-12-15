@@ -3,7 +3,7 @@
 ### Monday Evening, August 22, 1994, Alderwick House Kitchen
 
 ```fablefold-scene
-{"mood": "day", "label": "Clover Flags and Brass Wireless Fever", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Clover Flags and Brass Wireless Fever","effect":"none","locationId":"alderwick-house","activeCharacters":["yuuna","yuura","mrs-pritchard","yuusha","yuume","yuuka"]}
 ```
 
 Warm late-August sunshine slanted gold across Alderwick's coastal cliffs, turning sea spray bright copper along the kitchen panes. Since Thursday, August eighteenth, summer heat and Quidditch World Cup excitement had kept every dormer window wide open and filled the stone kitchen with loud cheers.
@@ -57,7 +57,7 @@ Laughing and breathless, Yuuna slumped happily back beside Yuura as victory song
 ### Thursday Morning, August 25, 1994, Alderwick House Kitchen
 
 ```fablefold-scene
-{"mood": "tension", "label": "Soot and Green Fire Across the Breakfast Jam", "effect": "rumble"}
+{"mood":"tension","atmosphere":"embers","tension":2,"label":"Soot and Green Fire Across the Breakfast Jam","effect":"rumble","locationId":"alderwick-house","activeCharacters":["yuusei","yuuka","yuume","yuura","yuuko","yuuri"]}
 ```
 
 Three mornings later, thick gray sea fog clamped down across Dorset's pebble cliffs before seven o'clock. Distant thunder grumbled heavily across the channel, rattling loose dust off the kitchen beams while cold rain tapped against the glass.
@@ -135,7 +135,7 @@ Yuuka rested her fingers calmly on the soot-stained margin beside Mrs Pritchard'
 ### Sunday Morning, August 28, 1994, Diagon Alley Bookshop Edge
 
 ```fablefold-scene
-{"mood": "storm", "label": "Half-Latched Shutters in London", "effect": "none"}
+{"mood":"storm","atmosphere":"vignette","tension":2,"label":"Half-Latched Shutters in London","effect":"none","locationId":"diagon-alley","activeCharacters":["yuume","yuuna","yuumi","yuusei","yuuka","yuuki"]}
 ```
 
 Three days later, low gray clouds pressed over London chimneys as all thirteen sisters stepped briskly through the Leaky Cauldron wall onto Diagon Alley's cobbles.
@@ -179,7 +179,7 @@ Yuuna pushed off the cold brick corner, checked once that Yuura and Yuusha walke
 ### Sunday Late Afternoon, August 28, 1994, Coastal Cliff Path & Alderwick Kitchen
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Thirteen Envelopes and One Strange Line", "effect": "glow"}
+{"mood":"mystery","atmosphere":"sunlight","tension":1,"label":"Thirteen Envelopes and One Strange Line","effect":"glow","locationId":"alderwick-house","activeCharacters":["yuura","yuuri","yuusha","yuume","yuuka","yuumi"]}
 ```
 
 By five o'clock, brisk salt wind blew the gray storm front clean off Dorset's coast, pouring warm gold sunset across the English Channel. Below the narrow coastal cliff path, white surf crashed evenly against dark pebbles while gulls wheeled high above wild sea thrift.

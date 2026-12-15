@@ -3,7 +3,7 @@
 ### Thursday Afternoon, December 10, 1992, Entrance Hall and Ravenclaw Tower
 
 ```fablefold-scene
-{"mood": "interior", "label": "Notice in the Entrance Hall", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Notice in the Entrance Hall","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["yuusei","yuuka","langley","priya-patel-choudhury","yuuko","yuuki"]}
 ```
 
 Gray sleet ticked against the Entrance Hall doors on Thursday afternoon. After a month of walking in pairs since Colin's attack, second-years usually hurried past walls, yet at four o'clock a dense crowd clustered eagerly around a turquoise parchment beside the House hourglasses.
@@ -61,7 +61,7 @@ By Saturday night, white chalk marks and rumors of a golden stage kept the castl
 ### Monday Afternoon, December 14, 1992, The Great Hall Duelling Runway
 
 ```fablefold-scene
-{"mood": "tension", "label": "The Golden Runway", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"The Golden Runway","effect":"none","locationId":"great-hall","activeCharacters":["cal-mercer","yuuna","yuumi","yuume","justin-finch-fletchley","lockhart"]}
 ```
 
 Early winter darkness pressed deep blue against the high ceiling by half past four on Monday, leaving floating candles bright over an empty stone floor.
@@ -180,7 +180,7 @@ Snape swept sharply down from the high boards and plucked Harry Potter cleanly t
 ### Late Afternoon, December 14, 1992, Edge of the Golden Stage
 
 ```fablefold-scene
-{"mood": "tension", "label": "Black Scales on Gold Boards", "effect": "flash"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Black Scales on Gold Boards","effect":"flash","locationId":"great-hall","activeCharacters":["lockhart","draco-malfoy","yuume","yuuna","harry-potter","caspian-flint-vane"]}
 ```
 
 Up on the raised stage, Harry and Draco faced each other across ten feet of polished wood while three hundred students pressed tight against the chalk line below.
@@ -262,7 +262,7 @@ Snape stayed dead still over the ash pile, watching Harry through dark hair with
 ### Monday Evening, December 14, 1992, The Great Hall Dinner
 
 ```fablefold-scene
-{"mood": "night", "label": "Fear Across the Dinner Tables", "effect": "none"}
+{"mood":"night","atmosphere":"snow","tension":0,"label":"Fear Across the Dinner Tables","effect":"none","locationId":"great-hall","activeCharacters":["justin-finch-fletchley","yuuka","yuuri","yuusei","oliver-finch","tamsin-abbott-crane"]}
 ```
 
 An hour later, the golden stage was gone and four oak tables steamed with winter stew under floating candles, yet half the plates went untouched.

@@ -3,7 +3,7 @@
 ### Monday Morning, September 2, Moving Staircases and Transfiguration
 
 ```fablefold-scene
-{"mood": "dawn", "label": "September 2, 1991: Shifting Stairs", "effect": "none"}
+{"mood":"dawn","atmosphere":"sunlight","tension":0,"label":"September 2, 1991: Shifting Stairs","effect":"none","locationId":"great-hall","activeCharacters":["yuusei","yuuko","yuuka","langley","priya-patel-choudhury","yuusha"]}
 ```
 
 Gray dawn mist pressed against Ravenclaw's arched windows when Yuusei snapped her leather satchel shut at twenty past seven. Her quill case clattered across the floorboards, waking Yuuko with a loud groan from the next four-poster.
@@ -77,7 +77,7 @@ McGonagall wasted zero seconds on speeches. She warned the room that Transfigura
 ### Tuesday Afternoon, Ravenclaw Tower Doorway
 
 ```fablefold-scene
-{"mood": "day", "label": "Tuesday Afternoon: The Bronze Eagle", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Tuesday Afternoon: The Bronze Eagle","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["yuuko","alistair-vance","langley","priya-patel-choudhury"]}
 ```
 
 By Tuesday afternoon, Langley's boots ached from three hours of climbing the wrong flights after Professor Binns's monotone History of Magic lecture. She walked up the steep tower stairs behind Yuuko, Priya, and a tall boy with neat dark hair named Alistair Vance.
@@ -125,7 +125,7 @@ Langley stepped smoothly past the threshold toward the airy blue common room, wh
 ### Wednesday Evening, The Slytherin Dungeons
 
 ```fablefold-scene
-{"mood": "interior", "label": "Wednesday Evening: Green Light Under the Lake", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Wednesday Evening: Green Light Under the Lake","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["caspian-flint-vane","yuuki","yuumi","yuume","yuurei"]}
 ```
 
 Far below the sunlit towers, green light from the Black Lake drifted lazily across tall leaded glass inside the Slytherin common room. Shadows of passing kelp swayed over cold flagstones and dark wood armchairs.
@@ -177,7 +177,7 @@ Yuume lowered her wand and folded her hands tight over her knee, glancing quietl
 ### Friday Morning and Evening, Potions Dungeon and Great Hall
 
 ```fablefold-scene
-{"mood": "tension", "label": "Friday Morning: Pickled Shelves and Cold Voices", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Friday Morning: Pickled Shelves and Cold Voices","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["yuume","yuumi","snape","caspian-flint-vane","yuuki","yuuna"]}
 ```
 
 Friday morning felt cold enough in the Potions dungeon to raise goosebumps straight through heavy wool sleeves. Pickled roots and pale creatures floated in tall glass jars along damp stone walls.
@@ -235,6 +235,10 @@ Thick sour smoke drove everyone onto their benches while Snape barked furiously 
 ---
 
 ### Friday Evening, Edge of the Great Hall
+
+```fablefold-scene
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Friday Evening, Edge of the Great Hall","effect":"none","locationId":"great-hall","activeCharacters":["yuuna","yuumi","yuume","yuuki","yuusei","yuura"]}
+```
 
 By Friday evening, torchlight felt twice as warm inside the Great Hall. Before older students filled the center aisles, all thirteen girls crowded together around the wooden gap between Hufflepuff and Ravenclaw benches, leaning across corners to compare bruised heels and messy notebooks.
 

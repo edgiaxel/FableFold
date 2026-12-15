@@ -3,7 +3,7 @@
 ### Thursday Afternoon, Castle Lawn Flying Grounds
 
 ```fablefold-scene
-{"mood": "day", "label": "Thursday, September 19, 1991", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Thursday, September 19, 1991","effect":"none","locationId":"quidditch-pitch","activeCharacters":["cal-mercer","yuuna","maeve-osullivan","harry-potter","yuuki","imogen-ashby"]}
 ```
 
 Cold wind swept off the Black Lake and carried the smell of damp clover across the wide castle lawn. Ahead of the Gryffindor line, twenty old school broomsticks lay in two neat facing rows, twigs frayed at the tails like dry grass.
@@ -93,7 +93,7 @@ She yanked Cal backward by his robes while Neville swerved wildly above the flag
 ### Late Afternoon, Edge of the Lawn
 
 ```fablefold-scene
-{"mood": "tension", "label": "The Glass Remembrall", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"The Glass Remembrall","effect":"none","locationId":"great-hall","activeCharacters":["yuume","harry-potter","yuuna","mcgonagall","cal-mercer"]}
 ```
 
 Yuume stood locked behind her broomstick, cold sweat dampening both palms. She had kicked barely two inches off the grass before slamming her heels straight back down.
@@ -221,7 +221,7 @@ Yuume's stomach sank straight into her boots. Five points lost in week two, and 
 ### Dusk, Outside the Hospital Wing
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Outside the Hospital Wing", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Outside the Hospital Wing","effect":"none","locationId":"great-hall","activeCharacters":["yuuri","yuume","yuuna","tamsin-abbott-crane","cal-mercer"]}
 ```
 
 Madam Hooch sent Yuuna and Cal up to the Hospital Wing with Neville's dropped bookbag and scarf. Yuume stalked three steps behind them, refusing to go down to the dungeons until the yelling stopped ringing in her ears.
@@ -269,7 +269,7 @@ Madam Pomfrey stepped quietly out in a crisp white apron, taking Neville's satch
 ### Night, Great Hall & Slytherin Dormitory
 
 ```fablefold-scene
-{"mood": "night", "label": "Rumors at Supper", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"Rumors at Supper","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["maeve-osullivan","cal-mercer","yuuna","imogen-ashby","yuumi","yuurei"]}
 ```
 
 By half past six, the Great Hall hummed louder than a stirred hive under drifting candlelight and clear evening glass.

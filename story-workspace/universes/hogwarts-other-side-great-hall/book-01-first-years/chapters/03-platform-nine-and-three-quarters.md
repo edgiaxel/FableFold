@@ -1,7 +1,7 @@
 # Chapter 3: Platform Nine and Three-Quarters
 
 ```fablefold-scene
-{"mood": "day", "label": "Rain Mist and Trolley Wheels at King's Cross", "effect": "none"}
+{"mood":"day","atmosphere":"vignette","tension":2,"label":"Rain Mist and Trolley Wheels at King's Cross","effect":"none","locationId":"kings-cross","activeCharacters":["yuume","yuura","yuuka","yuuri","yuuna","yuuki"]}
 ```
 
 ### Morning, September 1, 1991, King's Cross Station
@@ -43,7 +43,7 @@ Within six minutes, all thirteen stood lined near the middle doors, breathless a
 ---
 
 ```fablefold-scene
-{"mood": "interior", "label": "Scarlet Train Rolling North", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Scarlet Train Rolling North","effect":"none","locationId":"kings-cross","activeCharacters":["cal-mercer","yuuna","maeve-osullivan","yuura","yuusha","langley"]}
 ```
 
 ### Late Morning, Hogwarts Express Compartments
@@ -164,7 +164,7 @@ By late afternoon, hills darkened from soft green into rough purple heather unde
 ---
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Lanterns Along the Black Lake", "effect": "glow"}
+{"mood":"sunset","atmosphere":"waterline","tension":0,"label":"Lanterns Along the Black Lake","effect":"glow","locationId":"hogsmeade-station","activeCharacters":["hagrid","yuuri","yuuna","yuura","langley","yuuka"]}
 ```
 
 ### Dusk, Hogsmeade Station and the Black Lake
@@ -224,7 +224,7 @@ Hagrid called out loudly to duck heads as the lead boats glided beneath a thick 
 ---
 
 ```fablefold-scene
-{"mood": "night", "label": "Waiting Before the Oak Doors", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"Waiting Before the Oak Doors","effect":"none","locationId":"alderwick-house","activeCharacters":["mcgonagall","yuura","yuume","yuuri","yuuka","yuusei"]}
 ```
 
 ### Night, Hogwarts Castle Entrance Hall

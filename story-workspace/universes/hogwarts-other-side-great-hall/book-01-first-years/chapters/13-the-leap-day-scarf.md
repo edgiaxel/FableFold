@@ -3,7 +3,7 @@
 ### Saturday Morning, Outside the Potions Classroom
 
 ```fablefold-scene
-{"mood": "interior", "label": "Saturday, February 29, 1992", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Saturday, February 29, 1992","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["yuuna","yuume","yuusha","langley","yuuka","yuumi"]}
 ```
 
 Cold dungeon sweat beaded outside Professor Snape's classroom, carrying the sour bite of pickled roots. Yuume nudged the storage door shut with one hip, hugging a scrubbed pewter cauldron and brass scales.
@@ -73,7 +73,7 @@ Yuume pulled out a warm honey pastry, shoved half into her mouth to stop crying 
 ### Saturday Afternoon, Slytherin Common Room
 
 ```fablefold-scene
-{"mood": "interior", "label": "Slytherin Common Room", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Slytherin Common Room","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["yuume","caspian-flint-vane","yuurei","yuuki"]}
 ```
 
 By three o'clock, green lake shadow drifted across the tall dungeon glass while a low fire dried damp wool cloaks.
@@ -143,7 +143,7 @@ Yuume tucked the emerald-and-silver scarf edge firmly inside her jumper, feeling
 ### Early March Afternoon, The Castle Owlery
 
 ```fablefold-scene
-{"mood": "day", "label": "March Wind in the Owlery", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"March Wind in the Owlery","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["yuume","yuurei"]}
 ```
 
 Three days later, March wind rattled the open Owlery arches, swirling straw dust across the circular floor. Yuume balanced on a wooden crate holding cold bacon strips while Cinder hopped down from the high beam with sharp yellow eyes.
@@ -201,7 +201,7 @@ Cinder gave one sharp hoarse screech, launched cleanly off the stone sill into t
 ### Thursday, March 12, 1992, Grounds Behind the Greenhouses
 
 ```fablefold-scene
-{"mood": "day", "label": "Thursday, March 12, 1992", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Thursday, March 12, 1992","effect":"none","locationId":"greenhouses","activeCharacters":["yuuna","cal-mercer","maeve-osullivan","yuura","yuume"]}
 ```
 
 On Thursday afternoon, March twelfth, warm thaw melted the snow off the turf behind Greenhouse Three, leaving shiny black mud between clover patches. Yuuna stood ankle-deep in wet grass with rolled sleeves, spinning her cherry wand between muddy knuckles.

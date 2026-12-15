@@ -3,7 +3,7 @@
 ### Saturday Morning, November 6, 1993, Quidditch Stadium Stands
 
 ```fablefold-scene
-{"mood": "storm", "label": "Umbrellas Torn in the November Gale", "effect": "none"}
+{"mood":"storm","atmosphere":"thunderstorm","tension":3,"label":"Umbrellas Torn in the November Gale","effect":"rumble","locationId":"quidditch-pitch","activeCharacters":["yuuri","yuunagi","tamsin-abbott-crane","oliver-finch","yuusha","bea-holloway"]}
 ```
 
 Black storm clouds pressed low over the Hogwarts Quidditch pitch on Saturday morning, driving cold needles of rain sideways across wooden stands. Yellow Hufflepuff banners snapped like wet sails from their iron poles while umbrellas flipped inside-out down every row.
@@ -67,7 +67,7 @@ Yuuri pressed closer into Yuunagi's dry wool shoulder while rain drummed steadil
 ### Late Morning, November 6, 1993, Ravenclaw Bleachers & Upper Pitch Air
 
 ```fablefold-scene
-{"mood": "storm", "label": "Climbing Into Black Thunderclouds", "effect": "flash"}
+{"mood":"storm","atmosphere":"thunderstorm","tension":3,"label":"Climbing Into Black Thunderclouds","effect":"thunder","locationId":"quidditch-pitch","activeCharacters":["priya-patel-choudhury","yuuka","yuusei","cal-mercer","yuuna"]}
 ```
 
 By eleven o'clock, daylight vanished completely behind bruised purple storm clouds rolling down from the mountains. Jagged white lightning cracked twice above the northern goal hoops, followed two heartbeats later by thunder that rattled wooden benches straight under Yuusei's soaked boots.
@@ -117,7 +117,7 @@ Trembling hard from chilled collarbones to numb boot heels, she braced both stif
 ### Noon, November 6, 1993, Hufflepuff Stands & Whomping Willow Fence
 
 ```fablefold-scene
-{"mood": "tension", "label": "Arresto Momentum Above the Turf", "effect": "rumble"}
+{"mood":"storm","atmosphere":"thunderstorm","tension":3,"label":"Arresto Momentum Above the Turf","effect":"rumble","locationId":"hufflepuff-basement","activeCharacters":["yuunagi","tamsin-abbott-crane","oliver-finch","yuusha","yuuna","dumbledore"]}
 ```
 
 Ice glaze snapped cleanly across Hufflepuff's steep aisle boards, turning wet pine planks into treacherous skating ramps. Two crying second-years slipped toward the narrow stairwell gap before Yuunagi moved.
@@ -224,7 +224,7 @@ As teachers sent bright sparks upward to drive the black shapes away from the st
 ### Late Afternoon, November 6, 1993, Pitch Steps & Hospital Wing Entrance
 
 ```fablefold-scene
-{"mood": "interior", "label": "Cedric's Offer and Winter Storms Closing In", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Cedric's Offer and Winter Storms Closing In","effect":"none","locationId":"quidditch-pitch","activeCharacters":["cedric-diggory","yuusha","yuuri","yuusei","yuuna","cal-mercer"]}
 ```
 
 Down along the muddy stone exit steps beside the changing rooms, freezing rain thinned into dreary grey drizzle while soaked teams trudged heavily off the churned field.

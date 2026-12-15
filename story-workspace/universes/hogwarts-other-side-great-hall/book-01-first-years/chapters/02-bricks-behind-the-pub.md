@@ -1,7 +1,7 @@
 # Chapter 2: Bricks Behind the Pub
 
 ```fablefold-scene
-{"mood": "day", "label": "Behind the Leaky Cauldron Wall", "effect": "glow"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Behind the Leaky Cauldron Wall","effect":"glow","locationId":"diagon-alley","activeCharacters":["yuura","yuumi","yuusha","yuume","yuuna","yuuka"]}
 ```
 
 ### Morning, August 10, 1991, Leaky Cauldron Courtyard
@@ -70,7 +70,7 @@ Yuuki gripped the cold iron rim with one hand, rested her forehead neatly on her
 ---
 
 ```fablefold-scene
-{"mood": "day", "label": "Cloth, Pewter, and Second-Hand Bargains", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Cloth, Pewter, and Second-Hand Bargains","effect":"none","locationId":"diagon-alley","activeCharacters":["yuumi","yuuna","yuume","yuuko","yuunagi"]}
 ```
 
 ### Noon, Madam Malkin's and Alley Stalls
@@ -120,7 +120,7 @@ Yuunagi picked through a cedar tray of dragonhide work gloves, testing each stif
 ---
 
 ```fablefold-scene
-{"mood": "interior", "label": "Dust and Boxes at Ollivanders", "effect": "flash"}
+{"mood":"mystery","atmosphere":"sparkles","tension":0,"label":"Dust and Boxes at Ollivanders","effect":"flash","locationId":"diagon-alley","activeCharacters":["yuumi","yuusha","yuuna","yuuka","yuura","yuuki"]}
 ```
 
 ### Early Afternoon, Ollivanders Wand Shop
@@ -218,7 +218,7 @@ The moment her fingers closed round the smooth pale grip, warm air smelling fain
 ---
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Feathers and Coins at Eeylops", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Feathers and Coins at Eeylops","effect":"none","locationId":"diagon-alley","activeCharacters":["yuume","yuusha","yuuka","yuuna","langley","yuunagi"]}
 ```
 
 ### Late Afternoon, Eeylops Owl Emporium

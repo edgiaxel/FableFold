@@ -3,7 +3,7 @@
 ### Tuesday Morning, June 27, 1995, Castle Front Steps
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Blue Silk and Cold Hands on the Steps", "effect": "none"}
+{"mood":"melancholy","atmosphere":"fog","tension":1,"label":"Blue Silk and Cold Hands on the Steps","effect":"none","locationId":"great-hall","activeCharacters":["yuuki","yuumi","yuurei","aurelia-montclair","yuume"]}
 ```
 
 Tuesday morning arrived beneath heavy gray mist that clung silently to wet castle grass and cold stone balustrades.
@@ -65,7 +65,7 @@ Aurelia squeezed Yuumi's cold fingers one last time, turned crisply down the dam
 ### Tuesday Morning, June 27, 1995, Black Lake Pier & Courtyard
 
 ```fablefold-scene
-{"mood": "day", "label": "Fur Cloaks, Pine Runes, and Mist Over Water", "effect": "none"}
+{"mood":"melancholy","atmosphere":"fog","tension":1,"label":"Fur Cloaks, Pine Runes, and Mist Over Water","effect":"none","locationId":"black-lake-towers","activeCharacters":["yuurei","nikolai-volkov","cal-mercer","yuuna","yuura","maeve-osullivan"]}
 ```
 
 Behind Beauxbatons' tall wheels, heavy iron-bound Durmstrang trunk carts clattered steadily downhill toward the misty Black Lake pier.
@@ -133,7 +133,7 @@ High above the misty pine ridge, twelve white winged horses beat heavy wings aga
 ### Tuesday Noon, June 27, 1995, Gryffindor Tower & Courtyard Stone
 
 ```fablefold-scene
-{"mood": "tension", "label": "Fresh Ink Erasing Yesterday", "effect": "flash"}
+{"mood":"melancholy","atmosphere":"fog","tension":1,"label":"Fresh Ink Erasing Yesterday","effect":"flash","locationId":"paved-courtyard","activeCharacters":["cal-mercer","maeve-osullivan","yuura","yuuna","mcgonagall","yuuka"]}
 ```
 
 Before noon bells rang across the towers, wet gray school and post owls swept silently over damp slates, dropping rolled newspapers straight through Gryffindor's high arched window slits and onto courtyard breakfast trays.
@@ -210,7 +210,7 @@ Slowly, Yuuna forced her tight fingers open, letting the ruined gray paper drop 
 ### Tuesday Afternoon, June 27, 1995, Paved Courtyard & Ravenclaw Bench
 
 ```fablefold-scene
-{"mood": "interior", "label": "Trunks Along Quiet Corridors", "effect": "none"}
+{"mood":"melancholy","atmosphere":"fog","tension":1,"label":"Trunks Along Quiet Corridors","effect":"none","locationId":"paved-courtyard","activeCharacters":["yuuko","langley","alistair-vance","yuume","yuuna","oliver-finch"]}
 ```
 
 By three in the afternoon, pale washed sunlight leaned coldly across the wet paved courtyard while half the school hauled wooden trunks down to the main landing.

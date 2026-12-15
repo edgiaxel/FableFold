@@ -3,7 +3,7 @@
 ### Friday Afternoon, December 25, 1992, Great Hall & Slytherin Dungeons
 
 ```fablefold-scene
-{"mood": "day", "label": "A Quiet Castle Christmas", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":0,"label":"A Quiet Castle Christmas","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["yuuri","yuume","yuuka","yuumi","yuuki","yuurei"]}
 ```
 
 Twelve frosted fir trees towered along the Great Hall walls on Christmas afternoon, yet barely twenty-five students remained beneath the floating candles to eat roast turkey. Every clink of silverware echoed sharply across the empty tables.
@@ -57,7 +57,7 @@ Imogen pressed her mouth into a thin line. Just then, Draco Malfoy strode down t
 ### Late Christmas Night, December 25, 1992, Slytherin Common Room
 
 ```fablefold-scene
-{"mood": "night", "label": "Strange Visitors Before Midnight", "effect": "rumble"}
+{"mood":"night","atmosphere":"snow","tension":0,"label":"Strange Visitors Before Midnight","effect":"rumble","locationId":"slytherin-dungeons","activeCharacters":["yuumi","yuurei","draco-malfoy","yuuki"]}
 ```
 
 By half past eleven on Christmas night, emerald hearth logs burned down to dull green coals. Most students had climbed upstairs early, leaving only silent stone arches and the slow lap of lake water against high leaded glass.
@@ -135,7 +135,7 @@ Yuumi stopped scowling mid-breath, staring straight at the open doorway while gr
 ### Saturday Morning, December 26, 1992, Slytherin Study Corner
 
 ```fablefold-scene
-{"mood": "interior", "label": "Manners and Ledger Entries", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Manners and Ledger Entries","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["yuumi","yuume","yuuki","imogen-ashby","yuurei"]}
 ```
 
 Boxing Day sleet pattered softly against the dark Black Lake overhead. Down in the quiet Slytherin lounge, Yuumi stood straightening a crumpled green silk cushion with crisp, annoyed flicks of her hand.
@@ -230,7 +230,7 @@ Yuurei opened her slim black pocket ledger flat beside her saucer. In tiny, neat
 ### Monday Evening, December 28, 1992, Outside the Hospital Wing
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Shortbread Outside White Curtains", "effect": "glow"}
+{"mood":"sunset","atmosphere":"snow","tension":0,"label":"Shortbread Outside White Curtains","effect":"glow","locationId":"hospital-wing","activeCharacters":["yuuka","yuuri","pomfrey"]}
 ```
 
 Three days after Christmas, pale orange dusk washed through the tall third-floor windows while icy gusts rattled the castle slates overhead.

@@ -3,7 +3,7 @@
 ### Night, May 31, 1993, The Great Hall
 
 ```fablefold-scene
-{"mood": "night", "label": "The Great Doors Swing Wide", "effect": "glow"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"The Great Doors Swing Wide","effect":"glow","locationId":"great-hall","activeCharacters":["cal-mercer","yuuna","yuura","yuusha","yuuri","yuunagi"]}
 ```
 
 Warm golden candlelight spilled across all four oak tables in the Great Hall on Monday night, chasing away the last chill of May's long lockdown.
@@ -91,7 +91,7 @@ Hagrid stood beaming awkwardly down the center aisle, red-faced and blowing his 
 ### Tuesday Morning, June 1, 1993, Entrance Hall & Great Hall
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Lockhart Gone and Thirteen for Yuura", "effect": "glow"}
+{"mood":"dawn","atmosphere":"sunlight","tension":0,"label":"Lockhart Gone and Thirteen for Yuura","effect":"glow","locationId":"great-hall","activeCharacters":["cal-mercer","yuuna","maeve-osullivan","yuuko","priya-patel-choudhury","langley"]}
 ```
 
 Bright Tuesday sunlight poured cleanly through the open oak doors of the Entrance Hall by eight o'clock, smelling of warm cut grass and fresh buttered toast.
@@ -176,7 +176,7 @@ Laughter carried straight through the open oak doors into the bright hall. Sitti
 ### Early Afternoon, June 1, 1993, Sunny Castle Lawns
 
 ```fablefold-scene
-{"mood": "day", "label": "Warm Grass and Birthday Icing", "effect": "none"}
+{"mood":"day","atmosphere":"sparkles","tension":0,"label":"Warm Grass and Birthday Icing","effect":"none","locationId":"great-hall","activeCharacters":["tamsin-abbott-crane","yuura","yuuna","yuusha","bea-holloway","oliver-finch"]}
 ```
 
 By two o'clock, hardly anyone stayed indoors. Sunlight poured warm across the sloping castle lawns down to the Black Lake, turning the turf bright clover green.

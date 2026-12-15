@@ -3,7 +3,7 @@
 ### Halloween Morning, Charms Classroom
 
 ```fablefold-scene
-{"mood": "day", "label": "Thursday, October 31, 1991", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Thursday, October 31, 1991","effect":"none","locationId":"great-hall","activeCharacters":["yuuri","yuuna","maeve-osullivan","harry-potter","tamsin-abbott-crane"]}
 ```
 
 Crisp October sunlight slanted through the tall Charms windows, catching dust motes above crowded wooden tiers that smelled faintly of roasted pumpkin from breakfast. Hufflepuffs and Gryffindors sat side by side with clean white feathers waiting on every oak desk.
@@ -81,7 +81,7 @@ Yuuri flushed pale pink behind her yellow sleeve, holding her breath lightly whi
 ### Halloween Evening, Great Hall Feast
 
 ```fablefold-scene
-{"mood": "sunset", "label": "The Halloween Feast", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"The Halloween Feast","effect":"none","locationId":"great-hall","activeCharacters":["yuuna","maeve-osullivan","cal-mercer","yuura","yuusha","bea-holloway"]}
 ```
 
 By half past six, the Great Hall glowed deep amber beneath hundreds of giant carved jack-o'-lanterns floating beneath a purple storm ceiling. Live bats dipped silently among high stone rafters while platters of roast beef, baked potatoes, and treacle tarts steamed along four long tables.
@@ -133,7 +133,7 @@ Near the side doorway, Yuuna caught one brief glimpse of Professor Snape's black
 ### Halloween Night, Hufflepuff Basement
 
 ```fablefold-scene
-{"mood": "tension", "label": "Lockdown Below the Kitchens", "effect": "rumble"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Lockdown Below the Kitchens","effect":"rumble","locationId":"hufflepuff-basement","activeCharacters":["tamsin-abbott-crane","yuuri","yuunagi","yuusha"]}
 ```
 
 Boots drummed rapidly down the broad stone stairs toward the kitchens as Hufflepuff prefects waved yellow-trimmed cloaks to keep the rushing line pressed tight against the wall.
@@ -228,7 +228,7 @@ Yuuri nodded tightly against Yuunagi's wool sleeve, wrapping cold fingers round 
 ### Halloween Night, Gryffindor Stairwell
 
 ```fablefold-scene
-{"mood": "tension", "label": "Stairs to Gryffindor Tower", "effect": "flash"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Stairs to Gryffindor Tower","effect":"flash","locationId":"gryffindor-tower","activeCharacters":["cal-mercer","maeve-osullivan","yuuna","yuura"]}
 ```
 
 Up the shifting Grand Staircase, scarlet-trimmed robes surged rapidly toward the seventh floor while Percy Weasley shouted orders over clattering heels.
@@ -278,7 +278,7 @@ Yuuna stopped pacing by the hearthstones, staring darkly into the bright red emb
 ### Early November Morning, Great Hall & Grounds
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Early November Frost", "effect": "none"}
+{"mood":"dawn","atmosphere":"snow","tension":0,"label":"Early November Frost","effect":"none","locationId":"great-hall","activeCharacters":["yuume","yuuki","yuumi","yuurei","yuuna","yuura"]}
 ```
 
 By breakfast next morning, wild rumors bounced from wall to wall: a twelve-foot mountain troll had smashed the girls' bathroom on the first floor, Hermione lost five points for supposedly going looking for it, and Harry and Ron won five points each for sheer dumb luck knocking it out cold.

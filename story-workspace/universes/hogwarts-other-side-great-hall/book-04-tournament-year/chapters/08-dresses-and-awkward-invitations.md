@@ -3,7 +3,7 @@
 ### Monday Morning, December 12, 1994, Snow Path Outside Greenhouse Three
 
 ```fablefold-scene
-{"mood": "day", "label": "Steady Pencils in Fresh Snow", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":0,"label":"Steady Pencils in Fresh Snow","effect":"none","locationId":"greenhouses","activeCharacters":["yuusha","bea-holloway","yuunagi","oliver-finch","yuuri"]}
 ```
 
 Fresh snow covered the curved gravel path outside Greenhouse Three by nine o'clock Monday morning, bright under pale winter sun. Warm rosemary and damp potting soil drifted from the open timber door as Yuuri stepped outside pulling her yellow wool scarf higher.
@@ -79,7 +79,7 @@ Yuuri peeked gently over her wool sleeve toward the sunlit snow, folding Oliver'
 ### Thursday Evening, December 15, 1994, Ravenclaw Study Landing & Courtyard Arch
 
 ```fablefold-scene
-{"mood": "interior", "label": "Quiet Tea Offers and Torn Maroon Lace", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Quiet Tea Offers and Torn Maroon Lace","effect":"none","locationId":"paved-courtyard","activeCharacters":["yuumi","yuuka","gideon-rook","ron-weasley","harry-potter"]}
 ```
 
 By Thursday evening, cold wind rattled the high stained-glass panes along the Ravenclaw study landing while amber wall torches flickered across oak desks.
@@ -149,7 +149,7 @@ Yuuka winced gently and tugged Yuumi softly backward into shadow before either b
 ### Sunday Afternoon, December 18, 1994, Slytherin Dungeons
 
 ```fablefold-scene
-{"mood": "interior", "label": "Forest Wool, Hobnailed Leather, and Silver Shoes", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Forest Wool, Hobnailed Leather, and Silver Shoes","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["rowan-fawley","yuume","yuumi"]}
 ```
 
 Green lake light rippled silently across the carved stone beams of the Slytherin common room Sunday afternoon while thick snow drifted high above the castle.
@@ -231,7 +231,7 @@ Yuumi gave one crisp nod, smoothed the linen wrap neatly beside the latch, and w
 ### Saturday Afternoon, December 24, 1994, Dormitory Mirrors & Great Hall Doors
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Pins, Silk Piping, and Thickening Snow", "effect": "none"}
+{"mood":"sunset","atmosphere":"snow","tension":0,"label":"Pins, Silk Piping, and Thickening Snow","effect":"none","locationId":"great-hall","activeCharacters":["aurelia-montclair","yuumi","yuunagi","yuuri","yuusha","yuuki"]}
 ```
 
 On Saturday afternoon, Christmas Eve excitement hummed down every staircase as pale winter light faded outside castle panes.

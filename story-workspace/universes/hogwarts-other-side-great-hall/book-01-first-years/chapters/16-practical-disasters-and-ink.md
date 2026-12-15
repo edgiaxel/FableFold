@@ -1,7 +1,7 @@
 # Chapter 16: Practical Disasters and Ink
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Exam Week Begins Under May Sun", "effect": "none"}
+{"mood":"dawn","atmosphere":"sunlight","tension":0,"label":"Exam Week Begins Under May Sun","effect":"none","locationId":"great-hall","activeCharacters":["priya-patel-choudhury","yuusei","langley","yuuko","alistair-vance","yuuka"]}
 ```
 
 ### Monday Morning, May 25, 1992, Ravenclaw Tower and Courtyard
@@ -69,7 +69,7 @@ Yuuna leaned against the wall beside Cal Mercer and Maeve O'Sullivan, tossing a 
 ---
 
 ```fablefold-scene
-{"mood": "interior", "label": "Silver Needles Under Sharp Eyes", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Silver Needles Under Sharp Eyes","effect":"none","locationId":"great-hall","activeCharacters":["yuuka","mcgonagall","imogen-ashby","yuurei","yuume","yuuna"]}
 ```
 
 ### Monday Afternoon, May 25, 1992, Transfiguration Classroom
@@ -125,7 +125,7 @@ In Gryffindor's afternoon round, Yuuna produced a jagged silver hairpin that cur
 ---
 
 ```fablefold-scene
-{"mood": "day", "label": "Four Counts in Charms and Smoke in the Dungeons", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Four Counts in Charms and Smoke in the Dungeons","effect":"none","locationId":"great-hall","activeCharacters":["yuuko","alistair-vance","yuuri","tamsin-abbott-crane"]}
 ```
 
 ### Wednesday Afternoon, May 27, 1992, Charms Classroom
@@ -173,6 +173,10 @@ Professor Flitwick clapped both tiny hands in delight.
 ---
 
 ### Friday Afternoon, May 29, 1992, Potions Dungeon
+
+```fablefold-scene
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Friday Afternoon, May 29, 1992, Potions Dungeon","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["cal-mercer","yuuna","maeve-osullivan","snape","caspian-flint-vane","yuuki"]}
+```
 
 Cold dampness crept through shoe soles as Gryffindors and Slytherins brewed Forgetfulness Potion against the clock. Yuuna stood scowling beside Cal Mercer, stirring sluggish grey broth clockwise.
 
@@ -222,6 +226,10 @@ Snape swept back toward the front lectern while Caspian grinned into his ladle.
 
 ### Wednesday Afternoon, June 3, 1992, Defense Against the Dark Arts
 
+```fablefold-scene
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Wednesday Afternoon, June 3, 1992, Defense Against the Dark Arts","effect":"none","locationId":"great-hall","activeCharacters":["yuusha","yuura","quirrell","yuuna","cal-mercer","yuume"]}
+```
+
 By Wednesday afternoon, only practical Defense stood between first-years and summer. Even the garlic hanging from Professor Quirrell's rafters couldn't dampen Yuuna's mood once she scrubbed the last green stain off her cuff.
 
 **Yuusha:** "Two days late, Rara-chan, wait till you see the butterscotch cake Tamsin hid in my trunk after June first!"
@@ -255,7 +263,7 @@ Yuume spun the target sideways with a crisp knock, while Yuuri used her steady f
 ---
 
 ```fablefold-scene
-{"mood": "tension", "label": "Empty Chair at Friday Dinner", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Empty Chair at Friday Dinner","effect":"none","locationId":"great-hall","activeCharacters":["yuusei","langley","yuuna","cal-mercer","yuuri","tamsin-abbott-crane"]}
 ```
 
 ### Friday Evening, June 5, 1992, The Great Hall

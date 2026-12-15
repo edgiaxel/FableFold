@@ -3,7 +3,7 @@
 ### Thursday Afternoon, November 24, 1994, Rocky Dragon Arena Stands
 
 ```fablefold-scene
-{"mood": "day", "label": "Packed Timber Above the Quarry", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Packed Timber Above the Quarry","effect":"none","locationId":"dragon-quarry","activeCharacters":["yuuri","yuunagi","yuusha","pippa-vance","yuuna","cal-mercer"]}
 ```
 
 Cold November wind swept down off the highland ridge, carrying raw smells of pine planks and woodsmoke out of the rocky quarry below.
@@ -85,7 +85,7 @@ Yuuri slowly loosened her grip on Oliver's sleeve, flushing slightly when she sa
 ### Late Afternoon, November 24, 1994, Dragon Pit & Upper Bleachers
 
 ```fablefold-scene
-{"mood": "tension", "label": "Fire, Scales, and a Snapped Iron Chain", "effect": "rumble"}
+{"mood":"storm","atmosphere":"embers","tension":3,"label":"Fire, Scales, and a Snapped Iron Chain","effect":"rumble","locationId":"dragon-quarry","activeCharacters":["aurelia-montclair","yuumi","yuura","nikolai-volkov","yuurei","yuuki"]}
 ```
 
 Two more horn blasts echoed through biting smoke over the next half hour.
@@ -149,7 +149,7 @@ Thirty feet of armored black wings beat down with thunderous force as the Hungar
 ### Late Afternoon, November 24, 1994, Splintered Bleachers & Castle Roof Sightlines
 
 ```fablefold-scene
-{"mood": "storm", "label": "Splintering Timber and Slate Castle Roofs", "effect": "flash"}
+{"mood":"storm","atmosphere":"embers","tension":3,"label":"Splintering Timber and Slate Castle Roofs","effect":"flash","locationId":"great-hall","activeCharacters":["yuunagi","yuuna","pippa-vance","cal-mercer","yuuri","yuuko"]}
 ```
 
 Gale-force wind hammered the stands sideways, ripping scarves off necks and rattling every bench bolt.
@@ -276,7 +276,7 @@ Yuuri smiled breathlessly, then glanced down at her own hand. Oliver Finch still
 ### Early Evening, November 24, 1994, Muddy Castle Slope & Entrance Hall
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Soot, Scrapes, and Fresh Notices", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Soot, Scrapes, and Fresh Notices","effect":"none","locationId":"great-hall","activeCharacters":["alistair-vance","pippa-vance","yuuna","yuuka","yuunagi","cal-mercer"]}
 ```
 
 Purple dusk settled cold over the muddy path climbing back toward Hogwarts Castle as all thirteen sisters drifted together along the line of torchlit students.

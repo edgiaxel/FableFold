@@ -1,7 +1,7 @@
 # Chapter 18: Trunk Locks and Summer Wind
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Trunk Locks and Four Goodbyes", "effect": "none"}
+{"mood":"dawn","atmosphere":"sunlight","tension":0,"label":"Trunk Locks and Four Goodbyes","effect":"none","locationId":"great-hall","activeCharacters":["tamsin-abbott-crane","yuuri","oliver-finch","yuusha","yuuka","yuusei"]}
 ```
 
 ### Morning, June 20, 1992, Four Dormitories and the Entrance Hall
@@ -51,7 +51,7 @@ Across the stone steps, Yuumi exchanged one brisk, civil nod with Imogen Ashby b
 ---
 
 ```fablefold-scene
-{"mood": "day", "label": "Steam on Hogsmeade Platform", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Steam on Hogsmeade Platform","effect":"none","locationId":"hogsmeade-station","activeCharacters":["yuura","hagrid","yuunagi","cal-mercer","yuuna","maeve-osullivan"]}
 ```
 
 ### Late Morning, June 20, 1992, Hogsmeade Station
@@ -87,7 +87,7 @@ Sharp brass whistles split the warm air as the engine piston hissed loudly benea
 ---
 
 ```fablefold-scene
-{"mood": "interior", "label": "Four Colors on One Shared Bench", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Four Colors on One Shared Bench","effect":"none","locationId":"kings-cross","activeCharacters":["yuura","yuuna","yuusha","yuuri","yuunagi","yuuko"]}
 ```
 
 ### Afternoon, June 20, 1992, Hogwarts Express Compartments
@@ -165,7 +165,7 @@ Yuura dropped lightly off the bench rail grinning as sunlight slanted gold throu
 ---
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Keys and Salt Wind at Alderwick Porch", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sunlight","tension":0,"label":"Keys and Salt Wind at Alderwick Porch","effect":"bloom","locationId":"alderwick-house","activeCharacters":["mrs-pritchard","yuuka","yuura","yuume","yuusei","yuuri"]}
 ```
 
 ### Evening, June 20, 1992, King's Cross and Alderwick House

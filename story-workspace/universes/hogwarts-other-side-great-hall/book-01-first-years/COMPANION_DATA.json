@@ -1,7 +1,7 @@
 {
   "map": {
-    "title": "Alderwick, London & Hogwarts Grounds",
-    "subtitle": "Homes, train stops, classrooms, and castle grounds visited up to your current chapter.",
+    "title": "Hogwarts Grounds & Transit to Alderwick",
+    "subtitle": "Book 1 route from Alderwick House and Diagon Alley to Hogwarts Castle and grounds.",
     "terrainPaths": [
       {
         "d": "M 4 44 L 96 44",
@@ -408,7 +408,8 @@
         "dashed": true,
         "unlockChapter": 15
       }
-    ]
+    ],
+    "mode": "location"
   },
   "characters": [
     {
@@ -426,21 +427,26 @@
           "chapter": 4,
           "role": "Ravenclaw First-Year",
           "faction": "Ravenclaw",
-          "summary": "Sorted into Ravenclaw with beech and unicorn hair wand; watches across all four tables to make sure every sister eats and stays grounded."
+          "summary": "Sorted into Ravenclaw with beech and unicorn hair wand; watches across all four tables to make sure every sister eats and stays grounded.",
+          "locationId": "ravenclaw-tower"
         },
         {
           "chapter": 8,
-          "summary": "Turns twelve on October 24 over smuggled lemon tarts baked with Hufflepuff help after forgetting her own birthday for seventeen hours."
+          "summary": "Turns twelve on October 24 over smuggled lemon tarts baked with Hufflepuff help after forgetting her own birthday for seventeen hours.",
+          "locationId": "ravenclaw-tower"
         },
         {
           "chapter": 12,
-          "summary": "Institutes a strict 10:30 PM Ravenclaw alcove lights-out rule alongside Priya to protect Yuusei from burning out."
+          "summary": "Institutes a strict 10:30 PM Ravenclaw alcove lights-out rule alongside Priya to protect Yuusei from burning out.",
+          "locationId": "ravenclaw-tower"
         },
         {
           "chapter": 18,
-          "summary": "Receives Alderwick's main iron house key back from Mrs Pritchard on June 20 after bringing all thirteen sisters safely home."
+          "summary": "Receives Alderwick's main iron house key back from Mrs Pritchard on June 20 after bringing all thirteen sisters safely home.",
+          "locationId": "alderwick-house"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "yuuri",
@@ -457,21 +463,26 @@
           "chapter": 4,
           "role": "Hufflepuff First-Year",
           "faction": "Hufflepuff",
-          "summary": "Sorted into Hufflepuff beside Yuunagi and Yuusha; pairs willow and unicorn hair wand with quiet warmth."
+          "summary": "Sorted into Hufflepuff beside Yuunagi and Yuusha; pairs willow and unicorn hair wand with quiet warmth.",
+          "locationId": "hufflepuff-basement"
         },
         {
           "chapter": 6,
-          "summary": "Discovers calm confidence repotting silver moss in Greenhouse One beside fellow Hufflepuff Oliver Finch."
+          "summary": "Discovers calm confidence repotting silver moss in Greenhouse One beside fellow Hufflepuff Oliver Finch.",
+          "locationId": "hufflepuff-basement"
         },
         {
           "chapter": 9,
-          "summary": "Uses Yuunagi's four-count breathing exercise to overcome classroom panic and float her feather in morning Charms."
+          "summary": "Uses Yuunagi's four-count breathing exercise to overcome classroom panic and float her feather in morning Charms.",
+          "locationId": "hufflepuff-basement"
         },
         {
           "chapter": 16,
-          "summary": "Turns twelve on May 8 and earns five Hufflepuff points in practical Charms after spinning a charmed pineapple cleanly across Flitwick's desk."
+          "summary": "Turns twelve on May 8 and earns five Hufflepuff points in practical Charms after spinning a charmed pineapple cleanly across Flitwick's desk.",
+          "locationId": "hufflepuff-basement"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "yuuna",
@@ -488,21 +499,26 @@
           "chapter": 4,
           "role": "Gryffindor First-Year",
           "faction": "Gryffindor",
-          "summary": "Sorted into Gryffindor immediately; shares loud banter and dorm space with Maeve O'Sullivan and Cal Mercer."
+          "summary": "Sorted into Gryffindor immediately; shares loud banter and dorm space with Maeve O'Sullivan and Cal Mercer.",
+          "locationId": "gryffindor-tower"
         },
         {
           "chapter": 7,
-          "summary": "Takes smoothly to hovering in Madam Hooch's flying class with her snappy cherry and dragon heartstring wand."
+          "summary": "Takes smoothly to hovering in Madam Hooch's flying class with her snappy cherry and dragon heartstring wand.",
+          "locationId": "gryffindor-tower"
         },
         {
           "chapter": 13,
-          "summary": "Turns twelve on March 12 soaked in greenhouse mud after a noisy training-spark duel with Cal Mercer."
+          "summary": "Turns twelve on March 12 soaked in greenhouse mud after a noisy training-spark duel with Cal Mercer.",
+          "locationId": "gryffindor-tower"
         },
         {
           "chapter": 17,
-          "summary": "Drops her House Cup celebration immediately on June 19 to comfort Yuumi and Yuume in a quiet stone alcove behind the Entrance Hall."
+          "summary": "Drops her House Cup celebration immediately on June 19 to comfort Yuumi and Yuume in a quiet stone alcove behind the Entrance Hall.",
+          "locationId": "gryffindor-tower"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "yuura",
@@ -519,21 +535,26 @@
           "chapter": 4,
           "role": "Gryffindor First-Year",
           "faction": "Gryffindor",
-          "summary": "Sorted into Gryffindor alongside Yuuna with an eager sycamore and phoenix feather wand."
+          "summary": "Sorted into Gryffindor alongside Yuuna with an eager sycamore and phoenix feather wand.",
+          "locationId": "gryffindor-tower"
         },
         {
           "chapter": 8,
-          "summary": "Drags Maeve onto the forbidden third-floor corridor by shifted stairs, hears heavy breathing behind the locked door, and slides down the banister escaping Filch."
+          "summary": "Drags Maeve onto the forbidden third-floor corridor by shifted stairs, hears heavy breathing behind the locked door, and slides down the banister escaping Filch.",
+          "locationId": "gryffindor-tower"
         },
         {
           "chapter": 14,
-          "summary": "Singes her own eyebrows testing a spark charm on damp hawthorn twigs while investigating Hagrid's smoky chimney."
+          "summary": "Singes her own eyebrows testing a spark charm on damp hawthorn twigs while investigating Hagrid's smoky chimney.",
+          "locationId": "hagrids-hut"
         },
         {
           "chapter": 16,
-          "summary": "Turns twelve on June 1 amidst History of Magic exams and passes practical Transfiguration with a silver butter-knife needle."
+          "summary": "Turns twelve on June 1 amidst History of Magic exams and passes practical Transfiguration with a silver butter-knife needle.",
+          "locationId": "gryffindor-tower"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "yuusei",
@@ -550,17 +571,21 @@
           "chapter": 4,
           "role": "Ravenclaw First-Year",
           "faction": "Ravenclaw",
-          "summary": "Sorted into Ravenclaw with fast-responding hornbeam and dragon heartstring wand; maps shifting staircase timings on Monday morning."
+          "summary": "Sorted into Ravenclaw with fast-responding hornbeam and dragon heartstring wand; maps shifting staircase timings on Monday morning.",
+          "locationId": "ravenclaw-tower"
         },
         {
           "chapter": 12,
-          "summary": "Slumps asleep over midnight Astronomy tables until Yuuka and Priya enforce lights-out at 10:30 PM."
+          "summary": "Slumps asleep over midnight Astronomy tables until Yuuka and Priya enforce lights-out at 10:30 PM.",
+          "locationId": "ravenclaw-tower"
         },
         {
           "chapter": 16,
-          "summary": "Turns twelve on March 21 between lunar study charts and drafts color-coded exam timetables for all four Houses."
+          "summary": "Turns twelve on March 21 between lunar study charts and drafts color-coded exam timetables for all four Houses.",
+          "locationId": "ravenclaw-tower"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "yuuko",
@@ -577,13 +602,16 @@
           "chapter": 4,
           "role": "Ravenclaw First-Year",
           "faction": "Ravenclaw",
-          "summary": "Sorted into Ravenclaw with cedar and unicorn hair wand; loses two points in Week 1 questioning Professor Snape's boiling viscosity."
+          "summary": "Sorted into Ravenclaw with cedar and unicorn hair wand; loses two points in Week 1 questioning Professor Snape's boiling viscosity.",
+          "locationId": "ravenclaw-tower"
         },
         {
           "chapter": 12,
-          "summary": "Turns twelve on January 20 cataloging seventeenth-century index slips with Alistair, then earns a three-day library ban after spilling black ink."
+          "summary": "Turns twelve on January 20 cataloging seventeenth-century index slips with Alistair, then earns a three-day library ban after spilling black ink.",
+          "locationId": "hogwarts-library"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "langley",
@@ -600,17 +628,21 @@
           "chapter": 4,
           "role": "Ravenclaw First-Year",
           "faction": "Ravenclaw",
-          "summary": "Sorted into Ravenclaw with walnut and dragon heartstring wand; sits beside Alistair Vance and notes floating candle wax hazards."
+          "summary": "Sorted into Ravenclaw with walnut and dragon heartstring wand; sits beside Alistair Vance and notes floating candle wax hazards.",
+          "locationId": "ravenclaw-tower"
         },
         {
           "chapter": 10,
-          "summary": "Tracks wind speed and Snape's burning robe hems from the Ravenclaw Quidditch stand, then turns twelve on November 14 over ginger snaps and a carved cedar blotter."
+          "summary": "Tracks wind speed and Snape's burning robe hems from the Ravenclaw Quidditch stand, then turns twelve on November 14 over ginger snaps and a carved cedar blotter.",
+          "locationId": "quidditch-pitch"
         },
         {
           "chapter": 15,
-          "summary": "Witnesses Filch and Hagrid marching Harry, Ron, Hermione, and Draco into the Forbidden Forest past midnight on April 28."
+          "summary": "Witnesses Filch and Hagrid marching Harry, Ron, Hermione, and Draco into the Forbidden Forest past midnight on April 28.",
+          "locationId": "hagrids-hut"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "yuusha",
@@ -627,17 +659,21 @@
           "chapter": 4,
           "role": "Hufflepuff First-Year",
           "faction": "Hufflepuff",
-          "summary": "Sorted into Hufflepuff with resonant larch and phoenix feather wand; bonds immediately with drummer Beatrice Holloway."
+          "summary": "Sorted into Hufflepuff with resonant larch and phoenix feather wand; bonds immediately with drummer Beatrice Holloway.",
+          "locationId": "hufflepuff-basement"
         },
         {
           "chapter": 10,
-          "summary": "Paints stolen tin mop buckets yellow and black to beat match rhythms in the Hufflepuff Quidditch stand until a spoon snaps in half."
+          "summary": "Paints stolen tin mop buckets yellow and black to beat match rhythms in the Hufflepuff Quidditch stand until a spoon snaps in half.",
+          "locationId": "quidditch-pitch"
         },
         {
           "chapter": 18,
-          "summary": "Remains eleven until July 23, planning an informal Hufflepuff common-room band for Year Two."
+          "summary": "Remains eleven until July 23, planning an informal Hufflepuff common-room band for Year Two.",
+          "locationId": "alderwick-house"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "yuunagi",
@@ -654,17 +690,21 @@
           "chapter": 4,
           "role": "Hufflepuff First-Year",
           "faction": "Hufflepuff",
-          "summary": "Sorted into Hufflepuff with orchard-warm apple and unicorn hair wand; anchors Yuuri and treats Yuume's cauldron burns."
+          "summary": "Sorted into Hufflepuff with orchard-warm apple and unicorn hair wand; anchors Yuuri and treats Yuume's cauldron burns.",
+          "locationId": "hufflepuff-basement"
         },
         {
           "chapter": 11,
-          "summary": "Halts an escalating gravel-packed snowball clash between Yuuna and Yuumi in icy silence when Yuuri gets knocked down."
+          "summary": "Halts an escalating gravel-packed snowball clash between Yuuna and Yuumi in icy silence when Yuuri gets knocked down.",
+          "locationId": "hufflepuff-basement"
         },
         {
           "chapter": 16,
-          "summary": "Turns twelve on April 22 and steadies Yuuri from the third Charms bench with a silent four-count hand signal."
+          "summary": "Turns twelve on April 22 and steadies Yuuri from the third Charms bench with a silent four-count hand signal.",
+          "locationId": "hufflepuff-basement"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "yuuki",
@@ -681,21 +721,26 @@
           "chapter": 4,
           "role": "Slytherin First-Year",
           "faction": "Slytherin",
-          "summary": "Sorted into Slytherin with stubby blackthorn and unicorn hair wand; welcomes cool dim light beneath the Black Lake."
+          "summary": "Sorted into Slytherin with stubby blackthorn and unicorn hair wand; welcomes cool dim light beneath the Black Lake.",
+          "locationId": "slytherin-dungeons"
         },
         {
           "chapter": 10,
-          "summary": "Turns twelve on November 30 in Slytherin's leather armchairs with a knitted ear-warmer, peppermint creams, and a silver pillow."
+          "summary": "Turns twelve on November 30 in Slytherin's leather armchairs with a knitted ear-warmer, peppermint creams, and a silver pillow.",
+          "locationId": "slytherin-dungeons"
         },
         {
           "chapter": 15,
-          "summary": "Spots pale forest mist outside dungeon slits and watches a mud-caked Draco Malfoy creep indoors after 2:00 AM."
+          "summary": "Spots pale forest mist outside dungeon slits and watches a mud-caked Draco Malfoy creep indoors after 2:00 AM.",
+          "locationId": "forbidden-forest"
         },
         {
           "chapter": 16,
-          "summary": "Produces a clear silver Forgetfulness Potion five minutes early through quiet lazy shortcuts, earning rare grudging approval from Professor Snape."
+          "summary": "Produces a clear silver Forgetfulness Potion five minutes early through quiet lazy shortcuts, earning rare grudging approval from Professor Snape.",
+          "locationId": "slytherin-dungeons"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "yuumi",
@@ -712,21 +757,26 @@
           "chapter": 4,
           "role": "Slytherin First-Year",
           "faction": "Slytherin",
-          "summary": "Sorted into Slytherin with pear and dragon heartstring wand; refuses to let pure-blood snobbery intimidate her or Yuume."
+          "summary": "Sorted into Slytherin with pear and dragon heartstring wand; refuses to let pure-blood snobbery intimidate her or Yuume.",
+          "locationId": "slytherin-dungeons"
         },
         {
           "chapter": 8,
-          "summary": "Turns twelve on September 23 with a dark green silk ribbon and Earl Grey tea; cleanly parries Imogen Ashby's ink splatter."
+          "summary": "Turns twelve on September 23 with a dark green silk ribbon and Earl Grey tea; cleanly parries Imogen Ashby's ink splatter.",
+          "locationId": "slytherin-dungeons"
         },
         {
           "chapter": 16,
-          "summary": "Transfigures an immaculate balanced silver needle in final exams, earning rare praise from Professor McGonagall."
+          "summary": "Transfigures an immaculate balanced silver needle in final exams, earning rare praise from Professor McGonagall.",
+          "locationId": "slytherin-dungeons"
         },
         {
           "chapter": 17,
-          "summary": "Stung bitterly by the Leaving Feast banner reversal until Yuuna's sincere alcove apology settles the ache."
+          "summary": "Stung bitterly by the Leaving Feast banner reversal until Yuuna's sincere alcove apology settles the ache.",
+          "locationId": "slytherin-dungeons"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "yuume",
@@ -741,23 +791,28 @@
       "updates": [
         {
           "chapter": 2,
-          "summary": "Negotiates second-hand brass scales and cauldrons down forty-two Sickles and wins cranky barn owl Cinder's loyalty with an oatcake."
+          "summary": "Negotiates second-hand brass scales and cauldrons down forty-two Sickles and wins cranky barn owl Cinder's loyalty with an oatcake.",
+          "locationId": "alderwick-house"
         },
         {
           "chapter": 4,
           "role": "Slytherin First-Year",
           "faction": "Slytherin",
-          "summary": "Sorted into Slytherin with practical pine and dragon heartstring wand."
+          "summary": "Sorted into Slytherin with practical pine and dragon heartstring wand.",
+          "locationId": "slytherin-dungeons"
         },
         {
           "chapter": 7,
-          "summary": "Hides fear of heights during flying class and loses five points standing up to Draco Malfoy for mocking injured Neville Longbottom."
+          "summary": "Hides fear of heights during flying class and loses five points standing up to Draco Malfoy for mocking injured Neville Longbottom.",
+          "locationId": "slytherin-dungeons"
         },
         {
           "chapter": 13,
-          "summary": "Turns twelve on February 29 (her third real leap day) and weeps happily over an emerald-and-silver scarf hand-stitched by her sisters."
+          "summary": "Turns twelve on February 29 (her third real leap day) and weeps happily over an emerald-and-silver scarf hand-stitched by her sisters.",
+          "locationId": "slytherin-dungeons"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "yuurei",
@@ -774,17 +829,21 @@
           "chapter": 4,
           "role": "Slytherin First-Year",
           "faction": "Slytherin",
-          "summary": "Sorted into Slytherin with vine and unicorn hair wand; keeps calm order between her sisters and suspicious housemates."
+          "summary": "Sorted into Slytherin with vine and unicorn hair wand; keeps calm order between her sisters and suspicious housemates.",
+          "locationId": "slytherin-dungeons"
         },
         {
           "chapter": 6,
-          "summary": "Turns twelve on September 9, reads Gringotts Vault 713 gossip sharply, and spots stillness behind Professor Quirrell's stutter."
+          "summary": "Turns twelve on September 9, reads Gringotts Vault 713 gossip sharply, and spots stillness behind Professor Quirrell's stutter.",
+          "locationId": "slytherin-dungeons"
         },
         {
           "chapter": 13,
-          "summary": "Shuts down fourth-year bullies in Slytherin without raising her voice by citing the 1986 prefect ledger and misplaced safety notes."
+          "summary": "Shuts down fourth-year bullies in Slytherin without raising her voice by citing the 1986 prefect ledger and misplaced safety notes.",
+          "locationId": "slytherin-dungeons"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "mrs-pritchard",
@@ -799,13 +858,16 @@
       "updates": [
         {
           "chapter": 11,
-          "summary": "Alerts Yuuka by owl when December gales crack Attic Alcove Four beams and oversees her brother's slate crew through winter."
+          "summary": "Alerts Yuuka by owl when December gales crack Attic Alcove Four beams and oversees her brother's slate crew through winter.",
+          "locationId": "great-hall"
         },
         {
           "chapter": 18,
-          "summary": "Greets all thirteen girls on the sunny June 20 porch with dry roof slates, clean shelves, and sourdough loaves."
+          "summary": "Greets all thirteen girls on the sunny June 20 porch with dry roof slates, clean shelves, and sourdough loaves.",
+          "locationId": "alderwick-house"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "cal-mercer",
@@ -822,9 +884,11 @@
           "chapter": 4,
           "role": "Gryffindor First-Year",
           "faction": "Gryffindor",
-          "summary": "Sorted into Gryffindor; swaps loud banter with Yuuna and battles her to a muddy draw in March training sparks."
+          "summary": "Sorted into Gryffindor; swaps loud banter with Yuuna and battles her to a muddy draw in March training sparks.",
+          "locationId": "gryffindor-tower"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "maeve-osullivan",
@@ -841,9 +905,11 @@
           "chapter": 4,
           "role": "Gryffindor First-Year",
           "faction": "Gryffindor",
-          "summary": "Sorted into Gryffindor alongside Yuuna and Yuura; shares a narrow escape with Yuura down the third-floor banister in October."
+          "summary": "Sorted into Gryffindor alongside Yuuna and Yuura; shares a narrow escape with Yuura down the third-floor banister in October.",
+          "locationId": "gryffindor-tower"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "hagrid",
@@ -858,17 +924,21 @@
       "updates": [
         {
           "chapter": 11,
-          "summary": "Drags huge snow-heavy fir trees into the Great Hall for Christmas."
+          "summary": "Drags huge snow-heavy fir trees into the Great Hall for Christmas.",
+          "locationId": "great-hall"
         },
         {
           "chapter": 14,
-          "summary": "Bolts his shuttered cabin tight on sixty-degree April days while heavy black soot pours out of his stone chimney."
+          "summary": "Bolts his shuttered cabin tight on sixty-degree April days while heavy black soot pours out of his stone chimney.",
+          "locationId": "great-hall"
         },
         {
           "chapter": 18,
-          "summary": "Waves a red handkerchief from Hogsmeade Station as students depart for summer."
+          "summary": "Waves a red handkerchief from Hogsmeade Station as students depart for summer.",
+          "locationId": "great-hall"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "mcgonagall",
@@ -883,9 +953,11 @@
       "updates": [
         {
           "chapter": 5,
-          "summary": "Teaches Transfiguration starting from a tabby cat on her desk; praises Yuuka's and Yuumi's silver needles cleanly in May exams."
+          "summary": "Teaches Transfiguration starting from a tabby cat on her desk; praises Yuuka's and Yuumi's silver needles cleanly in May exams.",
+          "locationId": "great-hall"
         }
-      ]
+      ],
+      "locationId": "alderwick-house"
     },
     {
       "id": "tamsin-abbott-crane",
@@ -900,9 +972,11 @@
       "updates": [
         {
           "chapter": 9,
-          "summary": "Helps Yuuri steady her four-count breath during Charms and keeps kitchen oatcakes and shortbread stocked."
+          "summary": "Helps Yuuri steady her four-count breath during Charms and keeps kitchen oatcakes and shortbread stocked.",
+          "locationId": "hufflepuff-basement"
         }
-      ]
+      ],
+      "locationId": "hufflepuff-basement"
     },
     {
       "id": "bea-holloway",
@@ -917,9 +991,11 @@
       "updates": [
         {
           "chapter": 10,
-          "summary": "Joins Yuusha on bucket-drums in the Hufflepuff Quidditch stand and plans an autumn lute band by June."
+          "summary": "Joins Yuusha on bucket-drums in the Hufflepuff Quidditch stand and plans an autumn lute band by June.",
+          "locationId": "quidditch-pitch"
         }
-      ]
+      ],
+      "locationId": "hufflepuff-basement"
     },
     {
       "id": "priya-patel-choudhury",
@@ -934,9 +1010,11 @@
       "updates": [
         {
           "chapter": 12,
-          "summary": "Confiscates Yuusei's spare nibs past midnight and backs Yuuka's 10:30 PM dormitory lights-out rule."
+          "summary": "Confiscates Yuusei's spare nibs past midnight and backs Yuuka's 10:30 PM dormitory lights-out rule.",
+          "locationId": "ravenclaw-tower"
         }
-      ]
+      ],
+      "locationId": "ravenclaw-tower"
     },
     {
       "id": "alistair-vance",
@@ -951,9 +1029,11 @@
       "updates": [
         {
           "chapter": 12,
-          "summary": "Gifts Yuuko a hand-stitched notebook for her twelfth birthday and ferries books upstairs when Madam Pince bars her for three days."
+          "summary": "Gifts Yuuko a hand-stitched notebook for her twelfth birthday and ferries books upstairs when Madam Pince bars her for three days.",
+          "locationId": "ravenclaw-tower"
         }
-      ]
+      ],
+      "locationId": "ravenclaw-tower"
     },
     {
       "id": "imogen-ashby",
@@ -968,9 +1048,11 @@
       "updates": [
         {
           "chapter": 13,
-          "summary": "Gossips about Yuume's leap-year boots until Yuurei's quiet leverage sends older bullies walking away; grudgingly respects Yuumi's exam skill by June."
+          "summary": "Gossips about Yuume's leap-year boots until Yuurei's quiet leverage sends older bullies walking away; grudgingly respects Yuumi's exam skill by June.",
+          "locationId": "slytherin-dungeons"
         }
-      ]
+      ],
+      "locationId": "slytherin-dungeons"
     },
     {
       "id": "dumbledore",
@@ -985,9 +1067,11 @@
       "updates": [
         {
           "chapter": 17,
-          "summary": "Awards 170 late points at the Leaving Feast, turning Slytherin's 472-point lead into a 482-point Gryffindor victory."
+          "summary": "Awards 170 late points at the Leaving Feast, turning Slytherin's 472-point lead into a 482-point Gryffindor victory.",
+          "locationId": "great-hall"
         }
-      ]
+      ],
+      "locationId": "great-hall"
     },
     {
       "id": "snape",
@@ -1002,13 +1086,16 @@
       "updates": [
         {
           "chapter": 10,
-          "summary": "Stamps out mysterious blue flame beneath his robes during the November 9 Quidditch match."
+          "summary": "Stamps out mysterious blue flame beneath his robes during the November 9 Quidditch match.",
+          "locationId": "quidditch-pitch"
         },
         {
           "chapter": 16,
-          "summary": "Docks five points from Yuuna's exploded cauldron while grading Yuuki's effortless silver phial passable."
+          "summary": "Docks five points from Yuuna's exploded cauldron while grading Yuuki's effortless silver phial passable.",
+          "locationId": "great-hall"
         }
-      ]
+      ],
+      "locationId": "great-hall"
     },
     {
       "id": "quirrell",
@@ -1023,17 +1110,21 @@
       "updates": [
         {
           "chapter": 6,
-          "summary": "Yuurei notices unusually scrubbed floorboards behind his desk and cold, steady stillness whenever nobody watches."
+          "summary": "Yuurei notices unusually scrubbed floorboards behind his desk and cold, steady stillness whenever nobody watches.",
+          "locationId": "great-hall"
         },
         {
           "chapter": 9,
-          "summary": "Bursts into the Halloween Feast screaming about a dungeon troll and drops straight to the stone floor in a faint."
+          "summary": "Bursts into the Halloween Feast screaming about a dungeon troll and drops straight to the stone floor in a faint.",
+          "locationId": "great-hall"
         },
         {
           "chapter": 16,
-          "summary": "Disappears permanently after exam week ends, leaving an empty chair at the June 5 High Table."
+          "summary": "Disappears permanently after exam week ends, leaving an empty chair at the June 5 High Table.",
+          "locationId": "great-hall"
         }
-      ]
+      ],
+      "locationId": "great-hall"
     },
     {
       "id": "harry-potter",
@@ -1048,17 +1139,21 @@
       "updates": [
         {
           "chapter": 7,
-          "summary": "Dives fifty feet to catch Neville's Remembrall and becomes Gryffindor's youngest Seeker."
+          "summary": "Dives fifty feet to catch Neville's Remembrall and becomes Gryffindor's youngest Seeker.",
+          "locationId": "gryffindor-tower"
         },
         {
           "chapter": 10,
-          "summary": "Survives a violently bucking broom on November 9 to catch the Snitch in his mouth and win 170 to 60."
+          "summary": "Survives a violently bucking broom on November 9 to catch the Snitch in his mouth and win 170 to 60.",
+          "locationId": "gryffindor-tower"
         },
         {
           "chapter": 16,
-          "summary": "Lands unconscious in the Hospital Wing after exams on June 4 before recovering in time for the Leaving Feast."
+          "summary": "Lands unconscious in the Hospital Wing after exams on June 4 before recovering in time for the Leaving Feast.",
+          "locationId": "gryffindor-tower"
         }
-      ]
+      ],
+      "locationId": "gryffindor-tower"
     },
     {
       "id": "caspian-flint-vane",
@@ -1073,9 +1168,11 @@
       "updates": [
         {
           "chapter": 15,
-          "summary": "Sits beside Yuuki past midnight when pale forest mist and a terrified, mud-spattered Draco slip back into the dungeons."
+          "summary": "Sits beside Yuuki past midnight when pale forest mist and a terrified, mud-spattered Draco slip back into the dungeons.",
+          "locationId": "forbidden-forest"
         }
-      ]
+      ],
+      "locationId": "slytherin-dungeons"
     },
     {
       "id": "oliver-finch",
@@ -1090,13 +1187,16 @@
       "updates": [
         {
           "chapter": 14,
-          "summary": "Sketches moss beside Yuunagi and Yuuri on the April slope when black smoke pours from Hagrid's shuttered hut."
+          "summary": "Sketches moss beside Yuunagi and Yuuri on the April slope when black smoke pours from Hagrid's shuttered hut.",
+          "locationId": "hagrids-hut"
         },
         {
           "chapter": 18,
-          "summary": "Gifts Yuuri pressed Greenhouse One moss in cotton paper as they part on June 20."
+          "summary": "Gifts Yuuri pressed Greenhouse One moss in cotton paper as they part on June 20.",
+          "locationId": "hufflepuff-basement"
         }
-      ]
+      ],
+      "locationId": "hufflepuff-basement"
     }
   ],
   "relationships": [
@@ -1442,6 +1542,126 @@
       "category": "term",
       "unlockChapter": 17,
       "summary": "Slytherin leads with 472 points on June 19 until Dumbledore awards 170 last-minute points to Hermione, Ron, Harry, and Neville, flipping the Hall to scarlet and gold."
+    }
+  ],
+  "guideConfig": {
+    "tabs": {
+      "map": "Hogwarts & UK",
+      "characters": "First Years (29)",
+      "codex": "Houses & Clues",
+      "timeline": "Year 1 Log"
+    },
+    "codexCategories": [
+      {
+        "id": "faction",
+        "label": "Houses & Groups"
+      },
+      {
+        "id": "term",
+        "label": "Magic & Places"
+      },
+      {
+        "id": "clue",
+        "label": "Year 1 Mysteries"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "id": "b1-tl-1",
+      "dateLabel": "Jul 31 to Aug 2, 1991",
+      "title": "Thirteen Wax Seals at Alderwick",
+      "description": "Thirteen crisp Hogwarts acceptance envelopes arrive beside Alderwick morning porridge, turning thrift-store budgeting into trunk packing.",
+      "unlockChapter": 1,
+      "locationId": "alderwick-house"
+    },
+    {
+      "id": "b1-tl-2",
+      "dateLabel": "Aug 10, 1991",
+      "title": "Diagon Alley & First Wands",
+      "description": "Through the brick archway behind the Leaky Cauldron, Ollivander matches thirteen girls to ash, rowan, holly, and chestnut wands.",
+      "unlockChapter": 2,
+      "locationId": "diagon-alley"
+    },
+    {
+      "id": "b1-tl-3",
+      "dateLabel": "Sep 1, 1991",
+      "title": "Platform Nine and Three-Quarters",
+      "description": "Rain mist at King's Cross leads onto the scarlet Express north and across dark Black Lake water by lantern boat.",
+      "unlockChapter": 3,
+      "locationId": "kings-cross"
+    },
+    {
+      "id": "b1-tl-4",
+      "dateLabel": "Sep 1, 1991 Night",
+      "title": "Sorted Across All Four Tables",
+      "description": "The Sorting Hat distributes the thirteen sisters among Gryffindor, Hufflepuff, Ravenclaw, and Slytherin.",
+      "unlockChapter": 4,
+      "locationId": "great-hall"
+    },
+    {
+      "id": "b1-tl-5",
+      "dateLabel": "Sep 19, 1991",
+      "title": "Broomsticks & Gringotts Clues",
+      "description": "First flying lessons end with a cracked wrist and whispered hints linking Vault 713 to nervous Defense lessons.",
+      "unlockChapter": 7,
+      "locationId": "quidditch-pitch"
+    },
+    {
+      "id": "b1-tl-6",
+      "dateLabel": "Oct 24 to 31, 1991",
+      "title": "Third-Floor Warning & Halloween Troll",
+      "description": "Yuuka's quiet thirteenth birthday precedes Halloween lockdown, broken stone in Hufflepuff's corridor, and Gryffindor stairwell chaos.",
+      "unlockChapter": 9,
+      "locationId": "hufflepuff-basement"
+    },
+    {
+      "id": "b1-tl-7",
+      "dateLabel": "Nov 9, 1991",
+      "title": "First Whistle on the Quidditch Pitch",
+      "description": "November wind batters the stands as Gryffindor takes Slytherin amid erratic broom interference.",
+      "unlockChapter": 10,
+      "locationId": "quidditch-pitch"
+    },
+    {
+      "id": "b1-tl-8",
+      "dateLabel": "Dec 19 to 25, 1991",
+      "title": "Snow Over the Castle Courtyard",
+      "description": "First winter snowfall warms into quiet Christmas Eve firelight across all four Houses.",
+      "unlockChapter": 11,
+      "locationId": "great-hall"
+    },
+    {
+      "id": "b1-tl-9",
+      "dateLabel": "Jan to Feb 1992",
+      "title": "Midnight Stacks & Flamel Ink",
+      "description": "Ravenclaw and Slytherin allies piece together library index scraps leading to Nicolas Flamel.",
+      "unlockChapter": 12,
+      "locationId": "hogwarts-library"
+    },
+    {
+      "id": "b1-tl-10",
+      "dateLabel": "Apr 18 to 28, 1992",
+      "title": "Smoke From Hagrid's Hut & Forest Lanterns",
+      "description": "Late-night curfew breaks end in point deductions and detention walks under towering trees in the Forbidden Forest.",
+      "unlockChapter": 15,
+      "locationId": "forbidden-forest"
+    },
+    {
+      "id": "b1-tl-11",
+      "dateLabel": "Jun 5 to 19, 1992",
+      "title": "Empty High Chairs & House Cup Gold",
+      "description": "Exam heat ends with one-hundred-seventy last-hour points swinging emerald banners to scarlet and gold.",
+      "unlockChapter": 17,
+      "locationId": "great-hall"
+    },
+    {
+      "id": "b1-tl-12",
+      "dateLabel": "Jun 20, 1992",
+      "title": "Trunk Locks & Salt Cliff Wind",
+      "description": "All thirteen step off the Hogwarts Express at King's Cross taller and steadier back at Alderwick Porch.",
+      "unlockChapter": 18,
+      "locationId": "alderwick-house"
     }
   ]
 }

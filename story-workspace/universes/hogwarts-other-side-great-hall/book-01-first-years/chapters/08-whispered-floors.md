@@ -3,7 +3,7 @@
 ### Early October Dusk, Moving Staircases & Third Floor
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Early October 1991", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Early October 1991","effect":"none","locationId":"third-floor-corridor","activeCharacters":["maeve-osullivan","yuura"]}
 ```
 
 October rain slapped hard against the tall arrow-slit windows along the Grand Staircase, darkening the stone landings early. Yuura hopped down two steps at a time, hugging her History of Magic book tightly to her jumper.
@@ -81,7 +81,7 @@ Maeve lifted the hem of her skirt an inch to inspect a bright red scrape across 
 ### Mid-October Afternoon, Slytherin Dungeon & Library
 
 ```fablefold-scene
-{"mood": "interior", "label": "October Study Hour", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"October Study Hour","effect":"none","locationId":"hogwarts-library","activeCharacters":["imogen-ashby","yuumi","alistair-vance"]}
 ```
 
 Beneath the Black Lake, cool green water pressed steadily against tall leaded glass, filling the Slytherin Common Room with dim emerald shadow and damp stone chill.
@@ -149,7 +149,7 @@ Yuumi paused over her page, hiding a faint genuine smile behind her quill tip as
 ### Night of October 24, Empty Second-Floor Classroom
 
 ```fablefold-scene
-{"mood": "interior", "label": "Thursday, October 24, 1991", "effect": "glow"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Thursday, October 24, 1991","effect":"glow","locationId":"great-hall","activeCharacters":["yuura","yuumi","yuuri","yuusei","yuuka","langley"]}
 ```
 
 By half past seven on Thursday evening, rain tapped steadily against the dusty panes of an empty classroom on the second floor. One warm copper radiator pipe hissed softly beside the chalkboard.
@@ -219,7 +219,7 @@ Sitting around the warm hissing pipe while rain rattled the dark glass outside, 
 ### Late October Night, Gryffindor Common Room
 
 ```fablefold-scene
-{"mood": "storm", "label": "Storms Before Halloween", "effect": "rumble"}
+{"mood":"storm","atmosphere":"vignette","tension":2,"label":"Storms Before Halloween","effect":"rumble","locationId":"gryffindor-tower","activeCharacters":["cal-mercer","yuuna","maeve-osullivan","yuura"]}
 ```
 
 By the last weekend of October, fierce autumn gales hammered rain across every round window in Gryffindor Tower. Bright orange sparks snapped cheerfully inside the hearth while shadows danced along the scarlet chairs.

@@ -3,7 +3,7 @@
 ### Saturday Morning, November 9, 1991, Quidditch Pitch Stands
 
 ```fablefold-scene
-{"mood": "day", "label": "Opening Match Morning", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Opening Match Morning","effect":"none","locationId":"quidditch-pitch","activeCharacters":["yuusha","bea-holloway","yuuri","yuunagi","oliver-finch","langley"]}
 ```
 
 Frost still dusted the wooden boards of the Quidditch stands at half past ten, turning every bench slippery under cold November sun. Inside the Hufflepuff section, Yuusha balanced two upturned tin wash-buckets between her boots and tapped the metal bottoms with heavy wooden spoons.
@@ -108,7 +108,7 @@ Lee Jordan leaned over the commentator's box with a tall brass speaking horn ste
 ### Mid-Morning, Above the Quidditch Pitch
 
 ```fablefold-scene
-{"mood": "tension", "label": "Gryffindor vs. Slytherin", "effect": "rumble"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Gryffindor vs. Slytherin","effect":"rumble","locationId":"quidditch-pitch","activeCharacters":["tamsin-abbott-crane","yuusha","bea-holloway","yuuna","cal-mercer","yuura"]}
 ```
 
 The silver whistle tore across the stadium air. Fourteen broomsticks kicked off the grass together, sending a dozen startled crows wheeling high over the black forest edge.
@@ -236,7 +236,7 @@ Down in Slytherin's corner, Yuume kicked a loose tuft of turf bitterly with her 
 ### Mid-to-Late November, Great Hall & House Lounges
 
 ```fablefold-scene
-{"mood": "interior", "label": "November Frost and Birthdays", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"November Frost and Birthdays","effect":"none","locationId":"great-hall","activeCharacters":["yuura","yuuna","langley","yuuka","priya-patel-choudhury","alistair-vance"]}
 ```
 
 By Sunday breakfast, Yuuna could barely manage a dry squeak above a whisper. Every time she tried glaring across the Ravenclaw aisle to defend Gryffindor's honor, Yuura happily leaned forward to speak for her with tremendous theatrical gestures.

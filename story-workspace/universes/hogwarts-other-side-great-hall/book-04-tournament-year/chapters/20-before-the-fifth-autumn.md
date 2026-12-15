@@ -3,7 +3,7 @@
 ### Thursday Evening, August 31, 1995, Alderwick Kitchen and Boot Bench
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Oiled Boots and Waxed Brown Paper", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Oiled Boots and Waxed Brown Paper","effect":"none","locationId":"alderwick-house","activeCharacters":["mrs-pritchard","yuume","yuuki","yuusei","yuura","yuuna"]}
 ```
 
 Pale autumn salt fog curled steadily up Dorset's chalk cliffs before seven o'clock, misting the kitchen panes while brass lamp flames burned warm orange inside.
@@ -57,7 +57,7 @@ Mrs Pritchard wiped her floury hands clean on her striped apron and looked gentl
 ### Thursday Night, August 31, 1995, Alderwick Attic Conservatory
 
 ```fablefold-scene
-{"mood": "interior", "label": "Candlelight Among the Rosemary Pots", "effect": "glow"}
+{"mood":"cozy","atmosphere":"embers","tension":0,"label":"Candlelight Among the Rosemary Pots","effect":"glow","locationId":"alderwick-house","activeCharacters":["yuura","yuuri","yuuna","yuuka","yuunagi","yuusha"]}
 ```
 
 High under the fifth-floor eaves, tallow candles burned steady amber across the attic conservatory, catching terracotta herb trays, spider ferns, and low patched cushions dragged into one wide circle.
@@ -131,7 +131,7 @@ Warm, steady laughter lifted softly into the rafters, chasing the chill off the 
 ### Late Thursday Night, August 31, 1995, Coastal Porch Steps
 
 ```fablefold-scene
-{"mood": "night", "label": "Sea Stars Over Slate Roofs", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Sea Stars Over Slate Roofs","effect":"glow","locationId":"alderwick-house","activeCharacters":["yuura","yuusha","yuuri","yuume","yuurei","yuumi"]}
 ```
 
 Around half past eleven, sea fog broke open off the cliffs, leaving damp silver stars gleaming cleanly above dark Atlantic surf and slate village roofs below.
@@ -193,7 +193,7 @@ Yuusha rested her palm flat across the silent wooden strings, letting coastal su
 ### Midnight, August 31, 1995, Thirteen Open Trunks Upstairs
 
 ```fablefold-scene
-{"mood": "night", "label": "Thirteen Sprigs in Coat Pockets", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Thirteen Sprigs in Coat Pockets","effect":"glow","locationId":"great-hall","activeCharacters":["yuuri","yuunagi","yuume","yuurei","yuumi","yuuna"]}
 ```
 
 Just before midnight struck on the hall clock downstairs, floorboards creaked softly along the wide upper landing where thirteen open trunks stood lined beside bedroom doors.

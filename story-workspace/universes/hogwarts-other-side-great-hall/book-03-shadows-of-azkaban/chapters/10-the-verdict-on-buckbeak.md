@@ -3,7 +3,7 @@
 ### Tuesday Morning, March 1, 1994, Entrance Steps & Greenhouse Path
 
 ```fablefold-scene
-{"mood": "dawn", "label": "March Sun and a Non-Leap Birthday", "effect": "none"}
+{"mood":"dawn","atmosphere":"sparkles","tension":0,"label":"March Sun and a Non-Leap Birthday","effect":"none","locationId":"great-hall","activeCharacters":["yuume","yuusha","yuuna","yuusei","yuunagi","oliver-finch"]}
 ```
 
 Pale March sun finally broke through weeks of freezing drizzle on Tuesday morning, warming damp slate roofs across Hogwarts grounds. Frost still lingered inside shaded wall corners, yet bright green shoots were already pushing through wet moss along the Greenhouse path.
@@ -49,7 +49,7 @@ Yuunagi knelt briefly beside a damp stone drain to clear dead oak leaves off spr
 ### Saturday Afternoon, March 12, 1994, Stone Courtyard Fountain Steps
 
 ```fablefold-scene
-{"mood": "day", "label": "Fourteen Under Cold Clockwork", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Fourteen Under Cold Clockwork","effect":"none","locationId":"clock-tower-courtyard","activeCharacters":["yuume","yuuna","yuuri","yuunagi","yuusha","oliver-finch"]}
 ```
 
 Twelve days later, crisp Saturday air brightened the Stone Courtyard fountain steps where Yuuna sat sprawled casually with both boots propped on the dry sandstone rim. Turning fourteen felt loud, breezy, and strangely solid after two gloomy winter months.
@@ -91,7 +91,7 @@ Yuuna kicked a flat gray pebble angrily across the courtyard, watching it bounce
 ### Monday Morning, March 14, 1994, Stone Courtyard Fountain Steps
 
 ```fablefold-scene
-{"mood": "tension", "label": "Two Fingers on a Scarlet Sleeve", "effect": "flash"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Two Fingers on a Scarlet Sleeve","effect":"flash","locationId":"clock-tower-courtyard","activeCharacters":["draco-malfoy","yuusha","yuuna","yuunagi"]}
 ```
 
 Monday sun glinted sharply off wet flagstones after overnight drizzle as Yuuna crossed the Stone Courtyard fountain steps toward morning lessons beside Yuunagi and Yuusha. Her shoulders sat stiff beneath her scarlet tie, still simmering over weekend news.
@@ -159,7 +159,7 @@ Yuuna picked her damp satchel silently off the flagstones, rubbing her bruised k
 ### Monday Afternoon, March 14, 1994, Hagrid's Hut & Garden Patch
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Silent Work Among Nettles and Pumpkins", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Silent Work Among Nettles and Pumpkins","effect":"none","locationId":"great-hall","activeCharacters":["hagrid","yuunagi","yuuri","oliver-finch"]}
 ```
 
 Late afternoon sun hung low and amber behind the dark spruce trees when Yuunagi walked steadily down the muddy Greenhouse path beside Yuuri and Oliver Finch. Neither carried heavy textbooks or hollow speeches; Yuuri held only spare garden twine in her coat pocket while Oliver tucked worn leather weeding gloves under one arm.
@@ -216,7 +216,7 @@ His thick voice cracked slightly, yet his broad shoulders looked half an inch st
 ### Monday Night, March 21, 1994, Stone Courtyard Steps & Oak Archway
 
 ```fablefold-scene
-{"mood": "night", "label": "Fourteen Candles and Corridor Whispers", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Fourteen Candles and Corridor Whispers","effect":"none","locationId":"clock-tower-courtyard","activeCharacters":["yuusei","yuusha","yuume","yuuri","oliver-finch","yuuna"]}
 ```
 
 One week later, crisp March stars glimmered faintly above the clock tower on Monday night as six sisters met briefly beside the sheltered Stone Courtyard steps before ten o'clock curfew.

@@ -2,6 +2,16 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [0.4.5] - 2026-12-16
+
+### Added
+- **Immersive Upgrade on *Hogwarts: The Other Side of the Great Hall* (Books 1 to 4)**:
+  - Upgraded `book-01-first-years/COMPANION_DATA.json` (`Hogwarts & UK`, `First Years (29)`, `Houses & Clues`, `Year 1 Log`, 12 timeline entries) and all `77` `fablefold-scene` directives across Chapters 1 to 18.
+  - Upgraded `book-02-chamber-beneath-castle/COMPANION_DATA.json` (`Castle & Track`, `Year 2 Cast`, `Clues & Lore`, `Year 2 Log`, rescaled `100x68` paths, 12 timeline entries) and all `66` `fablefold-scene` directives across Chapters 1 to 18.
+  - Upgraded `book-03-shadows-of-azkaban/COMPANION_DATA.json` (`Castle & Village`, `Year 3 Cast`, `Dossiers & Lore`, `Year 3 Log`, rescaled `100x68` paths, 12 timeline entries) and all `80` `fablefold-scene` directives across Chapters 1 to 18.
+  - Upgraded `book-04-tournament-year/COMPANION_DATA.json` (`Arena & Grounds`, `Year 4 Cast`, `Tasks & Badges`, `Tournament Log`, rescaled `100x68` paths, 14 timeline entries) and all `80` `fablefold-scene` directives across Chapters 1 to 20.
+  - Extended `tests/unit/hogwarts-companion.test.ts` to cover Books 1 to 4 and assert strict chapter-gated scene `locationId` and `activeCharacters`.
+
 ## [0.4.4] - 2026-12-16
 
 ### Added

@@ -3,7 +3,7 @@
 ### Sunday Afternoon, May 30, 1993, Second-Floor Landing & Gryffindor Stairs
 
 ```fablefold-scene
-{"mood": "tension", "label": "Emergency Bells Across the Stone", "effect": "rumble"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Emergency Bells Across the Stone","effect":"rumble","locationId":"second-floor-corridor","activeCharacters":["yuura","maeve-osullivan","cal-mercer","yuuna","mcgonagall"]}
 ```
 
 Warm May sunlight poured through the tall corridor windows, carrying the sweet smell of cut lawn grass up to the second-floor flagstones. Even with half the castle still rattled from parent owls and May's evening lock checks, Sunday afternoon felt oddly bright.
@@ -59,7 +59,7 @@ Percy didn't answer. His gray eyes flicked wildly down the empty stairwell behin
 ### Late Afternoon, May 30, 1993, Gryffindor Common Room
 
 ```fablefold-scene
-{"mood": "interior", "label": "Locked Behind the Fat Lady", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Locked Behind the Fat Lady","effect":"none","locationId":"gryffindor-tower","activeCharacters":["cal-mercer","maeve-osullivan","yuura","yuuna"]}
 ```
 
 Inside Gryffindor Tower, late-afternoon sun slanted through tall round windows onto worn scarlet armchairs, yet the room felt freezing cold. Over thirty students stood packed near the hearth, staring silently at Percy Weasley while older boys whispered beside the stairs.
@@ -137,7 +137,7 @@ Yuura gripped Yuuna's sleeve tightly all the way up the curving stairs to the se
 ### Evening, May 30, 1993, Second-Year Girls' Dormitory & Hearth Corner
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Half-Filled Trunks at Dusk", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Half-Filled Trunks at Dusk","effect":"none","locationId":"great-hall","activeCharacters":["yuuna","maeve-osullivan","yuura","cal-mercer"]}
 ```
 
 Pale orange dusk leaked gently through the circular tower windows, casting long shadows across five scarlet four-poster beds. On the far side of the room, Hermione's empty bed sat smooth beneath its folded red quilt, untouched since March.

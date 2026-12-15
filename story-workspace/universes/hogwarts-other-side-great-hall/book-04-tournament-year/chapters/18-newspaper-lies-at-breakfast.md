@@ -3,7 +3,7 @@
 ### Sunday Morning, July 23, 1995, Alderwick House Kitchen Table
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Raspberry Jam Sponge and Sunday Ink", "effect": "none"}
+{"mood":"dawn","atmosphere":"sunlight","tension":0,"label":"Raspberry Jam Sponge and Sunday Ink","effect":"none","locationId":"alderwick-house","activeCharacters":["yuuri","yuusha","mrs-pritchard","yuunagi","yuura","yuume"]}
 ```
 
 Pale July sun slanted under Alderwick House's worn cedar ceiling beams, warming thirteen mismatched stoneware mugs along the scrubbed oak kitchen table.
@@ -74,7 +74,7 @@ Yuuko stared down at the gray moving photograph of Harry looking confused and de
 ### Sunday Late Morning, July 23, 1995, Alderwick Hearth & Washroom Bench
 
 ```fablefold-scene
-{"mood": "tension", "label": "Orange Sparks and Column Dates", "effect": "flash"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Orange Sparks and Column Dates","effect":"flash","locationId":"alderwick-house","activeCharacters":["yuuna","yuume","yuuka","yuuri","yuurei","yuuko"]}
 ```
 
 Yuuna shoved her wooden bench backward so hard its legs screeched against the stone floor.
@@ -138,7 +138,7 @@ Silence stretched tight along the washroom bench while sea wind rattled the back
 ### Wednesday Morning, July 26, 1995, Alderwick Study Loft
 
 ```fablefold-scene
-{"mood": "interior", "label": "Five-Thirty Flashcards Under Eaves", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Five-Thirty Flashcards Under Eaves","effect":"none","locationId":"alderwick-house","activeCharacters":["yuunagi","yuusei","langley"]}
 ```
 
 By half past five Wednesday morning, pale gray dawn crept under the low sloping rafters of Alderwick House's attic study loft, catching faint dust motes and three cold mugs of black tea.
@@ -190,7 +190,7 @@ Yuunagi exchanged one quiet, worried glance with Langley by the dormer window, l
 ### Saturday Evening, July 29, 1995, Dorset Cliff Path Above the Sea
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Salt Wind Over Chalk Cliffs", "effect": "glow"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Salt Wind Over Chalk Cliffs","effect":"glow","locationId":"alderwick-house","activeCharacters":["yuusei","yuuka","yuusha","yuunagi"]}
 ```
 
 By six o'clock Saturday evening, wide golden sunlight poured straight across the Dorset channel, turning white surf bright bronze along the chalk cliffs below Alderwick House.

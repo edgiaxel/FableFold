@@ -3,7 +3,7 @@
 ### Friday Morning, June 18, 1993, Hogsmeade Station Platform
 
 ```fablefold-scene
-{"mood": "day", "label": "Steam and Permission Slips on the Platform", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Steam and Permission Slips on the Platform","effect":"none","locationId":"hogsmeade-station","activeCharacters":["langley","yuusei","yuuka","priya-patel-choudhury","alistair-vance","yuurei"]}
 ```
 
 White coal smoke drifted lazily across sunny Hogsmeade Station on Friday morning as thirteen scuffed trunks thumped onto crowded wooden flagstones beside the scarlet engine.
@@ -75,7 +75,7 @@ The sharp station whistle blew across bright Scottish hills. Iron doors slammed 
 ### Friday Afternoon, June 18, 1993, Hogwarts Express Compartments
 
 ```fablefold-scene
-{"mood": "interior", "label": "Third-Year Electives on the Express", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Third-Year Electives on the Express","effect":"none","locationId":"kings-cross","activeCharacters":["yuusei","langley","yuuko","yuuki","yuume","yuumi"]}
 ```
 
 Two hours south of Hogsmeade, rolling green fields and bright yellow mustard hills sped peacefully past open carriage windows. Warm June wind blew straight across two connected middle compartments where all thirteen girls sat comfortably crammed together with the wooden dividing door pushed wide open.
@@ -169,7 +169,7 @@ Laughing easily together, the thirteen girls watched bright Midlands hedges and 
 ### Early Evening, June 18, 1993, Alderwick House and Flat Coastal Roof
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Two Years Taller Under Coastal Wind", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sunlight","tension":0,"label":"Two Years Taller Under Coastal Wind","effect":"bloom","locationId":"alderwick-house","activeCharacters":["mrs-pritchard","yuuka","yuurei","yuura","yuusha","yuume"]}
 ```
 
 At five o'clock sharp, the scarlet engine glided peacefully to a stop at Platform Nine and Three-Quarters. Unlike two Septembers ago, when thirteen wide-eyed eleven-year-olds had hovered behind Yuuka's coat hem, the sisters rolled trunks briskly through the brick barrier in easy pairs, waving lightly at departing classmates before climbing aboard the evening Dorset coach.

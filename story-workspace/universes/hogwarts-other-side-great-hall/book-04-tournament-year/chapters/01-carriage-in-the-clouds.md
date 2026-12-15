@@ -3,7 +3,7 @@
 ### Monday Morning, August 29, 1994, Dorchester Market Thrift Shop
 
 ```fablefold-scene
-{"mood": "day", "label": "Secondhand Velvet and Yardage in Dorset", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Secondhand Velvet and Yardage in Dorset","effect":"none","locationId":"alderwick-house","activeCharacters":["yuumi","yuume","yuuna","yuura","yuuka","mrs-pritchard"]}
 ```
 
 Dust motes drifted through morning sunlight inside the narrow Dorchester secondhand shop, smelling of cedar mothballs and lemon polish.
@@ -76,7 +76,7 @@ Yuurei dropped two plain silver dress clasps cleanly into Mrs Pritchard's basket
 ### Thursday Afternoon, September 1, 1994, King's Cross & Hogwarts Express
 
 ```fablefold-scene
-{"mood": "interior", "label": "Rain Streaks on the Express North", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Rain Streaks on the Express North","effect":"none","locationId":"kings-cross","activeCharacters":["yuura","yuuna","cal-mercer","alistair-vance","yuuka","pippa-vance"]}
 ```
 
 Three mornings later, silver clouds hung low over King's Cross while steam hissed round scarlet wheels.
@@ -148,7 +148,7 @@ Yuumi closed the compartment door cleanly as northern cliffs loomed through silv
 ### Thursday Night, September 1, 1994, Great Hall Sorting & Feast
 
 ```fablefold-scene
-{"mood": "storm", "label": "Thunder Above the Enchanted Ceiling", "effect": "none"}
+{"mood":"storm","atmosphere":"thunderstorm","tension":2,"label":"Thunder Above the Enchanted Ceiling","effect":"none","locationId":"great-hall","activeCharacters":["mcgonagall","yuuri","yuusha","pippa-vance","yuunagi","dumbledore"]}
 ```
 
 Rain battered the tall gothic glass of the Great Hall while pale lightning flickered across the dark enchanted ceiling overhead.
@@ -226,7 +226,7 @@ Shocked whispers snapped immediately across every row. In Ravenclaw, Yuuko leane
 ### Thursday Night, September 1, 1994, Great Hall Windows & Entrance Doors
 
 ```fablefold-scene
-{"mood": "storm", "label": "Winged Horses and Rising Timber", "effect": "flash"}
+{"mood":"storm","atmosphere":"thunderstorm","tension":2,"label":"Winged Horses and Rising Timber","effect":"thunder","locationId":"great-hall","activeCharacters":["yuura","yuuna","yuume","yuumi","pippa-vance","yuuri"]}
 ```
 
 Students surged toward the tall arched window bays and wide double oak doors opening onto the rain-lashed entrance terrace.

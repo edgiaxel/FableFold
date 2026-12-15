@@ -3,7 +3,7 @@
 ### Thursday Morning, June 29, 1995, Hogsmeade Station & Express Corridor
 
 ```fablefold-scene
-{"mood": "day", "label": "Quiet Trunks and Black Wool Sleeves", "effect": "none"}
+{"mood":"melancholy","atmosphere":"rain","tension":1,"label":"Quiet Trunks and Black Wool Sleeves","effect":"none","locationId":"kings-cross","activeCharacters":["yuumi","yuume","yuurei","caspian-flint-vane","yuuki","cal-mercer"]}
 ```
 
 Gray morning mist clung low over Hogsmeade Station, beading damp drops along the scarlet paint of the waiting Hogwarts Express.
@@ -75,7 +75,7 @@ Iron doors clanged shut down the length of the train. Pistons hissed white fog a
 ### Thursday Afternoon, June 29, 1995, Hogwarts Express Compartment
 
 ```fablefold-scene
-{"mood": "interior", "label": "Gray Rain Hills and Unspoken Truths", "effect": "none"}
+{"mood":"melancholy","atmosphere":"rain","tension":1,"label":"Gray Rain Hills and Unspoken Truths","effect":"none","locationId":"kings-cross","activeCharacters":["yuumi","yuume","yuurei","yuuka","yuusei","yuuko"]}
 ```
 
 By half past one, steady rain streaked the compartment glass, blurring Scottish hills into pale stripes of gray heather and wet stone.
@@ -185,7 +185,7 @@ Langley pulled the thin knit blanket gently up over Yuuki's chilly shoulder, res
 ### Thursday Late Afternoon, June 29, 1995, Express Corridor Near Platform Doors
 
 ```fablefold-scene
-{"mood": "interior", "label": "Steam Brakes and Quiet Warnings", "effect": "none"}
+{"mood":"melancholy","atmosphere":"rain","tension":1,"label":"Steam Brakes and Quiet Warnings","effect":"none","locationId":"kings-cross","activeCharacters":["yuume","rowan-fawley","priya-patel-choudhury","alistair-vance","yuusei","yuuko"]}
 ```
 
 Late afternoon sun broke thin and pale through London soot clouds as steam brakes hissed hard beneath the slowing train. Gray brick chimneys and slate roofs slid steadily past the corridor windows.
@@ -245,7 +245,7 @@ Brakes groaned one final time along stone platforms, stopping the scarlet carria
 ### Thursday Evening, June 29, 1995, King's Cross Platform 9 & 10 Gate
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Yellow Station Lights Past the Brick Wall", "effect": "glow"}
+{"mood":"melancholy","atmosphere":"rain","tension":1,"label":"Yellow Station Lights Past the Brick Wall","effect":"glow","locationId":"kings-cross","activeCharacters":["yuuka","yuusei","oliver-finch","yuuri","alistair-vance","langley"]}
 ```
 
 Warm evening air hung under the arched glass roof of King's Cross, smelling of coal smoke, damp raincoats, and ordinary commuter tea.

@@ -1,7 +1,7 @@
 # Chapter 1: Second-Year Shoes
 
 ```fablefold-scene
-{"mood": "day", "label": "Letting Down Hems at Alderwick House", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Letting Down Hems at Alderwick House","effect":"none","locationId":"alderwick-house","activeCharacters":["yuura","yuume","yuuri","yuunagi","yuusha","yuuka"]}
 ```
 
 ### Late Morning, August 28, 1992, Alderwick Hallway
@@ -109,7 +109,7 @@ Yuuka lifted the heavy iron house key off its hook and laid it cleanly in Mrs Pr
 ---
 
 ```fablefold-scene
-{"mood": "interior", "label": "Second-Year Confidence on the Scarlet Express", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Second-Year Confidence on the Scarlet Express","effect":"none","locationId":"kings-cross","activeCharacters":["yuuna","cal-mercer","maeve-osullivan","yuura","oliver-finch","yuuri"]}
 ```
 
 ### Late Morning, September 1, 1992, King's Cross and the Hogwarts Express
@@ -183,7 +183,7 @@ Caspian Flint-Vane leaned comfortably against the window glass in neat black rob
 ---
 
 ```fablefold-scene
-{"mood": "night", "label": "Carriages, Sorting, and the Blue Car", "effect": "glow"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"Carriages, Sorting, and the Blue Car","effect":"glow","locationId":"hogsmeade-station","activeCharacters":["yuura","yuuna","yuume","maeve-osullivan","alistair-vance","yuuka"]}
 ```
 
 ### Evening, September 1, 1992, Hogsmeade Station and Great Hall

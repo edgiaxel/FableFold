@@ -3,7 +3,7 @@
 ### Mid-January 1992, Ravenclaw Common Room
 
 ```fablefold-scene
-{"mood": "interior", "label": "Winter Term Begins", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Winter Term Begins","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["priya-patel-choudhury","yuusei","langley","yuuka","alistair-vance"]}
 ```
 
 January wind rattled thick frost across every tall leaded window in the castle, turning stone corridors raw and damp once the holiday fires burned low. Classes returned twice as heavy as November: three feet of goblin history for Professor Binns, bone-chilling midnight star sketches for Astronomy, and strict practical wand tests in Transfiguration.
@@ -29,6 +29,10 @@ Yuusei blinked hard, tucked two stray flashcards straight into her jumper pocket
 ---
 
 ### Monday Afternoon, January 20, 1992, Hogwarts Library
+
+```fablefold-scene
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Monday Afternoon, January 20, 1992, Hogwarts Library","effect":"none","locationId":"hogwarts-library","activeCharacters":["alistair-vance","yuuko","yuusei","harry-potter"]}
+```
 
 By Monday afternoon, freezing fog pressed silently against the tall arched windows of the Hogwarts Library. Most first-years would have celebrated turning twelve down near the warm kitchen corridors eating jam tarts, yet Yuuko marched straight past the reading tables pulling Yuusei and Alistair by their wool sleeves.
 
@@ -81,7 +85,7 @@ Yuuko bit her lip, glanced briefly across the narrow stone gap where Hermione wa
 ### Late January Midnight, Ravenclaw Tower Alcove
 
 ```fablefold-scene
-{"mood": "night", "label": "Midnight Lights-Out", "effect": "none"}
+{"mood":"night","atmosphere":"snow","tension":0,"label":"Midnight Lights-Out","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["priya-patel-choudhury","yuuka","yuusei","langley","alistair-vance"]}
 ```
 
 Ten days later, wet sleet hammered against the west turret roof past midnight. Down inside the empty Ravenclaw Common Room, the fire had died down to pale orange ash beneath the marble eagle statue, leaving the tall window alcoves cold as cellar stone.
@@ -135,7 +139,7 @@ The following morning at breakfast, when Langley spotted the faint grey ink cres
 ### Early February, Hogwarts Library Desk
 
 ```fablefold-scene
-{"mood": "tension", "label": "Disaster by the Index Cards", "effect": "flash"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Disaster by the Index Cards","effect":"flash","locationId":"hogwarts-library","activeCharacters":["alistair-vance","yuuko"]}
 ```
 
 February brought thin icy rain instead of snow, darkening the tall arched library windows by three in the afternoon. Yuuko knelt happily atop a wooden library stool beside Alistair, sliding open a long oak tray filled with yellowing index slips while balancing her fresh open ink bottle casually on the narrow ledge beside her elbow.
@@ -204,7 +208,7 @@ Outside the heavy oak library doors, Yuuko stared glumly down at the yellow excl
 ### Friday, February 14, 1992, Ravenclaw Common Room
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Mid-February Thaw", "effect": "none"}
+{"mood":"sunset","atmosphere":"snow","tension":0,"label":"Mid-February Thaw","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["priya-patel-choudhury","yuusei","yuuka","yuuko","langley","alistair-vance"]}
 ```
 
 By Friday afternoon in mid-February, pale sunlight broke through the damp grey clouds, turning dripping icicles outside Ravenclaw Tower bright silver as winter snow began melting slowly off the roof gargoyles.

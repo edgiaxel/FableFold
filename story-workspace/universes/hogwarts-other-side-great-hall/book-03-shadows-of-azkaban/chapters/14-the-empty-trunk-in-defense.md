@@ -3,7 +3,7 @@
 ### Tuesday Morning, 7:45 AM, June 7, 1994, Great Hall Breakfast Tables
 
 ```fablefold-scene
-{"mood": "day", "label": "Tin Plates and Breakfast Whispers", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Tin Plates and Breakfast Whispers","effect":"none","locationId":"great-hall","activeCharacters":["cal-mercer","yuura","yuuna"]}
 ```
 
 Warm June sunshine poured through the Great Hall windows as though last night's freezing Black Lake wind had never touched the stones. Yet nobody along the four breakfast benches ate calmly.
@@ -47,7 +47,7 @@ Yuuna grabbed her satchel off the floor and stormed up the center aisle without 
 ### Tuesday Morning, 8:10 AM, June 7, 1994, Third-Floor Corridor & Defense Classroom
 
 ```fablefold-scene
-{"mood": "interior", "label": "The Folded Paper Bag and the Trunk", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"The Folded Paper Bag and the Trunk","effect":"none","locationId":"dada-classroom","activeCharacters":["cal-mercer","professor-lupin","yuuna"]}
 ```
 
 Sunbeams slanted cleanly down the third-floor gallery outside the Defense Against the Dark Arts classroom, lighting dust motes dancing above quiet flagstones.
@@ -106,7 +106,7 @@ Yuuna blinked down at the empty paper bag for half a second, puzzled why a grown
 ### Tuesday Morning, 8:20 AM, June 7, 1994, Defense Against the Dark Arts Classroom
 
 ```fablefold-scene
-{"mood": "interior", "label": "Steady Counsel Before Packing Straps", "effect": "glow"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Steady Counsel Before Packing Straps","effect":"glow","locationId":"dada-classroom","activeCharacters":["professor-lupin","yuuna","cal-mercer"]}
 ```
 
 Professor Lupin paused with a folded scarf resting lightly across his forearm. Slowly, he set the worn wool neatly inside his battered trunk, lowered the heavy lid, and clicked both brass buckles shut.
@@ -160,7 +160,7 @@ Yuuna gripped her satchel, bowed her head once, and followed Cal and Maeve back 
 ### Tuesday Morning, 8:45 AM, June 7, 1994, Third-Floor Stone Staircase
 
 ```fablefold-scene
-{"mood": "day", "label": "Quiet Steps Before the Nine-O'Clock Bell", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Quiet Steps Before the Nine-O'Clock Bell","effect":"none","locationId":"great-hall","activeCharacters":["priya-patel-choudhury","yuusei","yuuka","cal-mercer","yuuri","yuuna"]}
 ```
 
 Ten minutes before the morning exam bell, Yuusei hurried down from Ravenclaw Tower beside Yuuka and Priya Patel-Choudhury, holding her blue leather flashcard sleeve tucked neatly beneath one elbow.
@@ -228,7 +228,7 @@ Priya smiled gently, offering Yuuri a clean cotton handkerchief before checking 
 ### Tuesday Morning, 9:05 AM, June 7, 1994, Entrance Hall & Front Stone Steps
 
 ```fablefold-scene
-{"mood": "day", "label": "Walking Down Toward Hogsmeade Station", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Walking Down Toward Hogsmeade Station","effect":"none","locationId":"great-hall","activeCharacters":["yuuka","professor-lupin","yuusei","yuuri","cal-mercer","priya-patel-choudhury"]}
 ```
 
 Minutes later, morning sunlight flooded through the wide oak doors of the Entrance Hall across checkered flagstones.

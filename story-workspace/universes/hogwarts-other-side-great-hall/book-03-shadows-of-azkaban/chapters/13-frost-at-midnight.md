@@ -3,7 +3,7 @@
 ### Monday Night, 9:45 PM, June 6, 1994, Astronomy Tower Battlement
 
 ```fablefold-scene
-{"mood": "night", "label": "Cloud-Hidden Stars Above the Battlement", "effect": "none"}
+{"mood":"dread","atmosphere":"fog","tension":3,"label":"Cloud-Hidden Stars Above the Battlement","effect":"none","locationId":"great-hall","activeCharacters":["caspian-flint-vane","yuuki","imogen-ashby","yuurei","yuume","yuumi"]}
 ```
 
 Heavy gray clouds choked the eastern sky above the dark Forbidden Forest, holding the strange five-thirty chill across the stone battlements.
@@ -61,7 +61,7 @@ Yuuki sighed softly against the cold stone, tucked her cold blackthorn wand warm
 ### Monday Night, 10:20 PM, June 6, 1994, Astronomy Tower Battlement
 
 ```fablefold-scene
-{"mood": "tension", "label": "Full Moon and the Howl Below", "effect": "rumble"}
+{"mood":"dread","atmosphere":"fog","tension":3,"label":"Full Moon and the Howl Below","effect":"rumble","locationId":"great-hall","activeCharacters":["yuume","yuurei","imogen-ashby","caspian-flint-vane","yuuki","yuusei"]}
 ```
 
 Twenty minutes later, the ragged black cloud deck tore cleanly apart above the eastern ridge.
@@ -111,7 +111,7 @@ At the iron stairwell door, Ravenclaw and Slytherin parted cleanly in tight, hur
 ### Monday Night, 11:15 PM, June 6, 1994, Slytherin Dungeons Underwater Leaded Windows
 
 ```fablefold-scene
-{"mood": "tension", "label": "Black Shadows Over the Lake Glass", "effect": "none"}
+{"mood":"dread","atmosphere":"fog","tension":3,"label":"Black Shadows Over the Lake Glass","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["imogen-ashby","yuurei","yuuki","yuumi","yuume","caspian-flint-vane"]}
 ```
 
 Inside the Slytherin common room beneath the Black Lake, normal evening noise had died clean out.
@@ -167,7 +167,7 @@ Darkness pressed against the panes overhead as silent black cloaks swept back an
 ### Monday Night, 11:35 PM, June 6, 1994, Ravenclaw West Turret Windows
 
 ```fablefold-scene
-{"mood": "tension", "label": "Locusts Along the Frozen Shore", "effect": "rumble"}
+{"mood":"dread","atmosphere":"fog","tension":3,"label":"Locusts Along the Frozen Shore","effect":"rumble","locationId":"ravenclaw-tower","activeCharacters":["yuusei","priya-patel-choudhury","langley","alistair-vance","yuuka"]}
 ```
 
 Four stories above the grounds in Ravenclaw's West Turret, blue-and-bronze common-room lamps flickered dim against roaring drafts.
@@ -211,7 +211,7 @@ Langley kept holding Alistair's sleeve tightly, watching the black swirling funn
 ### Midnight to 12:25 AM, June 7, 1994, Ravenclaw West Turret
 
 ```fablefold-scene
-{"mood": "night", "label": "Silver Explosion Across the Water", "effect": "flash"}
+{"mood":"triumph","atmosphere":"sparkles","tension":1,"label":"Silver Explosion Across the Water","effect":"bloom","locationId":"ravenclaw-tower","activeCharacters":["priya-patel-choudhury","yuuka","yuusei","alistair-vance","langley"]}
 ```
 
 At the peak of the freeze, when ice locked every turret pane tight and the black swarm plunged nearly to the rim, a single bright spark broke open far down on the dark shore.

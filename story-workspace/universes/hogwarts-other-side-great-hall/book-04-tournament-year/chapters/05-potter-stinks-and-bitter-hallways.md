@@ -3,7 +3,7 @@
 ### Wednesday Morning, November 2, 1994, Entrance Hall & Paved Courtyard
 
 ```fablefold-scene
-{"mood": "day", "label": "Flashing Green Badges on Cold Stone", "effect": "flash"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Flashing Green Badges on Cold Stone","effect":"flash","locationId":"paved-courtyard","activeCharacters":["cal-mercer","maeve-osullivan","yuuna","mcgonagall","tamsin-abbott-crane"]}
 ```
 
 Cold November air swept wet frost across the paved courtyard on Wednesday morning, turning breath white outside the oak front doors. Before nine o'clock, bitter jokes already moved faster between classes than autumn leaves.
@@ -67,7 +67,7 @@ Near the Hufflepuff garden doorway, Tamsin Abbott-Crane stood waiting with a pla
 ### Saturday Afternoon, November 5, 1994, Slytherin Common Room
 
 ```fablefold-scene
-{"mood": "interior", "label": "Underwater Green Light and Cheap Tin", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Underwater Green Light and Cheap Tin","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["yuuki","caspian-flint-vane","yuume","rowan-fawley","imogen-ashby"]}
 ```
 
 Green underwater shadows rippled lazily across carved stone beams in the Slytherin common room while cold rain thrummed softly against the high leaded Black Lake panes. Down in the quiet corner beside the cold side hearth, Yuuki slumped sideways across a deep leather armchair with her chin propped over an open Astronomy star chart.
@@ -125,7 +125,7 @@ When Imogen's heels clicked briskly toward the girls' stairwell, Rowan hid a dry
 ### Monday Afternoon, November 14, 1994, Entrance Hall & Library Corridor
 
 ```fablefold-scene
-{"mood": "interior", "label": "Acid-Green Ink and Fifteen Candles", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Acid-Green Ink and Fifteen Candles","effect":"none","locationId":"hogwarts-library","activeCharacters":["langley","alistair-vance","yuuka","rita-skeeter","yuuna"]}
 ```
 
 Gray November drizzle streaked tall windows down the library corridor on Monday afternoon as students hurried between fifth-period classes with cold collars pulled high. Outside the open oak doors, Langley stood neatly by the bronze wall torch turning a small brown-paper parcel in her fingers while Yuuka, Alistair Vance, and Priya Patel-Choudhury laughed beside her satchel.
@@ -201,7 +201,7 @@ Langley folded the cheap paper precisely into quarters and handed it straight ba
 ### Friday Afternoon, November 18, 1994, Rocky Stone Hills Above the Grounds
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Timber Scaffolding Beyond the Ridge", "effect": "rumble"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Timber Scaffolding Beyond the Ridge","effect":"rumble","locationId":"great-hall","activeCharacters":["yuuki","yuuna","cal-mercer","maeve-osullivan","yuusha","yuunagi"]}
 ```
 
 By Friday afternoon, sharp slate-gray wind swept across the hills above Hogwarts, driving low mist through wet heather toward the edge of the Forbidden Forest. Four days after Langley's quiet birthday scones, cold winter dampness clung to wool cloaks along the outdoor paths.

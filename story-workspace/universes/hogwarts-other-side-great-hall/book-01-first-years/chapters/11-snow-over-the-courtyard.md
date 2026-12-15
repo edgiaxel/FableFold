@@ -3,7 +3,7 @@
 ### Thursday Afternoon, December 19, 1991, Entrance Courtyard & Great Hall
 
 ```fablefold-scene
-{"mood": "day", "label": "Winter Holiday Begins", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":0,"label":"Winter Holiday Begins","effect":"none","locationId":"great-hall","activeCharacters":["yuurei","yuuka","yuunagi","cal-mercer","yuuna","oliver-finch"]}
 ```
 
 White snow covered the courtyard inches deep by noon, filling every gargoyle's ears with bright powder. Around the wide front doors, trunks thumped down stone steps toward waiting carriages.
@@ -80,7 +80,7 @@ Twelve tall fir trees already ringed the walls, glowing with tiny glass icicles,
 ### December 21 Afternoon, Edge of the Greenhouses
 
 ```fablefold-scene
-{"mood": "tension", "label": "Snowball Skirmish in the Frost", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Snowball Skirmish in the Frost","effect":"none","locationId":"greenhouses","activeCharacters":["yuura","yuume","yuuna","yuusei","yuuki","yuumi"]}
 ```
 
 Two days later, crisp afternoon sunlight turned the wide stretch of snow between the castle wall and Greenhouse One bright blinding silver. For the first time since September first, no house banners separated the thirteen sisters across different tables or corridors.
@@ -168,7 +168,7 @@ Behind them, Yuuna and Yuumi stood stiffly in the snow for ten quiet seconds wit
 ### Christmas Eve Night, Gryffindor Tower & Quiet Corridors
 
 ```fablefold-scene
-{"mood": "night", "label": "Christmas Eve Firelight", "effect": "glow"}
+{"mood":"night","atmosphere":"snow","tension":0,"label":"Christmas Eve Firelight","effect":"glow","locationId":"gryffindor-tower","activeCharacters":["yuura","yuuna","yuuki","yuuka"]}
 ```
 
 By ten o'clock on Christmas Eve, heavy snow tapped softly against every windowpane from the dungeons up to the seventh-floor turrets.
@@ -220,7 +220,7 @@ Yuuki slipped silently down the damp stone staircase toward the dark emerald glo
 ### Christmas Morning, December 25, 1991, Great Hall
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Christmas Morning Feast", "effect": "glow"}
+{"mood":"dawn","atmosphere":"snow","tension":0,"label":"Christmas Morning Feast","effect":"glow","locationId":"great-hall","activeCharacters":["dumbledore","yuura","yuume","yuuna","yuumi","yuunagi"]}
 ```
 
 Golden dawn light spilled down the frosted walls when all thirteen sisters filed into the Great Hall at nine.

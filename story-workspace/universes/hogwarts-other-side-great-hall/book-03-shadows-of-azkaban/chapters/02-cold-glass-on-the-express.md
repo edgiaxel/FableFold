@@ -3,7 +3,7 @@
 ### Wednesday Afternoon, September 1, 1993, Hogwarts Express, Hufflepuff Compartment
 
 ```fablefold-scene
-{"mood": "storm", "label": "Shortbread and Rain in Hufflepuff's Car", "effect": "none"}
+{"mood":"storm","atmosphere":"vignette","tension":2,"label":"Shortbread and Rain in Hufflepuff's Car","effect":"none","locationId":"kings-cross","activeCharacters":["tamsin-abbott-crane","yuusha","yuunagi","oliver-finch","yuuri","bea-holloway"]}
 ```
 
 Gray rain sheeted furiously against the Hogwarts Express windowpanes as dark storm clouds swept low across drenched Scottish hills, swallowing daylight before five o'clock.
@@ -51,7 +51,7 @@ Yuunagi peeled bright fruit sections cleanly into Yuuri's cupped hands while hea
 ### Wednesday Dusk, September 1, 1993, Hogwarts Express, Slytherin Compartment
 
 ```fablefold-scene
-{"mood": "tension", "label": "Frost Climbing the Windowpane", "effect": "rumble"}
+{"mood":"eerie","atmosphere":"snow","tension":3,"label":"Frost Climbing the Windowpane","effect":"shiver","locationId":"kings-cross","activeCharacters":["yuusei","priya-patel-choudhury","langley","caspian-flint-vane","yuuki","imogen-ashby"]}
 ```
 
 A few cars back, Yuuki rested her cheek against a folded green cardigan in the corner of Slytherin's compartment while cold rain blurred dark pines past her elbow.
@@ -113,7 +113,7 @@ Opposite them, Imogen clutched her velvet cushion white-knuckled while Yuume sto
 ### Wednesday Dusk, September 1, 1993, Hogwarts Express, Hufflepuff Compartment
 
 ```fablefold-scene
-{"mood": "tension", "label": "Pale Light Three Cars Down", "effect": "flash"}
+{"mood":"eerie","atmosphere":"snow","tension":3,"label":"Pale Light Three Cars Down","effect":"shiver","locationId":"kings-cross","activeCharacters":["bea-holloway","tamsin-abbott-crane","oliver-finch","yuusha","yuunagi","yuuri"]}
 ```
 
 Inside Hufflepuff's car, the hard halt threw Tamsin's blue biscuit tin across the carpet before every lamp died dark.
@@ -171,7 +171,7 @@ Warm sweetness melted slowly across Yuuri's tongue as Yuunagi kept one calm arm 
 ### Wednesday Night, September 1, 1993, Hogsmeade Station and Castle Gates
 
 ```fablefold-scene
-{"mood": "night", "label": "Hooded Silhouettes at the Iron Gates", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"Hooded Silhouettes at the Iron Gates","effect":"none","locationId":"hogsmeade-station","activeCharacters":["caspian-flint-vane","yuuki","yuume","yuurei","imogen-ashby"]}
 ```
 
 When the scarlet express hissed at last into rain-soaked Hogsmeade Station, nobody shouted cheerful jokes down the iron steps.
@@ -209,7 +209,7 @@ Warm breath rushed back across the bench the moment tall golden castle doors swu
 ### Wednesday Late Night, September 1, 1993, Great Hall and Hufflepuff Common Room
 
 ```fablefold-scene
-{"mood": "night", "label": "Candles, Toads, and Locked Doors", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Candles, Toads, and Locked Doors","effect":"glow","locationId":"hufflepuff-basement","activeCharacters":["yuusha","bea-holloway","dumbledore","tamsin-abbott-crane","oliver-finch","yuunagi"]}
 ```
 
 Stepping into the Great Hall felt like falling out of sleet straight beside a roaring hearth. Floating candles glowed bright beneath silver storm clouds across clean golden goblets while wet robes steamed dry in minutes.

@@ -3,7 +3,7 @@
 ### Thursday Afternoon, January 20, 1994, Charms Classroom & Hogwarts Library
 
 ```fablefold-scene
-{"mood": "day", "label": "Birthday Tea and Seventh-Year Magic", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":0,"label":"Birthday Tea and Seventh-Year Magic","effect":"none","locationId":"great-hall","activeCharacters":["yuuko","priya-patel-choudhury","yuusei","yuuka","langley"]}
 ```
 
 Snowbound January kept thick frost across every windowpane after all thirteen sisters spent Christmas together at Hogwarts. Full winter classes had returned with cold inkwells and damp scarves drying beside every hearth.
@@ -65,7 +65,7 @@ Yuuka traded one quiet glance with Priya over Yuusei's bent dark head before nud
 ### Late Thursday Night, January 27, 1994, Ravenclaw Common Room & Tower Alcove
 
 ```fablefold-scene
-{"mood": "night", "label": "Midnight Ink and the Alcove Rule", "effect": "none"}
+{"mood":"night","atmosphere":"snow","tension":0,"label":"Midnight Ink and the Alcove Rule","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["priya-patel-choudhury","yuuka","yuusei"]}
 ```
 
 One week later, wet sleet tapped steadily against the tall arched windows of Ravenclaw Tower past midnight. Upstairs in the third-year dormitory, moonlight crossed neat curtains while one bed sat cold and empty.
@@ -141,7 +141,7 @@ Yuuka paused halfway out the arch, smiling softly in the dark before patting Yuu
 ### Wednesday Afternoon, February 2, 1994, DADA Classroom & Hufflepuff Kitchen Edge
 
 ```fablefold-scene
-{"mood": "interior", "label": "Gray Collars and Spiced Ginger Dough", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Gray Collars and Spiced Ginger Dough","effect":"none","locationId":"dada-classroom","activeCharacters":["professor-lupin","tamsin-abbott-crane","yuunagi","oliver-finch","yuuri"]}
 ```
 
 By February, pale gray light slipped across the third-floor Defense classroom as Hufflepuffs and Slytherins packed away parchment scrolls. Yuuri slipped her quill carefully into her bag beside Yuuko's rosemary notebook, checking that Oliver's pressed harebell sat safe inside the front cover.
@@ -193,7 +193,7 @@ Borrowing Oliver's dark pen, she printed six neat words across the crease: *For 
 ### Wednesday Dusk, February 2, 1994, DADA Corridor Outside Lupin's Door
 
 ```fablefold-scene
-{"mood": "interior", "label": "An Unsigned Bag on the Marking Tray", "effect": "glow"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"An Unsigned Bag on the Marking Tray","effect":"glow","locationId":"dada-classroom","activeCharacters":["yuunagi","yuuri"]}
 ```
 
 Ten minutes before six o'clock supper bells, blue dusk filled the arched windows along the third-floor Defense gallery. Most students had already hurried downstairs, leaving flagstones quiet under burning wall torches.
@@ -233,7 +233,7 @@ Yuuri smiled warmly down at her flour-dusted fingers as Yuunagi linked two calm 
 ### Late February Afternoon, February 24, 1994, Covered Courtyard & Owlery Path
 
 ```fablefold-scene
-{"mood": "storm", "label": "Red Eyes on the Owlery Trail", "effect": "none"}
+{"mood":"storm","atmosphere":"vignette","tension":2,"label":"Red Eyes on the Owlery Trail","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["yuuko","oliver-finch","tamsin-abbott-crane","yuuri","yuuka","yuunagi"]}
 ```
 
 Three weeks later, bitter late-February wind roared off the Scottish ridges, driving stinging sleet sideways across the covered stone courtyard. Students hurried beneath the arches with hoods pulled low, rubbing stiff red ears while owl wings fought heavy gusts overhead.

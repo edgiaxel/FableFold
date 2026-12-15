@@ -3,7 +3,7 @@
 ### Monday Afternoon, June 6, 1994, Courtyard Steps & High Corridor Noticeboard
 
 ```fablefold-scene
-{"mood": "day", "label": "Warm June Exams and Locked Grounds", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Warm June Exams and Locked Grounds","effect":"none","locationId":"clock-tower-courtyard","activeCharacters":["tamsin-abbott-crane","yuuri","bea-holloway","yuusha"]}
 ```
 
 Bright, deceptively warm June sunshine poured across the Hogwarts courtyard on Monday afternoon, making every gray slate roof gleam like silver on the first afternoon of exam week. Green meadow grass smelled faintly of warm clover, though nobody lingered near the wide oak doors.
@@ -62,7 +62,7 @@ Yuuri thanked Tamsin softly, slipped the paper biscuit parcel inside her satchel
 ### Late Afternoon, 4:40 PM, June 6, 1994, High Arched Overlook Window
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Three Black Cloaks on the Grass Slope", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Three Black Cloaks on the Grass Slope","effect":"none","locationId":"great-hall","activeCharacters":["yuunagi","yuuri","oliver-finch","yuusha"]}
 ```
 
 Golden late-afternoon light slanted low across the high arched stone landing overlooking the Clock Tower courtyard and the wide green valley stretching down toward the Black Lake.
@@ -128,7 +128,7 @@ Yuunagi slid one warm arm softly round Yuuri's rigid waist as the three black-cl
 ### Five O'Clock, June 6, 1994, High Arched Overlook & Distant Stone Circle
 
 ```fablefold-scene
-{"mood": "tension", "label": "Steel Against the Five-O'Clock Sky", "effect": "rumble"}
+{"mood":"melancholy","atmosphere":"overcast","tension":3,"label":"Steel Against the Five-O'Clock Sky","effect":"rumble","locationId":"great-hall","activeCharacters":["oliver-finch","yuuri","yuusha","yuunagi"]}
 ```
 
 Directly overhead inside the Clock Tower, giant iron gears clicked sharply once, twice, then rolled into five slow, heavy bell strokes that shook fine stone dust down from the arch above their heads.
@@ -198,7 +198,7 @@ Oliver stooped slowly to rescue his fallen sketchpad, tucked it gently beneath h
 ### Early Evening, 5:35 PM, June 6, 1994, Hufflepuff Garden Steps
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Tea on the Garden Steps Before Frost", "effect": "none"}
+{"mood":"sunset","atmosphere":"snow","tension":0,"label":"Tea on the Garden Steps Before Frost","effect":"none","locationId":"hufflepuff-basement","activeCharacters":["tamsin-abbott-crane","bea-holloway","yuuri","oliver-finch","yuunagi","yuusha"]}
 ```
 
 Twenty minutes later, the warm Great Hall hummed far down the corridor with loud fourth-year exam chatter, yet none of the four walked inside. Instead, they turned quietly down the stone steps beside the Hufflepuff kitchen barrels and sat out on the sheltered garden stairs bordering Sprout's herb beds.

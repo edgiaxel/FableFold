@@ -5,12 +5,13 @@ import { parseChapterMarkdown } from "@/lib/reader/blocks";
 import { filterCompanionForChapter, type StoryCompanionData } from "@/lib/reader/companion";
 
 const PUBLISHED_BOOKS = [
-  { folder: "book-01-first-years", expectedChapters: 18 },
-  { folder: "book-02-chamber-beneath-castle", expectedChapters: 18 },
-  { folder: "book-03-shadows-of-azkaban", expectedChapters: 18 },
+  { folder: "book-01-first-years", expectedChapters: 18, expectedTimeline: 12 },
+  { folder: "book-02-chamber-beneath-castle", expectedChapters: 18, expectedTimeline: 12 },
+  { folder: "book-03-shadows-of-azkaban", expectedChapters: 18, expectedTimeline: 12 },
+  { folder: "book-04-tournament-year", expectedChapters: 20, expectedTimeline: 14 },
 ] as const;
 
-describe("Hogwarts: The Other Side of the Great Hall (Books 1-3 QA & Story Guides)", () => {
+describe("Hogwarts: The Other Side of the Great Hall (Books 1-4 QA & Story Guides)", () => {
   for (const book of PUBLISHED_BOOKS) {
     const bookDir = path.resolve(
       process.cwd(),
@@ -80,9 +81,11 @@ describe("Hogwarts: The Other Side of the Great Hall (Books 1-3 QA & Story Guide
       expect(finalState?.stats.unlockedLocations).toBe(totalLocations);
       expect(finalState?.stats.unlockedCharacters).toBe(companionData.characters?.length);
       expect(finalState?.stats.unlockedCodex).toBe(companionData.codex?.length);
+      expect(finalState?.timeline).toHaveLength(book.expectedTimeline);
+      expect(finalState?.guideConfig.tabs.map).toBeTruthy();
     });
 
-    it(`${book.folder} chapters (${book.expectedChapters}) parse cleanly with zero fallback code blocks`, () => {
+    it(`${book.folder} chapters (${book.expectedChapters}) parse cleanly with unlocked scene locations and characters`, () => {
       const chaptersDir = path.join(bookDir, "chapters");
       const chapterFiles = fs
         .readdirSync(chaptersDir)
@@ -90,7 +93,8 @@ describe("Hogwarts: The Other Side of the Great Hall (Books 1-3 QA & Story Guide
         .sort();
       expect(chapterFiles).toHaveLength(book.expectedChapters);
 
-      for (const file of chapterFiles) {
+      chapterFiles.forEach((file, idx) => {
+        const chNum = idx + 1;
         const markdown = fs.readFileSync(path.join(chaptersDir, file), "utf8");
         expect(markdown).not.toMatch(/[—–]/);
         expect(markdown).not.toMatch(/<[a-zA-Z][^>]*>/);
@@ -99,7 +103,23 @@ describe("Hogwarts: The Other Side of the Great Hall (Books 1-3 QA & Story Guide
         const blocks = parseChapterMarkdown(markdown);
         expect(blocks.length).toBeGreaterThan(20);
         expect(blocks.some((b) => b.type === "code")).toBe(false);
-      }
+
+        const filtered = filterCompanionForChapter(companionData, chNum)!;
+        const unlockedLocIds = new Set(
+          (filtered.map?.locations ?? []).filter((l) => !l.locked).map((l) => l.id),
+        );
+        const unlockedCharIds = new Set(filtered.characters.map((c) => c.id));
+        const scenes = blocks.filter((b) => b.type === "scene");
+        expect(scenes.length).toBeGreaterThan(0);
+        for (const sc of scenes) {
+          if (sc.locationId) {
+            expect(unlockedLocIds.has(sc.locationId)).toBe(true);
+          }
+          for (const cid of sc.activeCharacters ?? []) {
+            expect(unlockedCharIds.has(cid)).toBe(true);
+          }
+        }
+      });
     });
   }
 });

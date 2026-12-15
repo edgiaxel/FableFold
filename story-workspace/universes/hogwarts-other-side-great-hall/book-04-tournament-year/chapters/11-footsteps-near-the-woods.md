@@ -3,7 +3,7 @@
 ### Wednesday Evening, March 1, 1995, Slytherin Hearth Corner
 
 ```fablefold-scene
-{"mood": "interior", "label": "Soot-Dusted Honey Cakes on a Non-Leap Year", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Soot-Dusted Honey Cakes on a Non-Leap Year","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["yuumi","yuuki","yuume","caspian-flint-vane","yuurei","imogen-ashby"]}
 ```
 
 Cold March sleet tapped wildly across the dark green leaded panes of the Slytherin common room, sending pale ripples drifting over leather armchairs.
@@ -61,7 +61,7 @@ Yuuki handed Caspian the soot-dusted corner slice and leaned her head softly bac
 ### Tuesday Afternoon, April 4, 1995, Edge of the Forbidden Forest
 
 ```fablefold-scene
-{"mood": "tension", "label": "Heavy Boots on the Forest Ridge", "effect": "rumble"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Heavy Boots on the Forest Ridge","effect":"rumble","locationId":"forbidden-forest-edge","activeCharacters":["oliver-finch","yuunagi","yuuri","mcgonagall","alastor-moody","tamsin-abbott-crane"]}
 ```
 
 Five weeks later, wild spring wind finally gave way to bright, muddy April sunshine. Between afternoon classes, Yuunagi crouched quietly on a folded wool sack beside the damp drainage ditch bordering the pale edge of the Forbidden Forest.
@@ -133,7 +133,7 @@ Yuunagi stared steadily down at her untouched bread roll, remembering the sharp 
 ### Saturday Afternoon, April 15, 1995, Quidditch Pitch Construction Fence
 
 ```fablefold-scene
-{"mood": "day", "label": "Twenty Feet of Dark Thorn Over Turf", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Twenty Feet of Dark Thorn Over Turf","effect":"none","locationId":"hedge-maze-pitch","activeCharacters":["yuura","yuuki","caspian-flint-vane"]}
 ```
 
 Ten days after the forest panic, bright mid-April wind flattened grass blades along the outer timber rail circling Hogwarts Quidditch stadium.
@@ -179,7 +179,7 @@ Yuuki pushed calmly off the fence rail, tucked her chin deeper into her green sc
 ### Saturday Afternoon, April 22, 1995, Greenhouse Four Apron Bench
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Dirt-Stained Palms and Rosemary Pots", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Dirt-Stained Palms and Rosemary Pots","effect":"glow","locationId":"greenhouses","activeCharacters":["yuuri","yuunagi","tamsin-abbott-crane","yuusha","pippa-vance","oliver-finch"]}
 ```
 
 Warm April sun finally poured clean gold across the steamed glass walls of Greenhouse Four on Saturday afternoon, smelling richly of damp potting soil, crushed mint leaves, and sweet cedarwood.

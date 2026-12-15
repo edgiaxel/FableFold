@@ -1,7 +1,7 @@
 # Chapter 2: Turquoise Ink and Pixies
 
 ```fablefold-scene
-{"mood": "interior", "label": "Turquoise Ink in Defense Against the Dark Arts", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Turquoise Ink in Defense Against the Dark Arts","effect":"none","locationId":"dada-classroom","activeCharacters":["langley","alistair-vance","priya-patel-choudhury","yuuko","yuume","yuumi"]}
 ```
 
 ### Morning, September 2, 1992, Defense Against the Dark Arts Classroom
@@ -78,7 +78,7 @@ Lockhart swept happily up and down the aisle ten minutes later collecting their 
 ---
 
 ```fablefold-scene
-{"mood": "tension", "label": "Peskipiksi Pesternomi!", "effect": "flash"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Peskipiksi Pesternomi!","effect":"flash","locationId":"dada-classroom","activeCharacters":["yuura","cal-mercer","yuuna","hermione-granger","lockhart","maeve-osullivan"]}
 ```
 
 ### Afternoon, September 2, 1992, Defense Against the Dark Arts Classroom
@@ -184,7 +184,7 @@ Up near the ceiling beam, Neville gripped the iron lamp frame tightly and groane
 ---
 
 ```fablefold-scene
-{"mood": "day", "label": "Earmuffs in Greenhouse Three", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Earmuffs in Greenhouse Three","effect":"none","locationId":"greenhouse-three","activeCharacters":["tamsin-abbott-crane","yuuna","sprout","hermione-granger","yuuri","oliver-finch"]}
 ```
 
 ### Morning, September 4, 1992, Greenhouse Three
@@ -242,7 +242,7 @@ Yuuri gently tucked a folded hessian sack under Neville's head before sliding he
 ---
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Wet Stone and Early Rain", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Wet Stone and Early Rain","effect":"none","locationId":"great-hall","activeCharacters":["yuuna","yuuri","langley","yuumi","yuuko","yuume"]}
 ```
 
 ### Late Afternoon, September 8, 1992, Paved Courtyard

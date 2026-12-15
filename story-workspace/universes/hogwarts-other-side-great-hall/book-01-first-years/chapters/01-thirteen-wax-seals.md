@@ -1,7 +1,7 @@
 # Chapter 1: Thirteen Wax Seals
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Early Light Over Alderwick Kitchen", "effect": "none"}
+{"mood":"dawn","atmosphere":"sunlight","tension":0,"label":"Early Light Over Alderwick Kitchen","effect":"none","locationId":"alderwick-house","activeCharacters":["yuusei","yuuka","yuuki","yuura","yuuna","yuurei"]}
 ```
 
 ### Early Morning, July 31, 1991, Alderwick Kitchen
@@ -91,7 +91,7 @@ Yuunagi didn't raise her voice above a quiet kettle hum. She simply set the heav
 ---
 
 ```fablefold-scene
-{"mood": "interior", "label": "Thirteen Envelopes on the Oak Table", "effect": "glow"}
+{"mood":"joyful","atmosphere":"sparkles","tension":0,"label":"Thirteen Envelopes on the Oak Table","effect":"bloom","locationId":"alderwick-house","activeCharacters":["langley","yuuna","yuura","yuuri","yuuko","yuusei"]}
 ```
 
 ### Late Morning, July 31, 1991, Alderwick Kitchen Table
@@ -155,7 +155,7 @@ Yuuka tapped the quill softly against her checklist, nodding once to Yuurei in q
 ---
 
 ```fablefold-scene
-{"mood": "interior", "label": "Ferns and Salt Fog in the Attic Conservatory", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Ferns and Salt Fog in the Attic Conservatory","effect":"none","locationId":"alderwick-house","activeCharacters":["yuura","yuuri","yuusei","yuuka","langley"]}
 ```
 
 ### Afternoon, August 1, 1991, Attic Conservatory
@@ -213,7 +213,7 @@ A small, honest laugh finally slipped out of Yuuri's tight chest, loosening the 
 ---
 
 ```fablefold-scene
-{"mood": "day", "label": "Thirteen Trunks by the Front Door", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Thirteen Trunks by the Front Door","effect":"none","locationId":"alderwick-house","activeCharacters":["yuurei","yuume","yuuna","yuusha","yuuka","yuuri"]}
 ```
 
 ### Morning, August 2, 1991, Alderwick Entry Hall

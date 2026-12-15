@@ -3,7 +3,7 @@
 ### Saturday Morning, December 18, 1993, Snowy Hogsmeade Lane & Honeydukes Corner
 
 ```fablefold-scene
-{"mood": "day", "label": "Snowball Ambush by the Cellar Steps", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":0,"label":"Snowball Ambush by the Cellar Steps","effect":"none","locationId":"hogsmeade-village","activeCharacters":["cal-mercer","yuura","maeve-osullivan","yuuna"]}
 ```
 
 Crisp white snow blanketed Hogsmeade on the last Saturday before Christmas. Yuura didn't stay on the cleared pavement for three minutes. Laughing beneath her scarlet hood, she scooped a double handful of fresh powder and hauled Cal Mercer, Maeve O'Sullivan, and Yuuna straight down the narrow lane behind Honeydukes.
@@ -51,7 +51,7 @@ Down the snowy lane, Yuuka, Yuusei, and Yuuko hurried past Scrivenshaft's carryi
 ### Early Afternoon, December 18, 1993, The Three Broomsticks
 
 ```fablefold-scene
-{"mood": "interior", "label": "Spiced Cider Without Armor", "effect": "glow"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Spiced Cider Without Armor","effect":"glow","locationId":"hogsmeade-village","activeCharacters":["alistair-vance","priya-patel-choudhury","langley"]}
 ```
 
 Inside The Three Broomsticks, steam smelling of cloves, baked apples, and woodsmoke pushed warmly against frosted panes. Langley sat comfortably in a corner booth holding a hot stoneware mug of spiced cider across from Alistair Vance and Priya Patel-Choudhury.
@@ -91,7 +91,7 @@ Langley set her half-empty mug neatly back onto the oak tabletop, struck quietly
 ### Late Afternoon, December 18, 1993, The Three Broomsticks Porch
 
 ```fablefold-scene
-{"mood": "tension", "label": "Hurried Cloaks and Closed Doors", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Hurried Cloaks and Closed Doors","effect":"none","locationId":"hogsmeade-village","activeCharacters":["priya-patel-choudhury","alistair-vance","langley","cornelius-fudge","mcgonagall","madam-rosmerta"]}
 ```
 
 By half past three, dusk drifted across snowy chimneys as fat flakes began falling again. Langley buttoned her wool coat while Priya wound a blue scarf round her neck.
@@ -141,7 +141,7 @@ Langley handed her empty stoneware mug calmly back inside Rosmerta's outer crate
 ### Friday Evening, December 24, 1993, Gryffindor Common Room Hearth
 
 ```fablefold-scene
-{"mood": "night", "label": "Wool Mittens and Castle Whispers", "effect": "glow"}
+{"mood":"night","atmosphere":"snow","tension":0,"label":"Wool Mittens and Castle Whispers","effect":"glow","locationId":"gryffindor-landing","activeCharacters":["cal-mercer","yuura","maeve-osullivan","yuuna"]}
 ```
 
 Six days later on Christmas Eve, deep snow sealed Hogwarts windows until stone towers felt warm as a burrow. Inside Gryffindor's common room, pine logs cracked cheerfully beneath warm lanterns while wet mittens, scarves, and knit socks steamed along the hearth fender.
@@ -191,7 +191,7 @@ Still, Christmas Eve didn't belong to worries. Yuura slid four hot roasted chest
 ### Friday Late Night, December 24, 1993, Ravenclaw Tower Fireside
 
 ```fablefold-scene
-{"mood": "night", "label": "All Thirteen Together Beneath Snow", "effect": "none"}
+{"mood":"night","atmosphere":"snow","tension":0,"label":"All Thirteen Together Beneath Snow","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["yuusei","yuuka","yuuko","langley"]}
 ```
 
 Up in Ravenclaw Tower, snow drifted quietly past tall arched windows beside Rowena Ravenclaw's marble bust. Wool socks dried along the brass fender under soft blue lanterns while Langley leaned beside Yuuka, Yuusei, and Yuuko near the hearth.

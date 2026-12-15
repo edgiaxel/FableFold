@@ -3,7 +3,7 @@
 ### Monday Evening, May 8, 1995, Hufflepuff Common Room
 
 ```fablefold-scene
-{"mood": "interior", "label": "Chamomile Cakes and Restless Heels", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Chamomile Cakes and Restless Heels","effect":"none","locationId":"hufflepuff-basement","activeCharacters":["tamsin-abbott-crane","yuuri","oliver-finch","pippa-vance","yuusha","bea-holloway"]}
 ```
 
 Warm May light slanted gently through Hufflepuff's low round windows, dusting yellow rugs and copper plant pots with pale evening gold.
@@ -57,7 +57,7 @@ Yuusha laughed loudly and tapped a crisp double beat on her saucer, though the k
 ### Thursday Evening, May 18, 1995, Clock Tower Courtyard & Rehearsal Hall
 
 ```fablefold-scene
-{"mood": "sunset", "label": "An Empty Stool and Honest Words", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"An Empty Stool and Honest Words","effect":"none","locationId":"paved-courtyard","activeCharacters":["yuusha","yuuka","bea-holloway"]}
 ```
 
 Ten days later, late May warmth hung sticky and heavy across castle corridors crammed with anxious fourth-years clutching battered Charms primers and stained Antidote charts.
@@ -115,7 +115,7 @@ Yuuka didn't smile or pat anyone's shoulder, simply nodding once before walking 
 ### Wednesday Afternoon, May 24, 1995, Ravenclaw Study Alcove
 
 ```fablefold-scene
-{"mood": "interior", "label": "Red Correction Ink Over Hand-Stitched Notes", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Red Correction Ink Over Hand-Stitched Notes","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["yuuko","alistair-vance","langley","priya-patel-choudhury"]}
 ```
 
 Sticky late-May sunshine flooded high into the Ravenclaw study alcove six days later, turning dust motes bright gold above piles of Arithmancy rolls and rune tablets.
@@ -181,7 +181,7 @@ Yuuko blinked rapidly down at her crimson-stained fingers, her stomach dropping 
 ### Sunday Evening, May 28, 1995, Courtyard Stone Bench & Ravenclaw Hearth
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Empty Hands on Warm Courtyard Stone", "effect": "glow"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Empty Hands on Warm Courtyard Stone","effect":"glow","locationId":"paved-courtyard","activeCharacters":["yuuko","yuusei","priya-patel-choudhury","alistair-vance"]}
 ```
 
 Four tense days crept past before the last Sunday of May settled warm amber glow across Ravenclaw's high stone tower.

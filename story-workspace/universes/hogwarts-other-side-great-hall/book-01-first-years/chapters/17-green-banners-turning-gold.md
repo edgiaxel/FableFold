@@ -1,7 +1,7 @@
 # Chapter 17: Green Banners Turning Gold
 
 ```fablefold-scene
-{"mood": "day", "label": "Emerald Gems High in the Glass", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Emerald Gems High in the Glass","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["yuume","caspian-flint-vane","yuumi","imogen-ashby","yuuki","yuura"]}
 ```
 
 ### Late Afternoon, June 19, 1992, Slytherin Dungeon and Entrance Hall
@@ -47,7 +47,7 @@ Yuumi lifted one cool eyebrow as the tall oak doors swung wide.
 ---
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Under Silk Serpent Banners", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Under Silk Serpent Banners","effect":"none","locationId":"great-hall","activeCharacters":["yuume","yuurei","caspian-flint-vane","dumbledore","cal-mercer","yuuna"]}
 ```
 
 ### Early Evening, June 19, 1992, The Great Hall
@@ -97,7 +97,7 @@ At the High Table, Professor Snape leaned back slightly in his chair with rare q
 ---
 
 ```fablefold-scene
-{"mood": "tension", "label": "One Hundred and Seventy Points", "effect": "flash"}
+{"mood":"triumph","atmosphere":"sparkles","tension":0,"label":"One Hundred and Seventy Points","effect":"bloom","locationId":"great-hall","activeCharacters":["dumbledore","yuumi","imogen-ashby","yuuna","maeve-osullivan","yuume"]}
 ```
 
 ### Night, June 19, 1992, The Great Hall
@@ -234,7 +234,7 @@ Yuumi stayed still until dessert cleared and benches finally scraped backward al
 ---
 
 ```fablefold-scene
-{"mood": "night", "label": "Behind the Stone Pillar", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"Behind the Stone Pillar","effect":"none","locationId":"great-hall","activeCharacters":["cal-mercer","maeve-osullivan","yuuna","yuuki","yuume","yuumi"]}
 ```
 
 ### Late Night, June 19, 1992, Side Stone Alcove off the Entrance Hall

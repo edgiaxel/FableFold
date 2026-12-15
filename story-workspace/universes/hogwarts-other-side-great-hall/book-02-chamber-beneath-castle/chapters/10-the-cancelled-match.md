@@ -3,7 +3,7 @@
 ### Saturday Morning, March 6, 1993, Quidditch Pitch Stands
 
 ```fablefold-scene
-{"mood": "day", "label": "Bright Frost Before Kickoff", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":0,"label":"Bright Frost Before Kickoff","effect":"none","locationId":"quidditch-pitch","activeCharacters":["cal-mercer","yuuna","maeve-osullivan","yuura","mcgonagall"]}
 ```
 
 Bright, cold sunshine flooded the Quidditch stadium by ten o'clock Saturday morning. Pale frost clung to the shaded wood seams, while four colors of scarves filled the tall stands.
@@ -61,7 +61,7 @@ Yuuna gripped her sister's wool cuff tightly and pushed into the silent scarlet 
 ### Late Saturday Morning, March 6, 1993, Gryffindor Common Room
 
 ```fablefold-scene
-{"mood": "tension", "label": "One Empty Chair by the Hearth", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"One Empty Chair by the Hearth","effect":"none","locationId":"gryffindor-tower","activeCharacters":["cal-mercer","maeve-osullivan","yuuna","mcgonagall","yuura"]}
 ```
 
 Inside Gryffindor Tower, roaring hearth logs couldn't warm the silent room. Students jammed every scarlet armchair and stone sill, speaking only in tight whispers.
@@ -144,7 +144,7 @@ Now her spot on the third bench stood empty.
 ### Saturday Afternoon, March 6, 1993, Outside the Hospital Wing Door
 
 ```fablefold-scene
-{"mood": "interior", "label": "Quiet Behind Frosted Glass", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Quiet Behind Frosted Glass","effect":"none","locationId":"hospital-wing","activeCharacters":["yuuri","yuuna","pomfrey","maeve-osullivan"]}
 ```
 
 By half past two, the castle lay eerily dead beneath gray arches. Not one unescorted boot echoed along the landings.
@@ -190,6 +190,10 @@ Walking back inside Percy's tight column, Yuuna kept her shoulder pressed steadi
 ---
 
 ### Monday Afternoon, March 8, 1993, Hogwarts Library
+
+```fablefold-scene
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Monday Afternoon, March 8, 1993, Hogwarts Library","effect":"none","locationId":"hogwarts-library","activeCharacters":["alistair-vance","langley","yuuko"]}
+```
 
 Gray sleet tapped lightly against the tall library windows Monday afternoon. Because every lesson moved under teacher guard, only twelve second-year Ravenclaws sat along the middle tables while Professor Flitwick marked essays beside Madam Pince's desk.
 
@@ -238,7 +242,7 @@ Yuuko took the folded twist with a small, tired nod. Beside her, Langley silentl
 ### Sunday Evening, March 21, 1993, Great Hall Entrance
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Thirteen Candles in March", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Thirteen Candles in March","effect":"none","locationId":"great-hall","activeCharacters":["yuusha","yuusei","yuunagi","yuuko","yuura","yuuna"]}
 ```
 
 March crept past in damp gusts, boiled wool, and clipped staff footsteps marching classes through quiet halls.

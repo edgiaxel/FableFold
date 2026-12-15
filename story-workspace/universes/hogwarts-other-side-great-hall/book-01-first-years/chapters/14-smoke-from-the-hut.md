@@ -3,7 +3,7 @@
 ### Saturday Afternoon, Slope Below Greenhouse One
 
 ```fablefold-scene
-{"mood": "day", "label": "Saturday, April 18, 1992", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Saturday, April 18, 1992","effect":"none","locationId":"greenhouses","activeCharacters":["oliver-finch","yuunagi","yuuri"]}
 ```
 
 Warm April sunshine lay bright across the castle grounds, turning the last grey snowbanks beside Hagrid's pumpkin patch into dark steaming mud. For the first time since October, the thermometer nailed outside Greenhouse One read sixty degrees, and students wandered across the slope with heavy wool cloaks slung loosely over their arms.
@@ -47,7 +47,7 @@ Oliver paused with his charcoal poised an inch above the paper, sniffing the war
 ### Late Afternoon, Ridge Above Hagrid's Hut
 
 ```fablefold-scene
-{"mood": "day", "label": "Black Smoke in Warm Air", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Black Smoke in Warm Air","effect":"none","locationId":"hagrids-hut","activeCharacters":["yuura","maeve-osullivan","yuunagi","yuuri","oliver-finch"]}
 ```
 
 Quick footsteps pounded down the grassy path behind the greenhouse wall as Yuura and Maeve came trotting downhill after afternoon flying practice. Both Gryffindors had pushed their sleeves straight past their elbows in the sixty-degree sun, cheeks bright pink and hair tangled by wind.
@@ -150,7 +150,7 @@ Yuura slumped back onto the mossy grass beside Yuuri with an exaggerated groan, 
 ### Early Dusk, Footpath Near the Hawthorn Hedge
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Whispered Footsteps on the Slope", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Whispered Footsteps on the Slope","effect":"none","locationId":"great-hall","activeCharacters":["yuuri","yuunagi","harry-potter","hagrid","yuura","maeve-osullivan"]}
 ```
 
 An hour later, low golden sunlight slanted long orange stripes across the pumpkin patch as cool evening shade crept out from the tall forest pines. Yuunagi and Oliver began wiping charcoal smudge off their wooden boards, while Yuura and Maeve knelt down by the garden edge debating whether dandelion sap stained Gryffindor cuffs worse than mud.
@@ -216,7 +216,7 @@ She didn't fill the can at the barrel, and she certainly didn't walk one step cl
 ### Sunset, Behind the Compost Stone
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Damp Twigs and Singed Eyebrows", "effect": "flash"}
+{"mood":"tension","atmosphere":"embers","tension":2,"label":"Damp Twigs and Singed Eyebrows","effect":"flash","locationId":"great-hall","activeCharacters":["yuura","maeve-osullivan","yuunagi","yuuri","oliver-finch"]}
 ```
 
 As sunset deepened to bright copper along the high castle towers, Yuunagi packed the charcoal sticks neatly inside Oliver's cedar box and stacked the moss tray beside the greenhouse door.

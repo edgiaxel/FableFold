@@ -3,7 +3,7 @@
 ### Saturday Morning, November 7, 1992, Quidditch Pitch Stands
 
 ```fablefold-scene
-{"mood": "storm", "label": "Storm Over the Quidditch Pitch", "effect": "rumble"}
+{"mood":"storm","atmosphere":"vignette","tension":2,"label":"Storm Over the Quidditch Pitch","effect":"rumble","locationId":"quidditch-pitch","activeCharacters":["yuura","cal-mercer","yuuna","maeve-osullivan","yuusha","bea-holloway"]}
 ```
 
 Gray rain slanted across the Quidditch stadium from ten in the morning, drumming loud against soaked wooden boards and turning the grass below into slick black mud. Heavy scarlet and emerald banners whipped sideways like wet sails above students huddled inside waxed hoods.
@@ -71,7 +71,7 @@ Sure enough, Gryffindor kicked back into the sky within thirty seconds. Almost a
 ### Mid-Morning, Wooden Pitch Trench and Wet Turf
 
 ```fablefold-scene
-{"mood": "tension", "label": "The Trench Chase", "effect": "flash"}
+{"mood":"storm","atmosphere":"thunderstorm","tension":3,"label":"The Trench Chase","effect":"flash","locationId":"quidditch-pitch","activeCharacters":["cal-mercer","yuuna","maeve-osullivan","yuura","lockhart","mcgonagall"]}
 ```
 
 Harry banked sharply down into the narrow wooden trench circling under the spectator stands.
@@ -196,7 +196,7 @@ Across the wet oval, Yuuri pressed cold hands to her cheeks beside Oliver Finch 
 ### Saturday Night, November 7, 1992, Greenhouse Three to Hospital Wing
 
 ```fablefold-scene
-{"mood": "night", "label": "Evening in the Hospital Wing", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"Evening in the Hospital Wing","effect":"none","locationId":"greenhouse-three","activeCharacters":["sprout","yuuri","tamsin-abbott-crane","pomfrey","mcgonagall","dumbledore"]}
 ```
 
 By nine o'clock Saturday night, rain still tapped steadily across Greenhouse Three's misty glass roof, filling the warm bench room with sweet scents of crushed willow bark, damp moss, and clean potting soil. Yuuri sealed two grey stoneware jars with waxed cloth lids and laid them inside a covered wicker basket while Professor Sprout wiped rich dirt off her patched leather gloves.
@@ -270,7 +270,7 @@ Outside on the bench, Tamsin jumped up instantly at the sight of Yuuri's white f
 ### Sunday Morning, November 8, 1992, Hufflepuff Basement
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Morning Panic Beside the Hearth", "effect": "none"}
+{"mood":"dawn","atmosphere":"sparkles","tension":0,"label":"Morning Panic Beside the Hearth","effect":"none","locationId":"hufflepuff-basement","activeCharacters":["yuusha","oliver-finch","yuuri","yuunagi","tamsin-abbott-crane"]}
 ```
 
 By nine o'clock Sunday morning, gray rain finally eased outside the Hufflepuff cellar windows, yet word of Colin Creevey's attack raced across every breakfast table within minutes.

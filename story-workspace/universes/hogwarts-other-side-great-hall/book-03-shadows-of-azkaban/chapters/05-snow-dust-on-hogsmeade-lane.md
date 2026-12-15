@@ -3,7 +3,7 @@
 ### Saturday Morning, October 30, 1993, Hogwarts Oak Doors & Hogsmeade Lane
 
 ```fablefold-scene
-{"mood": "day", "label": "Frost and Signed Slips at the Oak Doors", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":0,"label":"Frost and Signed Slips at the Oak Doors","effect":"none","locationId":"hogsmeade-village","activeCharacters":["yuusha","bea-holloway","yuurei","cal-mercer","yuuna","maeve-osullivan"]}
 ```
 
 White frost coated the stone steps outside the oak front doors on Saturday morning, crisp enough to crunch under thirteen pairs of polished boots. Fine snow dust drifted lazily off the Scottish hills, speckling wool scarves before anyone passed the gatehouse.
@@ -51,7 +51,7 @@ Yuura bolted down the snowy lane before Yuuka finished fastening her blue collar
 ### Late Morning, October 30, 1993, Zonko's Joke Shop & Honeydukes
 
 ```fablefold-scene
-{"mood": "interior", "label": "Rattle-Gourds and Penny Audits", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Rattle-Gourds and Penny Audits","effect":"none","locationId":"hogsmeade-village","activeCharacters":["bea-holloway","yuusha","yuume","tamsin-abbott-crane","yuuri","oliver-finch"]}
 ```
 
 Zonko's Joke Shop smelled of sulfur caps, wet wool, and roasted chestnuts. Wooden shelves sagged under jars of Frog Spawn Soap, screaming Yo-Yos, and bright tin canisters stacked up to crooked rafters.
@@ -130,7 +130,7 @@ Yuusha laughed, popped a warm cinnamon square between her teeth, and watched Yuu
 ### Early Afternoon, October 30, 1993, The Three Broomsticks
 
 ```fablefold-scene
-{"mood": "interior", "label": "Frosted Panes and Cinnamon Tea", "effect": "glow"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Frosted Panes and Cinnamon Tea","effect":"glow","locationId":"hogsmeade-village","activeCharacters":["madam-rosmerta","yuumi","yuuki","caspian-flint-vane","imogen-ashby","yuurei"]}
 ```
 
 Inside the Three Broomsticks, woodsmoke curled from the broad stone hearth, pushing warm air against frost-feathered front windows. Oak tables buzzed with older students laughing over foaming mugs beneath dark rafters.
@@ -196,7 +196,7 @@ Imogen pushed half the remaining plate of honey cake politely toward the center.
 ### Late Afternoon, October 30, 1993, Shrieking Shack Hill Fence
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Boards Over the Shrieking Shack", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Boards Over the Shrieking Shack","effect":"none","locationId":"shrieking-shack-hill","activeCharacters":["yuusha","yuura","cal-mercer","bea-holloway","maeve-osullivan","yuuna"]}
 ```
 
 By half past three, gray clouds thickened and brisk wind pushed snow dust sideways up the steep back lane behind town. Yuusha zipped her cardigan high, trotting uphill beside Bea Holloway toward four bright scarves waiting by the top fence.
@@ -238,7 +238,7 @@ Yuura giggled instantly, shaking off the chill as she chased Cal downhill while 
 ### Dusk, October 30, 1993, Hogwarts Gates & Entrance Hall
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Lanterns Inside and Shadows at the Gates", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Lanterns Inside and Shadows at the Gates","effect":"none","locationId":"great-hall","activeCharacters":["yuumi","yuura","priya-patel-choudhury","yuuri","yuuka","langley"]}
 ```
 
 Pale violet dusk settled fast across the valley road as all thirteen sisters met back by the crossroads. Brown Honeydukes bags swung warmly from mittened hands while Yuume checked scarves along the line before the uphill climb.

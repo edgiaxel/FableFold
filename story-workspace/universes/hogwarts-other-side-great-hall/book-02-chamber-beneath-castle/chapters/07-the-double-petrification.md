@@ -3,7 +3,7 @@
 ### Tuesday Morning, December 15, 1992, The Great Hall & Hufflepuff Basement
 
 ```fablefold-scene
-{"mood": "tension", "label": "Morning Bells Carry Bad News", "effect": "none"}
+{"mood":"sad","atmosphere":"overcast","tension":2,"label":"Morning Bells Carry Bad News","effect":"shiver","locationId":"hufflepuff-basement","activeCharacters":["yuuri","yuunagi","sprout","ernie-macmillan","tamsin-abbott-crane","oliver-finch"]}
 ```
 
 Gray frost coated the high windows of the Great Hall, turning morning toast cold before anyone lifted a knife. The very morning after a live black snake spilled across the golden Duelling Club platform, nobody at breakfast seemed ready to forget it.
@@ -117,7 +117,7 @@ Yuunagi turned cleanly back to the kettle and refilled Yuuri's mug before the wa
 ### Wednesday Afternoon, December 16, 1992, Library Corridor & Entrance Hall
 
 ```fablefold-scene
-{"mood": "interior", "label": "Whispers Along the Flagstones", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Whispers Along the Flagstones","effect":"none","locationId":"hogwarts-library","activeCharacters":["yuume","caspian-flint-vane","yuuki","yuuka","yuurei","yuusei"]}
 ```
 
 By Wednesday afternoon, damp winter chill filled the second-floor library corridor. Nobody lingered near the arched turns, and footsteps echoed fast whenever two students passed.
@@ -185,7 +185,7 @@ Yuuka tapped two neat lines near the bottom of McGonagall's parchment list. Yuur
 ### Thursday Night, December 17, 1992, Slytherin Common Room
 
 ```fablefold-scene
-{"mood": "night", "label": "Emerald Shadows Under the Lake", "effect": "none"}
+{"mood":"night","atmosphere":"snow","tension":0,"label":"Emerald Shadows Under the Lake","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["draco-malfoy","imogen-ashby","caspian-flint-vane","yuuki"]}
 ```
 
 Late Thursday evening, cold green water pressed darkly against the tall leaded slits beneath the Black Lake. Packed trunks already lined the stone doorway for Friday's train, making the dungeon lounge feel hollow and cold.
@@ -253,7 +253,7 @@ Caspian knocked Yuuki's stray rook gently off the board with one pawn and offere
 ### Friday Afternoon, December 18, 1992, Entrance Courtyard
 
 ```fablefold-scene
-{"mood": "day", "label": "Half the Castle Departs", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":0,"label":"Half the Castle Departs","effect":"none","locationId":"great-hall","activeCharacters":["yuura","yuuna","yuunagi","yuuri","yuusei","langley"]}
 ```
 
 Thin powdery snow blew slantwise across the Entrance Courtyard by Friday noon as wooden carriages rattled down the gravel drive toward Hogsmeade Station.

@@ -3,7 +3,7 @@
 ### Friday Morning, September 2, 1994, Great Hall & Entrance Noticeboard
 
 ```fablefold-scene
-{"mood": "day", "label": "Crossed-Out Tryouts and Morning Whispers", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Crossed-Out Tryouts and Morning Whispers","effect":"none","locationId":"great-hall","activeCharacters":["yuura","yuumi","yuume","yuuki","yuurei","cal-mercer"]}
 ```
 
 Gray Friday morning light slanted across bacon platters and cooling porridge while four crowded house tables hummed like beehives.
@@ -55,7 +55,7 @@ Rowan nodded toward Yuumi and strolled toward Potions. Yuume buckled her satchel
 ### Friday Afternoon, September 2, 1994, Defense Against the Dark Arts Gallery
 
 ```fablefold-scene
-{"mood": "tension", "label": "Three Spiders on a Scratched Desk", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Three Spiders on a Scratched Desk","effect":"none","locationId":"dada-gallery","activeCharacters":["yuuko","langley","yuunagi","alastor-moody","cal-mercer","yuuna"]}
 ```
 
 Pale afternoon light barely reached the steep wooden tiers of the Defense classroom, where heavy oak benches climbed above a scarred table.
@@ -165,7 +165,7 @@ Nobody shoved down the narrow stairs afterward. Out in the sunny corridor, Yuuri
 ### Tuesday Afternoon, September 6, 1994, Paved Courtyard
 
 ```fablefold-scene
-{"mood": "day", "label": "White Fur Bouncing Over Flagstones", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"White Fur Bouncing Over Flagstones","effect":"none","locationId":"paved-courtyard","activeCharacters":["yuume","yuumi","yuuna","cal-mercer","alastor-moody","yuuki"]}
 ```
 
 Crisp Tuesday wind chased bright yellow leaves across the paved courtyard, snapping banners above arched stone doors.
@@ -243,7 +243,7 @@ Rowan tossed two fingers lazily from his brow and strolled smoothly back into st
 ### Thursday Evening, September 8, 1994, Entrance Hall & Library Stairs
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Blue Capes and Fur Coats Along the Benches", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Blue Capes and Fur Coats Along the Benches","effect":"none","locationId":"great-hall","activeCharacters":["pippa-vance","yuuri","yuunagi","yuuna","yuume","yuura"]}
 ```
 
 Warm amber sunset washed across polished black flagstones in the Entrance Hall by Thursday evening, turning dust motes bright gold around the giant house hourglasses.

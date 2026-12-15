@@ -3,7 +3,7 @@
 ### Saturday Evening, June 24, 1995, Quidditch Stadium Entrance
 
 ```fablefold-scene
-{"mood": "day", "label": "Brass Marches and Badger Stripes", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Brass Marches and Badger Stripes","effect":"none","locationId":"hedge-maze-pitch","activeCharacters":["yuuri","oliver-finch","tamsin-abbott-crane","pippa-vance","yuunagi","yuusha"]}
 ```
 
 Warm June wind drifted off the hills, carrying crushed clover and buttered popcorn smells through the stadium gates.
@@ -102,7 +102,7 @@ Fifth-year Rowan Fawley tossed a dry grin toward Yuume's sleeves before sliding 
 ### Dusk, June 24, 1995, High Wooden Bleachers
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Twenty-Foot Shadows on the Turf", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Twenty-Foot Shadows on the Turf","effect":"none","locationId":"hedge-maze-pitch","activeCharacters":["cal-mercer","yuuna","dumbledore","maeve-osullivan","yuura","langley"]}
 ```
 
 Orange sunset bled into violet dusk above the hills, throwing long shadows across the steep wooden stands.
@@ -176,7 +176,7 @@ Cal held out his paper cone with a tight grin, keeping his eyes fixed down on Ha
 ### Twilight Into Deep Blue, June 24, 1995, High Bleachers
 
 ```fablefold-scene
-{"mood": "night", "label": "Cold Popcorn and First Red Sparks", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"Cold Popcorn and First Red Sparks","effect":"none","locationId":"hedge-maze-pitch","activeCharacters":["yuuko","priya-patel-choudhury","langley","alistair-vance","yuusei","yuuka"]}
 ```
 
 By nine o'clock, sunset faded behind the hills into deep ink blue studded with sharp early stars.
@@ -254,7 +254,7 @@ Above, Yuuka laid a calm palm over Yuusei's wrist while dark branches knitted ti
 ### Late Night, June 24, 1995, Pitch Edge Bleachers
 
 ```fablefold-scene
-{"mood": "tension", "label": "The Second Flare and the Blue Burst", "effect": "flash"}
+{"mood":"dread","atmosphere":"fog","tension":3,"label":"The Second Flare and the Blue Burst","effect":"flash","locationId":"hedge-maze-pitch","activeCharacters":["pippa-vance","yuuri","yuusha","tamsin-abbott-crane","oliver-finch","yuunagi"]}
 ```
 
 Past ten o'clock, cold night dew slicked lower stadium planks beneath stiff boots.

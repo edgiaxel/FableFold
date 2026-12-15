@@ -3,7 +3,7 @@
 ### Friday Morning, September 10, 1993, Forbidden Forest Edge Paddock
 
 ```fablefold-scene
-{"mood": "day", "label": "Buckbeak at the Forest Paddock", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Buckbeak at the Forest Paddock","effect":"none","locationId":"forest-paddock","activeCharacters":["yuusha","yuura","yuuna","draco-malfoy","yuunagi","hagrid"]}
 ```
 
 Wet grass soaked through Yuura's boot edges as she followed the winding slope past Hagrid's chimney toward the Forbidden Forest paddock.
@@ -93,7 +93,7 @@ As Hagrid hurried up the slope toward the castle, quiet settled over the paddock
 ### Tuesday Morning, September 14, 1993, North Tower Attic
 
 ```fablefold-scene
-{"mood": "interior", "label": "Tea Vapor and the Grim", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Tea Vapor and the Grim","effect":"none","locationId":"north-tower-attic","activeCharacters":["yuuki","yuura","yuuko","professor-trelawney","hermione-granger"]}
 ```
 
 By Tuesday morning, thick cinnamon smoke drifted through the trapdoor atop the North Tower ladder, making Yuuko cough twice before her boots hit the floorboards.
@@ -165,7 +165,7 @@ Yuuko kept her head down over Alistair's hand-stitched notebook and drew two dar
 ### Wednesday Afternoon, September 15, 1993, Arithmancy Corridor and Ravenclaw Study Table
 
 ```fablefold-scene
-{"mood": "day", "label": "Clean Numbers and Stone Runes", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Clean Numbers and Stone Runes","effect":"none","locationId":"arithmancy-runes-wing","activeCharacters":["yuusei","yuumi","yuurei","yuuko","langley","alistair-vance"]}
 ```
 
 Crisp sunshine poured through tall third-floor windows on Wednesday afternoon, washing every trace of cinnamon smoke out of Yuuko's robes.
@@ -221,7 +221,7 @@ Alistair leaned back against the sunlit stone frame, flipping one corner of Yuuk
 ### Thursday Evening, September 16, 1993, Great Hall
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Comparing Notes Over Dinner", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Comparing Notes Over Dinner","effect":"none","locationId":"great-hall","activeCharacters":["yuura","yuume","yuuki","yuuna","yuumi","yuuri"]}
 ```
 
 Amber sunset slanted across the four house tables on Thursday as supper platters cleared and noisy chatter filled the narrow aisles.

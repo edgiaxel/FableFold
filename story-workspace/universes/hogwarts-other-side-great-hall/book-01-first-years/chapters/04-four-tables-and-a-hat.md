@@ -3,7 +3,7 @@
 ### Night, The Entrance Hall and Great Hall
 
 ```fablefold-scene
-{"mood": "night", "label": "September 1, 1991: Behind the Oak Doors", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"September 1, 1991: Behind the Oak Doors","effect":"glow","locationId":"great-hall","activeCharacters":["yuura","yuuka","yuuri","yuuna","langley","yuume"]}
 ```
 
 Cold mist from the Black Lake still clung to Yuuka's black wool cloak as the damp first-years shifted from foot to foot on the Entrance Hall steps, waiting beside the tall stone pillars. Around her, wool cloaks smelled of wet sheep's fleece and pine wind.
@@ -67,7 +67,7 @@ Professor McGonagall set down a four-legged stool and placed an old, patched hat
 ### Night, The Sorting Stool
 
 ```fablefold-scene
-{"mood": "tension", "label": "Twelve Names Across Four Tables", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Twelve Names Across Four Tables","effect":"none","locationId":"great-hall","activeCharacters":["mcgonagall","yuume","yuurei","yuuna","yuuka","langley"]}
 ```
 
 Yuurei watched the line as McGonagall unrolled a thick parchment scroll.
@@ -239,7 +239,7 @@ Yuusei hopped onto the stool briskly, dropped into Ravenclaw two seconds later, 
 ### Late Evening, The Start-of-Term Feast
 
 ```fablefold-scene
-{"mood": "interior", "label": "Golden Plates and First Warnings", "effect": "glow"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Golden Plates and First Warnings","effect":"glow","locationId":"great-hall","activeCharacters":["yuusha","yuunagi","tamsin-abbott-crane","yuuri","alistair-vance","langley"]}
 ```
 
 Yuuri blinked in surprise as her empty gold plate filled instantly with roast beef, boiled potatoes, green peas, and warm buttered rolls.
@@ -309,7 +309,7 @@ Across the aisle, Yuura leaned eagerly toward Yuuna with bright eyes, while Yuuk
 ### Midnight, Four Separate Towers and Cellars
 
 ```fablefold-scene
-{"mood": "night", "label": "First Night Apart", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"First Night Apart","effect":"none","locationId":"great-hall","activeCharacters":["yuuka","yuuna","yuusei","yuume","yuusha","yuuri"]}
 ```
 
 When Dumbledore dismissed the hall, four prefects stood at once and began calling first-years into four separate lines.

@@ -3,7 +3,7 @@
 ### Monday Evening, October 31, 1994, The Great Hall
 
 ```fablefold-scene
-{"mood": "interior", "label": "Pumpkins, Wax Glow, and Waiting Benches", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Pumpkins, Wax Glow, and Waiting Benches","effect":"none","locationId":"great-hall","activeCharacters":["pippa-vance","yuunagi","tamsin-abbott-crane","oliver-finch","yuuri","yuusha"]}
 ```
 
 Grinning orange jack-o'-lanterns drifted lazily beneath the dark enchanted ceiling on Halloween night, pouring warm amber light over four crowded tables. Rain drummed lightly outside the tall stained glass, yet inside the Great Hall smelled sharply of roast beef, pumpkin pasties, and roasted chestnuts.
@@ -51,7 +51,7 @@ Pippa giggled, tucking cold hands beneath her wool sleeves while golden plates s
 ### Monday Night, October 31, 1994, The Great Hall Selection
 
 ```fablefold-scene
-{"mood": "tension", "label": "Blue Fire and the Unwanted Fourth Strip", "effect": "flash"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Blue Fire and the Unwanted Fourth Strip","effect":"flash","locationId":"great-hall","activeCharacters":["yuusei","langley","yuuko","alistair-vance","yuuka","yuusha"]}
 ```
 
 With one smooth sweep of Dumbledore's hand, bright wall torches dimmed low and floating pumpkins darkened to soft embers. Only the tall stone pedestal glowed sharp blue against the cold flagstones.
@@ -150,7 +150,7 @@ Two rows left, Hermione Granger nudged a pale, bewildered Harry Potter upright o
 ### Monday Late Night, October 31, 1994, Hufflepuff Basement
 
 ```fablefold-scene
-{"mood": "night", "label": "Yellow Banners Gone Sour", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"Yellow Banners Gone Sour","effect":"none","locationId":"hufflepuff-basement","activeCharacters":["tamsin-abbott-crane","yuusha","pippa-vance","oliver-finch","yuuri","yuunagi"]}
 ```
 
 An hour later, the low-ceilinged Hufflepuff common room smelled sharply of warm butterbeer and cinnamon cakes, yet nobody wanted to taste either one.
@@ -206,7 +206,7 @@ Yuunagi sat calmly beside Yuuri and little Pippa until embers sank orange, feeli
 ### Monday Midnight, October 31, 1994, Gryffindor Tower & Seventh-Floor Landing
 
 ```fablefold-scene
-{"mood": "night", "label": "Divided Stairs Before Curfew", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"Divided Stairs Before Curfew","effect":"none","locationId":"gryffindor-landing","activeCharacters":["cal-mercer","maeve-osullivan","yuuna","yuura","yuuka"]}
 ```
 
 Up behind the Fat Lady portrait on the seventh floor, Gryffindor Tower didn't feel much warmer than the Hufflepuff basement.

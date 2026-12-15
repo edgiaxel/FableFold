@@ -3,7 +3,7 @@
 ### Monday Morning, November 2, 1992, Transfiguration Classroom
 
 ```fablefold-scene
-{"mood": "interior", "label": "Monday Morning in Transfiguration", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Monday Morning in Transfiguration","effect":"none","locationId":"great-hall","activeCharacters":["priya-patel-choudhury","yuuko","alistair-vance","yuume","yuumi","mcgonagall"]}
 ```
 
 Cold Monday mist pressed against the Transfiguration windows, leaving the stone room damp. Plump white doves hopped along desk perches while second-years stared anywhere except their wands.
@@ -81,7 +81,7 @@ Behind her, Imogen murmured softly, yet Yuumi didn't turn around. The silver gob
 ### Monday Afternoon, November 2, 1992, Hogwarts Library
 
 ```fablefold-scene
-{"mood": "interior", "label": "Searching the Founder Shelves", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Searching the Founder Shelves","effect":"none","locationId":"hogwarts-library","activeCharacters":["alistair-vance","yuuko","priya-patel-choudhury"]}
 ```
 
 After lunch, the Hogwarts Library smelled of damp wool cloaks. Yuuko marched past the main desk pulling Alistair by one sleeve, with Priya trailing behind carrying wrapped oatcakes.
@@ -152,7 +152,7 @@ Yuuko sighed, closed the dusty keep book carefully, and reached for an oatcake.
 ### Wednesday Evening, November 4, 1992, Slytherin Common Room
 
 ```fablefold-scene
-{"mood": "night", "label": "Green Shadows Under the Lake", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"Green Shadows Under the Lake","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["yuume","yuumi","imogen-ashby","giles-whitmore","yuuki"]}
 ```
 
 Green light from the Black Lake pressed colder against the dungeon ceiling on Wednesday night.
@@ -234,7 +234,7 @@ Outside the leaded dungeon windows, dark lake weeds swayed quietly in green shad
 ### Friday Afternoon, November 6, 1992, Entrance Hall Steps
 
 ```fablefold-scene
-{"mood": "storm", "label": "November Rain Before Match Day", "effect": "none"}
+{"mood":"storm","atmosphere":"vignette","tension":2,"label":"November Rain Before Match Day","effect":"none","locationId":"great-hall","activeCharacters":["yuuna","yuume","yuura","yuuri","yuunagi","yuuka"]}
 ```
 
 Cold rain blew under the Entrance Hall doors on Friday afternoon. Half a dozen sisters met briefly by the hourglasses while muddy Gryffindor flyers trudged past behind Oliver Wood.

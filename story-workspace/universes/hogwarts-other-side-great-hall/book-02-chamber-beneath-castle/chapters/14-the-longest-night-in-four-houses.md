@@ -3,7 +3,7 @@
 ### 12:30 AM, May 31, 1993, Ravenclaw Tower West Turret
 
 ```fablefold-scene
-{"mood": "night", "label": "Midnight Above the West Turret", "effect": "none"}
+{"mood":"eerie","atmosphere":"fog","tension":2,"label":"Midnight Above the West Turret","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["alistair-vance","luna-lovegood","priya-patel-choudhury","yuusei","yuuko","langley"]}
 ```
 
 Cold wind whistled around the high arched windows of Ravenclaw Tower, rattling lead seams above the quiet common room. Moonlight caught the pale marble statue of Rowena Ravenclaw beside the empty bookshelves, while packed trunks stood lined along the blue-and-bronze wall ready for the ten o'clock train south.
@@ -132,7 +132,7 @@ Down the window bench, Luna paused humming once to tilt her head toward the star
 ### 2:15 AM, May 31, 1993, Slytherin Dungeon Common Room
 
 ```fablefold-scene
-{"mood": "night", "label": "Deep Under Dark Lake Ripples", "effect": "rumble"}
+{"mood":"eerie","atmosphere":"fog","tension":2,"label":"Deep Under Dark Lake Ripples","effect":"rumble","locationId":"slytherin-dungeons","activeCharacters":["caspian-flint-vane","yuuki","yuume","yuumi","yuurei","imogen-ashby"]}
 ```
 
 Two hours past midnight, cold green ripples from the Black Lake swayed slowly across the Slytherin dungeon ceiling. Green fire burned low in the grate, casting dim light over stacked leather trunks waiting by the sealed stone door.
@@ -220,7 +220,7 @@ Outside the leaded windows, black water washed silently over deep stone while fo
 ### 4:00 AM, May 31, 1993, Hufflepuff Basement Hearth
 
 ```fablefold-scene
-{"mood": "interior", "label": "Soft Chords Before Dawn", "effect": "glow"}
+{"mood":"cozy","atmosphere":"embers","tension":1,"label":"Soft Chords Before Dawn","effect":"glow","locationId":"hufflepuff-basement","activeCharacters":["yuuri","oliver-finch","yuunagi","tamsin-abbott-crane","bea-holloway","yuusha"]}
 ```
 
 By four o'clock in the morning, pale indigo light crept softly across the high mossy windows overlooking the castle lawn. Inside the Hufflepuff basement, yellow embers still glowed beneath the copper kettle, filling the round cellar with warm scents of nutmeg and dry chamomile.

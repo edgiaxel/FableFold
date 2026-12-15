@@ -3,7 +3,7 @@
 ### Monday Morning, September 9, The Great Hall
 
 ```fablefold-scene
-{"mood": "dawn", "label": "September 9, 1991: Twelve Candles Missing", "effect": "none"}
+{"mood":"dawn","atmosphere":"sparkles","tension":0,"label":"September 9, 1991: Twelve Candles Missing","effect":"none","locationId":"great-hall","activeCharacters":["yuume","yuurei","yuuki","yuumi","yuusha","yuunagi"]}
 ```
 
 Gray September rain tapped faintly against the enchanted sky overhead as Yuurei smoothed the front pleats of her green-trimmed skirt and poured herself half a cup of hot black tea.
@@ -63,7 +63,7 @@ Yuurei folded her fresh handkerchief once and slid it calmly into her skirt pock
 ### Tuesday Afternoon, Charms Classroom
 
 ```fablefold-scene
-{"mood": "day", "label": "Tuesday Afternoon: Cedar and Sparks", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Tuesday Afternoon: Cedar and Sparks","effect":"none","locationId":"great-hall","activeCharacters":["yuuko","priya-patel-choudhury","langley","alistair-vance"]}
 ```
 
 By Tuesday afternoon, Yuuko sat perched on the front tiered bench of the Charms classroom with two inkwells open, three parchment sheets stacked horizontally, and her chin propped on both fists.
@@ -122,6 +122,10 @@ A tiny, calm pearl of clear white light trembled at the tip of her cedar wand an
 
 ### Wednesday Morning, Greenhouse One
 
+```fablefold-scene
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Wednesday Morning, Greenhouse One","effect":"none","locationId":"greenhouses","activeCharacters":["oliver-finch","yuuri","yuunagi","tamsin-abbott-crane"]}
+```
+
 Inside Greenhouse One on Wednesday morning, warm humid air smelled strongly of damp peat, crushed fern leaves, and clean rainwater dripping off glass rafters overhead.
 
 Yuuri exhaled for the first time since Tuesday evening as she pulled thick dragon-hide gloves onto her narrow hands beside Yuunagi. Out here beneath bright misted glass, nobody shouted down stone stairwells or slammed pot lids on stone desks.
@@ -169,7 +173,7 @@ Professor Sprout paused beside their trays in her patched hat, smiled broadly at
 ### Thursday Afternoon to Saturday Morning, Garlic Chants and Bulletin Boards
 
 ```fablefold-scene
-{"mood": "interior", "label": "Thursday Afternoon: Chants Through Garlic", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Thursday Afternoon: Chants Through Garlic","effect":"none","locationId":"great-hall","activeCharacters":["langley","yuuna","maeve-osullivan","quirrell","yuuko","yuumi"]}
 ```
 
 By three o'clock Thursday afternoon, every window inside the Defense Against the Dark Arts classroom stayed tightly shut, trapping a sharp, eye-watering wall of garlic across four rows of wooden desks.
@@ -207,7 +211,7 @@ The stone floorboards directly behind Quirrell's lectern were scrubbed cleaner t
 ### Saturday Morning, September 14, Four Common-Room Boards
 
 ```fablefold-scene
-{"mood": "day", "label": "Saturday Morning: Fresh Parchment on Every Board", "effect": "glow"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Saturday Morning: Fresh Parchment on Every Board","effect":"glow","locationId":"great-hall","activeCharacters":["yuusei","yuuko","langley","yuuka","yuuna","yuura"]}
 ```
 
 Rain cleared off the castle towers by Saturday morning, spilling bright silver daylight across all four common rooms as older prefects pinned fresh notices onto house bulletin boards before ten o'clock.

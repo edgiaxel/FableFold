@@ -3,7 +3,7 @@
 ### Sunday Evening, December 25, 1994, Marble Staircase & Great Hall Doors
 
 ```fablefold-scene
-{"mood": "interior", "label": "Silver Ice Pillars and Periwinkle Silk", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Silver Ice Pillars and Periwinkle Silk","effect":"bloom","locationId":"great-hall","activeCharacters":["aurelia-montclair","yuumi","yuurei","nikolai-volkov","yuuki","yuuna"]}
 ```
 
 By eight o'clock Sunday evening, frost and silver fairy light turned the Entrance Hall into a winter cavern smelling of cinnamon and cold pine. Tall ice pillars sparkled beside the stone stair rail while floating lanterns glowed softly above students crowding the marble steps.
@@ -139,7 +139,7 @@ Professor McGonagall clapped once cleanly. The tall double oak doors swung wide,
 ### Sunday Night, December 25, 1994, Great Hall Dance Floor
 
 ```fablefold-scene
-{"mood": "default", "label": "Warm Cider Mugs and a Quiet Waltz", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Warm Cider Mugs and a Quiet Waltz","effect":"none","locationId":"great-hall","activeCharacters":["yuura","cal-mercer","yuuna","maeve-osullivan","oliver-finch","yuuri"]}
 ```
 
 Golden plates cleared cleanly after students ordered spiced roast lamb, baked tarts, and steaming French fish soup straight off empty menus.
@@ -223,7 +223,7 @@ Yuusei sank happily beside Yuunagi on the bench end, tucking loose hair behind h
 ### Later That Night, December 25, 1994, Stage Front During The Weird Sisters
 
 ```fablefold-scene
-{"mood": "night", "label": "Guitars, Tinsel, and Do the Hippogriff", "effect": "flash"}
+{"mood":"joyful","atmosphere":"sparkles","tension":0,"label":"Guitars, Tinsel, and Do the Hippogriff","effect":"flash","locationId":"great-hall","activeCharacters":["yuusha","bea-holloway","yuuna","cal-mercer","maeve-osullivan","yuura"]}
 ```
 
 By ten o'clock, slow waltz strings packed abruptly away behind heavy purple curtains.
@@ -279,7 +279,7 @@ Balancing cleanly on Cal's shoulder for two seconds, Yuuna unbuckled both pinchi
 ### Midnight, December 25, 1994, Frosty Entrance Courtyard Steps
 
 ```fablefold-scene
-{"mood": "night", "label": "Snow-Dusted Stone and Egg Whispers", "effect": "none"}
+{"mood":"night","atmosphere":"snow","tension":0,"label":"Snow-Dusted Stone and Egg Whispers","effect":"none","locationId":"paved-courtyard","activeCharacters":["rowan-fawley","yuume","yuusei","caspian-flint-vane","yuurei","nikolai-volkov"]}
 ```
 
 When midnight bells began echoing faintly through frosty air, loud guitars faded into quiet acoustic chords while hot punch bowls drained down to cinnamon dregs inside.

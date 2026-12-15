@@ -3,7 +3,7 @@
 ### Saturday Night, June 24, 1995, Quidditch Pitch Bandstand & Lower Stands
 
 ```fablefold-scene
-{"mood": "tension", "label": "Cut-Off Brass and Screams on the Grass", "effect": "rumble"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Cut-Off Brass and Screams on the Grass","effect":"rumble","locationId":"hedge-maze-pitch","activeCharacters":["harry-potter","yuuri","oliver-finch","pippa-vance","tamsin-abbott-crane","yuunagi"]}
 ```
 
 Bright brass horns exploded into a roaring victory march the split second blue light vanished off the wet turf.
@@ -73,7 +73,7 @@ Moody ignored Fudge completely, gripping Harry's slight shoulder firmly in one s
 ### Late Night, June 24, 1995, Torchlit Castle Slope
 
 ```fablefold-scene
-{"mood": "night", "label": "Silent Columns Uphill in Cold Dew", "effect": "none"}
+{"mood":"sad","atmosphere":"vignette","tension":3,"label":"Silent Columns Uphill in Cold Dew","effect":"none","locationId":"great-hall","activeCharacters":["imogen-ashby","yuurei","nikolai-volkov","aurelia-montclair","yuumi","yuuki"]}
 ```
 
 Cold June night dew soaked every shoe hem as four silent, trembling House columns shuffled uphill along the mud path under smoking torches.
@@ -143,7 +143,7 @@ Through the open oak doors ahead, Yuurei caught one final glimpse of Moody steer
 ### Past Midnight, June 25, 1995, Entrance Hall & Dungeon Stairs
 
 ```fablefold-scene
-{"mood": "interior", "label": "Locked Doors and Whispers From the Stairs", "effect": "none"}
+{"mood":"sad","atmosphere":"vignette","tension":3,"label":"Locked Doors and Whispers From the Stairs","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["rowan-fawley","caspian-flint-vane","yuume","yuurei","yuumi","yuuki"]}
 ```
 
 Past midnight, stone corridors refused to quiet down before locked curfews.
@@ -213,7 +213,7 @@ Quietly, four Slytherin sisters stepped behind the heavy stone wall while green 
 ### Small Hours, June 25, 1995, Hufflepuff Basement
 
 ```fablefold-scene
-{"mood": "night", "label": "Muted Strings and Empty Chairs", "effect": "none"}
+{"mood":"sad","atmosphere":"vignette","tension":3,"label":"Muted Strings and Empty Chairs","effect":"none","locationId":"hufflepuff-basement","activeCharacters":["tamsin-abbott-crane","yuunagi","yuusha","bea-holloway","pippa-vance","yuuri"]}
 ```
 
 By two in the morning, pale moonlight slanted through Hufflepuff's high round windows over cold gray hearth ashes.

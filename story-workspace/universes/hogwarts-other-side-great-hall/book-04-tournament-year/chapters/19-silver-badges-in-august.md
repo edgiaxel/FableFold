@@ -3,7 +3,7 @@
 ### Sunday Morning, August 20, 1995, Alderwick Dining Table
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Rain Owls and Silver Envelopes", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Rain Owls and Silver Envelopes","effect":"none","locationId":"alderwick-house","activeCharacters":["mrs-pritchard","yuura","yuuna","yuuko","yuusei","yuuka"]}
 ```
 
 Gray August rain lashed Alderwick's dining windows, rattling salt-hazed glass while warm porridge steam filled the room.
@@ -89,7 +89,7 @@ Yuume tapped her thumb hard against the second parchment fold. Rain hit the glas
 ### Sunday Afternoon, August 20, 1995, Alderwick First-Floor Linen Room
 
 ```fablefold-scene
-{"mood": "interior", "label": "Pinned Straight on Emerald Wool", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Pinned Straight on Emerald Wool","effect":"none","locationId":"alderwick-house","activeCharacters":["yuurei","yuumi","yuume"]}
 ```
 
 By three o'clock, steady drizzle softened into dull gray light inside the narrow first-floor linen room. Tall cedar shelves smelled of lavender soap and ironed winter wool.
@@ -153,7 +153,7 @@ Yuumi gathered her folded stockings and followed both sisters downstairs into wa
 ### Monday Morning, August 21, 1995, Diagon Alley Drizzle and Flourish and Blotts
 
 ```fablefold-scene
-{"mood": "storm", "label": "Half-Drawn Shutters and Paper Theory", "effect": "none"}
+{"mood":"storm","atmosphere":"vignette","tension":2,"label":"Half-Drawn Shutters and Paper Theory","effect":"none","locationId":"diagon-alley","activeCharacters":["yuuna","yuura","yuuka","yuumi","yuuko","langley"]}
 ```
 
 Cold London rain hung low over Diagon Alley on Monday morning, turning wet cobbles dark slate beneath sagging shop signs.
@@ -236,7 +236,7 @@ Catching Yuuka's steady glance from the aisle, Alistair lifted two fingers clean
 ### Friday Night, August 25, 1995, Alderwick Packing Hall
 
 ```fablefold-scene
-{"mood": "night", "label": "Thirteen Trunks Before September", "effect": "glow"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"Thirteen Trunks Before September","effect":"glow","locationId":"alderwick-house","activeCharacters":["yuume","yuuki","yuumi","yuusha","yuunagi","yuuka"]}
 ```
 
 By Friday night, cold wind drove rain hard against the tall north panes of Alderwick's upper packing hall.

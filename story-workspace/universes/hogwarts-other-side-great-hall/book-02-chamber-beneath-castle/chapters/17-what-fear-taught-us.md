@@ -3,7 +3,7 @@
 ### Tuesday Afternoon, June 15, 1993, Beech Tree by the Black Lake
 
 ```fablefold-scene
-{"mood": "day", "label": "Chamomile Tea Beneath the Beech Tree", "effect": "none"}
+{"mood":"day","atmosphere":"waterline","tension":0,"label":"Chamomile Tea Beneath the Beech Tree","effect":"none","locationId":"black-lake-beech-lawn","activeCharacters":["yuunagi","yuuna","yuura","yuumi","yuusha","langley"]}
 ```
 
 Tall green grass rippled gently beside the Black Lake on Tuesday afternoon, dotted with tiny white clover blossoms and warm golden patches of June sun.
@@ -152,7 +152,7 @@ Yuusha raised her chipped mug high toward the leafy branches, spilling two drops
 ### Late Afternoon, June 15, 1993, Path Back to the Castle
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Walking Back Without Pairs", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Walking Back Without Pairs","effect":"none","locationId":"great-hall","activeCharacters":["yuurei","yuumi","yuume","yuuki","yuuka","yuusei"]}
 ```
 
 Long afternoon shadows stretched across the grassy slope by five o'clock, turning the lake water molten gold beneath distant dark hills.
@@ -204,7 +204,7 @@ Yuumi exchanged a quick, steady glance with Yuurei, while Yuume frowned suspicio
 ### Early Evening, June 15, 1993, Slytherin Dungeon Steps
 
 ```fablefold-scene
-{"mood": "interior", "label": "Half a Plum Tart on Cold Stone", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Half a Plum Tart on Cold Stone","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["yuumi","imogen-ashby","yuume","yuuki"]}
 ```
 
 Cool damp air rose off the lower dungeon flagstones, lit by flickering iron wall torches that smelled faintly of cedar resin and wet slate.

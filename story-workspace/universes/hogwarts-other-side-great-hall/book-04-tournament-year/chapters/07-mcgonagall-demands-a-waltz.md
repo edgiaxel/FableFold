@@ -3,7 +3,7 @@
 ### Wednesday Afternoon, November 30, 1994, Entrance Corridor Near the Kitchens
 
 ```fablefold-scene
-{"mood": "interior", "label": "Fifteen Candles on a Warm Jam Tart", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Fifteen Candles on a Warm Jam Tart","effect":"none","locationId":"great-hall","activeCharacters":["yuusha","bea-holloway","yuuki","yuurei","yuuri","yuume"]}
 ```
 
 Warm bread smell drifted up the stone basement stairs beside the pear portrait, easing late-November frost off Yuusha's shoulders.
@@ -73,7 +73,7 @@ Footsteps clattered swiftly down the stairs behind them. Yuuna skidded up waving
 ### Thursday Afternoon, December 1, 1994, Cleared Transfiguration Hall
 
 ```fablefold-scene
-{"mood": "interior", "label": "A Babbling, Bumbling Band of Baboons", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"A Babbling, Bumbling Band of Baboons","effect":"none","locationId":"transfiguration-hall","activeCharacters":["mcgonagall","yuusha","ron-weasley","bea-holloway","yuunagi","yuuri"]}
 ```
 
 By three o'clock Thursday, every desk in the Transfiguration Hall had vanished flat against the high arched walls, leaving wide winter daylight across polished oak floorboards.
@@ -143,7 +143,7 @@ Warm laughter slowly melted the stiff room as Yuusha steered nervous classmates 
 ### Saturday Afternoon, December 3, 1994, Ravenclaw Tower Alcove
 
 ```fablefold-scene
-{"mood": "interior", "label": "Probability Columns and Warm Apple Cider", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Probability Columns and Warm Apple Cider","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["priya-patel-choudhury","yuusei","yuuka","yuuko","langley","alistair-vance"]}
 ```
 
 Gray December sleet tapped against Ravenclaw Tower's high panes Saturday afternoon while hearth coals glowed steadily across blue carpets.
@@ -215,7 +215,7 @@ Behind her parchment, Langley lowered her quill slowly with the brightest smirk 
 ### Monday to Saturday, December 5 to 10, 1994, Hufflepuff Corridor & Common Room Windows
 
 ```fablefold-scene
-{"mood": "day", "label": "Stalled Words and Snowy Owl Post", "effect": "glow"}
+{"mood":"day","atmosphere":"snow","tension":0,"label":"Stalled Words and Snowy Owl Post","effect":"glow","locationId":"hufflepuff-basement","activeCharacters":["oliver-finch","yuuri","yuunagi","yuusha","cal-mercer","yuuna"]}
 ```
 
 All through the second week of December, Hogwarts corridors hummed with nervous whispers and boys lurking awkwardly outside doorways like skittish mice.

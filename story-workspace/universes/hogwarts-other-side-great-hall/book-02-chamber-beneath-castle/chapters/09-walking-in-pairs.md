@@ -3,7 +3,7 @@
 ### Monday Morning, January 4, 1993, Entrance Hall & Ravenclaw Tower
 
 ```fablefold-scene
-{"mood": "interior", "label": "Escort Rules Across Four Houses", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Escort Rules Across Four Houses","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["yuusei","yuuka","yuuna","langley","yuuri","alistair-vance"]}
 ```
 
 Gray January sleet rattled against the tall windows of the Entrance Hall as students stamped frozen mud off their boots Monday morning. Six quiet days of empty winter halls ended the instant the Hogwarts Express returned, replaced immediately by anxious chatter and crowded coats.
@@ -67,7 +67,7 @@ Priya Patel-Choudhury marched briskly down the spiral steps carrying her shawl, 
 ### Wednesday Afternoon, January 20, 1993, Hogwarts Library
 
 ```fablefold-scene
-{"mood": "day", "label": "Yuuko Turns Thirteen", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":0,"label":"Yuuko Turns Thirteen","effect":"none","locationId":"hogwarts-library","activeCharacters":["alistair-vance","yuuko","priya-patel-choudhury","yuusei","langley","yuuka"]}
 ```
 
 Two weeks later, thick gray snow drifted noiselessly past the tall library windows. Because students could only visit in guarded pairs, the long oak tables stayed eerily quiet under Madam Pince's sharp stare.
@@ -97,7 +97,7 @@ Yuuko tapped one satisfied finger against her margin notes, looking bright and s
 ### Mid-February Afternoon, Transfiguration Corridor & Ravenclaw Study Alcove
 
 ```fablefold-scene
-{"mood": "tension", "label": "Cold Numbers and Warm Tears", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Cold Numbers and Warm Tears","effect":"none","locationId":"great-hall","activeCharacters":["cal-mercer","maeve-osullivan","yuusei","yuuri","yuuko","priya-patel-choudhury"]}
 ```
 
 By mid-February, damp sleet soaked every cloak hem along the drafty second-floor corridors. Teachers marched long student lines briskly from bell to bell as gloomy weeks dragged past without new arrests or answers.
@@ -161,7 +161,7 @@ Without another word, Yuuko rolled the parchment tight with shaking hands, jamme
 ### Monday Morning, March 1, 1993, Great Hall Entrance
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Not a Leap Year", "effect": "glow"}
+{"mood":"dawn","atmosphere":"sunlight","tension":0,"label":"Not a Leap Year","effect":"glow","locationId":"great-hall","activeCharacters":["yuura","yuume","yuusha","yuuko","yuuri","yuuka"]}
 ```
 
 February ended abruptly on Sunday night, slipping straight past midnight into Monday, March first without a twenty-ninth day anywhere on the calendar.
@@ -203,7 +203,7 @@ Yuuri's tight shoulders softened at once. She stepped forward and gave Yuuko a q
 ### Friday Afternoon, March 5, 1993, Courtyard Lawn & Pitch Path
 
 ```fablefold-scene
-{"mood": "day", "label": "Pale Sun Before Saturday's Match", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Pale Sun Before Saturday's Match","effect":"none","locationId":"quidditch-pitch","activeCharacters":["yuusei","yuuka","cal-mercer","yuuna","yuusha"]}
 ```
 
 By Friday afternoon, pale golden March sunlight finally broke through the winter clouds, warming the damp stone flagstones of the Clock Tower Courtyard and melting thin frost rims off the gargoyles.

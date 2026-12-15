@@ -3,7 +3,7 @@
 ### Sunday Afternoon, September 18, 1994, Hogwarts Library
 
 ```fablefold-scene
-{"mood": "interior", "label": "Blue Silk and Fur Collars in the Library", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Blue Silk and Fur Collars in the Library","effect":"none","locationId":"hogwarts-library","activeCharacters":["yuumi","imogen-ashby","yuume","aurelia-montclair"]}
 ```
 
 Cold rain hissed across tall library windows on Sunday afternoon, blurring the hills beyond the glass. Inside, oak tables hummed with strange accents and nervous glances toward every door.
@@ -79,7 +79,7 @@ Yuumi slid the heavy book cleanly into the middle of the table, hiding a genuine
 ### Friday Late Afternoon, September 23, 1994, Courtyard Fountain & Cloister Steps
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Fifteen Candles in Wax Paper and Silver Thread", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Fifteen Candles in Wax Paper and Silver Thread","effect":"glow","locationId":"paved-courtyard","activeCharacters":["yuuki","yuumi","yuume","yuurei","imogen-ashby","aurelia-montclair"]}
 ```
 
 Five days later, crisp wind swept copper beech leaves across the paved courtyard, sending ripples over the stone fountain basin. Low amber sun touched the clock tower arches as classes let out.
@@ -149,7 +149,7 @@ As Yuumi tucked the silk spool carefully inside her new case, Yuurei's quiet eye
 ### Monday Evening, October 24, 1994, Ravenclaw Study Landing & Ancient Runes Alcove
 
 ```fablefold-scene
-{"mood": "interior", "label": "Carved Timber, Chess Knights, and Fifteen Years", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Carved Timber, Chess Knights, and Fifteen Years","effect":"none","locationId":"great-hall","activeCharacters":["yuuna","yuuka","langley","yuusei","yuurei","nikolai-volkov"]}
 ```
 
 Rain tapped steadily against stained glass on Monday evening as October pushed chill dampness down castle stairs. Outside the Ancient Runes alcove, warm amber torches flickered over fresh official parchment pinned squarely onto the oak noticeboard.
@@ -249,7 +249,7 @@ Yuuna watched the dark cloak vanish downstairs before shaking her head with a gr
 ### Sunday Afternoon, October 30, 1994, Entrance Hall Archway
 
 ```fablefold-scene
-{"mood": "day", "label": "Blue Fire and Twin White Beards", "effect": "flash"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Blue Fire and Twin White Beards","effect":"flash","locationId":"great-hall","activeCharacters":["yuura","cal-mercer","maeve-osullivan","yuumi","yuurei"]}
 ```
 
 By Sunday afternoon, pale gold sunlight slanted across the packed Entrance Hall stone floor. Students crowded wooden benches ringing the center pedestal, staring at the tall carved goblet burning silently with icy blue flames inside Dumbledore's glowing golden-blue Age Line.

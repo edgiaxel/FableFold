@@ -3,7 +3,7 @@
 ### Friday Afternoon, September 3, 1993, Great Hall and Hufflepuff Basement
 
 ```fablefold-scene
-{"mood": "day", "label": "Gramophone Rumors at Lunch", "effect": "none"}
+{"mood":"day","atmosphere":"sparkles","tension":0,"label":"Gramophone Rumors at Lunch","effect":"none","locationId":"hufflepuff-basement","activeCharacters":["tamsin-abbott-crane","yuuri","yuusha","cal-mercer","priya-patel-choudhury","yuuka"]}
 ```
 
 Warm bread smelled of toasted oats across the Hufflepuff table on Friday afternoon, though Yuuri had barely touched her soup.
@@ -79,7 +79,7 @@ Yuunagi set two mugs of peppermint tea on the low table and sat on the rug besid
 ### Monday Afternoon, September 6, 1993, DADA Classroom and Staffroom Wardrobe Hall
 
 ```fablefold-scene
-{"mood": "interior", "label": "Piggy Bank at the Wardrobe", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Piggy Bank at the Wardrobe","effect":"none","locationId":"dada-classroom","activeCharacters":["caspian-flint-vane","yuuki","yuume","professor-lupin","yuusha"]}
 ```
 
 Monday afternoon smelled of chalk dust and polished oak along the third-floor corridor.
@@ -192,7 +192,7 @@ Yuume stepped back beside Yuumi, cheeks hot yet lighter on her heels than she ha
 ### Monday Afternoon, September 6, 1993, Wardrobe Hall and Hufflepuff Basement
 
 ```fablefold-scene
-{"mood": "tension", "label": "Daisies in the Dark Room", "effect": "flash"}
+{"mood":"fun","atmosphere":"sparkles","tension":1,"label":"Daisies in the Dark Room","effect":"flash","locationId":"dada-classroom","activeCharacters":["professor-lupin","yuuri","yuunagi","tamsin-abbott-crane","yuusha"]}
 ```
 
 Yuuri watched the waddling pink piggy bank rattle sideways and felt half her tight stomach knot loosen, until Yuumi stepped onto the line.
@@ -254,7 +254,7 @@ Yuuri smiled into her warm mug, feeling the last stubborn chill of the train win
 ### Thursday Evening, September 9, 1993, Slytherin Dungeons
 
 ```fablefold-scene
-{"mood": "night", "label": "Fourteen Candles Beneath the Lake", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Fourteen Candles Beneath the Lake","effect":"glow","locationId":"slytherin-dungeons","activeCharacters":["caspian-flint-vane","yuuki","yuume","yuumi","yuurei"]}
 ```
 
 Green Black Lake light shifted slowly across the tall leaded windows of the Slytherin common room on Thursday evening, rippling across dark stone arches and low leather chairs.

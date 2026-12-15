@@ -3,7 +3,7 @@
 ### Sunday Morning, June 25, 1995, Outside Great Hall Oak Doors
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Black Cloth Behind Open Oak Doors", "effect": "none"}
+{"mood":"sad","atmosphere":"overcast","tension":2,"label":"Black Cloth Behind Open Oak Doors","effect":"none","locationId":"great-hall","activeCharacters":["oliver-finch","yuuri","alistair-vance","pippa-vance","yuusha","priya-patel-choudhury"]}
 ```
 
 Gray Sunday dawn crept across the Entrance Hall, draining warmth off the stone floor and tall House hourglasses.
@@ -71,7 +71,7 @@ Together, Hufflepuff and Ravenclaw stepped beneath the black-draped oak archway.
 ### Sunday Morning, June 25, 1995, The Great Hall Memorial Gathering
 
 ```fablefold-scene
-{"mood": "interior", "label": "Beneath the Black Drapes", "effect": "none"}
+{"mood":"sad","atmosphere":"overcast","tension":2,"label":"Beneath the Black Drapes","effect":"none","locationId":"great-hall","activeCharacters":["yuusei","yuuka","dumbledore","yuuko","gideon-rook","priya-patel-choudhury"]}
 ```
 
 Inside the Great Hall, four hundred students slid onto wooden benches without a single fork clinking against pewter plates.
@@ -133,7 +133,7 @@ Slowly, four silent lines stood and moved beneath the tall black drapes out into
 ### Sunday Night, June 25, 1995, Slytherin Dungeon Common Room
 
 ```fablefold-scene
-{"mood": "tension", "label": "Cracks Under Green Lake Light", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Cracks Under Green Lake Light","effect":"none","locationId":"slytherin-dungeons","activeCharacters":["yuume","imogen-ashby","caspian-flint-vane","rowan-fawley","yuumi","yuurei"]}
 ```
 
 By nine o'clock Sunday night, green lake water pressed cold and dark against Slytherin's tall leaded windows, washing pale ripples across silent stone flagstones.
@@ -201,7 +201,7 @@ Old school neutrality, keeping quiet notes without choosing sides, was finished 
 ### Monday Night, June 26, 1995, Seventh-Floor Alcove & Ravenclaw Landing
 
 ```fablefold-scene
-{"mood": "night", "label": "Packing Lists Before Tuesday's Farewell", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"Packing Lists Before Tuesday's Farewell","effect":"none","locationId":"gryffindor-landing","activeCharacters":["pippa-vance","yuuka","yuusei","yuurei"]}
 ```
 
 Monday dragged forward under low gray clouds, quiet as a closed library while four dormitories folded winter wool into wooden trunks.

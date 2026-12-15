@@ -3,7 +3,7 @@
 ### Sunday Night, October 31, 1993, Great Hall & Gryffindor Seventh-Floor Landing
 
 ```fablefold-scene
-{"mood": "tension", "label": "Jagged Claws on the Seventh Floor", "effect": "flash"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Jagged Claws on the Seventh Floor","effect":"flash","locationId":"gryffindor-landing","activeCharacters":["cal-mercer","yuuna","yuura","maeve-osullivan"]}
 ```
 
 Grinning orange pumpkins hung high beneath black storm clouds in the Great Hall ceiling on Sunday night, casting warm golden light across four crowded tables. Bowls of treacle tart, caramel apples, and steaming roast potatoes sat nearly picked clean after an hour of lively Halloween noise.
@@ -57,7 +57,7 @@ Yuuna gripped Yuura's cold wrist tightly in one hand and reached swiftly for her
 ### Sunday Night, October 31, 1993, Ravenclaw Tower & Great Hall Night Camp
 
 ```fablefold-scene
-{"mood": "tension", "label": "Purple Sleeping Bags Across the Flagstones", "effect": "rumble"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Purple Sleeping Bags Across the Flagstones","effect":"rumble","locationId":"great-hall","activeCharacters":["yuusei","yuuko","langley","yuuka","yuuna","yuurei"]}
 ```
 
 Deep bronze tower bells rattled window lead high up in Ravenclaw's west turret, cutting straight through Yuuka's quiet evening reading. Half the third-year girls still wore wool slippers when the bronze eagle door slammed open and Professor Flitwick hurried up the rug, waving both short arms briskly.
@@ -174,7 +174,7 @@ Yuuri drew one long shaky breath, matching the calm four-count rhythm Yuunagi ha
 ### Late Night, October 31, 1993, Great Hall Floor
 
 ```fablefold-scene
-{"mood": "night", "label": "Whispers Beneath Enchanted Stars", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"Whispers Beneath Enchanted Stars","effect":"none","locationId":"great-hall","activeCharacters":["yuura","yuuna","cal-mercer","maeve-osullivan"]}
 ```
 
 By midnight, Professor Dumbledore lowered the floating candles until only cold starry light hung overhead in the black ceiling. Low blue embers along the wall sconces cast faint shadows across four hundred purple sleeping bags, turning the vast stone hall into a quiet sea of breathing children.
@@ -232,7 +232,7 @@ Yuuna leaned back cautiously against her folded cloak, watching the empty staff 
 ### Monday Morning, November 1, 1993, Great Hall & Gryffindor Seventh-Floor Landing
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Sir Cadogan Guarding the Seventh Floor", "effect": "none"}
+{"mood":"dawn","atmosphere":"sunlight","tension":0,"label":"Sir Cadogan Guarding the Seventh Floor","effect":"none","locationId":"gryffindor-landing","activeCharacters":["yuuri","yuuka","alistair-vance","priya-patel-choudhury","yuusei","yuuna"]}
 ```
 
 Pale gray Monday light spilled across the flagstones at seven o'clock, waking four hundred stiff-necked students groaning simultaneously out of purple sleeping bags. Yuuka sat upright rubbing a sharp crick out of her left shoulder while Yuuri blinked awake beside her, looking visibly rested for the first time since midnight.

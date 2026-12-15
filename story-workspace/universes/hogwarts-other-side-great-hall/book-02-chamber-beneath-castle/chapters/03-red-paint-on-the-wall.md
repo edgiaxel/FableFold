@@ -1,7 +1,7 @@
 # Chapter 3: Red Paint on the Wall
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Halloween Feast Under Heavy Rain", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Halloween Feast Under Heavy Rain","effect":"none","locationId":"great-hall","activeCharacters":["yuuri","yuunagi","tamsin-abbott-crane","oliver-finch","yuumi","yuume"]}
 ```
 
 ### Early Evening, October 31, 1992, The Great Hall
@@ -57,7 +57,7 @@ At the heavy oak Entrance Hall doors, Yuurei met them smoothly from the Slytheri
 ---
 
 ```fablefold-scene
-{"mood": "tension", "label": "Ankle-Deep Water and Red Letters", "effect": "rumble"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Ankle-Deep Water and Red Letters","effect":"rumble","locationId":"second-floor-corridor","activeCharacters":["yuuri","yuunagi","yuurei","yuuka","draco-malfoy","harry-potter"]}
 ```
 
 ### Night, October 31, 1992, Second-Floor Corridor
@@ -200,7 +200,7 @@ Prefects rushed forward immediately, herding pale-faced students backward down t
 ---
 
 ```fablefold-scene
-{"mood": "storm", "label": "Rain Against Four Stone Dormitories", "effect": "none"}
+{"mood":"storm","atmosphere":"vignette","tension":2,"label":"Rain Against Four Stone Dormitories","effect":"none","locationId":"great-hall","activeCharacters":["cal-mercer","yuuna","maeve-osullivan","yuura","yuuko","alistair-vance"]}
 ```
 
 ### Late Night, October 31, 1992, Four Cold Dormitories

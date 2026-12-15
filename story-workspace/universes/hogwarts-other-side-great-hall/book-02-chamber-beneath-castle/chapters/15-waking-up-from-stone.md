@@ -3,7 +3,7 @@
 ### Dawn, May 31, 1993, Hufflepuff Basement & Entrance Hall
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Dawn Bells Bring the Headmaster Home", "effect": "flash"}
+{"mood":"dawn","atmosphere":"sunlight","tension":0,"label":"Dawn Bells Bring the Headmaster Home","effect":"flash","locationId":"hufflepuff-basement","activeCharacters":["yuusha","sprout","tamsin-abbott-crane","yuuna","yuura","yuuka"]}
 ```
 
 At half past six on Monday morning, nobody blew prefect whistles to line trunks up for Hogsmeade Station. Instead, every great bronze bell in the high castle towers burst into wild, joyful ringing that shook dust straight down from the cellar beams.
@@ -71,7 +71,7 @@ Behind them, Yuunagi caught Yuusha lightly by one yellow jumper sleeve while Yuu
 ### Afternoon, May 31, 1993, Outside the Hospital Wing Arches
 
 ```fablefold-scene
-{"mood": "day", "label": "Waking Up from Stone", "effect": "glow"}
+{"mood":"triumph","atmosphere":"sparkles","tension":0,"label":"Waking Up from Stone","effect":"bloom","locationId":"hospital-wing","activeCharacters":["tamsin-abbott-crane","yuuri","oliver-finch","yuunagi","yuuka","nearly-headless-nick"]}
 ```
 
 By two o'clock that afternoon, warm May sunlight poured across the third-floor arched corridor outside the tall doors of the Hospital Wing, bringing sweet scents of boiled peppermint and sun-dried cotton down the stone tiles.
@@ -157,7 +157,7 @@ Justin broke into a shaky, genuine grin, nodded once to all five of them, and he
 ### Five O'Clock to Night, May 31, 1993, The Great Hall
 
 ```fablefold-scene
-{"mood": "sunset", "label": "No More Exams Beneath Candlelight", "effect": "glow"}
+{"mood":"triumph","atmosphere":"sparkles","tension":0,"label":"No More Exams Beneath Candlelight","effect":"bloom","locationId":"great-hall","activeCharacters":["cal-mercer","yuuna","yuura","priya-patel-choudhury","yuusei","langley"]}
 ```
 
 By five o'clock, hundreds of floating candles burned bright gold beneath a warm clear ceiling, turning the Great Hall louder and brighter than it had sounded since September first.

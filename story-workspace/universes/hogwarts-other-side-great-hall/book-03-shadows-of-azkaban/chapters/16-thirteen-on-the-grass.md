@@ -3,7 +3,7 @@
 ### Wednesday Afternoon, June 15, 1994, Black Lake Lawn Under the Willow
 
 ```fablefold-scene
-{"mood": "day", "label": "Blankets Under the Willow", "effect": "none"}
+{"mood":"cozy","atmosphere":"waterline","tension":0,"label":"Blankets Under the Willow","effect":"none","locationId":"black-lake-shore","activeCharacters":["yuura","yuusha","tamsin-abbott-crane","maeve-osullivan","bea-holloway","yuuna"]}
 ```
 
 Bright Wednesday sunshine soaked the sloping Black Lake lawn, turning clover green and sparkling off calm gray-blue water. For the first time since September, not a single hooded Dementor shadow hung near the stone gates or chilled the air rolling off the hills.
@@ -61,7 +61,7 @@ Yuura caught Yuuka's quiet, pleased glance across the cloth before passing cold 
 ### Late Afternoon, June 15, 1994, Black Lake Bank
 
 ```fablefold-scene
-{"mood": "day", "label": "Strawberries and Quiet Spines", "effect": "none"}
+{"mood":"cozy","atmosphere":"waterline","tension":0,"label":"Strawberries and Quiet Spines","effect":"none","locationId":"black-lake-shore","activeCharacters":["yuura","yuuna","yuuri","yuume","yuuki","yuumi"]}
 ```
 
 Warm wind rustled pale willow leaves overhead as strawberries and flaky treacle tarts vanished quickly across both blankets.
@@ -148,7 +148,7 @@ Yuura giggled warmly and leaned against Yuunagi's shoulder, soaking in the lazy 
 ### Early Evening, June 15, 1994, Willow Shade by the Black Lake
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Warm Chords Across Quiet Water", "effect": "glow"}
+{"mood":"cozy","atmosphere":"waterline","tension":0,"label":"Warm Chords Across Quiet Water","effect":"glow","locationId":"black-lake-shore","activeCharacters":["yuusha","yuuna","yuurei","yuunagi","yuusei","yuuka"]}
 ```
 
 Long golden light stretched steadily across the Black Lake by half past five, turning rippling waves warm copper and soft rose against distant hills.
@@ -196,7 +196,7 @@ Together without rushing, all thirteen sisters folded the warm blankets, gathere
 ### Wednesday Night, June 15, 1994, Great Hall Leaving Feast
 
 ```fablefold-scene
-{"mood": "interior", "label": "Warm Candles Over Clean Plates", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Warm Candles Over Clean Plates","effect":"glow","locationId":"great-hall","activeCharacters":["bea-holloway","yuusha","tamsin-abbott-crane","yuuri","yuunagi","dumbledore"]}
 ```
 
 Bright golden light welcomed them back inside the Great Hall as hundreds of floating candles burned steadily beneath a soft starry June ceiling.

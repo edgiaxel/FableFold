@@ -3,7 +3,7 @@
 ### Late April Night, Ravenclaw Tower West Window
 
 ```fablefold-scene
-{"mood": "night", "label": "Tuesday Night, April 28, 1992", "effect": "none"}
+{"mood":"eerie","atmosphere":"fog","tension":2,"label":"Tuesday Night, April 28, 1992","effect":"none","locationId":"ravenclaw-tower","activeCharacters":["yuuka","langley"]}
 ```
 
 Just past eleven o'clock at night, cold moonlight slanted through the tall west window of the Ravenclaw first-year dormitory. Priya Patel-Choudhury and Yuusei slept behind blue hangings while a drafty latch rattled softly.
@@ -69,7 +69,7 @@ Yuuka swallowed tightly, rubbing cold fingers together while staring down at the
 ### Past Midnight to Two in the Morning, Slytherin Dungeon
 
 ```fablefold-scene
-{"mood": "night", "label": "Deep Beneath the Black Lake", "effect": "rumble"}
+{"mood":"night","atmosphere":"fog","tension":0,"label":"Deep Beneath the Black Lake","effect":"rumble","locationId":"slytherin-dungeons","activeCharacters":["caspian-flint-vane","yuuki"]}
 ```
 
 Far below the windy towers, heavy green water pressed against the leaded stone slits of the Slytherin common room while low emerald flames guttered inside the hearth.
@@ -166,7 +166,7 @@ Once the upper dormitory latch clicked softly shut, Caspian looked steadily back
 ### Wednesday Morning, Great Hall Breakfast
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Fifty Points Gone Apiece", "effect": "none"}
+{"mood":"dawn","atmosphere":"sunlight","tension":0,"label":"Fifty Points Gone Apiece","effect":"none","locationId":"great-hall","activeCharacters":["yuuna","cal-mercer","maeve-osullivan","yuura","imogen-ashby","yuume"]}
 ```
 
 By eight o'clock the next morning, bright spring sunlight poured through high Great Hall glass, yet furious whispering bounced off every stone pillar before warm toast platters even hit the wood.
@@ -240,7 +240,7 @@ Across at the Hufflepuff bench, Yuuri leaned softly closer to Yuunagi and Oliver
 ### Friday Morning, May 1, 1992, Entrance Hall Notice Pillar
 
 ```fablefold-scene
-{"mood": "day", "label": "May Warmth and Exam Timetables", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"May Warmth and Exam Timetables","effect":"none","locationId":"great-hall","activeCharacters":["yuusha","yuusei","yuuko","alistair-vance","yuuna","cal-mercer"]}
 ```
 
 Two mornings later, warm May sun washed through the open Entrance Hall oak doors, carrying the crisp smell of cut clover grass indoors. Students tossed winter wool cloaks onto dormitory pegs at last, walking briskly in light jumpers.
