@@ -3,7 +3,7 @@
 ### Sunday Dawn, Hollow Creek Gate
 
 ```fablefold-scene
-{"mood": "dawn", "label": "First Snow on the Choke-Gate", "effect": "none"}
+{"mood":"dawn","atmosphere":"snow","tension":1,"label":"First Snow on the Choke-Gate","effect":"none","locationId":"hollow-creek","activeCharacters":["yuusei","yuuko","yuuki","langley","arthur-pendelton","yuuna","yuume","yuura","elena-morales","yuunagi","ray-callahan","yuurei","yuuka","victor-alvarez","jack-miller","samir-patel","toby-vance"]}
 ```
 
 Light November snow dusted the dark pines and orchard rails around Hollow Creek Farmstead before six-fifteen Sunday morning, crisp under cold leather boots.
@@ -99,7 +99,7 @@ Static whispered briefly across Arthur's bench before two crisp Forestry VHF mic
 ### Late Morning, Kestrel Dam and County Seed Co-op
 
 ```fablefold-scene
-{"mood": "day", "label": "Frost Across the Spillway Yard", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":2,"label":"Frost Across the Spillway Yard","effect":"none","locationId":"kestrel-coop","activeCharacters":["victor-alvarez","yuurei","yuume","yuunagi","jack-miller","yuura","samir-patel","yuusei"]}
 ```
 
 By nine-fifteen Sunday morning, thin snow covered County Road Four north of Victory Reservoir. Heavy pine branches muted engine rumble to a soft crunch of iron chains over cold blacktop.
@@ -235,7 +235,7 @@ At seven sharp, two crisp static breaks crackled gently across the Cherokee Fore
 ### Monday Morning, The Frosted River Culvert Bridge
 
 ```fablefold-scene
-{"mood": "tension", "label": "Static on the Culvert Span", "effect": "rumble"}
+{"mood":"tension","atmosphere":"snow","tension":3,"label":"Static on the Culvert Span","effect":"rumble","locationId":"kestrel-coop","activeCharacters":["yuura","yuunagi","victor-alvarez","yuume","samir-patel","jack-miller","ray-callahan","yuuka","yuuna"]}
 ```
 
 Cold Monday sunlight cut cleanly through clearing mountain sky at eight-fifteen AM, sparking bright silver off two inches of fresh snow covering the pines above the frozen river culvert bridge.
@@ -329,7 +329,7 @@ By eleven-twenty AM, Kenny and Ray swung Hollow Creek's timber choke-gates wide 
 ### Saturday Evening, First Fire of Winter
 
 ```fablefold-scene
-{"mood": "interior", "label": "Snow Across the Valley, Soup on the Stove", "effect": "glow"}
+{"mood":"cozy","atmosphere":"embers","tension":0,"label":"Snow Across the Valley, Soup on the Stove","effect":"glow","locationId":"hollow-creek","activeCharacters":["jack-miller","yuuna","kenny-briggs","arthur-pendelton","langley","yuura","yuuki","ruth-hayes","nadia-okafor","yuumi","yuuri"]}
 ```
 
 By Saturday evening, November twenty-eighth, quiet white snow drifted steadily across bare apple branches and dark pines below Hollow Creek Farmstead, burying old smoke lines across Raccoon Valley under peaceful winter stillness.

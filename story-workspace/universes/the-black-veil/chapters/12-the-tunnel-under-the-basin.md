@@ -3,7 +3,7 @@
 ### May 10, 1926, Late Afternoon, Back Taproom off Hurst Street, Digbeth
 
 ```fablefold-scene
-{"mood": "interior", "label": "Hurst Street Back Taproom", "effect": "none"}
+{"mood":"interior","atmosphere":"overcast","tension":2,"label":"Hurst Street Back Taproom","effect":"none","locationId":"velvet-pit","activeCharacters":["yuumi","yuusha","yuuko"]}
 ```
 
 By Monday afternoon, the seventh day of the General Strike felt bleak and hungry along Hurst Street. Hardly ten men sat nursing half-pints inside *The Velvet Pit*, counting every copper before dark.
@@ -47,7 +47,7 @@ She slipped a corked bottle of dark brown stout inside her velvet blazer pocket 
 ### May 10, 1926, Night, Gas Street Basin Towpath and Brick Tunnel
 
 ```fablefold-scene
-{"mood": "night", "label": "Gas Street Basin Tunnel", "effect": "tension"}
+{"mood":"night","atmosphere":"waterline","tension":2,"label":"Gas Street Basin Tunnel","effect":"shiver","locationId":"gas-street-basin","activeCharacters":["yuuko","yuusha","yuusei"]}
 ```
 
 Gas Street Basin lay quiet under yellow coal-smoke fog clinging flat over black canal water. Wooden narrowboats groaned lightly against timber wharves with cold brass chimneys dark.
@@ -146,7 +146,7 @@ She swung her right arm sideways and smashed the thick brown stout bottle cleanl
 ### May 10, 1926, Late Night, Under the Brick Arch
 
 ```fablefold-scene
-{"mood": "tension", "label": "Sober in Three Seconds", "effect": "rumble"}
+{"mood":"tension","atmosphere":"waterline","tension":3,"label":"Sober in Three Seconds","effect":"rumble","locationId":"gas-street-basin","activeCharacters":["yuusha","yuusei","yuuko"]}
 ```
 
 Three seconds.

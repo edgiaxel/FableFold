@@ -239,5 +239,31 @@ describe("The Black Veil (Chapters 1 to 28)", () => {
     expect(finalChapter?.stats.unlockedLocations).toBe(locations.length);
     expect(finalChapter?.stats.unlockedCharacters).toBe(characters.length);
     expect(finalChapter?.stats.unlockedCodex).toBe(codex.length);
+    expect(finalChapter?.stats.unlockedTimeline).toBe(companionData.timeline?.length);
+    expect(finalChapter?.guideConfig.tabs.map).toBe("Birmingham Grid");
+    expect(finalChapter?.map?.mode).toBe("location");
+
+    const chaptersDir = path.join(STORY_DIR, "chapters");
+    const files = fs.readdirSync(chaptersDir).filter((f) => f.endsWith(".md")).sort();
+    files.forEach((file, idx) => {
+      const chNum = idx + 1;
+      const filtered = filterCompanionForChapter(companionData, chNum)!;
+      const unlockedLocIds = new Set(
+        (filtered.map?.locations ?? []).filter((l) => !l.locked).map((l) => l.id),
+      );
+      const unlockedCharIds = new Set(filtered.characters.map((c) => c.id));
+      const body = fs.readFileSync(path.join(chaptersDir, file), "utf8").replace(/^# .*\n+/, "");
+      const blocks = parseChapterMarkdown(body);
+      const scenes = blocks.filter((b) => b.type === "scene");
+      expect(scenes.length).toBeGreaterThanOrEqual(3);
+      for (const scene of scenes) {
+        if (scene.type !== "scene") continue;
+        expect(scene.locationId).toBeTruthy();
+        expect(unlockedLocIds.has(scene.locationId!)).toBe(true);
+        for (const cid of scene.activeCharacters ?? []) {
+          expect(unlockedCharIds.has(cid)).toBe(true);
+        }
+      }
+    });
   });
 });

@@ -3,7 +3,7 @@
 ### April 8, 1921, Late Morning, Chambers Yard off Corporation Street
 
 ```fablefold-scene
-{"mood": "interior", "label": "No. 42, Chambers Yard", "effect": "none"}
+{"mood":"interior","atmosphere":"overcast","tension":1,"label":"No. 42, Chambers Yard","effect":"none","locationId":"chambers-yard","activeCharacters":["clara-redfern","yuuka","yuuna"]}
 ```
 
 Cold April rain tapped against the third-floor skylight of No. 42, Chambers Yard. Thin soft-coal smoke drifted around the warped sash frame, carrying the sharp smell of slack coal burning in grates across Corporation Street.
@@ -57,7 +57,7 @@ Clara pulled her damp black veil down across her cheek and left without tears. W
 ### April 8, 1921, Early Afternoon, Farmers Bridge Locks
 
 ```fablefold-scene
-{"mood": "storm", "label": "Farmers Bridge Locks", "effect": "none"}
+{"mood":"storm","atmosphere":"rain","tension":2,"label":"Farmers Bridge Locks","effect":"none","locationId":"farmers-bridge","activeCharacters":["yuuna","yuuka"]}
 ```
 
 Below Snow Hill, the deep red-brick canyon of Farmers Bridge swallowed afternoon light under soot-blackened bridges. Thirteen locks stepped down the steep hill, turning the canal into a staircase of gray pools choked with cinders.
@@ -138,7 +138,7 @@ Yuuna wiped wet grit from her palms and pointed east down the cobbled ramp leadi
 ### April 8, 1921, Mid-Afternoon, Curzon Street Goods Yard
 
 ```fablefold-scene
-{"mood": "day", "label": "Curzon Street Weighbridge", "effect": "none"}
+{"mood":"day","atmosphere":"fog","tension":1,"label":"Curzon Street Weighbridge","effect":"none","locationId":"curzon-street","activeCharacters":["yuusei","yuuna","yuuka"]}
 ```
 
 Curzon Street Goods Yard smelled of steam coal, wet horsehair, and cold iron rails. Half a dozen shunters hissed quietly along the coal sidings while anxious loaders argued beside the stone boundary wall over next week's union strike talk.
@@ -186,7 +186,7 @@ Yuuna opened her mouth to bark back, when Yuuka lightly caught her coat sleeve. 
 ### April 8, 1921, Dusk, Victoria Law Courts Corridor
 
 ```fablefold-scene
-{"mood": "interior", "label": "Victoria Law Courts", "effect": "none"}
+{"mood":"mystery","atmosphere":"vignette","tension":2,"label":"Victoria Law Courts","effect":"none","locationId":"victoria-courts","activeCharacters":["yuuri","yuuna","dr-whitaker","yuuka"]}
 ```
 
 By half past five, gas globes hissed down the quiet terracotta corridor of the Victoria Law Courts on Corporation Street. Heavy oak courtroom doors stood shut for the evening, leaving only charwomen with mops and one police matron standing near the side stairs.

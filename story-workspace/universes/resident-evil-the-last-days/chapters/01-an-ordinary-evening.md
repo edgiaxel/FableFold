@@ -3,7 +3,7 @@
 ### Early Evening, Cedar Ridge Kitchen
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Tuesday Evening on Cedar Ridge", "effect": "none"}
+{"mood":"cozy","atmosphere":"overcast","tension":0,"label":"Tuesday Evening on Cedar Ridge","effect":"none","locationId":"cedar-ridge","activeCharacters":["yuura","yuumi","yuuka","yuume","yuusha","langley"]}
 ```
 
 Steam rose from a wide steel pot on the gas stove, carrying the rich smell of toasted sesame oil, red miso, and sliced green onions through the ground floor of 418 Cedar Ridge Lane.
@@ -85,7 +85,7 @@ Nothing out of place at all, except the faint smell of scorched skillet smoke an
 ### Dusk, Garage Bay and Back Stairs
 
 ```fablefold-scene
-{"mood": "interior", "label": "The Two-Bay Garage", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"The Two-Bay Garage","effect":"none","locationId":"cedar-ridge","activeCharacters":["yuuna","yuuki","yuusei","yuuko"]}
 ```
 
 Out in the detached garage beside the house, a single bare bulb swung from a brass drop-cord above the open hood of a dark blue 1994 Ford Econoline van.
@@ -171,7 +171,7 @@ Yuuko hurried into the garage wearing an oversized knit sweater, clutching a lon
 ### Nine O'Clock, Conservatory and Living Room
 
 ```fablefold-scene
-{"mood": "night", "label": "Rain Glass and Late News", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Rain Glass and Late News","effect":"none","locationId":"cedar-ridge","activeCharacters":["yuunagi","yuuri","yuusha","yuumi","yuuko","yuurei","yuuna","yuura","yuuki","langley","yuume"]}
 ```
 
 By nine o'clock, the dinner dishes had been washed, dried, and inspected under Yuumi's strict gaze, leaving the house humming with quieter evening habits.
@@ -277,7 +277,7 @@ Only the low hum of the refrigerator and L.A.N.G.L.E.Y.'s tiny amber screen rema
 ### Late Night, Front Porch and Hallway
 
 ```fablefold-scene
-{"mood": "night", "label": "Midnight Across Cedar Ridge", "effect": "none"}
+{"mood":"eerie","atmosphere":"rain","tension":1,"label":"Midnight Across Cedar Ridge","effect":"shiver","locationId":"cedar-ridge","activeCharacters":["langley","yuume"]}
 ```
 
 At eleven-thirty, the house finally fell quiet enough to hear the floorboards settle under cooling autumn air.

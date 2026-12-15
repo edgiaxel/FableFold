@@ -1,18 +1,18 @@
 {
   "map": {
     "title": "Nishi Ward Move-In Map (2026)",
-    "subtitle": "From six separate Fukuoka family homes to the shared Nishi Ward mansion across spring, summer, and autumn 2026.",
+    "subtitle": "Nishi Ward Mansion rooms, garden yard, and six Fukuoka family homes across the 2026 phased move-in.",
     "terrainPaths": [
       {
-        "d": "M 8 16 Q 42 10 88 20 L 92 44 Q 54 40 8 46 Z",
+        "d": "M 8 10 Q 42 7 88 14 L 92 30 Q 54 27 8 31 Z",
         "kind": "water"
       },
       {
-        "d": "M 8 44 Q 48 40 92 44 L 92 92 Q 46 94 8 90 Z",
+        "d": "M 8 30 Q 48 27 92 30 L 92 63 Q 46 64 8 61 Z",
         "kind": "land"
       },
       {
-        "d": "M 12 52 L 88 52 L 88 88 L 12 88 Z",
+        "d": "M 12 35 L 88 35 L 88 60 L 12 60 Z",
         "kind": "border"
       }
     ],
@@ -196,7 +196,8 @@
         "dashed": true,
         "unlockChapter": 8
       }
-    ]
+    ],
+    "mode": "location"
   },
   "characters": [
     {
@@ -215,7 +216,8 @@
           "role": "Household Coordinator (20)",
           "summary": "Turns twenty on October 24 and turns her birthday dinner into a calm house meeting locking down shared routines."
         }
-      ]
+      ],
+      "locationId": "mansion-ground"
     },
     {
       "id": "yuuna",
@@ -229,14 +231,29 @@
       "summary": "Inspects house hardware, stays overnight on a camping mat before fiber install, and builds twelve wardrobes until two AM.",
       "updates": [
         {
+          "chapter": 2,
+          "locationId": "second-floor"
+        },
+        {
           "chapter": 6,
-          "summary": "Finishes securing the perimeter fence and dog gate so Yve can move safely into the yard."
+          "summary": "Finishes securing the perimeter fence and dog gate so Yve can move safely into the yard.",
+          "locationId": "garden-patio"
         },
         {
           "chapter": 10,
-          "summary": "Installs acoustic foam in the third-floor music room with Yuusha."
+          "summary": "Installs acoustic foam in the third-floor music room with Yuusha.",
+          "locationId": "third-floor-music"
+        },
+        {
+          "chapter": 11,
+          "locationId": "covered-garage"
+        },
+        {
+          "chapter": 12,
+          "locationId": "mansion-ground"
         }
-      ]
+      ],
+      "locationId": "mansion-ground"
     },
     {
       "id": "yuuko",
@@ -250,10 +267,20 @@
       "summary": "Maps basement fiber conduit and sleeps on the bare living room floor to meet the Sunday morning technician.",
       "updates": [
         {
+          "chapter": 4,
+          "locationId": "mansion-ground"
+        },
+        {
           "chapter": 7,
-          "summary": "Brings floating cat-droid Langley Verica into the mansion and connects her basement telemetry dock."
+          "summary": "Brings floating cat-droid Langley Verica into the mansion and connects her basement telemetry dock.",
+          "locationId": "basement-bay"
+        },
+        {
+          "chapter": 12,
+          "locationId": "mansion-ground"
         }
-      ]
+      ],
+      "locationId": "basement-bay"
     },
     {
       "id": "yuumi",
@@ -268,13 +295,23 @@
       "updates": [
         {
           "chapter": 4,
-          "summary": "Moves in permanently alongside the oak dining table and immediately objects to Yuuko's blue-taped hallway cables."
+          "summary": "Moves in permanently alongside the oak dining table and immediately objects to Yuuko's blue-taped hallway cables.",
+          "locationId": "mansion-ground"
         },
         {
           "chapter": 10,
           "summary": "Approves matte cream cord channels for the living room corner."
+        },
+        {
+          "chapter": 11,
+          "locationId": "covered-garage"
+        },
+        {
+          "chapter": 12,
+          "locationId": "mansion-ground"
         }
-      ]
+      ],
+      "locationId": "second-floor"
     },
     {
       "id": "shigeru",
@@ -291,7 +328,8 @@
           "chapter": 12,
           "summary": "Returns on December 1 with Mizuno Fumiko as an afternoon tea guest carrying crates of winter mandarins."
         }
-      ]
+      ],
+      "locationId": "mansion-ground"
     },
     {
       "id": "yuuri",
@@ -307,13 +345,20 @@
         {
           "chapter": 3,
           "role": "Wave 1 Resident (20)",
-          "summary": "Moves in May 9 right after her twentieth birthday and cares quietly for the pantry and mugs."
+          "summary": "Moves in May 9 right after her twentieth birthday and cares quietly for the pantry and mugs.",
+          "locationId": "fujimoto-home"
+        },
+        {
+          "chapter": 4,
+          "locationId": "garden-patio"
         },
         {
           "chapter": 6,
-          "summary": "Sits patiently beside Yve on the mudroom mat through the dog's first night in the house."
+          "summary": "Sits patiently beside Yve on the mudroom mat through the dog's first night in the house.",
+          "locationId": "mansion-ground"
         }
-      ]
+      ],
+      "locationId": "second-floor"
     },
     {
       "id": "yuuki",
@@ -328,14 +373,21 @@
       "updates": [
         {
           "chapter": 3,
-          "summary": "Moves in with Yuuri and accidentally drenches Yuuna's boots during the May 12 Zone Three sprinkler test."
+          "summary": "Moves in with Yuuri and accidentally drenches Yuuna's boots during the May 12 Zone Three sprinkler test.",
+          "locationId": "fujimoto-home"
+        },
+        {
+          "chapter": 4,
+          "locationId": "second-floor"
         },
         {
           "chapter": 12,
           "role": "Wave 1 Resident (19)",
-          "summary": "Turns nineteen on November 30 and receives warm miso broth and a birthday reprieve from Yuusei."
+          "summary": "Turns nineteen on November 30 and receives warm miso broth and a birthday reprieve from Yuusei.",
+          "locationId": "second-floor"
         }
-      ]
+      ],
+      "locationId": "second-floor"
     },
     {
       "id": "yuunagi",
@@ -350,13 +402,19 @@
       "updates": [
         {
           "chapter": 4,
-          "summary": "Moves in during June rains to rescue the garden beds and makes Yuuna apologize to a bruised Boston fern."
+          "summary": "Moves in during June rains to rescue the garden beds and makes Yuuna apologize to a bruised Boston fern.",
+          "locationId": "garden-patio"
         },
         {
           "chapter": 9,
           "summary": "Stops a loud October morning hallway clash instantly with one dead-calm whisper."
+        },
+        {
+          "chapter": 12,
+          "locationId": "garden-patio"
         }
-      ]
+      ],
+      "locationId": "second-floor"
     },
     {
       "id": "yuurei",
@@ -372,9 +430,15 @@
         {
           "chapter": 8,
           "role": "Wave 3A Resident (21)",
-          "summary": "Moves in mid-September after turning twenty-one, bringing vintage trunks and the Black Book."
+          "summary": "Moves in mid-September after turning twenty-one, bringing vintage trunks and the Black Book.",
+          "locationId": "shiraishi-kurose-homes"
+        },
+        {
+          "chapter": 11,
+          "locationId": "mansion-ground"
         }
-      ]
+      ],
+      "locationId": "second-floor"
     },
     {
       "id": "yuura",
@@ -390,13 +454,16 @@
         {
           "chapter": 5,
           "role": "Wave 2B Resident (20)",
-          "summary": "Moves in late July with her stand mixer and cooks her first dinner for nine."
+          "summary": "Moves in late July with her stand mixer and cooks her first dinner for nine.",
+          "locationId": "minase-home"
         },
         {
           "chapter": 6,
-          "summary": "Bakes August 19 honey biscuits in Celsius instead of Fahrenheit, delighting Yve."
+          "summary": "Bakes August 19 honey biscuits in Celsius instead of Fahrenheit, delighting Yve.",
+          "locationId": "mansion-ground"
         }
-      ]
+      ],
+      "locationId": "mansion-ground"
     },
     {
       "id": "yuume",
@@ -411,13 +478,23 @@
       "updates": [
         {
           "chapter": 5,
-          "summary": "Moves in during late July, guards basement discount bins, and bonds with Yuuna at two-thirty AM."
+          "summary": "Moves in during late July, guards basement discount bins, and bonds with Yuuna at two-thirty AM.",
+          "locationId": "minase-home"
+        },
+        {
+          "chapter": 10,
+          "locationId": "basement-bay"
         },
         {
           "chapter": 11,
           "summary": "Ties the final flat bundle of moving cardboard for recycling pickup."
+        },
+        {
+          "chapter": 12,
+          "locationId": "mansion-ground"
         }
-      ]
+      ],
+      "locationId": "second-floor"
     },
     {
       "id": "yuusei",
@@ -432,13 +509,23 @@
       "updates": [
         {
           "chapter": 8,
-          "summary": "Moves in with Yuusha in early October and admits the huge living room feels like a museum at four AM."
+          "summary": "Moves in with Yuusha in early October and admits the huge living room feels like a museum at four AM.",
+          "locationId": "shiraishi-kurose-homes"
         },
         {
           "chapter": 9,
           "summary": "Claims the seven-o'clock morning wake-up sweep and courier schedule."
+        },
+        {
+          "chapter": 11,
+          "locationId": "covered-garage"
+        },
+        {
+          "chapter": 12,
+          "locationId": "mansion-ground"
         }
-      ]
+      ],
+      "locationId": "mansion-ground"
     },
     {
       "id": "yuusha",
@@ -454,13 +541,20 @@
         {
           "chapter": 8,
           "role": "Wave 3B Resident (20)",
-          "summary": "Moves in October 4 via Ford Raptor and breaks one ceramic mug on the foyer tile."
+          "summary": "Moves in October 4 via Ford Raptor and breaks one ceramic mug on the foyer tile.",
+          "locationId": "shiraishi-kurose-homes"
         },
         {
           "chapter": 10,
-          "summary": "Finishes acoustic padding in the music room and owes fifty thousand yen on the ledger."
+          "summary": "Finishes acoustic padding in the music room and owes fifty thousand yen on the ledger.",
+          "locationId": "third-floor-music"
+        },
+        {
+          "chapter": 12,
+          "locationId": "mansion-ground"
         }
-      ]
+      ],
+      "locationId": "second-floor"
     },
     {
       "id": "yve",
@@ -471,7 +565,8 @@
       "x": 22,
       "y": 84,
       "unlockChapter": 6,
-      "summary": "Settles into the newly fenced dog garden in early August and adopts Yuura's rock-hard honey biscuit."
+      "summary": "Settles into the newly fenced dog garden in early August and adopts Yuura's rock-hard honey biscuit.",
+      "locationId": "garden-patio"
     },
     {
       "id": "langley",
@@ -485,10 +580,15 @@
       "summary": "Arrives September 5 via Yuuko and Yuuna's technical link, auditing energy draw and glaring at appliance jokes.",
       "updates": [
         {
+          "chapter": 8,
+          "locationId": "mansion-ground"
+        },
+        {
           "chapter": 10,
           "summary": "Files a binding ordinance on page forty-two banning tinsel on floating hardware."
         }
-      ]
+      ],
+      "locationId": "basement-bay"
     },
     {
       "id": "fumiko",
@@ -499,7 +599,8 @@
       "x": 84,
       "y": 28,
       "unlockChapter": 12,
-      "summary": "Visits on December 1 with Shigeru to see all twelve granddaughters settled into their own home."
+      "summary": "Visits on December 1 with Shigeru to see all twelve granddaughters settled into their own home.",
+      "locationId": "mansion-ground"
     }
   ],
   "relationships": [
@@ -643,6 +744,206 @@
       "category": "ship",
       "unlockChapter": 11,
       "summary": "Performance estate parked cleanly beside the Innova Zenix and Ford Raptor once the three-bay garage clears."
+    }
+  ],
+  "guideConfig": {
+    "tabs": {
+      "map": "Move-In Map",
+      "characters": "Household & Kin",
+      "codex": "Boxes & Fleet",
+      "timeline": "2026 Move-In Log"
+    },
+    "codexCategories": [
+      {
+        "id": "ship",
+        "label": "Vehicles"
+      },
+      {
+        "id": "clue",
+        "label": "Notebooks"
+      },
+      {
+        "id": "term",
+        "label": "House Milestones"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "id": "fb-ch1",
+      "dateLabel": "April 18, 2026",
+      "title": "Keys to Nishi Ward",
+      "summary": "Mizuno Shigeru hands over the Nishi Ward mansion keys as Yuuka, Yuuna, Yuuko, and Yuumi walk empty floorboards.",
+      "locationId": "mansion-ground",
+      "characterIds": [
+        "shigeru",
+        "yuuka",
+        "yuuna",
+        "yuuko",
+        "yuumi"
+      ],
+      "unlockChapter": 1
+    },
+    {
+      "id": "fb-ch2",
+      "dateLabel": "May 2, 2026",
+      "title": "Golden Week Futons & Twelve Wardrobes",
+      "summary": "All twelve sisters camp on living room futons before Yuuna and Yuuri build twelve upstairs wardrobes until two AM.",
+      "locationId": "second-floor",
+      "characterIds": [
+        "yuuka",
+        "yuuna",
+        "yuuri",
+        "yuumi",
+        "yuuko"
+      ],
+      "unlockChapter": 2
+    },
+    {
+      "id": "fb-ch3",
+      "dateLabel": "May 9-12, 2026",
+      "title": "Wave One & Zone Three Sprinkler",
+      "summary": "Yuuri and Yuuki move in from the Fujimoto home, and Yuuki's patio irrigation test soaks Yuuna's boots.",
+      "locationId": "fujimoto-home",
+      "characterIds": [
+        "yuuri",
+        "yuuki",
+        "yuuna",
+        "yuuka"
+      ],
+      "unlockChapter": 3
+    },
+    {
+      "id": "fb-ch4",
+      "dateLabel": "June 20-21, 2026",
+      "title": "Tsuyu Cable Wars",
+      "summary": "Yuumi and Yuunagi arrive in June rain, clashing with Yuuko's blue-taped Ethernet lines before a tea truce.",
+      "locationId": "mansion-ground",
+      "characterIds": [
+        "yuumi",
+        "yuunagi",
+        "yuuko",
+        "yuuka"
+      ],
+      "unlockChapter": 4
+    },
+    {
+      "id": "fb-ch5",
+      "dateLabel": "July 25-26, 2026",
+      "title": "Wave 2B: Minase Crates & Mixers",
+      "summary": "Yuura and Yuume arrive from the Minase home with baking mixers and heavy-duty basement bins.",
+      "locationId": "minase-home",
+      "characterIds": [
+        "yuura",
+        "yuume",
+        "yuuka",
+        "yuuna"
+      ],
+      "unlockChapter": 5
+    },
+    {
+      "id": "fb-ch6",
+      "dateLabel": "August 2-19, 2026",
+      "title": "Yve's Yard & Oak-Hard Honey Biscuits",
+      "summary": "The fenced dog garden opens for Yve, and Yuura's Celsius baking mishap gives Yve her favorite biscuit.",
+      "locationId": "garden-patio",
+      "characterIds": [
+        "yve",
+        "yuura",
+        "yuunagi",
+        "yuuri",
+        "yuuna"
+      ],
+      "unlockChapter": 6
+    },
+    {
+      "id": "fb-ch7",
+      "dateLabel": "September 5, 2026",
+      "title": "Arrival of L.A.N.G.L.E.Y.",
+      "summary": "Langley Verica floats out of her basement link into the household foyer as the thirteenth resident.",
+      "locationId": "basement-bay",
+      "characterIds": [
+        "langley",
+        "yuuko",
+        "yuuna",
+        "yuuka",
+        "yuuki"
+      ],
+      "unlockChapter": 7
+    },
+    {
+      "id": "fb-ch8",
+      "dateLabel": "Sept 20 - Oct 4, 2026",
+      "title": "Wave Three: Final Arrivals",
+      "summary": "Yuurei brings the Black Book, then Yuusei and Yuusha arrive via Ford Raptor with Onikoro and bass amps.",
+      "locationId": "shiraishi-kurose-homes",
+      "characterIds": [
+        "yuurei",
+        "yuusei",
+        "yuusha",
+        "langley"
+      ],
+      "unlockChapter": 8
+    },
+    {
+      "id": "fb-ch9",
+      "dateLabel": "October 14-24, 2026",
+      "title": "Twelve Schedules, One Kitchen",
+      "summary": "Morning bathroom traffic clears into shared rules over Yuuka's twentieth birthday dinner.",
+      "locationId": "mansion-ground",
+      "characterIds": [
+        "yuuka",
+        "yuumi",
+        "yuusei",
+        "yuunagi",
+        "yuusha"
+      ],
+      "unlockChapter": 9
+    },
+    {
+      "id": "fb-ch10",
+      "dateLabel": "Nov 7-14, 2026",
+      "title": "Acoustic Foam & Page 42 Ordinance",
+      "summary": "Yuusha soundproofs the third-floor music room and Langley passes her anti-tinsel ordinance.",
+      "locationId": "third-floor-music",
+      "characterIds": [
+        "yuusha",
+        "yuuna",
+        "yuuko",
+        "langley",
+        "yuurei"
+      ],
+      "unlockChapter": 10
+    },
+    {
+      "id": "fb-ch11",
+      "dateLabel": "Nov 21-22, 2026",
+      "title": "The Last Cardboard Box",
+      "summary": "Three cars fit cleanly inside the cleared garage and the last moving cardboard goes to recycling.",
+      "locationId": "covered-garage",
+      "characterIds": [
+        "yuuna",
+        "yuume",
+        "yuusei",
+        "yuumi",
+        "yuuka"
+      ],
+      "unlockChapter": 11
+    },
+    {
+      "id": "fb-ch12",
+      "dateLabel": "Nov 29 - Dec 1, 2026",
+      "title": "Before December",
+      "summary": "All thirteen gather at the table, Yuuki turns nineteen, and Mizuno Shigeru and Fumiko visit for tea.",
+      "locationId": "mansion-ground",
+      "characterIds": [
+        "shigeru",
+        "fumiko",
+        "yuuka",
+        "yuuki",
+        "langley"
+      ],
+      "unlockChapter": 12
     }
   ]
 }

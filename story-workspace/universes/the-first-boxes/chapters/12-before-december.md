@@ -3,7 +3,7 @@
 ### Sunday Evening, November 29, 2026, Main Dining Room
 
 ```fablefold-scene
-{"mood": "interior", "label": "All Thirteen at the Table", "effect": "none"}
+{"mood":"cozy","atmosphere":"embers","tension":0,"label":"All Thirteen at the Table","effect":"none","locationId":"mansion-ground","activeCharacters":["yuura","yuuna","yuumi","yuusha","yuuka","yuume","yuurei","langley","yuuki","yuusei"]}
 ```
 
 November ended on a crisp Sunday evening with warm steam fogging the tall kitchen glass and the unmistakable aroma of simmering pork miso soup drifting up all three flights of timber stairs.
@@ -47,7 +47,7 @@ Dinner ran unhurried past nine o'clock, full of small plans for upcoming Decembe
 ### Monday Morning, November 30, 2026, Yuuki's Room and Stairwell
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Nineteen Years Old Under the Blanket", "effect": "none"}
+{"mood":"dawn","atmosphere":"sunlight","tension":0,"label":"Nineteen Years Old Under the Blanket","effect":"none","locationId":"second-floor","activeCharacters":["yuuki","yuusei"]}
 ```
 
 At seven-oh-five on Monday morning, pale November dawn filtered weakly past the heavy curtains of the back corner bedroom.
@@ -83,7 +83,7 @@ By eight-thirty, the house emptied cleanly for weekday university schedules, lea
 ### Tuesday Afternoon, December 1, 2026, Living Room and Garden Terrace
 
 ```fablefold-scene
-{"mood": "day", "label": "Visitors at Their Own Front Door", "effect": "none"}
+{"mood":"joyful","atmosphere":"petals","tension":0,"label":"Visitors at Their Own Front Door","effect":"bloom","locationId":"mansion-ground","activeCharacters":["shigeru","fumiko","yuunagi","yuura","yuusha","yuuna","yuuka","langley"]}
 ```
 
 By four o'clock on Tuesday afternoon, December first, crisp winter sunlight slanted low across Nishi Ward, turning the garden glass warm gold.

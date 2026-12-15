@@ -3,7 +3,7 @@
 ### September 2, 1921, Late Evening, Hurst Street, Digbeth
 
 ```fablefold-scene
-{"mood": "night", "label": "Hurst Street After Ten", "effect": "none"}
+{"mood":"night","atmosphere":"rain","tension":1,"label":"Hurst Street After Ten","effect":"none","locationId":"velvet-pit","activeCharacters":["yuume","yuuri"]}
 ```
 
 September rain slanted along Hurst Street, turning black tram rails silver under gas lamps. Two days after the Licensing Act took effect, every Birmingham pub bell had rung shut sharp at ten o'clock.
@@ -51,7 +51,7 @@ Briggs drove his shoulder solidly against the damp pine frame. Wood cracked shar
 ### September 2, 1921, Night, The Velvet Pit Cellar
 
 ```fablefold-scene
-{"mood": "tension", "label": "The Velvet Pit Cellar", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"The Velvet Pit Cellar","effect":"none","locationId":"velvet-pit","activeCharacters":["yuume","yuusha","yuuki"]}
 ```
 
 Smoke, cheap shag tobacco, and sharp juniper gin rolled up the narrow brick steps. Glass smashed against flagstones as twenty flat-capped men scrambled toward upturned ale tables and coats.
@@ -133,7 +133,7 @@ When her lantern swung back toward the herring barrel, seven cards lay squared i
 ### September 2, 1921, Late Night, Side Alley Behind Hurst Street
 
 ```fablefold-scene
-{"mood": "night", "label": "Hurst Street Side Entry", "effect": "rumble"}
+{"mood":"dread","atmosphere":"rain","tension":3,"label":"Hurst Street Side Entry","effect":"rumble","locationId":"velvet-pit","activeCharacters":["yuume","dr-whitaker","yuuri"]}
 ```
 
 Shouting echoed sharp down the wet cobbled entry behind the boot shop before Yuume's thick boots reached the upper landing.

@@ -3,7 +3,7 @@
 ### May 11, 1926, Late Afternoon, Lawley Street Goods Yard Gates
 
 ```fablefold-scene
-{"mood": "day", "label": "Lawley Street Goods Yard Gates", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":2,"label":"Lawley Street Goods Yard Gates","effect":"none","locationId":"lawley-street","activeCharacters":["yuuna","arthur-bellamy","yuura","hector-finch","yuusei"]}
 ```
 
 By four o'clock Tuesday afternoon, the eighth day of the General Strike felt like dry gunpowder beside a brazier. Coal soot hung low over **Lawley Street Goods Yard**, where forty locked-out railwaymen shouted along the railings at covered lorries rolling past the gatehouse.
@@ -65,7 +65,7 @@ Outside across the cinders, a bell clanged and shouting broke out near the main 
 ### May 11, 1926, Dusk, Brick Coal Entry off Lawley Street
 
 ```fablefold-scene
-{"mood": "tension", "label": "Lawley Street Coal Entry Ambush", "effect": "rumble"}
+{"mood":"tension","atmosphere":"fog","tension":3,"label":"Lawley Street Coal Entry Ambush","effect":"rumble","locationId":"lawley-street","activeCharacters":["yuusei","yuura","yuuna","langley","arthur-bellamy"]}
 ```
 
 Twenty minutes later, dusk darkened the narrow brick entries behind **Lawley Street**. Twenty feet overhead, a steel **loading gantry** bridged two brick coal bunkers, blurred by drifting steam from a shunter engine.
@@ -155,7 +155,7 @@ Langley knelt beside Alfie's wrist for three quiet beats, gently closed his eyel
 ### May 11, 1926, Late Night, Birmingham General Hospital Ward
 
 ```fablefold-scene
-{"mood": "interior", "label": "Birmingham General Hospital Ward", "effect": "none"}
+{"mood":"sad","atmosphere":"overcast","tension":2,"label":"Birmingham General Hospital Ward","effect":"none","locationId":"steelhouse-lane","activeCharacters":["yuuna","yuura","yuusei"]}
 ```
 
 Electric ward globes burned pale beneath whitewashed arches above **Steelhouse Lane**, smelling sharply of carbolic soap and fresh plaster of Paris.

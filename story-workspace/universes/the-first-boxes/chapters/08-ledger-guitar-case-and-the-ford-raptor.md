@@ -3,7 +3,7 @@
 ### Sunday Afternoon, September 20, 2026, Shiraishi Home and Nishi Ward Hallway
 
 ```fablefold-scene
-{"mood": "day", "label": "The Archivist Moves In", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"The Archivist Moves In","effect":"none","locationId":"shiraishi-kurose-homes","activeCharacters":["yuurei","langley","yuunagi"]}
 ```
 
 September cooled the Fukuoka evenings just enough for light sweaters, and university Fall Semester approached rapidly.
@@ -35,7 +35,7 @@ Upstairs that afternoon, Yuunagi helped Yuurei hang two vintage wool tapestries 
 ### Sunday Morning, October 4, 2026, Kurose Family Home and Driveway
 
 ```fablefold-scene
-{"mood": "day", "label": "The Last Wave", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"The Last Wave","effect":"none","locationId":"shiraishi-kurose-homes","activeCharacters":["yuusha","yuuna","yuurei","langley","yuuri"]}
 ```
 
 Two weeks later, early October sunlight spilled across the Kurose driveway where the heavy **Ford Raptor** pickup stood backed neatly against the porch steps, tailgate down and waiting.
@@ -91,7 +91,7 @@ By seven-thirty that evening, when all twelve human cousins sat loosely around t
 ### Early Morning, October 5, 2026, Four O'Clock Living Room
 
 ```fablefold-scene
-{"mood": "night", "label": "Trespassing in a Museum", "effect": "none"}
+{"mood":"cozy","atmosphere":"vignette","tension":0,"label":"Trespassing in a Museum","effect":"none","locationId":"mansion-ground","activeCharacters":["langley","yuusei"]}
 ```
 
 At four o'clock the next morning, the mansion lay completely dark and silent.

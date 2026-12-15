@@ -1,22 +1,22 @@
 {
   "map": {
     "title": "Raccoon City & The Arklay Ridge",
-    "subtitle": "City corridors, shelters, and upland roads unlocked as you read.",
+    "subtitle": "Raccoon City quarantine corridors, Parish shelter, and Hollow Creek ridge unlocked chapter by chapter.",
     "terrainPaths": [
       {
-        "d": "M 5 8 L 48 8 L 40 34 Q 24 40 6 36 Z",
+        "d": "M 5 5 L 48 5 L 40 23 Q 24 27 6 24 Z",
         "kind": "land"
       },
       {
-        "d": "M 32 34 L 94 34 L 94 94 L 30 94 Z",
+        "d": "M 32 23 L 94 23 L 94 64 L 30 64 Z",
         "kind": "land"
       },
       {
-        "d": "M 12 42 C 30 48 48 56 64 72 C 74 82 82 88 94 92",
+        "d": "M 12 29 C 30 33 48 38 64 49 C 74 56 82 60 94 63",
         "kind": "water"
       },
       {
-        "d": "M 22 44 L 36 42 L 42 54",
+        "d": "M 22 30 L 36 29 L 42 37",
         "kind": "border"
       }
     ],
@@ -357,7 +357,8 @@
         "dashed": true,
         "unlockChapter": 19
       }
-    ]
+    ],
+    "mode": "location"
   },
   "characters": [
     {
@@ -377,6 +378,22 @@
           "summary": "Organizes the evacuation from Cedar Ridge after municipal order fails."
         },
         {
+          "chapter": 5,
+          "locationId": "highway-7-ramp"
+        },
+        {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
+          "chapter": 11,
+          "locationId": "stonebridge-zone"
+        },
+        {
+          "chapter": 12,
+          "locationId": "hollow-creek"
+        },
+        {
           "chapter": 13,
           "summary": "Confronts the painful truth that strict ration spreadsheets cannot prevent every loss."
         },
@@ -385,7 +402,8 @@
           "faction": "Hollow Creek Covenant",
           "summary": "Finally shares administrative authority openly on the parlor shelf rather than carrying every number alone."
         }
-      ]
+      ],
+      "locationId": "cedar-ridge"
     },
     {
       "id": "yuuna",
@@ -400,7 +418,28 @@
       "updates": [
         {
           "chapter": 5,
-          "summary": "Patches the Econoline's bitten radiator hose under pressure after the Victory Park dog attack."
+          "summary": "Patches the Econoline's bitten radiator hose under pressure after the Victory Park dog attack.",
+          "locationId": "highway-7-ramp"
+        },
+        {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
+          "chapter": 11,
+          "locationId": "stonebridge-zone"
+        },
+        {
+          "chapter": 12,
+          "locationId": "hollow-creek"
+        },
+        {
+          "chapter": 13,
+          "locationId": "creek-junction-clinic"
+        },
+        {
+          "chapter": 14,
+          "locationId": "hollow-creek"
         },
         {
           "chapter": 17,
@@ -411,7 +450,8 @@
           "faction": "Hollow Creek Covenant",
           "summary": "Walks with an oak cane and stiff shoulder while calmly mentoring Kenny Briggs on well-pump mechanics."
         }
-      ]
+      ],
+      "locationId": "cedar-ridge"
     },
     {
       "id": "yuuri",
@@ -425,6 +465,14 @@
       "summary": "Quiet, observant twenty-three-year-old clerk who notices strange fever shortages downtown before anyone else suspects an outbreak.",
       "updates": [
         {
+          "chapter": 5,
+          "locationId": "highway-7-ramp"
+        },
+        {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
           "chapter": 7,
           "role": "Medical Trainee",
           "summary": "Trains under ER nurse Elena Morales in sterile wound care, pulse checks, and triage."
@@ -434,11 +482,25 @@
           "summary": "Spots hidden bloodstained gauze behind the Annex boiler, exposing an internal breach."
         },
         {
+          "chapter": 11,
+          "locationId": "stonebridge-zone"
+        },
+        {
+          "chapter": 12,
+          "locationId": "hollow-creek"
+        },
+        {
           "chapter": 13,
           "role": "Camp Medic",
-          "summary": "Fights alongside Elena through septic triage and sits quietly in rain beside grieving Toby."
+          "summary": "Fights alongside Elena through septic triage and sits quietly in rain beside grieving Toby.",
+          "locationId": "creek-junction-clinic"
+        },
+        {
+          "chapter": 14,
+          "locationId": "hollow-creek"
         }
-      ]
+      ],
+      "locationId": "cedar-ridge"
     },
     {
       "id": "yuuki",
@@ -452,8 +514,24 @@
       "summary": "Sleepy twenty-year-old student draped in charcoal fleece who uses clever technical shortcuts and dry humor to conserve effort.",
       "updates": [
         {
+          "chapter": 5,
+          "locationId": "highway-7-ramp"
+        },
+        {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
           "chapter": 10,
           "summary": "Steps up steadily during St. Jude choir-loft watches, relieving exhausted Yuusei."
+        },
+        {
+          "chapter": 11,
+          "locationId": "stonebridge-zone"
+        },
+        {
+          "chapter": 12,
+          "locationId": "hollow-creek"
         },
         {
           "chapter": 15,
@@ -464,7 +542,8 @@
           "faction": "Hollow Creek Covenant",
           "summary": "Helps rebuild L.A.N.G.L.E.Y.'s broken chassis into a stationary solar-wired parlor archive."
         }
-      ]
+      ],
+      "locationId": "cedar-ridge"
     },
     {
       "id": "yuura",
@@ -479,18 +558,37 @@
       "updates": [
         {
           "chapter": 5,
-          "summary": "Narrowly survives lunging infected dogs at Victory Park after sprinting ahead without iron backup."
+          "summary": "Narrowly survives lunging infected dogs at Victory Park after sprinting ahead without iron backup.",
+          "locationId": "highway-7-ramp"
+        },
+        {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
+          "chapter": 11,
+          "locationId": "stonebridge-zone"
+        },
+        {
+          "chapter": 12,
+          "locationId": "hollow-creek"
         },
         {
           "chapter": 14,
-          "summary": "Makes warm first contact with Arthur Pendelton at Fairview Mill, spotting crucial shortwave gear."
+          "summary": "Makes warm first contact with Arthur Pendelton at Fairview Mill, spotting crucial shortwave gear.",
+          "locationId": "fairview-mill"
+        },
+        {
+          "chapter": 15,
+          "locationId": "hollow-creek"
         },
         {
           "chapter": 20,
           "faction": "Hollow Creek Covenant",
           "summary": "Executes quiet, disciplined scouting on the Kestrel seed convoy without reckless shortcuts."
         }
-      ]
+      ],
+      "locationId": "cedar-ridge"
     },
     {
       "id": "yuumi",
@@ -504,15 +602,37 @@
       "summary": "Poised twenty-three-year-old seamstress whose perfectionist standards grate on sisters until hygiene becomes lifesaving.",
       "updates": [
         {
+          "chapter": 5,
+          "locationId": "highway-7-ramp"
+        },
+        {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
           "chapter": 7,
           "role": "Sanitation Quartermaster",
           "summary": "Enforces boiled-cloth dressings, bleach washing zones, and cellar food storage rules."
         },
         {
+          "chapter": 11,
+          "locationId": "stonebridge-zone"
+        },
+        {
+          "chapter": 12,
+          "locationId": "hollow-creek"
+        },
+        {
           "chapter": 14,
-          "summary": "Secretly slips orchard apples to hungry mill children behind Fairview's grain shed."
+          "summary": "Secretly slips orchard apples to hungry mill children behind Fairview's grain shed.",
+          "locationId": "fairview-mill"
+        },
+        {
+          "chapter": 15,
+          "locationId": "hollow-creek"
         }
-      ]
+      ],
+      "locationId": "cedar-ridge"
     },
     {
       "id": "yuusei",
@@ -528,18 +648,45 @@
         {
           "chapter": 5,
           "role": "Lead Driver",
-          "summary": "Steers the overloaded Ford Econoline off gridlocked avenues using service alleys."
+          "summary": "Steers the overloaded Ford Econoline off gridlocked avenues using service alleys.",
+          "locationId": "highway-7-ramp"
+        },
+        {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
         },
         {
           "chapter": 10,
           "summary": "Hits severe caffeine withdrawal and exhaustion until Yuuki insists she sleep before driving."
         },
         {
+          "chapter": 11,
+          "locationId": "stonebridge-zone"
+        },
+        {
+          "chapter": 12,
+          "locationId": "hollow-creek"
+        },
+        {
+          "chapter": 13,
+          "locationId": "creek-junction-clinic"
+        },
+        {
+          "chapter": 14,
+          "locationId": "hollow-creek"
+        },
+        {
+          "chapter": 20,
+          "locationId": "kestrel-coop"
+        },
+        {
           "chapter": 21,
           "faction": "Hollow Creek Covenant",
-          "summary": "Trades panicked hustle for calm dawn tea rounds and disciplined supply schedules."
+          "summary": "Trades panicked hustle for calm dawn tea rounds and disciplined supply schedules.",
+          "locationId": "hollow-creek"
         }
-      ]
+      ],
+      "locationId": "cedar-ridge"
     },
     {
       "id": "yuuko",
@@ -553,14 +700,31 @@
       "summary": "Talkative twenty-two-year-old data thinker tracking county police bands on a Bearcat scanner.",
       "updates": [
         {
+          "chapter": 5,
+          "locationId": "highway-7-ramp"
+        },
+        {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
           "chapter": 9,
           "summary": "Audits Nadia's cold-chain cargo dispatch timestamps to prove innocence during Annex panic."
+        },
+        {
+          "chapter": 11,
+          "locationId": "stonebridge-zone"
+        },
+        {
+          "chapter": 12,
+          "locationId": "hollow-creek"
         },
         {
           "chapter": 15,
           "summary": "Connects international freight manifests, newspapers, and shortwave traffic to map why containment failed."
         }
-      ]
+      ],
+      "locationId": "cedar-ridge"
     },
     {
       "id": "yuume",
@@ -574,15 +738,40 @@
       "summary": "Eighteen-year-old night cashier in steel-toe boots who guards the house from midnight to six and counts every cent.",
       "updates": [
         {
+          "chapter": 5,
+          "locationId": "highway-7-ramp"
+        },
+        {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
           "chapter": 8,
           "summary": "Haggles fiercely over hardware and antibiotics at Kessler's Freight Yard before escaping the swarm."
+        },
+        {
+          "chapter": 11,
+          "locationId": "stonebridge-zone"
+        },
+        {
+          "chapter": 12,
+          "locationId": "hollow-creek"
         },
         {
           "chapter": 18,
           "faction": "Hollow Creek Covenant",
           "summary": "Quietly writes Paid beside Yuusha's debt entry after the storm siege and helps rebuild L.A.N.G.L.E.Y."
+        },
+        {
+          "chapter": 20,
+          "locationId": "kestrel-coop"
+        },
+        {
+          "chapter": 21,
+          "locationId": "hollow-creek"
         }
-      ]
+      ],
+      "locationId": "cedar-ridge"
     },
     {
       "id": "yuusha",
@@ -596,19 +785,33 @@
       "summary": "Carefree twenty-five-year-old bass player hiding sober anxiety behind cheap beer and heavy unpaid rent tabs.",
       "updates": [
         {
+          "chapter": 5,
+          "locationId": "highway-7-ramp"
+        },
+        {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
           "chapter": 7,
           "summary": "Faces cold alcohol withdrawal while soothing nine-year-old Toby with quiet unplugged bass rhythms."
         },
         {
+          "chapter": 11,
+          "locationId": "stonebridge-zone"
+        },
+        {
           "chapter": 12,
-          "summary": "Builds timber choke-gates across Hollow Creek's drive with clear-headed steady focus."
+          "summary": "Builds timber choke-gates across Hollow Creek's drive with clear-headed steady focus.",
+          "locationId": "hollow-creek"
         },
         {
           "chapter": 17,
           "role": "Fallen Protector",
           "summary": "Sober for thirty days, holds the inner oak fire-door against the breach to buy her sisters time to escape, dying surrounded in the parlor."
         }
-      ]
+      ],
+      "locationId": "cedar-ridge"
     },
     {
       "id": "yuurei",
@@ -622,6 +825,30 @@
       "summary": "Polite twenty-two-year-old municipal archivist who records household chores and spots political shifts before others do.",
       "updates": [
         {
+          "chapter": 5,
+          "locationId": "highway-7-ramp"
+        },
+        {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
+          "chapter": 11,
+          "locationId": "stonebridge-zone"
+        },
+        {
+          "chapter": 12,
+          "locationId": "hollow-creek"
+        },
+        {
+          "chapter": 14,
+          "locationId": "fairview-mill"
+        },
+        {
+          "chapter": 15,
+          "locationId": "hollow-creek"
+        },
+        {
           "chapter": 16,
           "summary": "Secretly sends a compromise letter to Fairview without consulting her sisters, sparking a bitter household rift."
         },
@@ -630,7 +857,8 @@
           "faction": "Hollow Creek Covenant",
           "summary": "Burns old leverage slips and helps draft an open public Winter Covenant."
         }
-      ]
+      ],
+      "locationId": "cedar-ridge"
     },
     {
       "id": "yuunagi",
@@ -644,19 +872,38 @@
       "summary": "Warm twenty-one-year-old greenhouse apprentice whose calm steadies panicked rooms and whose quiet wrath ends loud fights.",
       "updates": [
         {
+          "chapter": 5,
+          "locationId": "highway-7-ramp"
+        },
+        {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
+          "chapter": 11,
+          "locationId": "stonebridge-zone"
+        },
+        {
           "chapter": 12,
-          "summary": "Tests Hollow Creek's deep clean well water and begins prepping orchard harvests and winter beds."
+          "summary": "Tests Hollow Creek's deep clean well water and begins prepping orchard harvests and winter beds.",
+          "locationId": "hollow-creek"
         },
         {
           "chapter": 17,
           "summary": "Fires Elena's revolver point-blank to stop an armed attacker grabbing Toby, suffering deep moral shock."
         },
         {
+          "chapter": 20,
+          "locationId": "kestrel-coop"
+        },
+        {
           "chapter": 21,
           "faction": "Hollow Creek Covenant",
-          "summary": "Leads spring seed cultivation alongside Toby, balancing scarred conscience with patient renewal."
+          "summary": "Leads spring seed cultivation alongside Toby, balancing scarred conscience with patient renewal.",
+          "locationId": "hollow-creek"
         }
-      ]
+      ],
+      "locationId": "cedar-ridge"
     },
     {
       "id": "langley",
@@ -674,6 +921,22 @@
           "summary": "Goes completely offline from phone networks and rations battery pack charge carefully on the road."
         },
         {
+          "chapter": 5,
+          "locationId": "highway-7-ramp"
+        },
+        {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
+          "chapter": 11,
+          "locationId": "stonebridge-zone"
+        },
+        {
+          "chapter": 12,
+          "locationId": "hollow-creek"
+        },
+        {
           "chapter": 17,
           "summary": "Crushed under falling porch timber shielding Yuuko's legs, cracking her screen and ruining her wheel frame."
         },
@@ -683,7 +946,8 @@
           "faction": "Hollow Creek Covenant",
           "summary": "Rebuilt by her sisters into a riveted solar-powered desk unit tracking radio logs and inventories."
         }
-      ]
+      ],
+      "locationId": "cedar-ridge"
     },
     {
       "id": "elena-morales",
@@ -697,6 +961,14 @@
       "summary": "Sharp-tongued thirty-one-year-old Raccoon General nurse rescued off North Market carrying a bloodstained trauma bag.",
       "updates": [
         {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
+          "chapter": 12,
+          "locationId": "hollow-creek"
+        },
+        {
           "chapter": 13,
           "summary": "Fights relentlessly through sepsis triage before Marcus and Gladys pass away."
         },
@@ -705,7 +977,8 @@
           "faction": "Hollow Creek Covenant",
           "summary": "Co-authors and broadcasts plain clinical quarantine advice over 40-meter shortwave."
         }
-      ]
+      ],
+      "locationId": "downtown-market"
     },
     {
       "id": "marcus-vance",
@@ -719,15 +992,24 @@
       "summary": "Thirty-eight-year-old municipal pipefitter injured with a non-bite rebar calf gash while protecting his nephew Toby.",
       "updates": [
         {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
           "chapter": 7,
           "summary": "Develops rising bacterial calf cellulitis requiring prescription antibiotics."
+        },
+        {
+          "chapter": 12,
+          "locationId": "hollow-creek"
         },
         {
           "chapter": 13,
           "role": "Deceased",
           "summary": "Dies around 3:15 AM from deep bacterial sepsis despite clinic IV saline, entrusting Toby to Yuuri and Yuuka."
         }
-      ]
+      ],
+      "locationId": "downtown-market"
     },
     {
       "id": "toby-vance",
@@ -741,6 +1023,14 @@
       "summary": "Quiet nine-year-old boy separated from his mother during Raccoon General's lockdown, clutching a yellow Sony Walkman.",
       "updates": [
         {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
+          "chapter": 12,
+          "locationId": "hollow-creek"
+        },
+        {
           "chapter": 13,
           "summary": "Grieves his uncle Marcus silently beside the orchard fence until Yuuri sits beside him in the rain."
         },
@@ -749,7 +1039,8 @@
           "faction": "Hollow Creek Covenant",
           "summary": "Turns ten in spring 1999, gardening with Yuunagi and learning bass chords on Yuusha's oiled Fender."
         }
-      ]
+      ],
+      "locationId": "downtown-market"
     },
     {
       "id": "gladys-kowalski",
@@ -763,15 +1054,24 @@
       "summary": "Dry-witted seventy-one-year-old retired Cedar Hill teacher relying on dwindling heart tablets.",
       "updates": [
         {
+          "chapter": 6,
+          "locationId": "st-jude-annex"
+        },
+        {
           "chapter": 7,
           "summary": "Teaches Yuunagi and Yuumi winter vegetable preservation while hiding chest pain."
+        },
+        {
+          "chapter": 12,
+          "locationId": "hollow-creek"
         },
         {
           "chapter": 13,
           "role": "Deceased",
           "summary": "Passes peacefully in her sleep before dawn on October 6 after heart medication runs dry."
         }
-      ]
+      ],
+      "locationId": "downtown-market"
     },
     {
       "id": "ray-callahan",
@@ -787,13 +1087,15 @@
         {
           "chapter": 12,
           "faction": "Hollow Creek",
-          "summary": "Escorts the group uphill into the Arklay foothills and oversees compound watch discipline."
+          "summary": "Escorts the group uphill into the Arklay foothills and oversees compound watch discipline.",
+          "locationId": "hollow-creek"
         },
         {
           "chapter": 17,
           "summary": "Helps kill the storm-siege Licker through the porch vent alongside Victor Alvarez."
         }
-      ]
+      ],
+      "locationId": "st-jude-annex"
     },
     {
       "id": "thomas-reed",
@@ -813,9 +1115,11 @@
         {
           "chapter": 11,
           "role": "Departed",
-          "summary": "Refuses to flee Raccoon County, driving his rusted church pickup east toward rural St. Agnes Parish."
+          "summary": "Refuses to flee Raccoon County, driving his rusted church pickup east toward rural St. Agnes Parish.",
+          "locationId": "stonebridge-zone"
         }
-      ]
+      ],
+      "locationId": "st-jude-annex"
     },
     {
       "id": "nadia-okafor",
@@ -833,11 +1137,16 @@
           "summary": "Exposed as a former Umbrella Raccoon Distribution clerk carrying cold-chain cargo dispatch sheets."
         },
         {
+          "chapter": 12,
+          "locationId": "hollow-creek"
+        },
+        {
           "chapter": 15,
           "faction": "Hollow Creek",
           "summary": "Shares pre-cordon flight manifests proving how viral cargo reached Chicago, St. Louis, Frankfurt, and Osaka."
         }
-      ]
+      ],
+      "locationId": "st-jude-annex"
     },
     {
       "id": "garrett-stone",
@@ -855,7 +1164,8 @@
           "role": "Deceased",
           "summary": "Dies after hiding a forearm bite and morphine theft, triggering the fatal St. Jude stairwell breach."
         }
-      ]
+      ],
+      "locationId": "st-jude-annex"
     },
     {
       "id": "kenny-briggs",
@@ -871,14 +1181,16 @@
         {
           "chapter": 12,
           "faction": "Hollow Creek",
-          "summary": "Builds gravel choke-gates alongside Yuusha and becomes a steady worker at Hollow Creek."
+          "summary": "Builds gravel choke-gates alongside Yuusha and becomes a steady worker at Hollow Creek.",
+          "locationId": "hollow-creek"
         },
         {
           "chapter": 21,
           "faction": "Hollow Creek Covenant",
           "summary": "Eighteen years old and training as an apprentice pump and diesel mechanic under Yuuna."
         }
-      ]
+      ],
+      "locationId": "st-jude-annex"
     },
     {
       "id": "dale-pritchard",
@@ -894,9 +1206,11 @@
         {
           "chapter": 17,
           "role": "Missing / Presumed Dead",
-          "summary": "Leads starving men into the Hollow Creek storm raid and flees blindly into the infected orchard."
+          "summary": "Leads starving men into the Hollow Creek storm raid and flees blindly into the infected orchard.",
+          "locationId": "hollow-creek"
         }
-      ]
+      ],
+      "locationId": "kessler-depot"
     },
     {
       "id": "mara-pritchard",
@@ -912,9 +1226,11 @@
         {
           "chapter": 16,
           "faction": "Hollow Creek",
-          "summary": "Hikes uphill at midnight to warn Yuume and Ray of the planned raid, staying permanently at Hollow Creek."
+          "summary": "Hikes uphill at midnight to warn Yuume and Ray of the planned raid, staying permanently at Hollow Creek.",
+          "locationId": "hollow-creek"
         }
-      ]
+      ],
+      "locationId": "kessler-depot"
     },
     {
       "id": "daniel-cho",
@@ -925,7 +1241,8 @@
       "x": 20,
       "y": 82,
       "unlockChapter": 11,
-      "summary": "Dying twenty-three-year-old National Guard medic at Stonebridge who gives the sisters his topo map before confirming troops pulled east."
+      "summary": "Dying twenty-three-year-old National Guard medic at Stonebridge who gives the sisters his topo map before confirming troops pulled east.",
+      "locationId": "stonebridge-zone"
     },
     {
       "id": "claire-mercer",
@@ -946,7 +1263,8 @@
           "chapter": 18,
           "summary": "Loses half her settlement after Alvarez, Pendelton, and mill families walk out over the storm raid."
         }
-      ]
+      ],
+      "locationId": "fairview-mill"
     },
     {
       "id": "victor-alvarez",
@@ -966,9 +1284,11 @@
         {
           "chapter": 18,
           "faction": "Hollow Creek Covenant",
-          "summary": "Escorts Arthur Pendelton and ten Fairview civilians to Hollow Creek under an equal mutual-aid truce."
+          "summary": "Escorts Arthur Pendelton and ten Fairview civilians to Hollow Creek under an equal mutual-aid truce.",
+          "locationId": "hollow-creek"
         }
-      ]
+      ],
+      "locationId": "fairview-mill"
     },
     {
       "id": "arthur-pendelton",
@@ -988,7 +1308,8 @@
         {
           "chapter": 18,
           "faction": "Hollow Creek Covenant",
-          "summary": "Moves permanently to Hollow Creek alongside Alvarez and ten Fairview families under an equal mutual-aid truce."
+          "summary": "Moves permanently to Hollow Creek alongside Alvarez and ten Fairview families under an equal mutual-aid truce.",
+          "locationId": "hollow-creek"
         },
         {
           "chapter": 19,
@@ -998,7 +1319,8 @@
           "chapter": 21,
           "summary": "Maintains daily solar-powered 40m and 20m SSB relays across five steady North American survival towns."
         }
-      ]
+      ],
+      "locationId": "fairview-mill"
     },
     {
       "id": "samir-patel",
@@ -1014,9 +1336,15 @@
         {
           "chapter": 20,
           "faction": "Hollow Creek Covenant",
-          "summary": "Helps clear the frozen Kestrel bridge barricade without firing a shot."
+          "summary": "Helps clear the frozen Kestrel bridge barricade without firing a shot.",
+          "locationId": "kestrel-coop"
+        },
+        {
+          "chapter": 21,
+          "locationId": "hollow-creek"
         }
-      ]
+      ],
+      "locationId": "hollow-creek"
     },
     {
       "id": "ruth-hayes",
@@ -1027,7 +1355,8 @@
       "x": 10,
       "y": 76,
       "unlockChapter": 18,
-      "summary": "Mother of four thin children who leaves Claire Mercer's harsh porridge lines for Hollow Creek's equal winter table."
+      "summary": "Mother of four thin children who leaves Claire Mercer's harsh porridge lines for Hollow Creek's equal winter table.",
+      "locationId": "hollow-creek"
     },
     {
       "id": "jack-miller",
@@ -1043,13 +1372,15 @@
         {
           "chapter": 18,
           "faction": "Hollow Creek Covenant",
-          "summary": "Walks away from Mercer's locked yard alongside Alvarez and Ruth Hayes to help rebuild Hollow Creek's back door and well pump."
+          "summary": "Walks away from Mercer's locked yard alongside Alvarez and Ruth Hayes to help rebuild Hollow Creek's back door and well pump.",
+          "locationId": "hollow-creek"
         },
         {
           "chapter": 20,
           "summary": "Drives the white utility truck to Kestrel Dam, hauling solar panels, marine batteries, and spare pump seals before heavy snow."
         }
-      ]
+      ],
+      "locationId": "fairview-mill"
     }
   ],
   "relationships": [
@@ -1375,6 +1706,297 @@
           "summary": "Grown to five steady regional towns trading clinical guidance and planting logs by spring 1999."
         }
       ]
+    }
+  ],
+  "guideConfig": {
+    "tabs": {
+      "map": "Arklay Map",
+      "characters": "Survivors",
+      "codex": "Field Notes",
+      "timeline": "Outbreak Log"
+    },
+    "codexCategories": [
+      {
+        "id": "clue",
+        "label": "Outbreak Intel"
+      },
+      {
+        "id": "faction",
+        "label": "Settlements & Crews"
+      },
+      {
+        "id": "term",
+        "label": "Rules & Gear"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "id": "re-ch1",
+      "dateLabel": "Sept 22, 1998",
+      "title": "Ordinary Evening on Cedar Ridge",
+      "summary": "Twelve sisters and L.A.N.G.L.E.Y. manage rent and chores at 418 Cedar Ridge Lane as rain and odd news reports start.",
+      "locationId": "cedar-ridge",
+      "characterIds": [
+        "yuuka",
+        "yuuna",
+        "yuuri",
+        "langley"
+      ],
+      "unlockChapter": 1
+    },
+    {
+      "id": "re-ch2",
+      "dateLabel": "Sept 23, 1998",
+      "title": "Tainted Water & Pharmacy Rush",
+      "summary": "Raccoon General locks its ER bay, tap water carries a metallic rot smell, and blackout tremors hit Cedar Hill.",
+      "locationId": "downtown-market",
+      "characterIds": [
+        "yuuri",
+        "yuusei",
+        "yuuko",
+        "langley"
+      ],
+      "unlockChapter": 2
+    },
+    {
+      "id": "re-ch3",
+      "dateLabel": "Sept 24, 01:15 AM",
+      "title": "Conservatory Glass Breached",
+      "summary": "Infected shatter the ground-floor conservatory during rolling blackouts, forcing the household to learn cranial stops.",
+      "locationId": "cedar-ridge",
+      "characterIds": [
+        "yuume",
+        "yuuna",
+        "yuuri",
+        "yuuka",
+        "langley"
+      ],
+      "unlockChapter": 3
+    },
+    {
+      "id": "re-ch4",
+      "dateLabel": "Sept 24, 4:00 PM",
+      "title": "Evacuation of 418 Cedar Ridge",
+      "summary": "With municipal power, water, and Bell landlines dead, thirteen residents pack one Ford Econoline and leave Cedar Ridge.",
+      "locationId": "cedar-ridge",
+      "characterIds": [
+        "yuuka",
+        "yuuna",
+        "yuusei",
+        "langley"
+      ],
+      "unlockChapter": 4
+    },
+    {
+      "id": "re-ch5",
+      "dateLabel": "Sept 24-25, 1998",
+      "title": "Victory Park Dogs & Highway 7 Wall",
+      "summary": "Fast infected dogs ambush the van at Victory Park before a burned tanker blocks Highway 7 West completely.",
+      "locationId": "highway-7-ramp",
+      "characterIds": [
+        "yuuna",
+        "yuusei",
+        "yuura",
+        "yuuko"
+      ],
+      "unlockChapter": 5
+    },
+    {
+      "id": "re-ch6",
+      "dateLabel": "Sept 25, 7:20 PM",
+      "title": "Gates of St. Jude Parish",
+      "summary": "Rescuing Elena, Marcus, Toby, and Gladys off North Market, the household reaches walled St. Jude Parish.",
+      "locationId": "st-jude-annex",
+      "characterIds": [
+        "elena-morales",
+        "marcus-vance",
+        "toby-vance",
+        "gladys-kowalski",
+        "ray-callahan"
+      ],
+      "unlockChapter": 6
+    },
+    {
+      "id": "re-ch8",
+      "dateLabel": "Sept 28, 1998",
+      "title": "Gunfire at Kessler Freight Yard",
+      "summary": "Trading at Dale Pritchard's rail depot turns chaotic when a single shot draws infected swarms onto the loading dock.",
+      "locationId": "kessler-depot",
+      "characterIds": [
+        "yuume",
+        "yuuka",
+        "ray-callahan",
+        "dale-pritchard",
+        "mara-pritchard"
+      ],
+      "unlockChapter": 8
+    },
+    {
+      "id": "re-ch9",
+      "dateLabel": "Sept 29, 1998",
+      "title": "Stairwell Breach at St. Jude",
+      "summary": "Garrett Stone hides a bite and breaks quarantine; three residents die and survivors retreat above barricaded choir stairs.",
+      "locationId": "st-jude-annex",
+      "characterIds": [
+        "garrett-stone",
+        "yuuri",
+        "ray-callahan",
+        "nadia-okafor",
+        "thomas-reed"
+      ],
+      "unlockChapter": 9
+    },
+    {
+      "id": "re-ch11",
+      "dateLabel": "Sept 30, 1998",
+      "title": "Overrun Stonebridge Cordon",
+      "summary": "Dying signalman Cpl Cho confirms National Guard troops withdrew east, pointing survivors uphill on County Road 4.",
+      "locationId": "stonebridge-zone",
+      "characterIds": [
+        "daniel-cho",
+        "ray-callahan",
+        "yuuka",
+        "elena-morales"
+      ],
+      "unlockChapter": 11
+    },
+    {
+      "id": "re-ch12",
+      "dateLabel": "Oct 1-3, 1998",
+      "title": "Hollow Creek Farmstead",
+      "summary": "Survivors secure clean well water, timber choke-gates, and a transparent porch compact in the Arklay foothills.",
+      "locationId": "hollow-creek",
+      "characterIds": [
+        "yuuka",
+        "yuunagi",
+        "yuusha",
+        "ray-callahan",
+        "kenny-briggs"
+      ],
+      "unlockChapter": 12
+    },
+    {
+      "id": "re-ch13",
+      "dateLabel": "Oct 5-6, 1998",
+      "title": "Two Graves on the Ridge",
+      "summary": "Despite a rain-soaked clinic raid, sepsis claims Marcus Vance and heart failure takes Gladys Kowalski before dawn.",
+      "locationId": "creek-junction-clinic",
+      "characterIds": [
+        "elena-morales",
+        "yuuri",
+        "marcus-vance",
+        "gladys-kowalski",
+        "toby-vance"
+      ],
+      "unlockChapter": 13
+    },
+    {
+      "id": "re-ch14",
+      "dateLabel": "Oct 9-11, 1998",
+      "title": "Contact With Fairview Mill",
+      "summary": "Scouts meet Claire Mercer's labor-scrip settlement six miles west and spot Arthur Pendelton's shortwave gear.",
+      "locationId": "fairview-mill",
+      "characterIds": [
+        "yuura",
+        "yuumi",
+        "claire-mercer",
+        "victor-alvarez",
+        "arthur-pendelton"
+      ],
+      "unlockChapter": 14
+    },
+    {
+      "id": "re-ch15",
+      "dateLabel": "Oct 14-16, 1998",
+      "title": "Beyond Raccoon City",
+      "summary": "Courier Samir Patel and Nadia's cold-chain cargo sheets prove outbreaks spread worldwide along flight and river routes.",
+      "locationId": "hollow-creek",
+      "characterIds": [
+        "samir-patel",
+        "nadia-okafor",
+        "yuuko",
+        "arthur-pendelton"
+      ],
+      "unlockChapter": 15
+    },
+    {
+      "id": "re-ch17",
+      "dateLabel": "Oct 25, 1998",
+      "title": "The Storm Siege & Sober Courage",
+      "summary": "During a monsoon raid by Pritchard and Mercer's factions, L.A.N.G.L.E.Y. is crushed shielding Yuuko and Yuusha dies holding the fire-door.",
+      "locationId": "hollow-creek",
+      "characterIds": [
+        "yuusha",
+        "yuuna",
+        "yuunagi",
+        "ray-callahan",
+        "victor-alvarez",
+        "langley"
+      ],
+      "unlockChapter": 17
+    },
+    {
+      "id": "re-ch18",
+      "dateLabel": "Oct 27-31, 1998",
+      "title": "Fairview Truce & Rebuilt Core",
+      "summary": "Alvarez, Pendelton, Ruth Hayes, and Jack Miller walk out on Mercer to join Hollow Creek while Yuuki rebuilds L.A.N.G.L.E.Y.",
+      "locationId": "hollow-creek",
+      "characterIds": [
+        "victor-alvarez",
+        "arthur-pendelton",
+        "ruth-hayes",
+        "jack-miller",
+        "yuuki",
+        "langley"
+      ],
+      "unlockChapter": 18
+    },
+    {
+      "id": "re-ch19",
+      "dateLabel": "Nov 3-7, 1998",
+      "title": "Forty Meters Into the Dark",
+      "summary": "Arthur's shortwave rig links Hollow Creek to surviving towns in Kentucky, Ohio, and Lake Michigan as the Winter Covenant seals.",
+      "locationId": "regional-relay",
+      "characterIds": [
+        "arthur-pendelton",
+        "yuuko",
+        "elena-morales",
+        "yuurei",
+        "yuuka"
+      ],
+      "unlockChapter": 19
+    },
+    {
+      "id": "re-ch20",
+      "dateLabel": "Nov 15-21, 1998",
+      "title": "Kestrel Dam Seed Run",
+      "summary": "Before heavy snow closes roads, scouts clear Kestrel Dam silently with wind-up timers to haul winter seed corn and solar panels.",
+      "locationId": "kestrel-coop",
+      "characterIds": [
+        "victor-alvarez",
+        "yuume",
+        "yuura",
+        "yuunagi",
+        "jack-miller"
+      ],
+      "unlockChapter": 20
+    },
+    {
+      "id": "re-ch21",
+      "dateLabel": "Spring 1999",
+      "title": "Another Morning Across Arklay Ridge",
+      "summary": "Orchard blossoms, thirty potato ridges, and five linked regional survival towns mark a hard-earned second spring.",
+      "locationId": "hollow-creek",
+      "characterIds": [
+        "yuuka",
+        "yuuna",
+        "yuunagi",
+        "yuuri",
+        "toby-vance",
+        "langley"
+      ],
+      "unlockChapter": 21
     }
   ]
 }

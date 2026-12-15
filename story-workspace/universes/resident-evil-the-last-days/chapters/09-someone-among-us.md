@@ -3,7 +3,7 @@
 ### Eight AM Tuesday, Fog Over St. Jude Gym
 
 ```fablefold-scene
-{"mood": "interior", "label": "Wet Gray Morning", "effect": "none"}
+{"mood":"interior","atmosphere":"fog","tension":2,"label":"Wet Gray Morning","effect":"none","locationId":"st-jude-annex","activeCharacters":["elena-morales","marcus-vance","yuurei","yuuri","yuumi","ray-callahan","thomas-reed","garrett-stone","kenny-briggs","yuume","yuunagi"]}
 ```
 
 Cold wet gray fog pressed thick against the high wired-glass courtyard windows of St. Jude Parish Annex, washing the basement gym floor in pale damp shadow that smelled faintly of wet concrete and cold cabbage brine.
@@ -83,7 +83,7 @@ Ray rapped his knuckles hard against the wooden bleacher rail, his weathered jaw
 ### Eleven AM Tuesday, The Umbrella Clipboard
 
 ```fablefold-scene
-{"mood": "tension", "label": "Exports Before the Fall", "effect": "none"}
+{"mood":"mystery","atmosphere":"vignette","tension":2,"label":"Exports Before the Fall","effect":"none","locationId":"st-jude-annex","activeCharacters":["gladys-kowalski","ray-callahan","nadia-okafor","garrett-stone","thomas-reed","yuuko","langley","yuume","yuurei","yuuna"]}
 ```
 
 Gray fog stayed banked solid against the upper glass panes while twenty-three survivors emptied wool blankets, canvas totes, and coat pockets along the dusty east bleachers under Ray's cold watch.
@@ -178,7 +178,7 @@ Yuuki toggled L.A.N.G.L.E.Y. cleanly back down into sleep mode as Pack Two settl
 ### Three-Forty-Five PM Tuesday, Blood Behind the Boiler Pipe
 
 ```fablefold-scene
-{"mood": "tension", "label": "Stained Rag Behind Hot Copper", "effect": "none"}
+{"mood":"eerie","atmosphere":"vignette","tension":3,"label":"Stained Rag Behind Hot Copper","effect":"shiver","locationId":"st-jude-annex","activeCharacters":["marcus-vance","yuuri","ray-callahan","yuuka","yuuna"]}
 ```
 
 Afternoon fog thickened into cold gray mist outside the high windows, pushing basement dampness straight down into everyone's knuckles while Yuuri moved quietly through routine bandage checks.
@@ -232,7 +232,7 @@ Yuuna set her screwdriver silently down, lifted her eighteen-inch pipe wrench, a
 ### Five PM Tuesday, The Stairwell Breach
 
 ```fablefold-scene
-{"mood": "tension", "label": "Fever Behind Locked Iron", "effect": "rumble"}
+{"mood":"dread","atmosphere":"flicker","tension":3,"label":"Fever Behind Locked Iron","effect":"rumble","locationId":"st-jude-annex","activeCharacters":["ray-callahan","garrett-stone","yuuna","yuuka","yuuri","elena-morales"]}
 ```
 
 Inside the narrow brick boiler alcove, Garrett Stone crouched hunched sideways beside the humming iron tank, shivering violently inside his overall jacket while clumsily wrapping a greasy dish towel around his left forearm.
@@ -330,7 +330,7 @@ Yuuri pulled her red-soaked hands back slowly from Mr. Sato's still chest, stari
 ### Six-Thirty PM Tuesday, Three Dead Under St. Jude
 
 ```fablefold-scene
-{"mood": "night", "label": "End of the Sanctuary", "effect": "none"}
+{"mood":"sad","atmosphere":"vignette","tension":3,"label":"End of the Sanctuary","effect":"none","locationId":"st-jude-annex","activeCharacters":["thomas-reed","yuuka","ray-callahan","elena-morales","yuurei","yuusei","yuunagi","yuuri","yuusha","langley","yuume"]}
 ```
 
 Gray evening darkness filled the Annex basement except for two shielded kerosene lanterns burning low near the center basketball circle.

@@ -3,7 +3,7 @@
 ### Saturday Afternoon, November 21, 2026, Covered Garage and Mudroom
 
 ```fablefold-scene
-{"mood": "day", "label": "Three Cars in the Bay", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":0,"label":"Three Cars in the Bay","effect":"none","locationId":"covered-garage","activeCharacters":["yuuna","yuuki","yuume","yuumi","yuusei","yuuri","yuurei","yuuko"]}
 ```
 
 By the third Saturday of November, cool coastal wind swept crisp yellow ginkgo leaves across the Nishi Ward driveway, yet inside the wide covered garage, the concrete floor lay completely clear of moving pallets for the first time since spring.
@@ -69,7 +69,7 @@ Yuumi's room looked like an airy interior design spread in cream linen and pale 
 ### Sunday Night, November 22, 2026, Dining Room Table
 
 ```fablefold-scene
-{"mood": "night", "label": "Tea After the Tape Is Gone", "effect": "none"}
+{"mood":"cozy","atmosphere":"embers","tension":0,"label":"Tea After the Tape Is Gone","effect":"glow","locationId":"mansion-ground","activeCharacters":["yuuna","yuuka","yuurei"]}
 ```
 
 By eleven-thirty on Sunday night, the house felt extraordinarily peaceful. Upstairs, nine bedrooms rested dark; in the third-floor room, Yuusha had packed *Onikoro* into its gig bag early ahead of Monday lectures; down in the kitchen alcove, Yuume had already drifted past on her quiet midnight round before heading out to check the front gate latch.

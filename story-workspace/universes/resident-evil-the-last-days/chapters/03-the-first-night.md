@@ -3,7 +3,7 @@
 ### Before Midnight, Ground Floor Hallway
 
 ```fablefold-scene
-{"mood": "storm", "label": "Driving Rain and Dead Wires", "effect": "none"}
+{"mood":"storm","atmosphere":"thunderstorm","tension":2,"label":"Driving Rain and Dead Wires","effect":"none","locationId":"cedar-ridge","activeCharacters":["yuume","langley","yuuki"]}
 ```
 
 By eleven-forty-five, rain drummed hard enough against the west conservatory roof to drown out the ticking wall clock above the kitchen sink.
@@ -77,7 +77,7 @@ It wasn't wind shaking tree limbs, and it wasn't trash cans rolling down asphalt
 ### One-Fifteen AM, The Conservatory Glass
 
 ```fablefold-scene
-{"mood": "tension", "label": "Twelve Pounds of Force", "effect": "rumble"}
+{"mood":"dread","atmosphere":"thunderstorm","tension":3,"label":"Twelve Pounds of Force","effect":"rumble","locationId":"cedar-ridge","activeCharacters":["yuume","langley","yuuri","yuuna"]}
 ```
 
 By one-fifteen, the storm wind shifted southwest, driving cold rain straight against the narrow panes of the west conservatory.
@@ -137,7 +137,7 @@ Heavy boots pounded rapidly down the upper stairs.
 ### One-Twenty-Five AM, Kitchen to Hallway
 
 ```fablefold-scene
-{"mood": "tension", "label": "Tight Quarters in the Dark", "effect": "flash"}
+{"mood":"tension","atmosphere":"flicker","tension":3,"label":"Tight Quarters in the Dark","effect":"flash","locationId":"cedar-ridge","activeCharacters":["yuuki","langley","yuura","yuuna","yuuko","yuusha","yuume","yuuka"]}
 ```
 
 ```fablefold-diagram
@@ -247,7 +247,7 @@ Yuuka stepped down into the lower hall wearing an unbuttoned wool coat over her 
 ### Two-Oh-Five AM, Downstairs Washroom and Back Porch
 
 ```fablefold-scene
-{"mood": "interior", "label": "Clean Glass Under Yellow Light", "effect": "none"}
+{"mood":"interior","atmosphere":"vignette","tension":2,"label":"Clean Glass Under Yellow Light","effect":"none","locationId":"cedar-ridge","activeCharacters":["yuura","yuuri","yuunagi","yuume","yuusei","yuuna","yuusha","yuurei","yuuka"]}
 ```
 
 Inside the narrow ground-floor washroom off the central hall, Yuuri knelt beside the bathtub rim with her knees pressed hard into cold tile, staring at her own shaking fingers.
@@ -339,7 +339,7 @@ Yuuri stood up slowly from the tile floor, hugging her stained pink cardigan sle
 ### Four-Thirty AM, Pre-Dawn Hallway and Kitchen
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Bleach Floorboards Before First Light", "effect": "none"}
+{"mood":"dawn","atmosphere":"rain","tension":2,"label":"Bleach Floorboards Before First Light","effect":"none","locationId":"cedar-ridge","activeCharacters":["yuunagi","yuuri","yuumi","yuume","yuuna","yuuki","yuuka","langley","yuusha","yuuko"]}
 ```
 
 By four-thirty, the storm softened from pounding wind into a cold, steady gray sheet of rain beating down across Cedar Hill.

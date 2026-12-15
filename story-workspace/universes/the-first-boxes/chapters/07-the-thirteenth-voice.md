@@ -3,7 +3,7 @@
 ### Saturday Morning, September 5, 2026, Basement Bay and Main Foyer
 
 ```fablefold-scene
-{"mood": "day", "label": "Arrival of L.A.N.G.L.E.Y.", "effect": "none"}
+{"mood":"mystery","atmosphere":"sparkles","tension":0,"label":"Arrival of L.A.N.G.L.E.Y.","effect":"glow","locationId":"basement-bay","activeCharacters":["langley","yuura","yuuna","yuuka","yuumi","yuuri","yuuki","yuume"]}
 ```
 
 By the first Saturday of September, late summer heat lingered softly over Fukuoka while the nine sisters living in Nishi Ward prepared for a very different kind of arrival.
@@ -75,7 +75,7 @@ Langley rotated cleanly toward the sofa, her teal screen eyes curving slightly i
 ### Saturday Afternoon, Basement Diagnostic Bay and Second Floor
 
 ```fablefold-scene
-{"mood": "interior", "label": "Baseline Telemetry", "effect": "none"}
+{"mood":"fun","atmosphere":"none","tension":0,"label":"Baseline Telemetry","effect":"none","locationId":"second-floor","activeCharacters":["yuuko","yuuna","langley","yuuki","yuume","yuura","yuuka","yuunagi"]}
 ```
 
 After lunch, Yuuko and Yuuna took Langley down into the basement diagnostic bay to connect her local telemetry link to the house server rack and verify the charging pad alignment.

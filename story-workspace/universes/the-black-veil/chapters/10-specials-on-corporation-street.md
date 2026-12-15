@@ -3,7 +3,7 @@
 ### May 6, 1926, Morning, Newton Street Central Police Station
 
 ```fablefold-scene
-{"mood": "interior", "label": "Newton Street Police HQ", "effect": "none"}
+{"mood":"interior","atmosphere":"vignette","tension":2,"label":"Newton Street Police HQ","effect":"none","locationId":"steelhouse-lane","activeCharacters":["rupert-harrow","yuurei"]}
 ```
 
 By nine o'clock on Thursday morning, the tiled foyer of Newton Street Central Police Station sounded less like police headquarters than a frantic rugby changing room.
@@ -51,7 +51,7 @@ Harrow stamped away down the hall barking orders at two pale Specials in oversiz
 ### May 6, 1926, Early Afternoon, Detective Records and Corporation Street
 
 ```fablefold-scene
-{"mood": "tension", "label": "Misdirection at Detective Records", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Misdirection at Detective Records","effect":"none","locationId":"steelhouse-lane","activeCharacters":["langley","yuurei"]}
 ```
 
 Half past one brought a sharp metallic rap against the oak counter rail that belonged to no Edgbaston volunteer.
@@ -103,7 +103,7 @@ Yuurei touched the cool oval edge of her cameo brooch gently, letting one slow b
 ### May 6, 1926, Late Afternoon, Steelhouse Lane Lock-up
 
 ```fablefold-scene
-{"mood": "interior", "label": "Steelhouse Lane Lock-up Tea Room", "effect": "none"}
+{"mood":"cozy","atmosphere":"overcast","tension":1,"label":"Steelhouse Lane Lock-up Tea Room","effect":"none","locationId":"steelhouse-lane","activeCharacters":["yuume","yuurei","arthur-bellamy"]}
 ```
 
 By half past four, cold drizzle dampened the narrow brick stairs descending into the 1891 **Steelhouse Lane Lock-up**. Carbolic soap and soot clung sharp inside the whitewashed cell passage where copper lamps hissed faintly over iron gates.

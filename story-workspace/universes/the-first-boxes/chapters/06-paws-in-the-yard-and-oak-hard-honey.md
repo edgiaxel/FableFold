@@ -3,7 +3,7 @@
 ### Sunday Morning, August 2, 2026, Driveway Gate and Dog Yard
 
 ```fablefold-scene
-{"mood": "day", "label": "Fencing In the Yard", "effect": "none"}
+{"mood":"joyful","atmosphere":"sunlight","tension":0,"label":"Fencing In the Yard","effect":"bloom","locationId":"garden-patio","activeCharacters":["yuuna","yuunagi","yuuri","yuura","yuume","yuuka","yve"]}
 ```
 
 By the first Sunday of August, Nishi Ward shimmered under thirty-three-degree Kyushu heat. Cicadas buzzed relentlessly from the roadside pines, and the backyard fence finally stood finished from the driveway gate all the way around Yuunagi's new greenhouse frame.
@@ -51,7 +51,7 @@ Over the following two weeks, Yve learned the house faster than half the sisters
 ### Wednesday Afternoon, August 19, 2026, Secondary Prep Kitchen
 
 ```fablefold-scene
-{"mood": "interior", "label": "Celsius Versus Fahrenheit", "effect": "none"}
+{"mood":"fun","atmosphere":"embers","tension":0,"label":"Celsius Versus Fahrenheit","effect":"none","locationId":"mansion-ground","activeCharacters":["yuura","yuuna","yuurei","yuunagi","yuume","yve"]}
 ```
 
 Two and a half weeks later, *Obon* week settled lazily over Fukuoka, bringing bright afternoon sun and an almost completely empty daytime house while several sisters visited relatives or ran errands across town.

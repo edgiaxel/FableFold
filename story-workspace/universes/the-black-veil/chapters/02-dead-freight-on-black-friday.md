@@ -3,7 +3,7 @@
 ### April 15, 1921, Late Afternoon, Curzon Street and Lawley Street Goods Yard
 
 ```fablefold-scene
-{"mood": "day", "label": "Curzon Street and Lawley Street Sidings", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":1,"label":"Curzon Street and Lawley Street Sidings","effect":"none","locationId":"curzon-street","activeCharacters":["arthur-bellamy","yuusei","hector-finch"]}
 ```
 
 By four o'clock on Friday afternoon, half of Birmingham knew the strike had died in London before a single Midlands whistle blew. Down Digbeth High Street, bare-headed newsboys waved damp stop-press sheets and yelled that railway and transport leaders had abandoned the locked-out coal miners.
@@ -53,7 +53,7 @@ Yuusei kept her spine rigid under her wool shawl, refusing to drop her gaze.
 ### April 15, 1921, Early Evening, Aston Tram Stop
 
 ```fablefold-scene
-{"mood": "day", "label": "Aston Tram Stop", "effect": "none"}
+{"mood":"sunset","atmosphere":"fog","tension":1,"label":"Aston Tram Stop","effect":"none","locationId":"curzon-street","activeCharacters":["yuura","yuusei","yuuna"]}
 ```
 
 Gray evening drizzle glazed Aston's iron tram rails silver by half past five. Yuusei stood beneath the narrow tin shelter with her lunch tin clamped tight under one elbow, watching an inbound blue-and-cream Corporation tram grind up the hill.
@@ -115,7 +115,7 @@ Yet as the tram bell clanged for boarding, Yuusei popped her metal tea-tin lid o
 ### April 15, 1921, Late Evening, The Velvet Pit, Hurst Street
 
 ```fablefold-scene
-{"mood": "night", "label": "The Velvet Pit, Hurst Street", "effect": "tension"}
+{"mood":"night","atmosphere":"vignette","tension":2,"label":"The Velvet Pit, Hurst Street","effect":"shiver","locationId":"velvet-pit","activeCharacters":["yuusha","yuusei"]}
 ```
 
 By half past nine, Hurst Street smelled of fried fish grease, wet horsehair, and cheap cigars curling out from alley stages. Men in flat caps slipped down narrow brick stairs beside a shuttered boot shop, vanishing beneath a hanging tin sign reading *The Velvet Pit*.

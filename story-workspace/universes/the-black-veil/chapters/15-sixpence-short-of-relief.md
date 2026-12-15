@@ -3,7 +3,7 @@
 ### November 18, 1931, Morning, Ladywood Back-to-Backs
 
 ```fablefold-scene
-{"mood": "storm", "label": "Ladywood Back-to-Backs", "effect": "none"}
+{"mood":"sad","atmosphere":"rain","tension":2,"label":"Ladywood Back-to-Backs","effect":"none","locationId":"farmers-bridge","activeCharacters":["yuume"]}
 ```
 
 Cold November sleet dripped black soot off sagging slate roofs into a cramped **Ladywood** brick court where six terraced kitchens shared one freezing brass standpipe. Half the coal cellars along the entry sat empty, and grey fog clung flat around wet laundry lines.
@@ -49,7 +49,7 @@ Yuume waited out of sight behind the entry arch until heavy coal rattled softly 
 ### November 18, 1931, Midday, Kingstanding Municipal Bus Terminus
 
 ```fablefold-scene
-{"mood": "day", "label": "Kingstanding Bus Terminus", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":1,"label":"Kingstanding Bus Terminus","effect":"none","locationId":"chambers-yard","activeCharacters":["yuume","yuura","arthur-bellamy"]}
 ```
 
 North past Perry Barr, Birmingham's brick chimneys gave way to raw yellow clay and rows of brand-new red-brick council semi-detached houses stretching across windswept **Kingstanding**. Out here on the outer slum-clearance estate, no tram tracks reached the lanes; instead, blue-and-cream Corporation **double-decker motorbuses** hissed slowly through sleet past unmade footpaths.
@@ -97,7 +97,7 @@ Yuume flushed lightly behind her stern scowl, snapped her notebook shut, and poi
 ### November 18, 1931, Evening, Shiraishi Seed and Glasshouse, Harborne
 
 ```fablefold-scene
-{"mood": "interior", "label": "Shiraishi Seed and Glasshouse, Harborne", "effect": "glow"}
+{"mood":"cozy","atmosphere":"embers","tension":1,"label":"Shiraishi Seed and Glasshouse, Harborne","effect":"glow","locationId":"harborne-glasshouse","activeCharacters":["yuume","yuuka","yuunagi","yuura"]}
 ```
 
 By half past six, icy sleet hissed steadily down the whitewashed glass roof of **Yuunagi Shiraishi's** Harborne nursery, sealing the warm cedar potting room inside a quiet bubble smelling of damp moss, winter rosemary, and thick **barley broth** bubbling over a paraffin stove.

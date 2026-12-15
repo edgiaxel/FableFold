@@ -3,7 +3,7 @@
 ### June 28, 1934, Morning, Detective Records Office, Steelhouse Lane
 
 ```fablefold-scene
-{"mood": "storm", "label": "Steelhouse Lane Archives", "effect": "none"}
+{"mood":"sad","atmosphere":"rain","tension":3,"label":"Steelhouse Lane Archives","effect":"none","locationId":"steelhouse-lane","activeCharacters":["yuurei","yuunagi"]}
 ```
 
 Steady June rain drummed against the tall windows of **Steelhouse Lane Central Police Station**, two weeks after **Yuusha Kurose's** quiet burial.
@@ -117,7 +117,7 @@ Without waiting for a reply, Yuunagi walked down the stone stairs into steady ra
 ### June 28, 1934, Late Afternoon, Yuumi Tachibana's Edgbaston Parlor
 
 ```fablefold-scene
-{"mood": "interior", "label": "Dark Parlor in Edgbaston", "effect": "none"}
+{"mood":"melancholy","atmosphere":"embers","tension":2,"label":"Dark Parlor in Edgbaston","effect":"none","locationId":"edgbaston-villas","activeCharacters":["yuumi"]}
 ```
 
 Across town behind tall beech hedges in **Edgbaston**, not one electric lamp burned inside **Yuumi Tachibana's** parlor despite the afternoon storm gloom. Heavy green curtains hung drawn half across the garden windows, leaving silver tea service dull in grey twilight.
@@ -135,7 +135,7 @@ Opening a plain draper's box beside her elbow, she lifted out heavy **black wool
 ### June 28, 1934, Early Evening, Shiraishi Seed and Glasshouse, Harborne
 
 ```fablefold-scene
-{"mood": "interior", "label": "Warm Glasshouse in Harborne", "effect": "glow"}
+{"mood":"cozy","atmosphere":"rain","tension":1,"label":"Warm Glasshouse in Harborne","effect":"glow","locationId":"harborne-glasshouse","activeCharacters":["miriam-goldfarb","yuunagi","yuuka"]}
 ```
 
 By half past six, June rain tapped steady and clean down the whitewashed glass roof of **Shiraishi Seed & Glasshouse** in Harborne. Inside the warm potting room, damp rosemary and fresh dark loam washed away the chill of stone corridors.

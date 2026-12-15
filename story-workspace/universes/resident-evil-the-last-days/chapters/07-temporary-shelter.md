@@ -3,7 +3,7 @@
 ### Eight AM Saturday, St. Jude Basement Gymnasium
 
 ```fablefold-scene
-{"mood": "interior", "label": "Daylight Through Wired Glass", "effect": "none"}
+{"mood":"interior","atmosphere":"overcast","tension":1,"label":"Daylight Through Wired Glass","effect":"none","locationId":"st-jude-annex","activeCharacters":["yuuka","thomas-reed","ray-callahan","garrett-stone","yuunagi","yuuna","yuume"]}
 ```
 
 Pale Saturday morning light slanted steeply down through six narrow, wired-glass courtyard windows set near the ceiling of St. Jude Parish Annex.
@@ -106,7 +106,7 @@ Pastor Reed signed his neat looping cursive along the bottom edge, followed by R
 ### One-Thirty PM Saturday, Parish Kitchen and Boiler Washroom
 
 ```fablefold-scene
-{"mood": "interior", "label": "Red Streaks and Clean Buckets", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":2,"label":"Red Streaks and Clean Buckets","effect":"none","locationId":"st-jude-annex","activeCharacters":["yuuri","elena-morales","marcus-vance","yuumi","kenny-briggs","garrett-stone","ray-callahan"]}
 ```
 
 Afternoon chill settled deeper along the damp concrete floor of the boiler room while steam curled lightly off a single humming camp stove pot inside the kitchen doorway.
@@ -184,7 +184,7 @@ Yuumi let out one sharp controlled breath, picked up a clean rag dipped in bleac
 ### Eleven AM Sunday, Gym Bleachers and Choir Alcove
 
 ```fablefold-scene
-{"mood": "day", "label": "Unplugged Strings and Locked Leather", "effect": "none"}
+{"mood":"cozy","atmosphere":"sunlight","tension":1,"label":"Unplugged Strings and Locked Leather","effect":"none","locationId":"st-jude-annex","activeCharacters":["gladys-kowalski","yuunagi","yuurei","nadia-okafor","yuusha","toby-vance","yuuki"]}
 ```
 
 Cool crisp Sunday air drifted gently down the open upper stairwell while church bells stayed silent overhead so not one bronze chime would call wandering walkers off Mission Avenue.
@@ -266,7 +266,7 @@ Yuusha kept her thumb moving evenly on the thick steel string without looking up
 ### Three-Forty-Five PM Sunday, Boiler Corner Power Bench
 
 ```fablefold-scene
-{"mood": "interior", "label": "Counting Twelve Percent", "effect": "none"}
+{"mood":"interior","atmosphere":"flicker","tension":2,"label":"Counting Twelve Percent","effect":"none","locationId":"st-jude-annex","activeCharacters":["langley","yuusei","yuuki","yuuna","yuuko"]}
 ```
 
 By late Sunday afternoon, gray shadow stretched across the basement floor while Yuuki sat huddled inside her charcoal fleece hoodie beside a folded towel on the boiler room bench.
@@ -318,7 +318,7 @@ Silence lingered briefly around the dusty boiler bench. Even Yuusei lowered her 
 ### Six-Thirty PM Sunday, High Courtyard Windows and Annex Hall
 
 ```fablefold-scene
-{"mood": "tension", "label": "Fingers on the Alley Glass", "effect": "rumble"}
+{"mood":"eerie","atmosphere":"vignette","tension":3,"label":"Fingers on the Alley Glass","effect":"rumble","locationId":"st-jude-annex","activeCharacters":["elena-morales","yuuna","yuuka","garrett-stone","ray-callahan","thomas-reed"]}
 ```
 
 Cool Sunday twilight dropped fast outside St. Jude's walls, pushing basement air down toward forty-five degrees as Yuura ladled thin bowls of watered tomato-bean soup mixed with broken spaghetti noodles along the folding kitchen counter.

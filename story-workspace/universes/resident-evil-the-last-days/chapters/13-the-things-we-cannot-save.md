@@ -3,7 +3,7 @@
 ### Seven-Twenty AM Monday, When Both Clocks Run Out
 
 ```fablefold-scene
-{"mood": "storm", "label": "Sideways Rain Over Hollow Creek", "effect": "none"}
+{"mood":"storm","atmosphere":"rain","tension":2,"label":"Sideways Rain Over Hollow Creek","effect":"none","locationId":"hollow-creek","activeCharacters":["yuuri","elena-morales","yuuka","gladys-kowalski","yuunagi","yuuko","yuuna","yuusei","ray-callahan","toby-vance","yuume","langley","yuumi"]}
 ```
 
 Rain lashed the parlor windows Monday morning, rattling storm shutters and washing yellow leaves flat into red clay.
@@ -97,7 +97,7 @@ She gripped the Cherokee brass key ring cleanly and led Yuusei, Elena, and Yuuri
 ### One-Ten PM Monday, Driving Into Sideways Rain
 
 ```fablefold-scene
-{"mood": "storm", "label": "Down County Road Four", "effect": "none"}
+{"mood":"storm","atmosphere":"rain","tension":3,"label":"Down County Road Four","effect":"none","locationId":"creek-junction-clinic","activeCharacters":["yuuna","yuusei","elena-morales","yuuri"]}
 ```
 
 Rain hammered the green hood of the 1992 County Forestry Jeep Cherokee as Yuusei wrestled the wheel through slick clay ruts down County Road Four, wipers thumping nonstop against gray autumn sheets.
@@ -151,7 +151,7 @@ Elena peered cautiously inside the tilted county ambulance while Yuuna held her 
 ### Two-Fifteen PM Monday, Flooded Tile and Falling Plaster
 
 ```fablefold-scene
-{"mood": "tension", "label": "Dark Corridors at Creek Junction", "effect": "rumble"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Dark Corridors at Creek Junction","effect":"rumble","locationId":"creek-junction-clinic","activeCharacters":["elena-morales","yuuna","yuusei","yuuri"]}
 ```
 
 Cold brown creek water seeped straight over Yuuri's shoelaces the instant Yuuna wedged the bent steel rear clinic door silently wide enough for four shoulders to slip inside.
@@ -255,7 +255,7 @@ Four soaked doors slammed shut cleanly on the 1992 Forestry Jeep Cherokee as Yuu
 ### Eleven-Forty PM Monday to Pre-Dawn Tuesday, The Night We Cannot Win
 
 ```fablefold-scene
-{"mood": "night", "label": "Lantern Hours Before Sunrise", "effect": "none"}
+{"mood":"sad","atmosphere":"rain","tension":3,"label":"Lantern Hours Before Sunrise","effect":"none","locationId":"hollow-creek","activeCharacters":["elena-morales","yuuri","yuuka","gladys-kowalski","yuunagi","yuusha","yuume","marcus-vance","yuusei"]}
 ```
 
 Night pressed black and wet against shuttered farmhouse glass while steady rain hammered the porch tin. Inside the parlor, kerosene lanterns lit a bent iron coat hook Yuuna had screwed into an oak beam above Marcus Vance's cot.
@@ -341,7 +341,7 @@ Yuuka nodded once quietly from the bottom stair, her dark eyes sunken beneath br
 ### Two-Thirty PM Tuesday, Two Graves on the Ridge
 
 ```fablefold-scene
-{"mood": "storm", "label": "Wet Clay Under Apple Trees", "effect": "none"}
+{"mood":"melancholy","atmosphere":"rain","tension":1,"label":"Wet Clay Under Apple Trees","effect":"none","locationId":"hollow-creek","activeCharacters":["kenny-briggs","ray-callahan","elena-morales","yuuna","yuume","yuurei","yuuka"]}
 ```
 
 Tuesday morning dragged gray and cold while Yuuka and Yuunagi knelt gently beside the kitchen hearth to tell Toby straight without dressing death in pretty words. The boy listened with dry round eyes clutching his silent yellow Walkman, nodded once silently, and stood straight beside the porch rail while rain thickened over the orchard.

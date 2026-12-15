@@ -3,7 +3,7 @@
 ### Wednesday Morning, October 14, 2026, Second-Floor Hallway and Laundry Room
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Twelve People at Seven-Thirty", "effect": "none"}
+{"mood":"fun","atmosphere":"sunlight","tension":1,"label":"Twelve People at Seven-Thirty","effect":"none","locationId":"second-floor","activeCharacters":["yuumi","yuusha","yuuna","yuuki","yuume","yuunagi"]}
 ```
 
 Having all thirteen residents under one roof sounded romantic on paper. By the second week of October, seven-thirty in the morning felt like an express train station during typhoon season.
@@ -83,7 +83,7 @@ Within ten minutes, the morning bottleneck broke smoothly into fast, subdued mot
 ### Saturday Evening, October 24, 2026, Dining Room Table
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Twentieth Birthday and House Rules", "effect": "none"}
+{"mood":"joyful","atmosphere":"confetti","tension":0,"label":"Twentieth Birthday and House Rules","effect":"bloom","locationId":"mansion-ground","activeCharacters":["yuuka","yuuri","yuuna","yuume","yuusei","yuuki","yuura","langley","yuunagi","yuusha"]}
 ```
 
 Ten days later, Saturday evening brought golden autumn twilight through the tall garden windows and a quiet surprise around the oak dining table.

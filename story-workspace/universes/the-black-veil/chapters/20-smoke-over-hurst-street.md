@@ -3,7 +3,7 @@
 ### June 15, 1934, Late Afternoon, The Velvet Pit Back Taproom, Hurst Street
 
 ```fablefold-scene
-{"mood": "interior", "label": "The Velvet Pit Scullery", "effect": "none"}
+{"mood":"interior","atmosphere":"overcast","tension":1,"label":"The Velvet Pit Scullery","effect":"none","locationId":"velvet-pit","activeCharacters":["yuusei","yuusha"]}
 ```
 
 Warm June mugginess pressed low into the damp cellar of *The Velvet Pit*, smelling of stale stout, sawdust, and juniper spirit before evening dance patrons arrived off Hurst Street. Behind the faded baize scullery curtain, **Yuusha Kurose** sat hunched on an empty ale crate with her scarred mahogany double bass, *Onikoro*, resting across one knee.
@@ -49,7 +49,7 @@ Without waiting for a joke back, Yuusei swung out through the scullery door and 
 ### June 15, 1934, Dusk, Hurst Street Entry
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Empty Glass on Hurst Street", "effect": "none"}
+{"mood":"melancholy","atmosphere":"overcast","tension":2,"label":"Empty Glass on Hurst Street","effect":"none","locationId":"velvet-pit","activeCharacters":["yuusha","yuumi"]}
 ```
 
 Alone beneath the sputtering cellar bulb, **Yuusha Kurose** didn't touch the gin bottle beside her boot.
@@ -105,7 +105,7 @@ Yuusha stepped calmly past Yuumi's frozen dove-grey sleeve without brushing her 
 ### June 15, 1934, Night, Digbeth Timber and Freight Shed
 
 ```fablefold-scene
-{"mood": "tension", "label": "Fire at the Timber Shed", "effect": "rumble"}
+{"mood":"dread","atmosphere":"embers","tension":3,"label":"Fire at the Timber Shed","effect":"rumble","locationId":"velvet-pit","activeCharacters":["yuusei","yuuna","yuusha"]}
 ```
 
 By half past nine, greasy orange glow pulsed fiercely beneath the dark viaduct arch behind Floodgate Street, pouring bitter black paraffin smoke straight into humid night air.

@@ -3,7 +3,7 @@
 ### July 22, 1922, Morning, Austin Works Gates, Longbridge
 
 ```fablefold-scene
-{"mood": "day", "label": "Austin Works Gates, Longbridge", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":1,"label":"Austin Works Gates, Longbridge","effect":"none","locationId":"longbridge-cofton","activeCharacters":["yuura"]}
 ```
 
 Bright July sun broke through thinning clouds over Bristol Road outside the Longbridge Austin works. Half a hundred clerks, foundry hands, and Saturday shoppers packed the iron railings, craning toward yesterday's gleaming black Austin Seven parked inside the press yard.
@@ -41,7 +41,7 @@ He touched his cap and vanished onto an inbound tram. Yuura scribbled *Hockley b
 ### July 22, 1922, Late Afternoon, Hockley Brook Back Lane
 
 ```fablefold-scene
-{"mood": "tension", "label": "Hockley Brook Smelting Alley", "effect": "none"}
+{"mood":"tension","atmosphere":"fog","tension":2,"label":"Hockley Brook Smelting Alley","effect":"none","locationId":"hockley-lanes","activeCharacters":["yuuna","yuura","yuuko","yuunagi"]}
 ```
 
 Warm summer haze trapped coal soot and sour acid tang inside the brick courts north of Warstone Lane. Most silversmiths had shut for Saturday afternoon, leaving the dead-end alley behind Hockley Hill quiet except for dripping drainpipes.
@@ -117,7 +117,7 @@ Yuunagi tucked the corked jars safely inside her linen basket and glanced back t
 ### July 22, 1922, Early Evening, The Birmingham Ledger, Cannon Street
 
 ```fablefold-scene
-{"mood": "interior", "label": "The Birmingham Ledger Newsroom", "effect": "none"}
+{"mood":"interior","atmosphere":"embers","tension":1,"label":"The Birmingham Ledger Newsroom","effect":"none","locationId":"cannon-street","activeCharacters":["yuura","arthur-pemberton"]}
 ```
 
 Inside the third-floor newsroom of *The Birmingham Ledger* off Cannon Street, heat rose off lead linotype pots smelling of oil, wet newsprint, and **Arthur Pemberton's** cheap Virginia cigarettes. Typesetters clattered across the back gallery rushing late sporting editions to press.

@@ -3,7 +3,7 @@
 ### Saturday Morning, May 2, 2026, Driveway and Second Floor
 
 ```fablefold-scene
-{"mood": "day", "label": "Golden Week Arrival", "effect": "none"}
+{"mood":"fun","atmosphere":"sunlight","tension":0,"label":"Golden Week Arrival","effect":"none","locationId":"mansion-ground","activeCharacters":["yuuri","yuusha","yuura","yuusei","yuuka","yuumi","yuuki","yuunagi","yuurei","yuume"]}
 ```
 
 Two weeks later, the quiet shell of the Nishi Ward house broke wide open under bright May sunshine.
@@ -61,7 +61,7 @@ Down the hall, Minase Yuume marched past carrying a roll of discount yellow tape
 ### Saturday Night, Living Room Floor
 
 ```fablefold-scene
-{"mood": "night", "label": "Twelve Futons in the Living Room", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Twelve Futons in the Living Room","effect":"glow","locationId":"mansion-ground","activeCharacters":["yuura","yuume","yuuri","yuuki","yuumi","yuusei","yuuko","yuuna","yuurei","yuusha","yuunagi","yuuka"]}
 ```
 
 By eight-thirty that night, the parents had driven home across Fukuoka after sharing warm takeout sushi and endless reminders to lock the terrace. Only the twelve cousins remained inside the Nishi Ward house, surrounded by towering flat-pack cardboard boxes and half-assembled wooden bed slats.
@@ -105,7 +105,7 @@ Yuusha plucked a quiet, lazy four-note rhythm on her unplugged bass *Onikoro* si
 ### After Midnight, Second-Floor Corridor
 
 ```fablefold-scene
-{"mood": "night", "label": "Twelve Closets Until Two", "effect": "none"}
+{"mood":"cozy","atmosphere":"none","tension":0,"label":"Twelve Closets Until Two","effect":"none","locationId":"second-floor","activeCharacters":["yuuri","yuuna"]}
 ```
 
 By twelve-thirty, breathing across the living room had slowed into a quiet, uneven chorus. Yuura kicked half her quilt onto Yuume's ankles; Yuuki slept curled motionless like a rolled carpet; Yuusei did not twitch once.

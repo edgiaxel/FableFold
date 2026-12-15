@@ -3,7 +3,7 @@
 ### September 27, 1938, Late Morning, Cannon Hill Park, Birmingham
 
 ```fablefold-scene
-{"mood": "storm", "label": "Slit Trenches in Cannon Hill Park", "effect": "none"}
+{"mood":"storm","atmosphere":"overcast","tension":2,"label":"Slit Trenches in Cannon Hill Park","effect":"none","locationId":"longbridge-cofton","activeCharacters":["yuume","yuuna"]}
 ```
 
 Gray September drizzle turned the green turf of **Cannon Hill Park** into slippery yellow mud. Along the flat lawn beside the bandstand, forty council laborers and factory volunteers in soaked shirtsleeves dug long, crooked **slit trenches** while boys filled coarse burlap sandbags beside the brick tea pavilion.
@@ -55,7 +55,7 @@ Yuume flipped her battered pocket notebook shut cleanly without wasting half an 
 ### September 27, 1938, Early Afternoon, Forensic Room, Steelhouse Lane
 
 ```fablefold-scene
-{"mood": "interior", "label": "Steelhouse Lane Forensic Bench", "effect": "none"}
+{"mood":"mystery","atmosphere":"vignette","tension":2,"label":"Steelhouse Lane Forensic Bench","effect":"none","locationId":"steelhouse-lane","activeCharacters":["ds-tomlin","yuume","yuuna","yuuri"]}
 ```
 
 Inside a narrow, gas-warmed side room off Steelhouse Lane's upper CID corridor, sandbags already leaned against the basement light-wells outside, casting cool greenish shadow over the oak property bench.
@@ -124,7 +124,7 @@ Tomlin met Yuuri's calm, resolute eyes for three silent seconds. Without a singl
 ### September 27, 1938, Evening, The Birmingham Ledger, Cannon Street
 
 ```fablefold-scene
-{"mood": "tension", "label": "The Birmingham Ledger Newsroom", "effect": "none"}
+{"mood":"tension","atmosphere":"fog","tension":3,"label":"The Birmingham Ledger Newsroom","effect":"none","locationId":"cannon-street","activeCharacters":["yuura","arthur-pemberton","yuuna","yuume"]}
 ```
 
 By eight o'clock, darkness fell early across Cannon Street beneath cold drizzle. Below the third-floor newsroom of ***The Birmingham Ledger***, a neighbor's shop wireless murmured Prime Minister Neville Chamberlain's solemn evening voice speaking of a quarrel in a far-away country between people of whom Britain knew nothing.

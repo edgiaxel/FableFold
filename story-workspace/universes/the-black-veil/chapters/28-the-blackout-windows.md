@@ -3,7 +3,7 @@
 ### September 3, 1939, 11:15 AM, Shiraishi Seed and Glasshouse, Harborne
 
 ```fablefold-scene
-{"mood": "day", "label": "Harborne Glasshouse on Sunday Morning", "effect": "none"}
+{"mood":"cozy","atmosphere":"sunlight","tension":1,"label":"Harborne Glasshouse on Sunday Morning","effect":"none","locationId":"harborne-glasshouse","activeCharacters":["miriam-goldfarb","yuurei","yuunagi"]}
 ```
 
 Warm September sunlight poured clean across the glass panes of **Shiraishi Seed & Glasshouse** in Harborne, catching green rosemary sprigs, ripe tomatoes, and stacked bolts of coarse black cotton resting beside cedar potting benches.
@@ -51,7 +51,7 @@ For one brief, warm second, **Yuunagi** reached out and touched Yuurei's plain w
 ### September 3, 1939, Early Afternoon, Winson Green and Edgbaston
 
 ```fablefold-scene
-{"mood": "day", "label": "Winson Green Visiting Room and Edgbaston Post", "effect": "none"}
+{"mood":"melancholy","atmosphere":"overcast","tension":1,"label":"Winson Green Visiting Room and Edgbaston Post","effect":"none","locationId":"winson-green","activeCharacters":["yuuko","yuunagi","yuumi","langley"]}
 ```
 
 By two o'clock, Sunday traffic crawled cautiously through Birmingham streets lined with fresh sandbags, whitewashed kerb corners, and wardens tacking blue covers onto corner streetlamps.
@@ -89,7 +89,7 @@ Yuunagi tucked one small sprig of fresh garden rosemary gently inside Langley's 
 ### September 3, 1939, Late Afternoon, Steelhouse Lane, Curzon Street, and Cannon Street
 
 ```fablefold-scene
-{"mood": "day", "label": "Steelhouse Lane, Curzon Street, and Cannon Street", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":1,"label":"Steelhouse Lane, Curzon Street, and Cannon Street","effect":"none","locationId":"cannon-street","activeCharacters":["yuume","yuuri","yuunagi","yuusei","yuura","arthur-pemberton"]}
 ```
 
 Down along **Steelhouse Lane**, sandbag walls reached shoulder height outside the stone station entrance. Stepping briskly down the granite stairs came **Sergeant Yuuri Fujimoto**, forty-five, neatly buttoned in her attested tunic with her steel magnifier clip gleaming beside one tiny white lapel pin, trailed closely by **Detective Constable Yuume Minase**, forty-three, lugging two regulation blackout lamp hoods under one arm.
@@ -125,7 +125,7 @@ Yuunagi laughed softly as Yuura grabbed two warm paper-wrapped scones, kissed Yu
 ### September 3, 1939, Dusk, Kanzaki Inquiry Agency, Corporation Street
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Dusk Blackout on Corporation Street", "effect": "glow"}
+{"mood":"cozy","atmosphere":"embers","tension":1,"label":"Dusk Blackout on Corporation Street","effect":"glow","locationId":"chambers-yard","activeCharacters":["yuuna","yuuka","yuunagi"]}
 ```
 
 By half past seven, early autumn dusk dropped clean and purple across **Corporation Street** as Britain entered its very first full wartime **blackout**.

@@ -3,7 +3,7 @@
 ### Six-Forty-Five AM, Spring Routines Reborn
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Apple Blossoms Over Damp Earth", "effect": "none"}
+{"mood":"dawn","atmosphere":"petals","tension":0,"label":"Apple Blossoms Over Damp Earth","effect":"bloom","locationId":"hollow-creek","activeCharacters":["yuusei","yuuki","mara-pritchard","toby-vance","yuunagi","kenny-briggs","yuuna"]}
 ```
 
 Bright cool May sunlight spilled across the Arklay foothills at six-forty-five in the morning, catching clusters of pale pink apple blossoms along Hollow Creek's three-acre orchard ridge. Overnight spring dew clung damp and dark to newly turned garden earth where mist lifted quietly off green hillside pines.
@@ -75,7 +75,7 @@ Kenny threw his young shoulders steadily into three smooth strokes. Cold clear m
 ### Eight O'Clock AM, Parlor Clinic and Radio Bench
 
 ```fablefold-scene
-{"mood": "day", "label": "Five Towns on the Morning Air", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Five Towns on the Morning Air","effect":"none","locationId":"regional-relay","activeCharacters":["elena-morales","yuuri","yuuko","arthur-pendelton","yuuki","langley"]}
 ```
 
 Inside the wide south-facing farmhouse parlor, golden eight o'clock morning light poured cheerfully across white cotton curtains and clean scrubbed oak planks.
@@ -152,7 +152,7 @@ Even under bright May apple blossoms, nobody in Hollow Creek forgot what waited 
 ### Nine-Fifteen AM, The Orchard Breakfast Table
 
 ```fablefold-scene
-{"mood": "interior", "label": "Warm Cornbread and Chipped Stoneware", "effect": "glow"}
+{"mood":"joyful","atmosphere":"sunlight","tension":0,"label":"Warm Cornbread and Chipped Stoneware","effect":"glow","locationId":"hollow-creek","activeCharacters":["yuura","ruth-hayes","yuume","yuumi","yuurei","ray-callahan","jack-miller","victor-alvarez","yuuka","toby-vance","yuuki"]}
 ```
 
 By nine-fifteen, tall wooden windows stood swung wide open along Hollow Creek's sunlit kitchen and dining porch, letting sweet apple-blossom wind drift straight across the scarred oak breakfast table.
@@ -218,7 +218,7 @@ A warm, deep, steady hum rolled low across the sunlit kitchen planks, lingering 
 ### Late Morning, Looking Over the Green Hills
 
 ```fablefold-scene
-{"mood": "day", "label": "Another Morning Across Arklay Ridge", "effect": "none"}
+{"mood":"triumph","atmosphere":"petals","tension":0,"label":"Another Morning Across Arklay Ridge","effect":"none","locationId":"hollow-creek","activeCharacters":["yuuna","yuunagi","yuume","yuura","yuurei","yuuka","yuusei"]}
 ```
 
 Before noon chores scattered everyone back across garden rows, well repairs, and afternoon radio watches, the eleven surviving sisters stepped quietly together out the open kitchen doorway onto the green sunlit crest of the orchard slope.

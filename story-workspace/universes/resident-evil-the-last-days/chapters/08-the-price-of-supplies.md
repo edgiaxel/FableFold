@@ -3,7 +3,7 @@
 ### Seven-Thirty AM Monday, St. Jude Courtyard and Basement Steps
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Clear Sky Over Empty Streets", "effect": "none"}
+{"mood":"dawn","atmosphere":"sunlight","tension":1,"label":"Clear Sky Over Empty Streets","effect":"none","locationId":"st-jude-annex","activeCharacters":["elena-morales","yuuri","yuuka","yuuna","yuusei","yuura","yuume","ray-callahan","yuurei","thomas-reed","yuusha"]}
 ```
 
 Pale gold Monday sunlight dropped between the brick walls of St. Jude Parish Annex, warming the dark hood of the parked Ford Econoline while thin frost steamed off the church roof gutters.
@@ -75,7 +75,7 @@ Yuusei steered the dark-blue Econoline slowly onto empty Mission Avenue while Yu
 ### Nine-Forty-Five AM Monday, South Industrial Zone
 
 ```fablefold-scene
-{"mood": "day", "label": "Rust and Freight Sidings", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":2,"label":"Rust and Freight Sidings","effect":"none","locationId":"kessler-depot","activeCharacters":["yuusei","yuuka","yuura","ray-callahan","yuuna","yuume","dale-pritchard","mara-pritchard"]}
 ```
 
 Driving south past the Mission viaduct felt like rolling through a town painted onto cardboard and abandoned under bright autumn light.
@@ -149,7 +149,7 @@ Mara Pritchard pressed her lips flat and stepped smoothly back beside the steel 
 ### Eleven-Thirty AM Monday, The Loading Dock
 
 ```fablefold-scene
-{"mood": "tension", "label": "Counting Pills Against Iron", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Counting Pills Against Iron","effect":"none","locationId":"kessler-depot","activeCharacters":["yuume","dale-pritchard","yuuka","mara-pritchard","yuuna","ray-callahan"]}
 ```
 
 Cold wind rattled dry weeds along the freight ties while Yuume planted both steel-toe boots flat against the concrete step, staring straight up at Dale Pritchard's shotgun.
@@ -213,7 +213,7 @@ Two pale figures in torn work coats staggered out from behind the pharmacy dumps
 ### One-Forty-Five PM Monday, Gunfire at Mercy Corner
 
 ```fablefold-scene
-{"mood": "tension", "label": "One Shot Calls the Alley", "effect": "rumble"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"One Shot Calls the Alley","effect":"rumble","locationId":"kessler-depot","activeCharacters":["dale-pritchard","ray-callahan","yuusei","mara-pritchard","yuura","yuuna","yuuka"]}
 ```
 
 **Dale:** "Hold your fire on that corner wall, Carter! Let them drift right past the rail weeds!"
@@ -313,7 +313,7 @@ Yuuna hauled Ray halfway through the passenger door by his collar while Yuume sl
 ### Five-Thirty PM Monday, St. Jude Basement and Kitchen
 
 ```fablefold-scene
-{"mood": "sunset", "label": "The Cost in Daylight", "effect": "none"}
+{"mood":"sad","atmosphere":"overcast","tension":2,"label":"The Cost in Daylight","effect":"none","locationId":"st-jude-annex","activeCharacters":["yuuka","elena-morales","marcus-vance","toby-vance","yuumi","yuume","yuunagi","yuusei","yuuki","yuusha","yuura","ray-callahan","yuurei"]}
 ```
 
 Low amber sunset light slanted steeply down through St. Jude's high courtyard windows when the Econoline rolled back inside the chained brick yard.

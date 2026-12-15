@@ -3,7 +3,7 @@
 ### November 4, 1933, Evening, Small Heath Patrol Beat
 
 ```fablefold-scene
-{"mood": "storm", "label": "Small Heath Evening Patrol", "effect": "none"}
+{"mood":"storm","atmosphere":"rain","tension":2,"label":"Small Heath Evening Patrol","effect":"none","locationId":"lawley-street","activeCharacters":["yuume","yuuri","ds-tomlin"]}
 ```
 
 Cold November rain hissed across Small Heath tramlines, turning damp coal dust along Coventry Road into slick grease beneath police boots. Three weeks had passed since Birmingham Watch Committee granted women officers full attestation and arrest powers, yet **Constable Yuume Minase** still walked every wet paving stone as though the King himself watched her stride.
@@ -43,7 +43,7 @@ Yuuri didn't pause to look back for Tomlin. She caught her skirt clear of puddle
 ### November 4, 1933, Night, Talbot Entry, Small Heath
 
 ```fablefold-scene
-{"mood": "tension", "label": "Ambush in Talbot Entry", "effect": "rumble"}
+{"mood":"tension","atmosphere":"rain","tension":3,"label":"Ambush in Talbot Entry","effect":"rumble","locationId":"lawley-street","activeCharacters":["yuume","yuuri","yuuna","ds-tomlin"]}
 ```
 
 Narrow brick walls squeezed **Talbot Entry** barely six feet wide behind a row of dark lodging-house wash-houses. One gas lamp at the far gate threw trembling yellow puddles across wet coal bins.
@@ -115,7 +115,7 @@ For three silent beats, Yuuri crouched in Small Heath slush, watching rain wash 
 ### November 4, 1933, Late Night, Kanzaki Inquiry Agency, Corporation Street
 
 ```fablefold-scene
-{"mood": "interior", "label": "Chambers Yard After Midnight", "effect": "none"}
+{"mood":"interior","atmosphere":"vignette","tension":2,"label":"Chambers Yard After Midnight","effect":"none","locationId":"chambers-yard","activeCharacters":["yuuna","yuuka","yuume","yuuri"]}
 ```
 
 By half past eleven, two gas jets hissed inside **Kanzaki Inquiry Agency** on Chambers Yard's third floor, warming the cramped office after four hours of November chill.

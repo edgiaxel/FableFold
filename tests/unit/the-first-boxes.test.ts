@@ -115,5 +115,31 @@ describe("The First Boxes (Sacred Timeline Story 002)", () => {
     expect(ch12?.stats.unlockedLocations).toBe(companionData.map?.locations.length);
     expect(ch12?.stats.unlockedCharacters).toBe(companionData.characters?.length);
     expect(ch12?.stats.unlockedCodex).toBe(companionData.codex?.length);
+    expect(ch12?.stats.unlockedTimeline).toBe(companionData.timeline?.length);
+    expect(ch12?.guideConfig.tabs.map).toBe("Move-In Map");
+    expect(ch12?.map?.mode).toBe("location");
+
+    const chaptersDir = path.join(STORY_DIR, "chapters");
+    const files = fs.readdirSync(chaptersDir).filter((f) => f.endsWith(".md")).sort();
+    files.forEach((file, idx) => {
+      const chNum = idx + 1;
+      const filtered = filterCompanionForChapter(companionData, chNum)!;
+      const unlockedLocIds = new Set(
+        (filtered.map?.locations ?? []).filter((l) => !l.locked).map((l) => l.id),
+      );
+      const unlockedCharIds = new Set(filtered.characters.map((c) => c.id));
+      const body = fs.readFileSync(path.join(chaptersDir, file), "utf8").replace(/^# .*\n+/, "");
+      const blocks = parseChapterMarkdown(body);
+      const scenes = blocks.filter((b) => b.type === "scene");
+      expect(scenes.length).toBeGreaterThanOrEqual(2);
+      for (const scene of scenes) {
+        if (scene.type !== "scene") continue;
+        expect(scene.locationId).toBeTruthy();
+        expect(unlockedLocIds.has(scene.locationId!)).toBe(true);
+        for (const cid of scene.activeCharacters ?? []) {
+          expect(unlockedCharIds.has(cid)).toBe(true);
+        }
+      }
+    });
   });
 });

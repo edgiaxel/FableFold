@@ -3,7 +3,7 @@
 ### Morning After, Tuesday October 27
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Rain Over Cold Ash", "effect": "none"}
+{"mood":"sad","atmosphere":"rain","tension":1,"label":"Rain Over Cold Ash","effect":"none","locationId":"hollow-creek","activeCharacters":["yuuri","elena-morales","yuuna","yuume","yuunagi"]}
 ```
 
 Gray morning rain finally slowed to a thin drizzle over Hollow Creek Farmstead, drumming softly against the charred cedar ribs of the fallen timber barn.
@@ -103,7 +103,7 @@ A bar of brown lye soap sat foaming weakly inside a tin pan of cold rainwater. Y
 ### Wednesday Morning, Burial on the Ridge
 
 ```fablefold-scene
-{"mood": "day", "label": "Orchard Ridge in Gray Light", "effect": "none"}
+{"mood":"melancholy","atmosphere":"overcast","tension":1,"label":"Orchard Ridge in Gray Light","effect":"none","locationId":"hollow-creek","activeCharacters":["ray-callahan","victor-alvarez","samir-patel","yuuna","elena-morales","yuuka","yuume","yuuki","yuura","toby-vance","yuuri","yuunagi"]}
 ```
 
 Pale October sunlight broke weakly through low silver clouds Wednesday morning, catching frosted brown leaves along the high western orchard fence where two wooden markers already stood above dark earth.
@@ -175,7 +175,7 @@ Alvarez laid the last square of green orchard sod cleanly across the top seam, r
 ### Thursday and Friday, Rebuilding Broken Things
 
 ```fablefold-scene
-{"mood": "interior", "label": "Soldering Iron and Oak Hinges", "effect": "glow"}
+{"mood":"cozy","atmosphere":"embers","tension":0,"label":"Soldering Iron and Oak Hinges","effect":"glow","locationId":"hollow-creek","activeCharacters":["ray-callahan","victor-alvarez","kenny-briggs","yuuko","yuuki","yuume","yuuna","langley","yuuka"]}
 ```
 
 By Thursday noon, Hollow Creek sounded less like a morgue and more like a noisy carpenter shop running against November cold.
@@ -249,7 +249,7 @@ Across the spider-cracked four-inch passive-matrix screen, two slanted amber pix
 ### Saturday Afternoon, Mutiny and Truce
 
 ```fablefold-scene
-{"mood": "day", "label": "Down the Creek Road at Noon", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":1,"label":"Down the Creek Road at Noon","effect":"none","locationId":"hollow-creek","activeCharacters":["ray-callahan","yuuka","yuumi","victor-alvarez","yuurei","arthur-pendelton","ruth-hayes","elena-morales","jack-miller"]}
 ```
 
 Frost hung crisp across bare apple branches Saturday morning as Victor Alvarez drove his dusty Fairview pickup quietly back down County Road Four alone to settle things at the mill, carrying no threats and zero spare rifles.

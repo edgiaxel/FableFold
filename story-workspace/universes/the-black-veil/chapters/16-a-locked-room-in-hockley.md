@@ -3,7 +3,7 @@
 ### October 14, 1932, Morning, Maison Tachibana, New Street
 
 ```fablefold-scene
-{"mood": "interior", "label": "Maison Tachibana Back Parlor", "effect": "none"}
+{"mood":"interior","atmosphere":"overcast","tension":1,"label":"Maison Tachibana Back Parlor","effect":"none","locationId":"edgbaston-villas","activeCharacters":["yuuko","yuumi"]}
 ```
 
 October drizzle glazed New Street's brass plates, yet inside *Maison Tachibana* nothing hinted at the Depression shutters choking Hockley half a mile north. Velvet-lined cabinets gleamed cleanly beneath shaded bulbs, holding Georgian silver teapots and French candlesticks.
@@ -47,7 +47,7 @@ Yuuko swung out through the rear alley door into cold rain without waiting for Y
 ### October 14, 1932, Early Afternoon, Goldfarb Engraving and Plating Shop, Hockley
 
 ```fablefold-scene
-{"mood": "tension", "label": "Goldfarb Electroplating Workroom", "effect": "none"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Goldfarb Electroplating Workroom","effect":"shiver","locationId":"hockley-lanes","activeCharacters":["miriam-goldfarb","yuuko","yuuri"]}
 ```
 
 North past St Paul's Square, Hockley's brick lanes looked hollowed out by three winters of foreclosures. Every third silversmith window carried faded auction bills behind dirty glass.
@@ -162,7 +162,7 @@ The sergeant stared blankly from the snapped oak bolt up to the frosted overhead
 ### October 14, 1932, Late Afternoon, Hockley Stairwell Landing
 
 ```fablefold-scene
-{"mood": "night", "label": "Above the Frosted Skylight", "effect": "none"}
+{"mood":"night","atmosphere":"rain","tension":2,"label":"Above the Frosted Skylight","effect":"none","locationId":"hockley-lanes","activeCharacters":["yuuko","yuuri","yuuki"]}
 ```
 
 Heavy boots clattered swiftly into Hockley drizzle, leaving the silversmith shop hushed under rain.

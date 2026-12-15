@@ -3,7 +3,7 @@
 ### May 5, 1926, Morning, New Street Approaches and Hockley
 
 ```fablefold-scene
-{"mood": "day", "label": "Empty Rails at New Street", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":1,"label":"Empty Rails at New Street","effect":"none","locationId":"hockley-lanes","activeCharacters":["yuumi","yuuko"]}
 ```
 
 By eight o'clock on the second morning of the General Strike, central Birmingham looked stopped mid-breath. Along **New Street**, iron tram rails ran dull and rust-flecked past shuttered shopfronts without a single blue-and-cream coach clanging uphill from Digbeth.
@@ -70,7 +70,7 @@ Yuumi slipped back out into the quiet alley. Alone again, Yuuko pushed her imagi
 ### May 5, 1926, Late Afternoon, Curzon Street Goods Yard Approach
 
 ```fablefold-scene
-{"mood": "day", "label": "Curzon Street Weighbridge Approach", "effect": "none"}
+{"mood":"tension","atmosphere":"overcast","tension":2,"label":"Curzon Street Weighbridge Approach","effect":"none","locationId":"curzon-street","activeCharacters":["yuusei","hector-finch","yuuko"]}
 ```
 
 By half past four, low gray clouds pressed damp over Digbeth. Tall brick walls around **Curzon Street Goods Yard** trapped heavy quiet where shunting engines usually slammed coal wagons past every gate.
@@ -130,7 +130,7 @@ Walking swiftly up the damp slope toward Lawley Street, Yuuko pressed two finger
 ### May 5, 1926, Night, Back Lane Behind Aston High Street
 
 ```fablefold-scene
-{"mood": "night", "label": "Aston Wash-House Alley", "effect": "tension"}
+{"mood":"night","atmosphere":"flicker","tension":2,"label":"Aston Wash-House Alley","effect":"shiver","locationId":"curzon-street","activeCharacters":["yuura","yuuna"]}
 ```
 
 By nine o'clock, light drizzle drifted over Aston's silent tram wires, forcing Yuuko to walk the long miles home toward Warstone Lane on aching heels.

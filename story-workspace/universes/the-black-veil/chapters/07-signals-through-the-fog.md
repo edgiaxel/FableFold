@@ -3,7 +3,7 @@
 ### November 15, 1922, Late Afternoon, Corporation Street
 
 ```fablefold-scene
-{"mood": "sunset", "label": "BBC 5IT First Broadcast, Corporation Street", "effect": "none"}
+{"mood":"sunset","atmosphere":"sparkles","tension":1,"label":"BBC 5IT First Broadcast, Corporation Street","effect":"none","locationId":"chambers-yard","activeCharacters":["yuuki"]}
 ```
 
 Thick November fog pressed yellow and bitter against Corporation Street, muffling iron tram bells until red coaches appeared out of the gloom ten yards before a pedestrian's boots. Along the damp pavement outside a bright electrical dealer's window, nearly fifty clerks, errand boys, and shopkeepers huddled collar-up around a tall black wireless horn wired above the glass door.
@@ -29,7 +29,7 @@ Yuuki slipped quietly away from the cheering shopfront and melted down into the 
 ### November 15, 1922, Dusk, Digbeth Canal Wharf and Snow Hill
 
 ```fablefold-scene
-{"mood": "tension", "label": "Hal Bramwell's Wharf Raid", "effect": "none"}
+{"mood":"tension","atmosphere":"waterline","tension":2,"label":"Hal Bramwell's Wharf Raid","effect":"none","locationId":"velvet-pit","activeCharacters":["hal-bramwell","yuuka","clara-redfern","yuumi","yuuki"]}
 ```
 
 Down along Digbeth's lower canal cut, oil lanterns flickered dimly through fog thicker than woolen felt. Two dark police vans stood backed quietly beside **Hal Bramwell's** scrap wharf gates, engines ticking low while plainclothes CID detectives marched through open loading doors ahead of six uniformed constables.
@@ -97,7 +97,7 @@ Slowly, Yuuki pulled the folded foolscap shipping slip halfway out of her cuff, 
 ### November 15, 1922, Evening, Temple Row and Snow Hill Railway Arch
 
 ```fablefold-scene
-{"mood": "night", "label": "Temple Row and Snow Hill Arch", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":2,"label":"Temple Row and Snow Hill Arch","effect":"none","locationId":"farmers-bridge","activeCharacters":["langley","yuuki"]}
 ```
 
 Three blocks east along Temple Row, tall brick legal offices stood shuttered behind iron grilles for the night. Only one upper window above *Midlands Commercial Statistical Liaison* showed a faint shaded crack of gaslight behind heavy gray wool curtains.

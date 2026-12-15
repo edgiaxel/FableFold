@@ -3,7 +3,7 @@
 ### April 22, 1921, Morning, Shiraishi Seed and Glasshouse, Harborne
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Shiraishi Seed and Glasshouse", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sunlight","tension":0,"label":"Shiraishi Seed and Glasshouse","effect":"glow","locationId":"harborne-glasshouse","activeCharacters":["yuumi","yuunagi"]}
 ```
 
 Pale April sun slanted across whitewashed glass panes, warming cedar benches packed with clay pots, damp leaf mold, and pale green shoots. Inside the Harborne glasshouse, crushed mint leaves and forced spring bulbs filled the damp air.
@@ -57,7 +57,7 @@ Yuunagi said nothing sharp. She wrapped wet moss and newspaper gently around the
 ### April 22, 1921, Midday, Maison Tachibana, New Street
 
 ```fablefold-scene
-{"mood": "interior", "label": "Maison Tachibana, New Street", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":1,"label":"Maison Tachibana, New Street","effect":"none","locationId":"edgbaston-villas","activeCharacters":["yuumi"]}
 ```
 
 Behind the heavy velvet curtains of *Maison Tachibana* off New Street, gas sconces burned even at noon across polished mahogany cases holding Georgian silver teapots, bone china, and French mantel clocks. Few genuine buyers walked past the gilded window this spring, yet the brass bell rarely stayed silent for long.
@@ -77,7 +77,7 @@ She blotted crisp vellum notes, sealed three five-pound banknotes inside a cream
 ### April 22, 1921, Afternoon, Hockley Workshop Lanes
 
 ```fablefold-scene
-{"mood": "interior", "label": "Tachibana Precision Repairs, Hockley", "effect": "none"}
+{"mood":"interior","atmosphere":"flicker","tension":1,"label":"Tachibana Precision Repairs, Hockley","effect":"none","locationId":"hockley-lanes","activeCharacters":["yuumi","yuuko"]}
 ```
 
 Three narrow brick courts north of Warstone Lane, *Tachibana Precision Repairs* sat behind peeling paint and a barred window full of broken brass clocks. Inside, the back workroom reeked of machine oil, sour acid, and hot filed steel.
@@ -123,7 +123,7 @@ Yuuko weighed the cream envelope once between ink-dark fingers and tucked it smo
 ### April 22, 1921, Evening, Hagley Road Fringe, Edgbaston
 
 ```fablefold-scene
-{"mood": "night", "label": "Hargrave Residence, Edgbaston", "effect": "tension"}
+{"mood":"night","atmosphere":"vignette","tension":2,"label":"Hargrave Residence, Edgbaston","effect":"shiver","locationId":"edgbaston-villas","activeCharacters":["edmund-hargrave","yuumi","aldous-merrick"]}
 ```
 
 Tall laurel hedges and private carriage lamps sheltered **Edmund Hargrave's** brick villa along Edgbaston's quiet western fringe. Inside the paneled dining room, silver candlesticks shone across dark mahogany centered by Yuunagi's white narcissus in cut crystal.

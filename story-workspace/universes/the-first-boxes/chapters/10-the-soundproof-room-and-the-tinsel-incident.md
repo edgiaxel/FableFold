@@ -3,7 +3,7 @@
 ### Saturday Afternoon, November 7, 2026, Third-Floor Music Room
 
 ```fablefold-scene
-{"mood": "interior", "label": "Acoustic Foam and Fifty Thousand Yen", "effect": "none"}
+{"mood":"fun","atmosphere":"sparkles","tension":0,"label":"Acoustic Foam and Fifty Thousand Yen","effect":"none","locationId":"third-floor-music","activeCharacters":["yuusha","yuuko","yuuna","yuuka","yuurei","yuume"]}
 ```
 
 November cooled the Fukuoka air to crisp fifteen-degree afternoons, turning the rooftop terrace windy and making the ground floor smell constantly of simmering broth and roasted tea leaves.
@@ -57,7 +57,7 @@ In the quiet pause after the door clicked shut, Yuurei dipped her pen neatly to 
 ### Saturday Afternoon, November 14, 2026, Basement Storage and Living Room
 
 ```fablefold-scene
-{"mood": "day", "label": "The November Tinsel Complaint", "effect": "none"}
+{"mood":"fun","atmosphere":"confetti","tension":0,"label":"The November Tinsel Complaint","effect":"none","locationId":"basement-bay","activeCharacters":["yuumi","yuuko","yuuri","yuume","yuura","langley","yuusha","yuurei"]}
 ```
 
 One week later, a gray November Saturday brought three bulky attic cartons sent over by the Mizuno grandparents and parents, stuffed with old holiday wreaths, tangled fairy lights from childhood *Shōgatsu* parties, glass ornaments wrapped in yellowed newspaper, and spools of shiny silver garland ribbon.

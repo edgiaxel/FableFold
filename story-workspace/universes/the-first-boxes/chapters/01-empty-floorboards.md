@@ -3,7 +3,7 @@
 ### Saturday Morning, April 18, 2026, Front Driveway and Foyer
 
 ```fablefold-scene
-{"mood": "day", "label": "Keys to an Empty House", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Keys to an Empty House","effect":"bloom","locationId":"mansion-ground","activeCharacters":["shigeru","yuuka","yuuna","yuuko","yuumi"]}
 ```
 
 Saturday morning in Nishi Ward smelled like damp coastal pine and fresh paint. Sunlight poured down across the pale stone driveway, catching the windshield of the Toyota Innova Zenix while four pairs of shoes crunched along the clean gravel border.
@@ -57,7 +57,7 @@ Yuuka slipped off her sneakers onto the clean stone entry step and smiled quietl
 ### Late Morning, Second Floor and Basement
 
 ```fablefold-scene
-{"mood": "interior", "label": "Measuring Twelve Blank Rooms", "effect": "none"}
+{"mood":"interior","atmosphere":"sunlight","tension":0,"label":"Measuring Twelve Blank Rooms","effect":"none","locationId":"second-floor","activeCharacters":["yuumi","yuuko","yuuna","yuuka"]}
 ```
 
 Upstairs, the second-floor hallway stretched past twelve closed doors, each smelling faintly of fresh varnish and cool spring breeze. Every window stood bare, framing glimpses of Nishi Ward tiled roofs and distant green hills toward Itoshima.
@@ -141,7 +141,7 @@ Yuuka clicked her ballpoint pen and flipped open the fresh first page of her bin
 ### Evening and Night, Bare Living Room
 
 ```fablefold-scene
-{"mood": "night", "label": "First Night Under the Roof", "effect": "none"}
+{"mood":"cozy","atmosphere":"embers","tension":0,"label":"First Night Under the Roof","effect":"none","locationId":"mansion-ground","activeCharacters":["yuuna","yuuko"]}
 ```
 
 By six in the evening, the western sky toward Itoshima turned soft orange through the tall glass panes. Yuumi drove back toward the Tachibana house in the Innova Zenix with Yuuka riding shotgun, both carrying empty bento trays and lists of curtain measurements for Monday morning.

@@ -3,7 +3,7 @@
 ### May 19, 1921, Morning, Newhall Street, Birmingham
 
 ```fablefold-scene
-{"mood": "interior", "label": "Midlands Commercial Statistical Liaison, Newhall Street", "effect": "none"}
+{"mood":"interior","atmosphere":"fog","tension":1,"label":"Midlands Commercial Statistical Liaison, Newhall Street","effect":"none","locationId":"newhall-office","activeCharacters":["langley"]}
 ```
 
 Gray May daylight filtered dimly through net curtains in a second-floor brick office on Newhall Street. Outside the door, a polished brass plate read *Midlands Commercial Statistical Liaison*, a dry Board of Trade cover designed to bore postmen and council clerks alike.
@@ -44,7 +44,7 @@ She slipped the decoded sheet into her dispatch case pocket, double-locked the b
 ### May 19, 1921, Midday, Newton Street Central Police Station
 
 ```fablefold-scene
-{"mood": "day", "label": "Newton Street Central Station", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":2,"label":"Newton Street Central Station","effect":"none","locationId":"steelhouse-lane","activeCharacters":["yuurei","langley","rupert-harrow"]}
 ```
 
 Newton Street Central Station stood soot-darkened behind Corporation Street, smelling perpetually of damp wool tunics, carbolic wash, and pipe smoke. Uniformed constables tramped up worn granite stairs while a desk sergeant called charge-sheet numbers down the hall.
@@ -100,7 +100,7 @@ Langley's jaw locked tight for half a breath. Being waved away like an ornamenta
 ### May 19, 1921, Early Afternoon, Steelhouse Lane Lock-up Corridor
 
 ```fablefold-scene
-{"mood": "interior", "label": "Steelhouse Lane Lock-up", "effect": "tension"}
+{"mood":"mystery","atmosphere":"vignette","tension":2,"label":"Steelhouse Lane Lock-up","effect":"shiver","locationId":"steelhouse-lane","activeCharacters":["yuume","yuurei","langley","yuuri"]}
 ```
 
 Narrow brick stairs dropped straight from Newton Street's offices down into the cold damp belly of the 1891 Steelhouse Lane Lock-up. Iron bars sealed the whitewashed cell corridor where remand prisoners waited before walking the underground tunnel to Victoria Law Courts.

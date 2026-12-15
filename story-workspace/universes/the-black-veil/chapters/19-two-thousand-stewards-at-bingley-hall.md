@@ -3,7 +3,7 @@
 ### January 21, 1934, Afternoon, Broad Street Outside Bingley Hall
 
 ```fablefold-scene
-{"mood": "storm", "label": "Broad Street and Bingley Hall", "effect": "none"}
+{"mood":"storm","atmosphere":"rain","tension":2,"label":"Broad Street and Bingley Hall","effect":"none","locationId":"bingley-hall","activeCharacters":["yuura","arthur-bellamy","yuunagi"]}
 ```
 
 Freezing Sunday rain whipped along Broad Street, turning black tram rails into slick ribbons outside the huge dark frontage of **Bingley Hall**. Mounted city policemen shifted nervously in creaking saddles, keeping two lines of angry spectators separated from double columns of uniformed **Blackshirt stewards** pouring off hired coaches along King Alfred's Place.
@@ -47,7 +47,7 @@ Before Yuunagi could catch her damp sleeve, brisk Yuura ducked under the chapel 
 ### January 21, 1934, Late Afternoon, Bingley Hall Service Yard and Coal Chutes
 
 ```fablefold-scene
-{"mood": "tension", "label": "Service Yard Behind King Alfred's Place", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Service Yard Behind King Alfred's Place","effect":"none","locationId":"bingley-hall","activeCharacters":["edmund-hargrave"]}
 ```
 
 Behind the main exhibition hall, noise from two thousand shouting stewards inside muffled into a dull roar beneath echoing zinc roofs. A narrow service alley squeezed past iron **coal chutes** and stacked timber exhibition crates toward the canal basin edge.
@@ -140,7 +140,7 @@ Footsteps pounded fast across wet coal cinders, cutting off the narrow passage b
 ### January 21, 1934, Dusk, Behind the Coal Chutes
 
 ```fablefold-scene
-{"mood": "tension", "label": "Cornered at the Coal Chutes", "effect": "rumble"}
+{"mood":"tension","atmosphere":"rain","tension":3,"label":"Cornered at the Coal Chutes","effect":"rumble","locationId":"bingley-hall","activeCharacters":["yuura","langley","yuunagi"]}
 ```
 
 Yuura sprinted ten yards left along the soot-black brick wall looking for an iron yard gate, only to hit a blind brick recess blocked by sloping iron **coal chutes** and locked basement grilles.

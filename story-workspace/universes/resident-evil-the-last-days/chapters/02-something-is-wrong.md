@@ -3,7 +3,7 @@
 ### Early Morning, Driveway and North Market
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Wednesday Morning Under Heavy Clouds", "effect": "none"}
+{"mood":"dawn","atmosphere":"overcast","tension":1,"label":"Wednesday Morning Under Heavy Clouds","effect":"none","locationId":"downtown-market","activeCharacters":["yuuna","yuusei","yuume"]}
 ```
 
 Gray mist hugged the shingle roofs of Cedar Hill when the garage bulb clicked off at six-thirty.
@@ -65,7 +65,7 @@ Yuusei rolled her window back up, shifted into first gear, and swung the whining
 ### Late Morning, Chen's Neighborhood Pharmacy
 
 ```fablefold-scene
-{"mood": "tension", "label": "Shutters Down on Jefferson Avenue", "effect": "none"}
+{"mood":"tension","atmosphere":"overcast","tension":2,"label":"Shutters Down on Jefferson Avenue","effect":"none","locationId":"downtown-market","activeCharacters":["yuuri","yuusei"]}
 ```
 
 Inside Chen's Neighborhood Pharmacy five blocks south of the hospital, fluorescent tubes hummed over empty shelves.
@@ -135,7 +135,7 @@ As the Civic backed into the side lane and climbed away from downtown, three sep
 ### Early Afternoon, Cedar Ridge Kitchen
 
 ```fablefold-scene
-{"mood": "interior", "label": "The Smell From the Cold Tap", "effect": "none"}
+{"mood":"eerie","atmosphere":"waterline","tension":2,"label":"The Smell From the Cold Tap","effect":"none","locationId":"cedar-ridge","activeCharacters":["yuura","yuunagi","yuusei","yuuri","yuuko"]}
 ```
 
 Rain began pattering against the conservatory roof around one o'clock, turning the brick path outside 418 Cedar Ridge slick and dark.
@@ -223,7 +223,7 @@ Outside the conservatory glass, steady gray rain slid faster down the panes, blu
 ### Late Afternoon, Living Room Scanner Desk
 
 ```fablefold-scene
-{"mood": "tension", "label": "Static Along Victory River", "effect": "none"}
+{"mood":"tension","atmosphere":"flicker","tension":2,"label":"Static Along Victory River","effect":"none","locationId":"victory-river","activeCharacters":["yuumi","yuuki","yuuko","langley","yuuka","yuuna","yuurei"]}
 ```
 
 By four-thirty, the living room felt chilly and dim, forcing Yuuko to click on the corner lamp early beside the Sony television.
@@ -320,7 +320,7 @@ Yuurei stood quietly one step above Yuuna, gripping the dark oak railing lightly
 ### Dusk, Front Porch and Cedar Ridge Lane
 
 ```fablefold-scene
-{"mood": "night", "label": "Blackout Tremors on Cedar Hill", "effect": "rumble"}
+{"mood":"dread","atmosphere":"flicker","tension":3,"label":"Blackout Tremors on Cedar Hill","effect":"rumble","locationId":"cedar-ridge","activeCharacters":["yuume","yuuka","yuuna","yuusha","yuunagi","yuuki","langley","yuurei","yuura"]}
 ```
 
 By seven-forty-five, darkness lay heavy across Cedar Hill, turning the rainy street into shiny black glass under the streetlamps.

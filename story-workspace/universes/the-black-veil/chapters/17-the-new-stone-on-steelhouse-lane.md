@@ -3,7 +3,7 @@
 ### June 14, 1933, Morning, Steelhouse Lane Central Police Station
 
 ```fablefold-scene
-{"mood": "day", "label": "Steelhouse Lane Central Police Station", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":1,"label":"Steelhouse Lane Central Police Station","effect":"none","locationId":"steelhouse-lane","activeCharacters":["rupert-harrow","yuurei"]}
 ```
 
 Pale June sun gleamed off the new cream Portland stone of **Steelhouse Lane Central Police Station**, washing away forty years of soot from old Newton Street next door. Inside the lofty foyer, floorboards smelled of beeswax, oak varnish, and brass polish.
@@ -47,7 +47,7 @@ Men like Rupert Harrow always shouted loudest right before they needed a quiet c
 ### June 14, 1933, Midday, Detective Records Office, Steelhouse Lane
 
 ```fablefold-scene
-{"mood": "interior", "label": "Maidenhair Ferns for Opening Day", "effect": "none"}
+{"mood":"interior","atmosphere":"sunlight","tension":1,"label":"Maidenhair Ferns for Opening Day","effect":"none","locationId":"steelhouse-lane","activeCharacters":["yuunagi","yuurei"]}
 ```
 
 Before one o'clock, light footsteps crossed the outer landing carrying the cool scent of damp moss and crushed mint.
@@ -111,7 +111,7 @@ Yuunagi lingered three silent seconds searching her sister's smooth face, sighed
 ### June 14, 1933, Late Afternoon, Victoria Law Courts Underground Tunnel
 
 ```fablefold-scene
-{"mood": "tension", "label": "Victoria Law Courts Underground Tunnel", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Victoria Law Courts Underground Tunnel","effect":"none","locationId":"victoria-courts","activeCharacters":["yuuri","yuurei"]}
 ```
 
 By half past four, opening-day aldermen had emptied onto Corporation Street, leaving Steelhouse Lane's lower cell stairs hushed beneath electric globes.

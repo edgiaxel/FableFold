@@ -3,7 +3,7 @@
 ### November 9, 1938, Late Afternoon, Newhall Street Dark Stairwell
 
 ```fablefold-scene
-{"mood": "night", "label": "Newhall Street Dark Stairwell", "effect": "none"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Newhall Street Dark Stairwell","effect":"none","locationId":"newhall-office","activeCharacters":["giles-falkner","rupert-harrow","langley","yuuki"]}
 ```
 
 Six weeks after Munich panic dug trenches across Birmingham parks, November rain fell cold enough to frost dark windowpanes. Along **Newhall Street**, shopkeepers taped thick black paper strips across glass transoms by four o'clock, testing **blackout rules** ahead of winter.
@@ -83,7 +83,7 @@ Before Langley could reach her sleeve, Yuuki slipped out through the curtained l
 ### November 9, 1938, Early Evening, Sparkbrook Cafe
 
 ```fablefold-scene
-{"mood": "interior", "label": "Behind the Sparkbrook Blackout Curtain", "effect": "none"}
+{"mood":"interior","atmosphere":"fog","tension":2,"label":"Behind the Sparkbrook Blackout Curtain","effect":"none","locationId":"chambers-yard","activeCharacters":["yuuki"]}
 ```
 
 An hour later in **Sparkbrook**, thick **blackout curtain cloth** hung tacked across a quiet workingman's café window. Tuppence bought a cup of bitter dark tea and a shadowed corner booth nobody swept before closing.
@@ -119,7 +119,7 @@ Yuuki laid two coppers beside the untouched cup, buttoned her oversized charcoal
 ### November 9, 1938, Midnight, Edmund Hargrave's Edgbaston Study
 
 ```fablefold-scene
-{"mood": "tension", "label": "Edgbaston Study at Midnight", "effect": "rumble"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Edgbaston Study at Midnight","effect":"rumble","locationId":"edgbaston-villas","activeCharacters":["yuuki"]}
 ```
 
 Twelve strokes tolled thinly across foggy **Edgbaston** from St George's tower. Behind high brick walls and darkened beech hedges, **Edmund Hargrave's** terrace lay pitch black under winter curtain drapes.

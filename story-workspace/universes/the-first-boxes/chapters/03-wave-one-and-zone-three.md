@@ -3,7 +3,7 @@
 ### Saturday Morning, May 9, 2026, Fujimoto Family Home and Nishi Ward Kitchen
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Twenty Years Old and Packed Boxes", "effect": "none"}
+{"mood":"melancholy","atmosphere":"sunlight","tension":0,"label":"Twenty Years Old and Packed Boxes","effect":"none","locationId":"fujimoto-home","activeCharacters":["yuuri","yuuki","yuuka","yuuna","yuuko"]}
 ```
 
 The morning after Fujimoto Yuuri's twentieth birthday, her childhood bedroom at her parents' house felt suddenly half a size smaller than usual. Four neat cardboard boxes sat taped beside the closet, labeled cleanly in pencil on masking tape so nobody would tear the paint off anything.
@@ -55,7 +55,7 @@ Upstairs, the bedroom corridor stayed completely silent until ten past nine, whe
 ### Tuesday Afternoon, May 12, 2026, Garden Patio and Upstairs Hall
 
 ```fablefold-scene
-{"mood": "day", "label": "Zone Three Incident", "effect": "none"}
+{"mood":"fun","atmosphere":"waterline","tension":1,"label":"Zone Three Incident","effect":"flash","locationId":"garden-patio","activeCharacters":["yuuki","yuuna","yuurei","yuuka","yuuri"]}
 ```
 
 Tuesday brought bright May sunlight and the first real weekday test of living out toward the Imajuku side of Nishi Ward.
@@ -138,7 +138,7 @@ Yuuki slipped one thin hand through the gap, lifted the plate of sliced apples a
 ### Tuesday Night, Nine O'Clock, Living Room Rug
 
 ```fablefold-scene
-{"mood": "night", "label": "First Quiet Night Together", "effect": "none"}
+{"mood":"cozy","atmosphere":"embers","tension":0,"label":"First Quiet Night Together","effect":"none","locationId":"mansion-ground","activeCharacters":["yuuko","yuuki","yuuna","yuuri","yuuka"]}
 ```
 
 By nine that evening, Yuurei had taken the train back toward the Shiraishi house, and Yuuki had finally emerged from her room at eight-fifteen wearing dry sweatpants and carrying two empty noodle cups straight to the sink before Yuuna could throw a dish towel at her.

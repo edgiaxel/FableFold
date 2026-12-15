@@ -3,7 +3,7 @@
 ### Eight-Thirty AM Friday, Smoke Above the West Creek
 
 ```fablefold-scene
-{"mood": "day", "label": "Six Miles West Along Creek Road", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":1,"label":"Six Miles West Along Creek Road","effect":"none","locationId":"fairview-mill","activeCharacters":["yuura","ray-callahan","yuuki","victor-alvarez"]}
 ```
 
 Golden October sun slanted cold over Hollow Creek Friday morning, turning thin frost silver under Yuura's worn sneakers.
@@ -89,7 +89,7 @@ Alvarez raised his eyebrows half an inch at the mention of a real nurse.
 ### Ten-Fifteen AM Saturday, Behind Chain-Link Wire
 
 ```fablefold-scene
-{"mood": "interior", "label": "Inside Fairview Grain Office", "effect": "none"}
+{"mood":"interior","atmosphere":"vignette","tension":2,"label":"Inside Fairview Grain Office","effect":"none","locationId":"fairview-mill","activeCharacters":["yuume","yuuka","yuumi","yuura","claire-mercer","yuurei"]}
 ```
 
 Saturday morning dawned bright and cold along County Road Four as Yuura steered the 1992 County Forestry Jeep Cherokee down the narrow creek spur.
@@ -180,7 +180,7 @@ Mercer paused, weighing the clean surgical cotton samples Yuumi had set beside t
 ### Twelve-Forty PM Saturday, Thin Porridge Behind the Sheds
 
 ```fablefold-scene
-{"mood": "day", "label": "Behind Fairview Grain Sheds", "effect": "none"}
+{"mood":"sad","atmosphere":"overcast","tension":1,"label":"Behind Fairview Grain Sheds","effect":"none","locationId":"fairview-mill","activeCharacters":["yuumi"]}
 ```
 
 Yuumi walked down the brick office steps into thin noon sun while Yuume followed Alvarez toward the diesel tank and Yuura wandered toward the distant tool-bench exhaust pipe.
@@ -230,7 +230,7 @@ Yuumi stood, brushed flour dust off her skirt with stiff regal posture, and walk
 ### Two PM Saturday, The Electrician's Bench
 
 ```fablefold-scene
-{"mood": "interior", "label": "The Shortwave Bench Room", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"The Shortwave Bench Room","effect":"none","locationId":"fairview-mill","activeCharacters":["yuura","arthur-pendelton"]}
 ```
 
 Across the narrow alley from the main silo, Yuura poked her head inside a brick side annex marked ELECTRICAL & MAINTENANCE after Alvarez nodded once that she could look at their scrap wire rack.
@@ -292,7 +292,7 @@ Arthur leaned back slowly, his tired eyes brightening behind wire spectacles.
 ### Eleven AM Sunday, Fifteen Gallons and a Pointed Question
 
 ```fablefold-scene
-{"mood": "day", "label": "The Sunday Exchange at Fairview", "effect": "none"}
+{"mood":"tension","atmosphere":"overcast","tension":2,"label":"The Sunday Exchange at Fairview","effect":"none","locationId":"fairview-mill","activeCharacters":["elena-morales","jack-miller","arthur-pendelton","yuuna","claire-mercer","yuurei","yuuki","langley","toby-vance","yuuko","yuusha","yuuka"]}
 ```
 
 Freezing sunlight sparkled across crisp frost as the Jeep Cherokee rolled back up to Fairview's yellow curb Sunday morning, carrying Yuuka, Yuurei, Yuuna, and Elena Morales beside six baskets of red apples and two wrapped bundles of Yuumi's boiled linen surgical bandages.

@@ -3,7 +3,7 @@
 ### October 12, 1937, Predawn, Chief Routing Desk, Curzon Street Goods Yard
 
 ```fablefold-scene
-{"mood": "night", "label": "Curzon Street 3 AM Routing Desk", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":2,"label":"Curzon Street 3 AM Routing Desk","effect":"none","locationId":"curzon-street","activeCharacters":["yuusei"]}
 ```
 
 Three years and four months after **Yuusha Kurose** died under burning Digbeth rafters, the three o'clock shift at **Curzon Street Goods Yard** still tasted of coal ash and stewed tea. Outside the supervisor cabin, Birmingham roared louder than it had in fifteen years.
@@ -58,7 +58,7 @@ Once Bert's boots faded down the ballast, Yuusei copied the weighbridge figures 
 ### October 12, 1937, Early Afternoon, Tachibana Precision Repairs, Hockley
 
 ```fablefold-scene
-{"mood": "interior", "label": "Hockley Optical Workshop", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Hockley Optical Workshop","effect":"none","locationId":"hockley-lanes","activeCharacters":["edmund-hargrave","yuuko","yuumi"]}
 ```
 
 North past St Paul's Square, afternoon drizzle tapped against the frosted glass behind **Yuuko Tachibana's** optical sign. Inside the back metalworking room, nitric-acid steam hissed softly above heavy screw-presses and steel letter dies.
@@ -134,7 +134,7 @@ Hands steady now with cold certainty, Yuuko locked the broken steel pieces insid
 ### October 12, 1937, Night, Cofton Hackett Shadow Factory Gates, Longbridge
 
 ```fablefold-scene
-{"mood": "tension", "label": "Cofton Hackett Shadow Factory Gates", "effect": "none"}
+{"mood":"tension","atmosphere":"fog","tension":3,"label":"Cofton Hackett Shadow Factory Gates","effect":"none","locationId":"longbridge-cofton","activeCharacters":["langley","yuusei"]}
 ```
 
 By half past ten that night, floodlights turned the misty hills south of Longbridge pale orange. Stretched quarter of a mile beneath slate and blackout glass, the colossal **1,500-foot Cofton Hackett Shadow Factory** hummed like an iron hive, while deep **sandstone underground tunnels** swallowed lorries carrying engine parts down into bomb-proof machining bays.

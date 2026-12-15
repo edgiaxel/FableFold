@@ -3,7 +3,7 @@
 ### Nine-Thirty PM Tuesday, Above the Barricaded Stairs
 
 ```fablefold-scene
-{"mood": "night", "label": "Oak Pews Across the Dark", "effect": "none"}
+{"mood":"night","atmosphere":"vignette","tension":2,"label":"Oak Pews Across the Dark","effect":"none","locationId":"st-jude-annex","activeCharacters":["ray-callahan","yuume","langley"]}
 ```
 
 Freezing river fog pressed thick against the north lancet windows of the choir loft, swallowing every dead streetlamp along Mission Avenue.
@@ -59,7 +59,7 @@ Yuume looked over at Marcus Vance shifting restlessly beside Elena's bag, then d
 ### Eleven-Fifteen PM Tuesday, Quiet Hands Around the Mats
 
 ```fablefold-scene
-{"mood": "interior", "label": "Pulse Checks in the Dark", "effect": "none"}
+{"mood":"interior","atmosphere":"vignette","tension":2,"label":"Pulse Checks in the Dark","effect":"none","locationId":"st-jude-annex","activeCharacters":["marcus-vance","yuuri","elena-morales","toby-vance","gladys-kowalski","yuusei"]}
 ```
 
 Near the south railing behind the silent pipe organ, Yuuri knelt beside Marcus Vance, cupping three fingers over a tiny penlight so only a dim red coin hit his calf dressing while Elena Morales rested against the rail behind her.
@@ -121,7 +121,7 @@ Yuuri swallowed silently, squeezed Gladys's warm hand gently, and tucked Toby ba
 ### Twelve-Forty-Five AM Wednesday, Shadows at Forty-Eight Hours
 
 ```fablefold-scene
-{"mood": "night", "label": "Sleep Debt and Cold Noodles", "effect": "none"}
+{"mood":"night","atmosphere":"flicker","tension":2,"label":"Sleep Debt and Cold Noodles","effect":"none","locationId":"st-jude-annex","activeCharacters":["yuusei","yuuki","langley"]}
 ```
 
 By quarter to one in the morning, river fog thickened outside the frosted glass until the choir loft felt sealed inside wet gray stone.
@@ -193,7 +193,7 @@ Yuusei squeezed Yuuki's hoodie sleeve once and crawled quietly down onto the fol
 ### Two AM Wednesday, Loud Inside a Quiet Head
 
 ```fablefold-scene
-{"mood": "night", "label": "Five Days Sober", "effect": "none"}
+{"mood":"melancholy","atmosphere":"vignette","tension":2,"label":"Five Days Sober","effect":"none","locationId":"st-jude-annex","activeCharacters":["yuusha","yuunagi"]}
 ```
 
 An hour later, black silence held the choir loft except for twenty steady breaths and cold mist dripping down the outer gutters.
@@ -243,7 +243,7 @@ Yuunagi reached gently across the dim boards and laid two calm fingers over Yuus
 ### Two-Forty-Five AM Wednesday, Outside the North Lancet
 
 ```fablefold-scene
-{"mood": "tension", "label": "Claws on Wet Brick", "effect": "rumble"}
+{"mood":"dread","atmosphere":"fog","tension":3,"label":"Claws on Wet Brick","effect":"rumble","locationId":"st-jude-annex","activeCharacters":["ray-callahan","yuume","yuuki"]}
 ```
 
 Cold fog pressed thicker than wet wool against the tall narrow frosted lancet windows behind the choir loft at quarter to three.
@@ -315,7 +315,7 @@ Yuuki whispered barely louder than cloth sliding across wool, flipping L.A.N.G.L
 ### Five AM Wednesday, Keys to the Vestry Locker
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Pale Light and Steel Locks", "effect": "none"}
+{"mood":"dawn","atmosphere":"fog","tension":2,"label":"Pale Light and Steel Locks","effect":"none","locationId":"st-jude-annex","activeCharacters":["ray-callahan","yuuna","yuume","langley","yuuka","thomas-reed","elena-morales"]}
 ```
 
 Pale pearl-gray light began leaking weakly through the east sanctuary windows shortly before five in the morning, thinning the freezing river fog over St. Jude's courtyard into cold silver mist.

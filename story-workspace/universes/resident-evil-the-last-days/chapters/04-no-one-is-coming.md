@@ -3,7 +3,7 @@
 ### Six-Thirty AM, Kitchen and Front Parlor
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Dead Wires and Split Voices", "effect": "none"}
+{"mood":"dawn","atmosphere":"overcast","tension":2,"label":"Dead Wires and Split Voices","effect":"none","locationId":"cedar-ridge","activeCharacters":["yuuko","yuuki","langley","yuusei","yuurei","yuuka","yuuri","yuume","yuunagi","yuura"]}
 ```
 
 Gray mist pressed damp against the kitchen windows while cold rainwater still dripped off the porch eaves. Inside 418 Cedar Ridge Lane, the smell of sharp bleach fought with the sour scent of rotting shelf planks nailed across the shattered conservatory arch.
@@ -106,7 +106,7 @@ Yuunagi shook her head gently as she lifted the heavy kettle of boiled water tow
 ### Nine-Fifteen AM, Detached Garage and Driveway
 
 ```fablefold-scene
-{"mood": "day", "label": "One Van for Thirteen", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":1,"label":"One Van for Thirteen","effect":"none","locationId":"cedar-ridge","activeCharacters":["yuuna","yuusei","langley","yuuki"]}
 ```
 
 Cold white mist drifted low across the wet concrete apron outside the detached two-bay garage. Nobody walked on Cedar Ridge Lane, though two blocks down the slope, thick gray smoke curled steadily above the damp maple trees.
@@ -182,7 +182,7 @@ Yuuki stowed the inverter in the glovebox and helped Yuusei strap L.A.N.G.L.E.Y.
 ### Eleven-Forty-Five AM, Kitchen and Side Mudroom
 
 ```fablefold-scene
-{"mood": "interior", "label": "Plastic Tubs and Quiet Cuts", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":1,"label":"Plastic Tubs and Quiet Cuts","effect":"none","locationId":"cedar-ridge","activeCharacters":["yuumi","yuusha","yuume","langley","yuura","yuuri","yuunagi"]}
 ```
 
 Inside the kitchen, warm steam still lingered faintly from the last skillet of scrambled eggs and leftover rice Yuura had cooked quickly on the gas stove before packing pots away.
@@ -268,7 +268,7 @@ Outside along the covered wooden back porch overhang, two motionless garden-tarp
 ### One-Thirty PM, Front Parlor Window
 
 ```fablefold-scene
-{"mood": "tension", "label": "No Sirens Left on the Hill", "effect": "rumble"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"No Sirens Left on the Hill","effect":"rumble","locationId":"cedar-ridge","activeCharacters":["yuuko","yuuki","yuusei","yuuna","yuuri","yuuka"]}
 ```
 
 By one-thirty, the cold morning mist lifted off Cedar Hill roofs, leaving behind a dull flat sky smeared gray along the southern ridge.
@@ -328,7 +328,7 @@ Yuuka glanced from the silent radio down to her damp legal pad and dead Motorola
 ### Three-Forty-Five PM, Porch Steps and West Turnoff
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Locking Four-Eighteen", "effect": "none"}
+{"mood":"melancholy","atmosphere":"overcast","tension":2,"label":"Locking Four-Eighteen","effect":"none","locationId":"cedar-ridge","activeCharacters":["yuuna","yuusei","yuuko","yuuka","yuumi","yuume","langley","yuurei"]}
 ```
 
 By three-forty-five, orange haze bled slowly through the gray smoke banks rising along the southern horizon, casting a flat copper glare across the wet shingle roofs of Cedar Hill.

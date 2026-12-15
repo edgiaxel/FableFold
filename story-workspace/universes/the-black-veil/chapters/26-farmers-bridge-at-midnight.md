@@ -3,7 +3,7 @@
 ### June 22, 1939, Late Night, Hockley Back Lane, Birmingham
 
 ```fablefold-scene
-{"mood": "night", "label": "Hockley Back Lane Before Midnight", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":2,"label":"Hockley Back Lane Before Midnight","effect":"none","locationId":"hockley-lanes","activeCharacters":["yuume","yuuri","yuuna"]}
 ```
 
 Midnight air in June felt thick and warm above Hockley brick lanes, carrying the sour smell of hot foundry coke and wet canal weeds. Blackout paper blinds draped half the terrace windows along Warstone Lane ahead of summer civil-defense drills, turning old workshops into blind silhouettes.
@@ -37,7 +37,7 @@ Yuuri glanced once up toward the dark second-floor casement near Warstone Lane's
 ### June 22, 1939, Midnight, Farmers Bridge Lock 4, Birmingham Canal
 
 ```fablefold-scene
-{"mood": "tension", "label": "Farmers Bridge Lock 4 Ambush", "effect": "rumble"}
+{"mood":"tension","atmosphere":"waterline","tension":3,"label":"Farmers Bridge Lock 4 Ambush","effect":"rumble","locationId":"farmers-bridge","activeCharacters":["rupert-harrow","yuume","yuuri","yuuna"]}
 ```
 
 Below Snow Hill's tall soot-blackened piers, thin river mist drifted low across **Farmers Bridge Locks**, dimming the hooded streetlamps above Newhall Ramp until black water shone like cold grease beside red brick.
@@ -136,7 +136,7 @@ From thirty feet ahead by the lock gate, **Rupert Harrow** swung his black autom
 ### June 22, 1939, After Midnight, Farmers Bridge Lock 4 Towpath
 
 ```fablefold-scene
-{"mood": "tension", "label": "The Drop from the Bridge Parapet", "effect": "flash"}
+{"mood":"sad","atmosphere":"fog","tension":3,"label":"The Drop from the Bridge Parapet","effect":"flash","locationId":"farmers-bridge","activeCharacters":["yuuki","yuuri","ds-tomlin","yuuna","yuume"]}
 ```
 
 Scrambling around the far side of the wooden balance beam, the **Lead Gunman** kicked Yuume's wrist sideways against iron, sending her torch spinning into black canal water.

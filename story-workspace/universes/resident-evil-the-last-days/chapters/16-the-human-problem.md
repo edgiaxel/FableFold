@@ -3,7 +3,7 @@
 ### Ten-Twenty AM Monday, Iron on the Lower Gate
 
 ```fablefold-scene
-{"mood": "tension", "label": "Fairview Demands Hollow Creek", "effect": "none"}
+{"mood":"tension","atmosphere":"overcast","tension":3,"label":"Fairview Demands Hollow Creek","effect":"none","locationId":"hollow-creek","activeCharacters":["yuuna","yuuka","yuusei","victor-alvarez","claire-mercer","ray-callahan","yuurei"]}
 ```
 
 White October frost glazed the split-rail fences Monday morning as Yuurei walked down the lane beside Yuuka, pressing one gloved hand against the sealed envelope in her coat pocket.
@@ -130,7 +130,7 @@ Only later would Yuurei realize Yuusei had carried the Forestry patrol timetable
 ### Eleven-Forty PM Tuesday, Warning in the Frost
 
 ```fablefold-scene
-{"mood": "night", "label": "Footsteps Up Creek Road", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":2,"label":"Footsteps Up Creek Road","effect":"none","locationId":"hollow-creek","activeCharacters":["yuume","ray-callahan","mara-pritchard","elena-morales"]}
 ```
 
 Sharp Tuesday midnight frost turned the dry oak grass white around Hollow Creek's lower choke-gate while Yuume hunched inside her wool scarf pulling clean thick socks tighter over aching toes.
@@ -224,7 +224,7 @@ Mara accepted the hot mug across the six-foot cabin porch gap with shaking, grat
 ### Nine-Thirty AM Wednesday, The Letter on the Table
 
 ```fablefold-scene
-{"mood": "interior", "label": "Secrets Across the Oak Table", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Secrets Across the Oak Table","effect":"shiver","locationId":"hollow-creek","activeCharacters":["yuuna","yuurei","yuuka","yuume","yuunagi","langley","elena-morales","mara-pritchard"]}
 ```
 
 Gray Wednesday morning smelled faintly of woodsmoke and boiled oats until Yuuka walked straight through the farmhouse kitchen door holding two folded sheets of paper in pale, shaking fingers.
@@ -316,7 +316,7 @@ Just before midnight Wednesday, Elena met Mara Pritchard neatly on the dry Fores
 ### Two-Fifteen PM Thursday, Wire, Planks, and Dropping Glass
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Flashlights Below the Culvert", "effect": "none"}
+{"mood":"sunset","atmosphere":"overcast","tension":3,"label":"Flashlights Below the Culvert","effect":"none","locationId":"hollow-creek","activeCharacters":["kenny-briggs","yuuna","yuusei","yuusha","yuuki","yuumi","mara-pritchard","ray-callahan","langley","yuuka","toby-vance","yuuri","yuura"]}
 ```
 
 Biting northwest wind tore dead brown leaves off the apple limbs Thursday afternoon while Yuuki knelt inside the cold parlor hallway beside L.A.N.G.L.E.Y.'s open chassis hatch, double-checking every fresh battery gauge and brass gun clasp before darkness dropped.

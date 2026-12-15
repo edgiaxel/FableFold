@@ -3,7 +3,7 @@
 ### Four-Forty-Five PM Sunday, First Shots in the Rain
 
 ```fablefold-scene
-{"mood": "storm", "label": "Storm Assault at the Choke-Gate", "effect": "rumble"}
+{"mood":"storm","atmosphere":"thunderstorm","tension":3,"label":"Storm Assault at the Choke-Gate","effect":"rumble","locationId":"hollow-creek","activeCharacters":["yuuna","ray-callahan","kenny-briggs","yuusha","dale-pritchard"]}
 ```
 
 Torrential Sunday rain hammered the weathered cedar shingles of Hollow Creek like buckshot, drowning the valley road in freezing gray twilight while wet wind ripped the last brown leaves off the apple orchard.
@@ -77,7 +77,7 @@ Yuuna scrambled backward across slick mud behind Yuusha and Kenny, firing two mo
 ### Five-Thirty PM Sunday, A Lie Behind the Gate
 
 ```fablefold-scene
-{"mood": "tension", "label": "Mutiny at Fairview Mill", "effect": "none"}
+{"mood":"tension","atmosphere":"rain","tension":3,"label":"Mutiny at Fairview Mill","effect":"none","locationId":"fairview-mill","activeCharacters":["victor-alvarez","claire-mercer"]}
 ```
 
 Six miles west behind Fairview's chain-link fence, cold rain ran in heavy gray rivers off Sergeant Victor Alvarez's slicker brim as he slammed open the brick mill office door, dripping water straight across clean pine floorboards.
@@ -121,7 +121,7 @@ Alvarez didn't turn back around. He slammed through the rainy yard, shoved open 
 ### Seven-Thirty PM Sunday, The Culvert Nightmare
 
 ```fablefold-scene
-{"mood": "storm", "label": "Flushed Out of Victory Creek", "effect": "flash"}
+{"mood":"dread","atmosphere":"thunderstorm","tension":3,"label":"Flushed Out of Victory Creek","effect":"flash","locationId":"hollow-creek","activeCharacters":["yuuko","yuuka","toby-vance","yuuki","langley","ray-callahan","yuuna","yuura","nadia-okafor","dale-pritchard","mara-pritchard","yuume"]}
 ```
 
 Dead night swallowed Hollow Creek Farmstead completely by seven-thirty, lit only by wild roaring orange flames eating the burning timber barn down to glowing oak ribs thirty feet from the back porch steps.
@@ -214,7 +214,7 @@ Yuusha grabbed Kenny by his soaking varsity jacket collar and hurled him cleanly
 ### Eight-Forty-Five PM Sunday, Porch Breach, Cost, and Permanence
 
 ```fablefold-scene
-{"mood": "tension", "label": "Blood in the Back Mudroom", "effect": "rumble"}
+{"mood":"dread","atmosphere":"embers","tension":3,"label":"Blood in the Back Mudroom","effect":"rumble","locationId":"hollow-creek","activeCharacters":["yuuna","kenny-briggs","yuuri","elena-morales","samir-patel","toby-vance","yuuka","langley","yuuko","yuusei"]}
 ```
 
 Thick woodsmoke curled choking and bitter through the back porch kitchen vestibule while Yuunagi stood braced beside Yuuka and Elena inside the kitchen hall, holding Elena's red trauma bag tucked tight against her hip.
@@ -318,7 +318,7 @@ Yuusei grabbed Yuuko's wool collar firmly from the third oak stair and dragged h
 ### Ten-Fifteen PM Sunday, Sober Courage
 
 ```fablefold-scene
-{"mood": "night", "label": "Hold the Inner Fire-Door", "effect": "rumble"}
+{"mood":"sad","atmosphere":"embers","tension":3,"label":"Hold the Inner Fire-Door","effect":"rumble","locationId":"hollow-creek","activeCharacters":["yuuna","victor-alvarez","ray-callahan","yuuka","yuusha","yuume","yuuri","elena-morales"]}
 ```
 
 Thick hot smoke rolled steadily across the upper parlor stairs landing while Yuume pressed clean torn flannel hard against Yuuna's bleeding left shoulder beside Elena and Samir, her gloved hands trembling violently against bright red soaked wool.

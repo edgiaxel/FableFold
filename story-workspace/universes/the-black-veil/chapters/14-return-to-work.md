@@ -3,7 +3,7 @@
 ### May 12, 1926, Early Afternoon, Newhall Street, Birmingham
 
 ```fablefold-scene
-{"mood": "day", "label": "Midlands Commercial Statistical Liaison, Newhall Street", "effect": "none"}
+{"mood":"interior","atmosphere":"overcast","tension":2,"label":"Midlands Commercial Statistical Liaison, Newhall Street","effect":"none","locationId":"newhall-office","activeCharacters":["giles-falkner","langley"]}
 ```
 
 By half past twelve on Wednesday afternoon, the General Strike collapsed in London without a single coal miner returning below ground. Outside the grey curtains of *Midlands Commercial Statistical Liaison*, blue-and-cream Corporation trams rolled stiffly back along Newhall Street behind volunteer constables while pale clerks hurried back through damp drizzle.
@@ -55,7 +55,7 @@ Langley stood entirely still for ten slow seconds, glaring at that stamped cream
 ### May 12, 1926, Late Afternoon, Coal Viaduct Arch near Snow Hill
 
 ```fablefold-scene
-{"mood": "night", "label": "Snow Hill Viaduct Arch", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":2,"label":"Snow Hill Viaduct Arch","effect":"none","locationId":"farmers-bridge","activeCharacters":["langley","yuuki"]}
 ```
 
 By five o'clock, thick May drizzle blackened the red-brick piers beneath **Snow Hill's** lower railway viaduct, where damp soot dripped steadily onto cold cobbles. High overhead on iron girders, the first coal-tender engine since Tuesday ground slowly north toward Wolverhampton, shaking soot dust down onto wet shoulders.
@@ -115,7 +115,7 @@ She slipped silently sideways into drifting viaduct fog without waiting for an a
 ### May 12, 1926, Early Evening, Birmingham General Hospital Ward
 
 ```fablefold-scene
-{"mood": "interior", "label": "Birmingham General Hospital Ward", "effect": "none"}
+{"mood":"melancholy","atmosphere":"vignette","tension":2,"label":"Birmingham General Hospital Ward","effect":"none","locationId":"steelhouse-lane","activeCharacters":["yuuna","langley","yuuka"]}
 ```
 
 An hour later, Langley walked uphill along soot-damp **Corporation Street** toward **Birmingham General Hospital** with her battered leather dispatch case tucked beneath her arm. Returning tram cars clanged half-empty past shuttered newspaper windows while pale factory hands trudged homeward under wet caps.

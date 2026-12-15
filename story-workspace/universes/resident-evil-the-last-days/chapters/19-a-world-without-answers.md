@@ -3,7 +3,7 @@
 ### Dawn, Listening to the Map
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Frost on the Coax Line", "effect": "none"}
+{"mood":"dawn","atmosphere":"sparkles","tension":0,"label":"Frost on the Coax Line","effect":"none","locationId":"regional-relay","activeCharacters":["yuuko","arthur-pendelton","langley","yuuki","victor-alvarez","samir-patel"]}
 ```
 
 White frost coated every split cedar fence rail along Hollow Creek Farmstead before six o'clock Friday morning, crunching sharp and glassy under cold boots while breath hung thick above the well slab.
@@ -102,7 +102,7 @@ Silence. Flat empty carrier hum over Washington. Dead static across Arlington. A
 ### Sunday Evening, Sending Truth Outward
 
 ```fablefold-scene
-{"mood": "night", "label": "Forty Meters Into the Cold Dark", "effect": "none"}
+{"mood":"night","atmosphere":"sparkles","tension":1,"label":"Forty Meters Into the Cold Dark","effect":"none","locationId":"regional-relay","activeCharacters":["elena-morales","nadia-okafor","yuuri","langley","arthur-pendelton"]}
 ```
 
 By seven-thirty Sunday evening, frosty wind rattled dead oak leaves outside the farmhouse parlor while Elena Morales and Nadia Okafor leaned side by side over the oil-lamp table, crossing out hard medical words and writing plain kitchen English across two lined yellow legal sheets.
@@ -183,7 +183,7 @@ Then a faint, whistling signal broke cleanly back through the hiss from far sout
 ### Tuesday Morning, The Winter Covenant
 
 ```fablefold-scene
-{"mood": "interior", "label": "Burning Old Leverage Pages", "effect": "none"}
+{"mood":"cozy","atmosphere":"embers","tension":0,"label":"Burning Old Leverage Pages","effect":"none","locationId":"hollow-creek","activeCharacters":["yuurei","yuuka","victor-alvarez","ruth-hayes","yuunagi","mara-pritchard","jack-miller","yuuna","langley","yuume"]}
 ```
 
 Bright Tuesday frost glittered white across orchard grass outside while thirty people crowded comfortably into the warm farmhouse parlor, lining the stair steps, braided rugs, and open kitchen archway with steaming mugs of roasted barley tea.
@@ -266,7 +266,7 @@ Yuuna limped slowly across three floorboards using her oak cane, pressed her rig
 ### Thursday Afternoon, One Final Winter Hurdle
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Counting Until May", "effect": "none"}
+{"mood":"sunset","atmosphere":"overcast","tension":1,"label":"Counting Until May","effect":"none","locationId":"hollow-creek","activeCharacters":["yuusei","yuumi","yuuka","langley","jack-miller","ray-callahan","victor-alvarez","yuume","yuunagi","yuuna"]}
 ```
 
 Gray November wind blew down off the Arklay ridge Thursday afternoon, rattling bare apple twigs like dry bone and carrying the first sharp mineral smell of coming snow across the yard.

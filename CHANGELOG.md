@@ -2,6 +2,15 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [0.4.3] - 2026-12-15
+
+### Added
+- **Immersive Upgrade on *The Black Veil*, *The First Boxes*, and *Resident Evil: The Last Days***:
+  - Upgraded `story-workspace/universes/the-black-veil/COMPANION_DATA.json` (`Birmingham Grid`, `Principals & CID`, `Case Dossiers`, `1921-1939 Case Log`, `25` character routes, `22` timeline entries) and all `88` `fablefold-scene` directives across Chapters 1 to 28.
+  - Upgraded `story-workspace/universes/the-first-boxes/COMPANION_DATA.json` (`Move-In Map`, `Household & Kin`, `Boxes & Fleet`, `2026 Move-In Log`, scaled `100x68` coastlines, `16` character routes, `12` timeline entries) and all `31` `fablefold-scene` directives across Chapters 1 to 12.
+  - Upgraded `story-workspace/universes/resident-evil-the-last-days/COMPANION_DATA.json` (`Arklay Map`, `Survivors`, `Field Notes`, `Outbreak Log`, scaled `100x68` paths, `31` character routes, `18` timeline entries) and all `100` `fablefold-scene` directives across Chapters 1 to 21.
+  - Extended `tests/unit/the-black-veil.test.ts` and `tests/unit/the-first-boxes.test.ts`, and added `tests/unit/resident-evil-the-last-days.test.ts`.
+
 ## [0.4.2] - 2026-12-15
 
 ### Added

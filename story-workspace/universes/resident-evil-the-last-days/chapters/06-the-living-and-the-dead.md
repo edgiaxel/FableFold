@@ -3,7 +3,7 @@
 ### Two-Fifteen PM Friday, North Market Intersection
 
 ```fablefold-scene
-{"mood": "tension", "label": "Six Shots on North Market", "effect": "none"}
+{"mood":"tension","atmosphere":"overcast","tension":3,"label":"Six Shots on North Market","effect":"none","locationId":"downtown-market","activeCharacters":["yuusei","yuuka","yuuko","langley","yuuna","yuuri","yuunagi","yuurei"]}
 ```
 
 Gray afternoon clouds hung low over the brick rooftops of North Market, cooling the breeze until dry trash and torn flyers skittered sharply across cracked pavement.
@@ -53,7 +53,7 @@ Yuuri gasped softly from the middle bench, pressing cold palms straight against 
 ### Two-Thirty PM Friday, Behind the Corner Delivery Truck
 
 ```fablefold-scene
-{"mood": "tension", "label": "The Price of Four More", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"The Price of Four More","effect":"none","locationId":"downtown-market","activeCharacters":["yuume","yuuna","yuusha","yuumi","yuuri","yuunagi","yuuki","yuurei","langley","yuuka"]}
 ```
 
 Yuume kept one steel-toe boot jammed flat against the van's wheel well, watching the seven walkers close on the Buick while every muscle behind her ribs pulled tight.
@@ -115,7 +115,7 @@ Yuume swallowed hard, kicked her boot once against the floor mat, and reached st
 ### Two-Forty-Five PM Friday, The Clinic Curb and Jammed Buick
 
 ```fablefold-scene
-{"mood": "tension", "label": "Ninety Seconds at the Curb", "effect": "rumble"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Ninety Seconds at the Curb","effect":"rumble","locationId":"downtown-market","activeCharacters":["yuuri","yuusha","yuuna","yuura","gladys-kowalski","elena-morales","yuunagi","marcus-vance","toby-vance","yuume","yuumi","yuuki"]}
 ```
 
 *Tires gritted softly across loose curb gravel as Yuusei slid the blue Econoline neatly parallel behind the dented Buick's tail.*
@@ -205,7 +205,7 @@ Yuuna hauled Yuuri straight onto the folded cargo quilt beside Toby as Yuusha ju
 ### Four-Thirty PM Friday, Mission District Side Streets
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Sixteen People Inside One Engine", "effect": "none"}
+{"mood":"sunset","atmosphere":"fog","tension":2,"label":"Sixteen People Inside One Engine","effect":"none","locationId":"st-jude-annex","activeCharacters":["yuusei","yuuna","yuunagi","elena-morales","yuuri","yuume","marcus-vance","gladys-kowalski","yuura","langley","toby-vance","yuusha"]}
 ```
 
 By four-thirty, low gray clouds dimmed the maple-lined side streets of the Mission District well before dusk. Wind whipped crumpled paper flyers past dead streetlamps and an abandoned red bicycle tipped over an iron lawn fence.
@@ -283,7 +283,7 @@ Silence settled gently down the crowded aisle as Yuusei steered around the quiet
 ### Seven-Twenty PM Friday, Gates of St. Jude Parish
 
 ```fablefold-scene
-{"mood": "night", "label": "Lanterns Behind Wrought Iron", "effect": "none"}
+{"mood":"night","atmosphere":"vignette","tension":2,"label":"Lanterns Behind Wrought Iron","effect":"none","locationId":"st-jude-annex","activeCharacters":["yuuna","ray-callahan","yuuka","thomas-reed","elena-morales","yuuki","langley","gladys-kowalski","yuumi"]}
 ```
 
 Dusk thickened swiftly into damp purple darkness by seven-twenty, dropping the evening chill below forty-eight degrees across Mission District's quiet brick blocks.

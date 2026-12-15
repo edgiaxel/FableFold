@@ -3,7 +3,7 @@
 ### Saturday Afternoon, June 20, 2026, Living Room and Hallway
 
 ```fablefold-scene
-{"mood": "storm", "label": "Tsuyu Delivery Day", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Tsuyu Delivery Day","effect":"none","locationId":"mansion-ground","activeCharacters":["yuumi","yuuka","yuunagi","yuuko","yuuna"]}
 ```
 
 June arrived over Fukuoka in steady gray sheets of *tsuyu* rain. Water drummed steadily against the Nishi Ward windows, turning the empty back lawn glossy and dark while humid air clung to every open doorway.
@@ -83,7 +83,7 @@ Yuuko blinked rapidly behind her imaginary glasses, slowly edging backward up th
 ### Saturday Evening, Second Floor and Greenhouse Corner
 
 ```fablefold-scene
-{"mood": "interior", "label": "Truce Over Tea", "effect": "none"}
+{"mood":"cozy","atmosphere":"rain","tension":0,"label":"Truce Over Tea","effect":"none","locationId":"second-floor","activeCharacters":["yuumi","yuuki","yuuka","yuunagi","yuuko","yuuna"]}
 ```
 
 By seven o'clock, the rain softened to a quiet drizzle against the eaves. Seven sisters now occupied the house: Yuuna, Yuuko, Yuuka, Yuuri, Yuuki, Yuumi, and Yuunagi.
@@ -119,7 +119,7 @@ Downstairs in the dining room, Yuuka and Yuuri set seven bowls of hot vegetable 
 ### Sunday Morning, June 21, Covered Patio
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Quiet Morning in the Rain", "effect": "none"}
+{"mood":"dawn","atmosphere":"rain","tension":0,"label":"Quiet Morning in the Rain","effect":"none","locationId":"garden-patio","activeCharacters":["yuuri","yuunagi"]}
 ```
 
 Sunday morning broke soft and pale gray over Nishi Ward, with warm steam rising off wet garden paving stones.

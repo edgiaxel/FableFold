@@ -3,7 +3,7 @@
 ### July 19, 1939, Morning, Courtroom One, Victoria Law Courts
 
 ```fablefold-scene
-{"mood": "day", "label": "Victoria Law Courts, Midland Circuit Assizes", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":2,"label":"Victoria Law Courts, Midland Circuit Assizes","effect":"none","locationId":"victoria-courts","activeCharacters":["yuusei","yuuri","yuurei"]}
 ```
 
 Hot July sun blazed squarely off the carved **red terracotta** walls of **Victoria Law Courts** on Corporation Street, baking soot-stained stone warm under clear summer air. Inside packed oak-paneled Courtroom One, brass ceiling fans turned lazily above sweating barristers, crowded press benches, and Air Ministry clerks clutching thick shorthand pads.
@@ -57,7 +57,7 @@ From the gallery behind Yuuka, Clara Redfern exhaled a slow, uneven breath as Yu
 ### July 19, 1939, Early Afternoon, The Dock and Tunnel Gate, Victoria Law Courts
 
 ```fablefold-scene
-{"mood": "tension", "label": "The Prisoner Dock at Afternoon Sitting", "effect": "none"}
+{"mood":"triumph","atmosphere":"vignette","tension":2,"label":"The Prisoner Dock at Afternoon Sitting","effect":"none","locationId":"victoria-courts","activeCharacters":["aldous-merrick","yuumi","yuuko","clara-redfern","yuuka"]}
 ```
 
 Afternoon heat thickened beneath the high arched windows when the Assize court sat again at two o'clock.
@@ -115,7 +115,7 @@ Uniformed warders unlocked the heavy **iron floor grille** leading downward from
 ### July 19, 1939, Late Afternoon, Castle Bromwich Assembly Gates
 
 ```fablefold-scene
-{"mood": "day", "label": "Castle Bromwich Spitfire Gates", "effect": "none"}
+{"mood":"tension","atmosphere":"overcast","tension":2,"label":"Castle Bromwich Spitfire Gates","effect":"none","locationId":"castle-bromwich","activeCharacters":["edmund-hargrave","ds-tomlin"]}
 ```
 
 Six miles northeast under warm July sun, steel **Spitfire** assembly jigs and riveted wing frames gleamed inside open hangars behind the high wire fencing of **Castle Bromwich**.
@@ -135,7 +135,7 @@ Ten paces inside the wire gate, a sharp-eyed **Air Ministry Chief Inspector** cl
 ### July 19, 1939, Sunset, Victoria Law Courts Steps, Corporation Street
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Red Terracotta Steps, Corporation Street", "effect": "glow"}
+{"mood":"sunset","atmosphere":"sparkles","tension":0,"label":"Red Terracotta Steps, Corporation Street","effect":"glow","locationId":"victoria-courts","activeCharacters":["ds-tomlin","yuusei","langley","yuuri","yuuka","yuurei","clara-redfern"]}
 ```
 
 Half an hour later, warm golden light bathed the broad **red terracotta steps** outside Victoria Law Courts on **Corporation Street**.

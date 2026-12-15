@@ -3,7 +3,7 @@
 ### Six-Thirty AM Wednesday, Two Engines Into the Fog
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Convoy Out of Mission District", "effect": "none"}
+{"mood":"dawn","atmosphere":"fog","tension":2,"label":"Convoy Out of Mission District","effect":"none","locationId":"st-jude-annex","activeCharacters":["yuuna","yuuka","thomas-reed","yuuki","langley","toby-vance","elena-morales","marcus-vance","yuuko","yuusei","nadia-okafor","yuume"]}
 ```
 
 Cold silver mist thinned slowly across St. Jude's brick courtyard as Yuuna slid out from beneath the front bumper of the 1994 Ford Econoline, wiping dark radiator soot off her forehead onto her greasy sleeve.
@@ -61,7 +61,7 @@ By nine-thirty, river mist cleared into a pale flat sky over the western highway
 ### Ten-Thirty AM Wednesday, The Overrun Cordon at Stonebridge
 
 ```fablefold-scene
-{"mood": "day", "label": "Empty Tents and Mixed Orders", "effect": "none"}
+{"mood":"eerie","atmosphere":"overcast","tension":2,"label":"Empty Tents and Mixed Orders","effect":"none","locationId":"stonebridge-zone","activeCharacters":["ray-callahan","yuura","thomas-reed","yuurei","yuuka","langley","yuuko","yuuna"]}
 ```
 
 Nobody spoke inside either cab as the two vehicles rolled past stalled commuter sedans up the wide four-lane concrete rise leading to Victory Creek Bridge.
@@ -160,7 +160,7 @@ Yuuna checked the pump safety on Stone's shotgun without racking a shell, gestur
 ### One PM Wednesday, The Dying Signalman
 
 ```fablefold-scene
-{"mood": "interior", "label": "Truth Inside the Command Trailer", "effect": "none"}
+{"mood":"sad","atmosphere":"vignette","tension":2,"label":"Truth Inside the Command Trailer","effect":"none","locationId":"stonebridge-zone","activeCharacters":["daniel-cho","ray-callahan","elena-morales","yuuri","yuuka","nadia-okafor"]}
 ```
 
 By one o'clock, flat gray chill soaked straight through everyone's boots as Ray and Yuuna wedged a crowbar cleanly behind the bent latch of the tilted olive-drab National Guard command trailer.
@@ -254,7 +254,7 @@ Without a spoken word, Ray and Yuusha laid a clean folded olive Army wool blanke
 ### Three-Thirty PM Wednesday, Salvaging the Cherokee
 
 ```fablefold-scene
-{"mood": "day", "label": "Two Vehicles on One Road", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":2,"label":"Two Vehicles on One Road","effect":"none","locationId":"stonebridge-zone","activeCharacters":["yuuna","yuura","yuume","kenny-briggs","ray-callahan","yuuko","yuuki","langley"]}
 ```
 
 Behind the County Forestry equipment shed twenty yards west of the sandbag berm stood an untouched, dust-streaked 1992 County Forestry Jeep Cherokee painted dark pine green with faded municipal door seals and an intact steel roof rack.
@@ -310,7 +310,7 @@ Yuuna slammed the Jeep hood shut cleanly, grinning briefly despite gray exhausti
 ### Four-Fifteen PM Wednesday, Parting at County Road 4
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Turning Toward the Foothills", "effect": "none"}
+{"mood":"sunset","atmosphere":"overcast","tension":1,"label":"Turning Toward the Foothills","effect":"none","locationId":"arklay-foothills","activeCharacters":["yuuka","thomas-reed","ray-callahan","yuurei","nadia-okafor","yuusei","toby-vance","yuunagi"]}
 ```
 
 Low late-afternoon sun dipped sharply behind dark pine ridges west of Victory Creek, washing the flat sky pale copper-gray as cold mountain wind swept off the bridge rails.

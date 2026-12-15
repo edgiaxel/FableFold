@@ -3,7 +3,7 @@
 ### Nine AM Wednesday, Copper Wire and Pedal Volts
 
 ```fablefold-scene
-{"mood": "day", "label": "Pedal Power and Tower Wire", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":1,"label":"Pedal Power and Tower Wire","effect":"none","locationId":"hollow-creek","activeCharacters":["yuuna","yuuki","langley","yuusei","victor-alvarez","yuuka","elena-morales","arthur-pendelton","yuuko"]}
 ```
 
 Low slate-gray clouds pressed cold autumn wind across Hollow Creek Ridge Wednesday morning, rattling dry oak leaves against the tool shed roof while Yuuki knelt wrapped inside her gray hoodie beside a bright steel sleeve on greasy shop planks.
@@ -95,7 +95,7 @@ Arthur let out a slow gray breath beneath his spectacles, pulling his faded card
 ### Eleven-Fifteen AM Thursday, Pushing a Flat Tire Uphill
 
 ```fablefold-scene
-{"mood": "tension", "label": "Quarantine Cabin on the Ridge", "effect": "none"}
+{"mood":"tension","atmosphere":"overcast","tension":2,"label":"Quarantine Cabin on the Ridge","effect":"none","locationId":"hollow-creek","activeCharacters":["kenny-briggs","yuusei","samir-patel","yuuka","elena-morales","yuuri","yuume"]}
 ```
 
 Slate clouds hung lower and colder over County Road Four Thursday morning, spitting dry icy wind straight into Yuusei's eyes as she swept the valley road slowly through scarred brass binoculars from the upper Forestry tower rail.
@@ -181,7 +181,7 @@ Samir leaned one tired shoulder against the timber doorframe, his dark eyes stea
 ### Eight-Ten PM Thursday, Connecting the World in Lamplight
 
 ```fablefold-scene
-{"mood": "night", "label": "Maps, Manifests, and Static", "effect": "none"}
+{"mood":"mystery","atmosphere":"vignette","tension":2,"label":"Maps, Manifests, and Static","effect":"none","locationId":"hollow-creek","activeCharacters":["yuuko","nadia-okafor","yuuka","yuurei","arthur-pendelton","langley"]}
 ```
 
 Darkness sealed Hollow Creek tight beneath heavy low clouds by eight o'clock Thursday night while Yuura kept Toby occupied upstairs sorting dried bean seeds beside Yuusha's gentle thumb-plucked guitar hums, and Ray walked slow patrol along the porch rail with Yuume.
@@ -282,7 +282,7 @@ Arthur slid his spectacles gently back down his nose, looking around the quiet l
 ### Nine-Thirty AM Friday, Living Without Rescue
 
 ```fablefold-scene
-{"mood": "day", "label": "No Army on County Road Four", "effect": "none"}
+{"mood":"melancholy","atmosphere":"overcast","tension":2,"label":"No Army on County Road Four","effect":"none","locationId":"hollow-creek","activeCharacters":["arthur-pendelton","yuuko","yuurei","victor-alvarez","yuuka","elena-morales","samir-patel","yuura","yuumi","yuuna","yuunagi","langley","ray-callahan"]}
 ```
 
 Gray Friday morning broke dry and biting cold, stripping brittle brown leaves cleanly off the high apple limbs as Yuuka, Yuurei, and Yuuko walked slowly down the steep gravel curve beside Arthur Pendelton toward the lower timber choke-gates.

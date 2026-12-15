@@ -3,7 +3,7 @@
 ### March 18, 1939, Morning, Newhall Street, Birmingham
 
 ```fablefold-scene
-{"mood": "day", "label": "Midlands Commercial Statistical Liaison, Newhall Street", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":2,"label":"Midlands Commercial Statistical Liaison, Newhall Street","effect":"none","locationId":"newhall-office","activeCharacters":["langley","yuuka"]}
 ```
 
 Wet morning papers hung clipped outside Newhall Street kiosks, black ink shouting over the Prime Minister's stern Birmingham Town Hall speech the night before. Three days after German troops rolled into Prague, nobody in Victoria Square trusted paper peace promises anymore.
@@ -62,7 +62,7 @@ Yuuka opened the top oilcloth cover onto 1921 telegraph ribbons and 1926 Home Of
 ### March 18, 1939, Early Afternoon, Kanzaki Inquiry Agency, Corporation Street
 
 ```fablefold-scene
-{"mood": "interior", "label": "Chambers Yard Third-Floor Office", "effect": "none"}
+{"mood":"triumph","atmosphere":"vignette","tension":2,"label":"Chambers Yard Third-Floor Office","effect":"none","locationId":"chambers-yard","activeCharacters":["langley","yuumi","yuuka","yuurei"]}
 ```
 
 Halfway down the third-floor landing outside *Kanzaki Inquiry Agency*, **Yuumi Tachibana** flattened herself neatly against damp plaster so Langley could pass with an empty leather case swinging at her hip.
@@ -130,7 +130,7 @@ Yuurei laid the heavy blue books gently beside Yuumi's New Street journals and f
 ### March 18, 1939, Late Afternoon, Steelhouse Lane Central Police Station
 
 ```fablefold-scene
-{"mood": "tension", "label": "Steelhouse Lane Glass Doors", "effect": "none"}
+{"mood":"tension","atmosphere":"rain","tension":3,"label":"Steelhouse Lane Glass Doors","effect":"none","locationId":"steelhouse-lane","activeCharacters":["yuumi","yuuko","ds-tomlin"]}
 ```
 
 By half past three, cold sleet sharpened into biting wind sweeping down **Steelhouse Lane**. Across the pavement stood the tall neo-Georgian stonework of **Steelhouse Lane Central Police Station**, brown sandbags already stacked neatly against basement brickwork beside gleaming lamps.

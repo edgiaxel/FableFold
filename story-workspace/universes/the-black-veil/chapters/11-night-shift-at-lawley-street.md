@@ -3,7 +3,7 @@
 ### May 8, 1926, Past Midnight, Steelhouse Lane Infirmary Room
 
 ```fablefold-scene
-{"mood": "night", "label": "Steelhouse Lane Midnight Duty", "effect": "none"}
+{"mood":"night","atmosphere":"rain","tension":2,"label":"Steelhouse Lane Midnight Duty","effect":"none","locationId":"steelhouse-lane","activeCharacters":["yuume","yuuri","dr-whitaker"]}
 ```
 
 Twelve minutes past midnight, the brass clock above the **Steelhouse Lane Lock-up** infirmary bench ticked cleanly into Saturday, May eighth. Outside, Birmingham lay quiet without tram sparks or roaring foundry stacks.
@@ -81,7 +81,7 @@ Yuuri gently closed George Pike's eyelids with two pale fingers and folded his r
 ### May 8, 1926, Before Dawn, Steelhouse Lane Property Bench
 
 ```fablefold-scene
-{"mood": "tension", "label": "The Cross-Notched Brass Casing", "effect": "none"}
+{"mood":"eerie","atmosphere":"vignette","tension":3,"label":"The Cross-Notched Brass Casing","effect":"shiver","locationId":"steelhouse-lane","activeCharacters":["dr-whitaker","yuuri"]}
 ```
 
 Twenty minutes later, gaslight hissed dryly above the zinc-topped property bench next door. In the stone hall, Yuume guarded the wicket gate so Harrow's desk sergeant wouldn't wander down early.
@@ -147,7 +147,7 @@ Hands steady as watch springs despite the cold weight sinking beneath her collar
 ### May 8, 1926, Pre-Dawn, Eastern Fringe of the Jewellery Quarter
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Jewellery Quarter Attic", "effect": "none"}
+{"mood":"dawn","atmosphere":"fog","tension":2,"label":"Jewellery Quarter Attic","effect":"none","locationId":"hockley-lanes","activeCharacters":["yuumi","yuuki"]}
 ```
 
 Three darkened streets north of Steelhouse Lane's quiet slate roofs, pale gray pre-dawn light leaked around the tilted skylight of a bare third-floor attic above a shut button-stamper's loft.

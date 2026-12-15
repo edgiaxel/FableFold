@@ -3,7 +3,7 @@
 ### Eleven-Twenty AM Thursday, The Gate at Hollow Creek
 
 ```fablefold-scene
-{"mood": "day", "label": "Up County Road Four", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":1,"label":"Up County Road Four","effect":"none","locationId":"hollow-creek","activeCharacters":["yuuko","yuusei","yuuki","ray-callahan","yuuna","yuusha","kenny-briggs","yuura","yuurei","elena-morales","yuuka"]}
 ```
 
 Crisp blue October sunlight cut through tall pine crowns along County Road Four, bright enough to make Yuuka squint behind the windshield after a freezing night curled inside cramped van seats.
@@ -71,7 +71,7 @@ Elena checked the kitchen corners first before lifting her red trauma bag onto t
 ### One-Fifteen PM Thursday, Counting the Walls and Blind Spots
 
 ```fablefold-scene
-{"mood": "day", "label": "Tactical Survey of Hollow Creek", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":1,"label":"Tactical Survey of Hollow Creek","effect":"none","locationId":"hollow-creek","activeCharacters":["ray-callahan","yuuna","yuuka","langley","marcus-vance","yuusha"]}
 ```
 
 With Yuuki carrying L.A.N.G.L.E.Y. carefully in her padded canvas frame pack and Yuuko holding a fresh lined pad against a clipboard, Yuuka, Yuuna, and Ray walked every square yard of Hollow Creek Farmstead & Ridge Station before unpacking a single crate.
@@ -140,7 +140,7 @@ Toby stood quietly at the back screen porch holding Mrs. Gladys Kowalski's hand 
 ### Eight-Thirty AM Friday, Pure Water and Harvested Ground
 
 ```fablefold-scene
-{"mood": "day", "label": "Clean Water and Cellar Stores", "effect": "none"}
+{"mood":"cozy","atmosphere":"sunlight","tension":0,"label":"Clean Water and Cellar Stores","effect":"none","locationId":"hollow-creek","activeCharacters":["yuunagi","yuuri","nadia-okafor","yuura","yuumi","toby-vance","kenny-briggs","yuusha"]}
 ```
 
 Friday morning broke sharp and crystal clear under pale blue sky, leaving thin silver frost along the grass beside the orchard rails.
@@ -218,7 +218,7 @@ Yuusha wiped sweat cleanly across her flannel sleeve and handed him another iron
 ### Two-Forty PM Friday, Splicing Steel and Conserving Volts
 
 ```fablefold-scene
-{"mood": "interior", "label": "Shed Tools and Copper Wire", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Shed Tools and Copper Wire","effect":"none","locationId":"hollow-creek","activeCharacters":["yuuna","yuusei","yuuki","yuuko","langley","yuuka"]}
 ```
 
 Inside the cramped wooden tool shed tucked against the timber barn's west lean-to, Yuuna sat cross-legged under the open 1994 Ford Econoline hood surrounded by greasy farm wrenches, clean shop rags, and a small rusted pipe cutter she had hunted off the workbench pegboard.
@@ -272,7 +272,7 @@ Yuuna wiped her black wrench cleanly against a shop rag and swung gently at L.A.
 ### Nine-Thirty AM Saturday, The Hollow Creek Compact
 
 ```fablefold-scene
-{"mood": "day", "label": "Open Books on the Porch", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Open Books on the Porch","effect":"none","locationId":"hollow-creek","activeCharacters":["yuuka","yuurei","nadia-okafor","ray-callahan","yuusei","toby-vance","gladys-kowalski","langley","yuumi"]}
 ```
 
 By Saturday morning, crisp gold sunshine slanted warm across the wide oak farmhouse porch while cold mountain breeze shook dry yellow maple leaves loose above the roof ridge.
@@ -340,7 +340,7 @@ Yuumi folded her arms crisply behind the chalkboard without cracking a smile, th
 ### Five-Forty PM Saturday, Woodsmoke and Thin Glass
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Fragile Warmth Before Dusk", "effect": "none"}
+{"mood":"cozy","atmosphere":"embers","tension":1,"label":"Fragile Warmth Before Dusk","effect":"none","locationId":"hollow-creek","activeCharacters":["marcus-vance","elena-morales","yuuri","gladys-kowalski"]}
 ```
 
 Late afternoon slanted low copper gold across the orchard rows before slipping behind dark Arklay pines, dropping sharp frost chill quickly onto the porch railings.

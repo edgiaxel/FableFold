@@ -3,7 +3,7 @@
 ### Five PM Thursday, Jefferson Avenue Gridlock
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Headlights and Dead Cars", "effect": "none"}
+{"mood":"sunset","atmosphere":"embers","tension":2,"label":"Headlights and Dead Cars","effect":"none","locationId":"jefferson-ave","activeCharacters":["yuusei","yuuko","yuuna","yuumi","langley","yuunagi","yuurei","yuuka"]}
 ```
 
 Smoke from burning blocks south of downtown turned the five o'clock sky over Jefferson Avenue the color of bruised copper.
@@ -90,7 +90,7 @@ Yuuko traced her red grease pencil down the creased Rand McNally map while twili
 ### Ten-Fifteen PM Thursday, Commercial Brake-and-Tire Bay
 
 ```fablefold-scene
-{"mood": "night", "label": "Quiet Behind Corrugated Steel", "effect": "none"}
+{"mood":"night","atmosphere":"vignette","tension":2,"label":"Quiet Behind Corrugated Steel","effect":"none","locationId":"jefferson-ave","activeCharacters":["yuuki","langley","yuume","yuumi","yuura","yuuri","yuuka","yuusha","yuunagi"]}
 ```
 
 By ten-fifteen, ash-gray twilight turned completely black across Raccoon City's west commercial grid. Driving even at ten miles an hour without headlights meant risking a blind crash into an unseen sedan bumper or an open storm trench.
@@ -156,7 +156,7 @@ Nobody slept soundly on the cold concrete and van cushions, counting every creak
 ### Seven-Forty-Five AM Friday, Victory Park Corner
 
 ```fablefold-scene
-{"mood": "day", "label": "Teeth in the Privet Hedge", "effect": "rumble"}
+{"mood":"tension","atmosphere":"fog","tension":3,"label":"Teeth in the Privet Hedge","effect":"rumble","locationId":"victory-park","activeCharacters":["yuusei","yuuna","yuura","yuusha","yuumi","yuuka"]}
 ```
 
 Bright, harsh morning sunlight cut slanted golden bands through dirty smoke haze as Yuusei rolled the heavy Econoline out of the service alley onto Victory Parkway at seven-forty-five.
@@ -254,7 +254,7 @@ Yuuka stepped down briefly onto the running board, scanning both ends of Victory
 ### Ten-Forty-Five AM Friday, Boulevard Corner and Strip-Mall Run
 
 ```fablefold-scene
-{"mood": "tension", "label": "Overrun Armour and Empty Shelves", "effect": "none"}
+{"mood":"tension","atmosphere":"overcast","tension":3,"label":"Overrun Armour and Empty Shelves","effect":"none","locationId":"downtown-market","activeCharacters":["yuuri","yuura","yuuko","yuume","yuuki","yuusha","yuuna","yuusei","yuumi"]}
 ```
 
 By ten-forty-five, Yuusei nursed the battered Econoline along West Boulevard at twenty miles an hour, watching the dashboard temperature needle hover nervously one tick below the hot red line.
@@ -352,7 +352,7 @@ Yuuna slammed the gear lever straight into drive as Yuusha hauled the sliding do
 ### One-Fifteen PM Friday, Highway 7 West On-Ramp
 
 ```fablefold-scene
-{"mood": "tension", "label": "The Road Out Is Gone", "effect": "flash"}
+{"mood":"dread","atmosphere":"embers","tension":3,"label":"The Road Out Is Gone","effect":"flash","locationId":"highway-7-ramp","activeCharacters":["yuuko","yuuna","yuurei","yuuki","yuusei","yuuka","langley","yuuri"]}
 ```
 
 By one-fifteen, bright noon glare bounced painfully off windshields and spilled asphalt across the western edge of Raccoon City.

@@ -3,7 +3,7 @@
 ### April 29, 1926, Morning, Shiraishi Seed and Glasshouse, Harborne
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Shiraishi Seed and Glasshouse, Harborne", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sunlight","tension":0,"label":"Shiraishi Seed and Glasshouse, Harborne","effect":"glow","locationId":"harborne-glasshouse","activeCharacters":["yuunagi","yuuka"]}
 ```
 
 Warm damp air inside the Harborne glasshouse smelled of crushed chamomile, rich leaf mold, and wet cedar benches crowded with early tomato seedlings. Outside the whitewashed panes, Birmingham's sky hung strangely pale for late April, thinned of its usual heavy coal smoke because every foundry from Digbeth to Aston was banking its furnaces ahead of Saturday's coal lockout deadline.
@@ -51,7 +51,7 @@ Yuunagi tucked two small bunches of fresh thyme and a jar of honey inside Yuuka'
 ### April 29, 1926, Afternoon, Victoria Law Courts, Corporation Street
 
 ```fablefold-scene
-{"mood": "interior", "label": "Victoria Law Courts Gallery", "effect": "none"}
+{"mood":"interior","atmosphere":"overcast","tension":2,"label":"Victoria Law Courts Gallery","effect":"none","locationId":"victoria-courts","activeCharacters":["aldous-merrick","yuuka","yuuri"]}
 ```
 
 Inside the soaring red-brick and cream-tile gallery of the **Victoria Law Courts**, air smelled sharply of wet wool, floor wax, and fresh ink. Outside along Corporation Street, anxious crowds gathered round early newspaper boards reporting deadlocked coal talks in London and rumors of a nationwide union strike by Monday night.
@@ -154,7 +154,7 @@ Yuuri's fingers paused lightly on her property tray rim, a quiet crease forming 
 ### April 29, 1926, Late Afternoon, Victoria Law Courts Steps
 
 ```fablefold-scene
-{"mood": "tension", "label": "Victoria Law Courts Steps", "effect": "none"}
+{"mood":"tension","atmosphere":"overcast","tension":2,"label":"Victoria Law Courts Steps","effect":"none","locationId":"victoria-courts","activeCharacters":["yuurei","yuuri","yuuka"]}
 ```
 
 Crisp leather heels clicked briskly down the inner granite staircase behind the wooden barrier. Yuuri smoothly swept her fingers straight down her skirt seams and slid her small steel magnifier completely inside her pocket as **Yuurei Shiraishi** stepped cleanly out beneath the tall entrance arch.

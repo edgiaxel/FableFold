@@ -3,7 +3,7 @@
 ### Saturday Morning, July 25, 2026, Minase Family Home
 
 ```fablefold-scene
-{"mood": "day", "label": "Packing the Minase Car", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Packing the Minase Car","effect":"none","locationId":"minase-home","activeCharacters":["yuume","yuura"]}
 ```
 
 By the last Saturday of July, university spring exams had wrapped up across Fukuoka, and cicadas screamed steadily from every cedar branch along the Minase front yard.
@@ -39,7 +39,7 @@ Sayaka pulled both daughters into a quick, tight hug right on the hot concrete s
 ### Saturday Afternoon, Nishi Ward Storage and Kitchen
 
 ```fablefold-scene
-{"mood": "interior", "label": "Clear Plastic Versus Woven Linen", "effect": "none"}
+{"mood":"fun","atmosphere":"none","tension":0,"label":"Clear Plastic Versus Woven Linen","effect":"none","locationId":"basement-bay","activeCharacters":["yuura","yuuri","yuumi","yuume","yuuka"]}
 ```
 
 Arrival at the Nishi Ward mansion lasted roughly four minutes before the volume inside doubled.
@@ -91,7 +91,7 @@ When all nine sisters gathered around the oak table beneath warm evening lamps, 
 ### After Midnight, July 26, Ground-Floor Kitchen
 
 ```fablefold-scene
-{"mood": "night", "label": "First Night Patrol", "effect": "none"}
+{"mood":"cozy","atmosphere":"embers","tension":0,"label":"First Night Patrol","effect":"none","locationId":"mansion-ground","activeCharacters":["yuume","yuuna"]}
 ```
 
 By midnight, nine sisters slept across the second floor. The house felt noticeably fuller now, yet at two-thirty in the morning, the wide ground floor still echoed in unfamiliar ways.
