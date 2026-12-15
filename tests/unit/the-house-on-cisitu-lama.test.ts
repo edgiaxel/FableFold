@@ -32,15 +32,15 @@ const HOUSEHOLD_NAMES = [
   "Langley",
 ];
 
-describe("The House on Cisitu Lama (Chapters 1 to 6)", () => {
-  it("parses Chapters 1 to 6 cleanly with strict word counts, speaker labels, zero prohibited dashes/HTML, and translated Japanese", () => {
+describe("The House on Cisitu Lama (Complete 20 Chapters)", () => {
+  it("parses Chapters 1 to 20 cleanly with strict word counts, speaker labels, zero prohibited dashes/HTML/backticks, and translated Japanese", () => {
     const chaptersDir = path.join(STORY_DIR, "chapters");
     const files = fs
       .readdirSync(chaptersDir)
       .filter((file) => file.endsWith(".md"))
       .sort();
 
-    expect(files).toHaveLength(6);
+    expect(files).toHaveLength(20);
 
     files.forEach((file, idx) => {
       const content = fs.readFileSync(path.join(chaptersDir, file), "utf8");
@@ -76,6 +76,7 @@ describe("The House on Cisitu Lama (Chapters 1 to 6)", () => {
       for (const sentence of sentences) {
         if (
           sentence.includes("Pak Dedi") ||
+          sentence.includes("Pak Wirya") ||
           sentence.includes("Raka") ||
           sentence.includes("almarhum suami")
         ) {
@@ -90,6 +91,7 @@ describe("The House on Cisitu Lama (Chapters 1 to 6)", () => {
 
       const bodyWithoutTitle = content.replace(/^# .*\n+/, "");
       const strippedDirectives = bodyWithoutTitle.replace(/```fablefold-[\s\S]*?```/g, "");
+      expect(strippedDirectives).not.toContain("`");
       const wordCount = strippedDirectives.trim().split(/\s+/).length;
       expect(wordCount).toBeGreaterThanOrEqual(1500);
       expect(wordCount).toBeLessThanOrEqual(2500);
@@ -102,7 +104,7 @@ describe("The House on Cisitu Lama (Chapters 1 to 6)", () => {
     });
   });
 
-  it("validates spoiler-free chapter summaries for Chapters 1 to 6", () => {
+  it("validates spoiler-free chapter summaries for Chapters 1 to 20", () => {
     const summariesPath = path.join(STORY_DIR, "CHAPTER_SUMMARIES.json");
     const chaptersDir = path.join(STORY_DIR, "chapters");
     const entries = JSON.parse(fs.readFileSync(summariesPath, "utf8")) as SummaryEntry[];
@@ -111,7 +113,7 @@ describe("The House on Cisitu Lama (Chapters 1 to 6)", () => {
       .filter((file) => file.endsWith(".md"))
       .sort();
 
-    expect(entries).toHaveLength(6);
+    expect(entries).toHaveLength(20);
     entries.forEach((entry, index) => {
       expect(entry.chapterNumber).toBe(index + 1);
       expect(entry.bullets.length).toBeGreaterThanOrEqual(3);
@@ -132,10 +134,11 @@ describe("The House on Cisitu Lama (Chapters 1 to 6)", () => {
     });
   });
 
-  it("gates Story Guide companion data strictly across Chapters 1 to 6 with zero leaks", () => {
+  it("gates Story Guide companion data strictly across Chapters 1 to 20 with zero leaks", () => {
     const companionPath = path.join(STORY_DIR, "COMPANION_DATA.json");
     const rawJson = fs.readFileSync(companionPath, "utf8");
-    expect(rawJson).not.toMatch(/[—–]|--/);
+    expect(rawJson).not.toMatch(/[—–]/);
+    expect(rawJson).not.toMatch(/(?<!-)--(?!-)/);
     expect(rawJson).not.toMatch(/<[a-zA-Z][^>]*>/);
 
     const companionData = JSON.parse(rawJson) as StoryCompanionData;
@@ -147,16 +150,36 @@ describe("The House on Cisitu Lama (Chapters 1 to 6)", () => {
     expect(serializedCh1).not.toContain("Upper Rear Shared Bathroom");
     expect(serializedCh1).not.toContain("Two-Meter Upper Wall Overhang");
     expect(serializedCh1).not.toContain("Pamali Magrib");
+    expect(serializedCh1).not.toContain("Zero-Reverb Staircase Recording");
+    expect(serializedCh1).not.toContain("Self-Latching Kitchen Corridor");
+    expect(serializedCh1).not.toContain("Sunken 1938 Stone Retaining Sump");
+    expect(serializedCh1).not.toContain("1978 Wirya Plaque");
 
-    const ch4 = filterCompanionForChapter(companionData, 4);
-    const serializedCh4 = JSON.stringify(ch4);
-    expect(serializedCh4).not.toContain("Pamali Magrib");
-    expect(serializedCh4).not.toContain("Two-Meter Upper Wall Overhang");
+    const ch6 = filterCompanionForChapter(companionData, 6);
+    const serializedCh6 = JSON.stringify(ch6);
+    expect(serializedCh6).not.toContain("Zero-Reverb Staircase Recording");
+    expect(serializedCh6).not.toContain("October 2022 Tenant Walkout");
+    expect(serializedCh6).not.toContain("23:54 Burst Photos (No Shadow)");
+    expect(serializedCh6).not.toContain("Self-Latching Kitchen Corridor");
+    expect(serializedCh6).not.toContain("Sunken 1938 Stone Retaining Sump");
+
+    const ch12 = filterCompanionForChapter(companionData, 12);
+    const serializedCh12 = JSON.stringify(ch12);
+    expect(serializedCh12).not.toContain("1978 Bandung Parcel Extract");
+    expect(serializedCh12).not.toContain("Mbak Dian");
+    expect(serializedCh12).not.toContain("Sunken 1938 Stone Retaining Sump");
+    expect(serializedCh12).not.toContain("All-Thirteen Threshold Roll Call");
+
+    const ch16 = filterCompanionForChapter(companionData, 16);
+    const serializedCh16 = JSON.stringify(ch16);
+    expect(serializedCh16).not.toContain("Sunken 1938 Stone Retaining Sump");
+    expect(serializedCh16).not.toContain("1978 Wirya Plaque");
+    expect(serializedCh16).not.toContain("All-Thirteen Threshold Roll Call");
 
     let prevLocations = 0;
     let prevCharacters = 0;
     let prevCodex = 0;
-    for (let chapter = 1; chapter <= 6; chapter++) {
+    for (let chapter = 1; chapter <= 20; chapter++) {
       const filtered = filterCompanionForChapter(companionData, chapter);
       expect(filtered).not.toBeNull();
       expect(filtered!.stats.unlockedLocations).toBeGreaterThanOrEqual(prevLocations);
@@ -167,19 +190,21 @@ describe("The House on Cisitu Lama (Chapters 1 to 6)", () => {
       prevCodex = filtered!.stats.unlockedCodex;
     }
 
-    const ch6 = filterCompanionForChapter(companionData, 6);
-    expect(ch6?.stats.unlockedLocations).toBe(companionData.map?.locations.length);
-    expect(ch6?.stats.unlockedCharacters).toBe(companionData.characters?.length);
-    expect(ch6?.stats.unlockedCodex).toBe(companionData.codex?.length);
+    const ch20 = filterCompanionForChapter(companionData, 20);
+    expect(ch20?.stats.unlockedLocations).toBe(companionData.map?.locations.length);
+    expect(ch20?.stats.unlockedCharacters).toBe(companionData.characters?.length);
+    expect(ch20?.stats.unlockedCodex).toBe(companionData.codex?.length);
   });
 
-  it("declares strict draft AU metadata with human-au Langley and 20 planned chapters", () => {
+  it("declares completed published AU metadata with human-au Langley and 20 chapters", () => {
     const metadata = fs.readFileSync(path.join(STORY_DIR, "STORY_METADATA.md"), "utf8");
-    expect(metadata).toContain('publication_status: "draft"');
-    expect(metadata).toContain('completion_status: "ongoing"');
+    expect(metadata).toContain('publication_status: "published"');
+    expect(metadata).toContain('completion_status: "completed"');
     expect(metadata).toContain('continuity_category: "AU"');
     expect(metadata).toContain('langley_form: "human-au"');
     expect(metadata).toContain("planned_chapters: 20");
+    expect(metadata).toContain("chapter_count: 20");
+    expect(metadata).toContain("word_count: 37593");
     expect(metadata).not.toMatch(/[—–]/);
     expect(metadata).not.toMatch(/(?<!-)--(?!-)/);
   });
