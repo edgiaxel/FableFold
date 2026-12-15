@@ -3,7 +3,7 @@
 ### Morning, Frostgate Sound
 
 ```fablefold-scene
-{"mood": "day", "label": "Mist Over Frostgate Sound", "effect": "rumble"}
+{"mood":"day","atmosphere":"snow","tension":2,"label":"Mist Over Frostgate Sound","effect":"rumble","locationId":"frostgate-sound","activeCharacters":["yuuki","durn"]}
 ```
 
 A loud blank cannon blast rolled down from the stone cliff fort above Frostgate Sound. The boom shook white frost off the pine trees and sent hundreds of seabirds wheeling into the gray mist.
@@ -168,7 +168,7 @@ Yuuki watched gray smoke still trailing off West Battery's wall. For years she h
 ### Afternoon, Ironhaven Harbor Barracks
 
 ```fablefold-scene
-{"mood": "storm", "label": "Rain at Ironhaven Barracks", "effect": "none"}
+{"mood":"storm","atmosphere":"rain","tension":2,"label":"Rain at Ironhaven Barracks","effect":"none","locationId":"ironhaven","activeCharacters":["yuusha"]}
 ```
 
 Cold rain slanted off the cliffs by two o'clock, turning the pine deck of the Veyr warship *Stormhound* slick as grease.
@@ -238,7 +238,7 @@ Yuusha pushed her bench aside and stepped under the dripping roof edge, Halvorse
 Dockworkers paused beside coiled dock ropes as the gray column splashed past, pulling caps low. Beside the stone arches of the Municipal Grain Warehouses, a garrison captain barked a halt. Half the front company peeled off, planting armed guards across the granary doors and the alley facing the Dockworkers' Guild Hall.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Bayonets at the Grain Stores", "effect": "none"}
+{"mood":"tension","atmosphere":"rain","tension":3,"label":"Bayonets at the Grain Stores","effect":"none","locationId":"ironhaven","activeCharacters":["yuusha"]}
 ```
 
 Yuusha's warmth vanished, eyes fixed on steel bayonets guarding Ironhaven's winter flour.
@@ -274,7 +274,7 @@ Yuusha watched the last wagon disappear into the harbor mist, her hand resting o
 ### Night, Iron Chancellery
 
 ```fablefold-scene
-{"mood": "night", "label": "Iron Chancellery at Night", "effect": "none"}
+{"mood":"dread","atmosphere":"rain","tension":2,"label":"Iron Chancellery at Night","effect":"shiver","locationId":"ironhaven","activeCharacters":["yuurei","henrik","durn"]}
 ```
 
 Rain hammered the tall narrow windows of the Iron Chancellery, smearing Ironhaven's harbor lights across dark glass.

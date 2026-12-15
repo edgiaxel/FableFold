@@ -3,7 +3,7 @@
 ### Dawn, Port Aurelia Naval Supply Yards
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Rain Over Port Aurelia Yards", "effect": "none"}
+{"mood":"dawn","atmosphere":"rain","tension":2,"label":"Rain Over Port Aurelia Yards","effect":"none","locationId":"port-aurelia","activeCharacters":["yuusei"]}
 ```
 
 Cold November rain blew off Red Spire Gulf, turning the stone lanes of Port Aurelia's naval supply yards into dark streams of coal dust and mud.
@@ -133,7 +133,7 @@ A relieved half-smile crossed Elara's mouth as she tucked the paper inside her c
 ### Afternoon, Aboard HIS *Sovereign Sun*
 
 ```fablefold-scene
-{"mood": "interior", "label": "Below Decks on Sovereign Sun", "effect": "none"}
+{"mood":"interior","atmosphere":"waterline","tension":2,"label":"Below Decks on Sovereign Sun","effect":"none","locationId":"port-aurelia","activeCharacters":["yuuna","thorne"]}
 ```
 
 Anchored half a mile off Port Aurelia's stone harbor wall, HIS *Sovereign Sun* rolled gently against the gray waves of Red Spire Gulf. Autumn rain made her upper planks slick and dripped in steady silver lines off her tied-up sails.
@@ -262,7 +262,7 @@ Thorne laid a clean feather pen beside her arm.
 ### Night, The Slate Wing, Solmere
 
 ```fablefold-scene
-{"mood": "night", "label": "Midnight Visitor in Slate Wing", "effect": "none"}
+{"mood":"night","atmosphere":"rain","tension":2,"label":"Midnight Visitor in Slate Wing","effect":"none","locationId":"solmere","activeCharacters":["yuume","vane"]}
 ```
 
 Midnight rain hammered across Solmere's Chancellery roofs, trickling down the cold limestone steps into the Slate Wing.
@@ -318,7 +318,7 @@ Vane nodded once and climbed slowly up the steps until the iron gate clanged shu
 Yuume waited until the guard's boots resumed overhead. Then she strode into her locked vault office, slid the brass bolt home, and braced both palms against the cold stone workbench, breathing hard.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Counter-Ledger in the Vault", "effect": "none"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Counter-Ledger in the Vault","effect":"shiver","locationId":"solmere","activeCharacters":["yuume"]}
 ```
 
 Clerk Tobias Finch stepped out from behind the code rack, his glasses crooked.

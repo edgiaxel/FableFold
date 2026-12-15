@@ -3,7 +3,7 @@
 ### March 6, Port Aurelia Drydocks, Solvara
 
 ```fablefold-scene
-{"mood": "day", "label": "Port Aurelia Drydocks", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Port Aurelia Drydocks","effect":"none","locationId":"port-aurelia","activeCharacters":["yuusei","yuume"]}
 ```
 
 The sharp smell of fresh pine sap and burned oak hung over Graving Dock Two. Inside the drained stone basin, shipbuilders swung heavy hand axes against the stripped hull of HIS *Gilded Stag*.
@@ -121,7 +121,7 @@ Below, shipbuilders lifted a pale oak beam against the back of *Gilded Stag*. Yu
 ### March 11, Veloria Grand Canal and Port Brass, Thalassia
 
 ```fablefold-scene
-{"mood": "interior", "label": "Veloria Maritime High Tribunal", "effect": "none"}
+{"mood":"interior","atmosphere":"overcast","tension":1,"label":"Veloria Maritime High Tribunal","effect":"none","locationId":"veloria","activeCharacters":["yuumi","yuuko","valen"]}
 ```
 
 Cold morning light slanted across the black marble floor of Veloria's Maritime High Tribunal.
@@ -165,7 +165,7 @@ He nodded once and strolled back into the gallery. Yuuko frowned as she stepped 
 **Yuumi:** "Then let them campaign on thirty-percent insurance fees and unmarked raider ships. Let's see how the docks vote."
 
 ```fablefold-scene
-{"mood": "default", "label": "Seawall Marker at Port Brass", "effect": "none"}
+{"mood":"cozy","atmosphere":"waterline","tension":0,"label":"Seawall Marker at Port Brass","effect":"none","locationId":"port-brass","activeCharacters":["yuura","yuuna"]}
 ```
 
 Two hours later, sharp winter wind off the Southern Pearl Current carried sea spray over Port Brass's gray harbor wall.
@@ -203,7 +203,7 @@ Yuura looked back once at the two green sprigs trembling beside the stone, then 
 ### March 15, Ironhaven Archive Wing, Veyr
 
 ```fablefold-scene
-{"mood": "interior", "label": "Ironhaven Archive Wing", "effect": "none"}
+{"mood":"melancholy","atmosphere":"snow","tension":1,"label":"Ironhaven Archive Wing","effect":"none","locationId":"ironhaven","activeCharacters":["yuurei","yuuka","yuuko"]}
 ```
 
 Melting snow dripped past the tall narrow stone windows of Ironhaven's eastern archive wing, ticking against the granite sill.
@@ -299,7 +299,7 @@ When the oak door latched behind them, Yuurei sat beside her cooling cup and the
 ### March 20, Cedar Palace, Hoshizora, Amahara
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Cedar Palace and Sun Hall", "effect": "none"}
+{"mood":"dawn","atmosphere":"petals","tension":0,"label":"Cedar Palace and Sun Hall","effect":"bloom","locationId":"hoshizora","activeCharacters":["yuuka","yuuri","yuunagi","mori","langley","mina"]}
 ```
 
 Spring rain washed Hoshizora's cedar eaves before dawn, leaving the hillside sharp with pine sap and sea salt.

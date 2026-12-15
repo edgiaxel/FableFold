@@ -3,7 +3,7 @@
 ### Late Afternoon, Out on the Pearl Current
 
 ```fablefold-scene
-{"mood": "day", "effect": "none"}
+{"mood":"day","atmosphere":"waterline","tension":0,"label":"White Heron on the Pearl Current","effect":"none","locationId":"pearl-current","activeCharacters":["haruto"],"characterPositions":{"haruto":{"x":54,"y":46}}}
 ```
 
 The Pearl Current ran deep dark blue beneath the trade ship *White Heron*. A warm autumn wind filled her wide sails and pushed her steadily south.
@@ -105,7 +105,7 @@ Far behind the two dark ships, a fourth sail caught the last copper gleam of day
 ### Sunset, Aboard the Thalassian Warship *Silver Tern*
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Sunset Over the Eastern Drift", "effect": "none"}
+{"mood":"sunset","atmosphere":"waterline","tension":1,"label":"Sunset Over the Eastern Drift","effect":"none","locationId":"pearl-current","activeCharacters":["yuura","clara","vico"],"characterPositions":{"yuura":{"x":58,"y":50},"clara":{"x":59,"y":51},"vico":{"x":57,"y":51}}}
 ```
 
 The sea wind pulled the ribbon right out of Grand Commodore Yuura's dark hair as her ship, *Silver Tern*, smashed her nose into a tall green wave.
@@ -239,7 +239,7 @@ No drum beat aboard *Silver Tern*. Bare feet slapped softly across the clean woo
 ### Night, Off Sable Shoals
 
 ```fablefold-scene
-{"mood": "night", "label": "Night Falls Off Sable Shoals", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":2,"label":"Night Falls Off Sable Shoals","effect":"none","locationId":"sable-shoals","activeCharacters":["yuura","clara","vico","haruto"]}
 ```
 
 Night settled thick and heavy over Sable Shoals. A thin crescent moon slipped in and out behind broken clouds.
@@ -275,7 +275,7 @@ Deep inside her lower hull, behind the dark rows of cannon doors, blinding white
 Then her main gunpowder room exploded.
 
 ```fablefold-scene
-{"mood": "tension", "effect": "rumble"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Vanguard Spire Detonates","effect":"rumble","locationId":"sable-shoals","activeCharacters":["yuura","clara","vico","haruto","hale"]}
 ```
 
 A giant pillar of orange fire and black smoke tore higher than the ship's tallest mast. Furnace heat rolled across half a mile of dark water, followed by a massive blast wave that slapped *Silver Tern*'s sails flat against her masts and rattled the iron pins in her railings.

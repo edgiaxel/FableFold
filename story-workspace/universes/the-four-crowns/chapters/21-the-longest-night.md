@@ -3,7 +3,7 @@
 ### Midnight, Ironhaven Citadel Sea-Wall
 
 ```fablefold-scene
-{"mood": "night", "label": "Ironhaven Sea-Wall at Midnight", "effect": "none"}
+{"mood":"night","atmosphere":"snow","tension":3,"label":"Ironhaven Sea-Wall at Midnight","effect":"none","locationId":"ironhaven","activeCharacters":["yuusha","yuurei"]}
 ```
 
 Freezing sleet lashed across Frostgate Sound on January fourth, Year 413.
@@ -63,7 +63,7 @@ They pushed out onto the rain-slick outer stone stairs. Halfway up, yellow lante
 Iron alarm bells clanged wildly across the citadel roof.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Alarm on the Citadel Stairs", "effect": "flash"}
+{"mood":"tension","atmosphere":"snow","tension":3,"label":"Alarm on the Citadel Stairs","effect":"flash","locationId":"ironhaven","activeCharacters":["yuusha","yuurei"]}
 ```
 
 **Yuusha:** "Up the wall and down the ropes! Erik, Kasper, hold this landing!"
@@ -121,7 +121,7 @@ Yuusha slumped half-conscious against Halvorsen as *Stormhound* loomed out of th
 ### Same Night, Veloria Grand Bridge
 
 ```fablefold-scene
-{"mood": "tension", "label": "Standoff on Veloria Grand Bridge", "effect": "none"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Standoff on Veloria Grand Bridge","effect":"none","locationId":"veloria","activeCharacters":["yuumi","corvi"]}
 ```
 
 Seven hundred miles south, bright torchlight blazed across the bronze arches of Veloria's Grand Bridge.
@@ -207,7 +207,7 @@ Only when Yuumi turned to Rinaldi and Corvi did she hide her trembling hands ins
 ### Same Night, Port Aurelia Powder Wharves
 
 ```fablefold-scene
-{"mood": "night", "label": "Port Aurelia Powder Wharves", "effect": "none"}
+{"mood":"night","atmosphere":"snow","tension":2,"label":"Port Aurelia Powder Wharves","effect":"none","locationId":"port-aurelia","activeCharacters":["yuusei"]}
 ```
 
 Past two in the morning, sleet rattled the wooden cranes along Port Aurelia's stone gunpowder wharves.
@@ -307,7 +307,7 @@ She turned calmly up the wet lane beside Gareth, leaning one shoulder for two se
 ### Dawn, Sora Bay Infirmary Shed, Aoi Chain
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Dawn at Sora Bay Infirmary", "effect": "none"}
+{"mood":"dawn","atmosphere":"embers","tension":1,"label":"Dawn at Sora Bay Infirmary","effect":"none","locationId":"sora-bay","activeCharacters":["yuuri","yuunagi","mina"]}
 ```
 
 Cold gray dawn slipped through the cedar shutters of the fish-curing shed above Sora Bay's pebble beach on January fifth, smelling of woodsmoke, boiled pine water, and hot rice broth.

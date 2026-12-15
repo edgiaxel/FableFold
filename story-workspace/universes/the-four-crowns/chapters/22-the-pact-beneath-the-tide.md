@@ -3,7 +3,7 @@
 ### Evening, Salt Arch Secret Anchorage
 
 ```fablefold-scene
-{"mood": "night", "label": "Mist Over Salt Arch Anchorage", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":2,"label":"Mist Over Salt Arch Anchorage","effect":"none","locationId":"salt-arch","activeCharacters":["yuumi","yuuko","yuura","langley","yuuri","yuuka","yuusha","yuurei","yuuna","yuume","yuusei","yuuki","yuunagi"]}
 ```
 
 On the night of January eighteenth, thick winter mist choked a hidden volcanic cove behind Salt Arch. Two weeks had passed since the musket fire on Ironhaven's sea-wall and the standoff on Veloria's bronze bridge. Tall cliffs of black rock hid the mastless neutral grain ship *Osprey* from every ship in the outer channel.
@@ -113,7 +113,7 @@ Yuuko pried her stiff fingers open and followed the ticking brass archivist down
 ### Midnight, The Chart Cabin
 
 ```fablefold-scene
-{"mood": "interior", "label": "Four Cylinders in the Chart Cabin", "effect": "none"}
+{"mood":"mystery","atmosphere":"vignette","tension":2,"label":"Four Cylinders in the Chart Cabin","effect":"none","locationId":"salt-arch","activeCharacters":["langley","yuume","yuusei","yuuri","yuuka","yuuko","yuurei","yuusha"]}
 ```
 
 Two hanging brass lamps lit *Osprey*'s low back chart cabin, swinging in level rings above a scarred oak table. Heavy wool blankets hung nailed over the back windows so no crack of light could leak onto the cove.
@@ -251,7 +251,7 @@ L.A.N.G.L.E.Y.'s blackened-steel fingers rested beside Mara's ink for two quiet 
 ### Before Dawn, The Pact Unsealed
 
 ```fablefold-scene
-{"mood": "dawn", "label": "The Pact Unsealed Before Dawn", "effect": "glow"}
+{"mood":"dawn","atmosphere":"sparkles","tension":2,"label":"The Pact Unsealed Before Dawn","effect":"glow","locationId":"salt-arch","activeCharacters":["yuuka","yuuna","yuura","yuumi","yuume","yuuko","yuusha","yuuri","yuusei","yuurei","yuuki","yuunagi","langley"]}
 ```
 
 Yuuka stood beside the oak table as the faded cloth ties came off. For fifteen years she had told herself Beacon Isle burned from storm wind and stray raiders, because an orphan queen of a small island kingdom couldn't afford old ghosts. Now all four rolls lay flat beneath the swinging lamps, held down by brass dividers, Yuusei's tin flask, a salt cup, and Yuusha's empty pistol holster.

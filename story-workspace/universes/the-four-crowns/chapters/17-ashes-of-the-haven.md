@@ -3,7 +3,7 @@
 ### Evening, Whitecliff Maritime Library
 
 ```fablefold-scene
-{"mood": "interior", "label": "Evening at Whitecliff Library", "effect": "none"}
+{"mood":"melancholy","atmosphere":"rain","tension":1,"label":"Evening at Whitecliff Library","effect":"none","locationId":"whitecliff","activeCharacters":["yuuri","langley"]}
 ```
 
 December rain streaked the tall windows of Whitecliff Maritime Library, blurring the harbor lamps below. Inside, the closed room smelled of beeswax, wet wool, and clockwork oil.
@@ -87,7 +87,7 @@ L.A.N.G.L.E.Y.'s ear-vanes dipped. She pulled a salt-ringed courtyard sketch wit
 ### Morning, Lantern Haven Courtyard, Spring, Year 397
 
 ```fablefold-scene
-{"mood": "day", "label": "Spring Morning at Lantern Haven", "effect": "none"}
+{"mood":"cozy","atmosphere":"sunlight","tension":0,"label":"Spring Morning at Lantern Haven","effect":"none","locationId":"beacon-isle","activeCharacters":["yuuka","yuuna","yuumi","yuuki","yuusei","yuura","yuume","yuusha","yuuri","yuunagi","yuuko","yuurei"]}
 ```
 
 Salt wind swept across Beacon Isle's black stone yard, smelling of kelp, thyme, and hot barley loaves from the brick bakehouse. Gulls wheeled around the white lighthouse while twelve pairs of wool stockings snapped on a drying rope.
@@ -182,6 +182,10 @@ Color rose in Yuume's cheeks. Muttering about visible receipts, she bit into her
 
 ### Afternoon, The Lighthouse Terrace, Spring, Year 397
 
+```fablefold-scene
+{"mood":"fun","atmosphere":"sunlight","tension":0,"label":"Daylight on the Lighthouse Terrace","effect":"bloom","locationId":"beacon-isle","activeCharacters":["mara","langley","yuuka","yuuna","yuura","yuuko","yuuki","yuusha","yuuri","yuurei"]}
+```
+
 By early afternoon, the high white stone terrace shone above the Nacrean Ocean, dotted offshore by merchant sails riding the Pearl Current.
 
 At fifty-six, Mara Veylen looked carved from cedar and salt wind. Iron-gray hair hung in one thick braid, sun lines framed her sharp gray eyes, and dried ink sat on her knuckles. A former royal mapmaker who walked away from court rivalries to build Lantern Haven, she spoke to the twelve girls like working sailors.
@@ -253,7 +257,7 @@ Yuura laughed first, Yuusha snorted loud enough to scatter a gull, and Yuuri gig
 ### Late Night, The Observatory Cave, Late Summer, Year 397
 
 ```fablefold-scene
-{"mood": "storm", "label": "Storm Over the Observatory Cave", "effect": "none"}
+{"mood":"storm","atmosphere":"thunderstorm","tension":3,"label":"Storm Over the Observatory Cave","effect":"thunder","locationId":"beacon-isle","activeCharacters":["mara","yuuka","yuuna"]}
 ```
 
 Three months later, clear skies broke into August storms. Past midnight, rain drummed on the bedroom shutters while thunder rolled across the strait. Unable to sleep, sixteen-year-old Yuuka pulled a shawl over her nightgown and crept downstairs to check the terrace latches.
@@ -321,7 +325,7 @@ A faint, aching smile touched Yuuka's mouth as she closed her warm fingers aroun
 ### Rainy Night, Port Aurelia Harbor, December 10, Year 412
 
 ```fablefold-scene
-{"mood": "night", "label": "Night Cabin at Port Aurelia", "effect": "none"}
+{"mood":"sad","atmosphere":"rain","tension":2,"label":"Night Cabin at Port Aurelia","effect":"none","locationId":"port-aurelia","activeCharacters":["yuuna","thorne"]}
 ```
 
 Cold rain lashed the back cabin windows of HIS *Sovereign Sun*, streaking Port Aurelia's dock lanterns across rough black water.
@@ -357,7 +361,7 @@ A flicker of grim warmth touched Yuuna's mouth. Even fifteen years later, Yuusei
 ### Midnight, Whitecliff Maritime Library, December 10, Year 412
 
 ```fablefold-scene
-{"mood": "interior", "label": "Two Cylinders in Lamplight", "effect": "none"}
+{"mood":"mystery","atmosphere":"rain","tension":2,"label":"Two Cylinders in Lamplight","effect":"glow","locationId":"whitecliff","activeCharacters":["yuuri","langley"]}
 ```
 
 Six hundred miles east across winter waves, rain still tapped on Whitecliff Maritime Library's roof.

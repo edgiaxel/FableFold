@@ -3,7 +3,7 @@
 ### Morning, Ironhaven Citadel and Assembly Hall, Veyr
 
 ```fablefold-scene
-{"mood": "tension", "label": "Standoff at Citadel Gate", "effect": "none"}
+{"mood":"tension","atmosphere":"snow","tension":3,"label":"Standoff at Citadel Gate","effect":"none","locationId":"ironhaven","activeCharacters":["yuurei","henrik"]}
 ```
 
 Wet February slush dripped across Ironhaven's steep Citadel road as the morning bell struck eight.
@@ -31,7 +31,7 @@ Old Halvor raised his iron boat hook. Yuurei lifted one open palm to hold the cr
 Out on Frostgate Sound, *Frostwatch* raised a red signal flag and fired one blank twelve-pound cannon shot. Wet snow shook down off the pine trees.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Warning Shot From Frostwatch", "effect": "rumble"}
+{"mood":"tension","atmosphere":"snow","tension":3,"label":"Warning Shot From Frostwatch","effect":"rumble","locationId":"ironhaven","activeCharacters":["yuurei","henrik"]}
 ```
 
 **Varek:** "A blank shot means nothing! Raise your muskets and aim!"
@@ -67,7 +67,7 @@ Henrik squared his shoulders while a steward clasped his cloak.
 **Yuurei:** "I'll walk down beside Your Majesty. After that, I can't stand at your left shoulder. Let the Assembly hear the truth once, in daylight."
 
 ```fablefold-scene
-{"mood": "interior", "label": "Inside Ironhaven Assembly Hall", "effect": "none"}
+{"mood":"melancholy","atmosphere":"overcast","tension":2,"label":"Inside Ironhaven Assembly Hall","effect":"none","locationId":"ironhaven","activeCharacters":["yuurei","henrik"]}
 ```
 
 Ten minutes later, Ironhaven's Assembly Hall was packed wall to wall with forty deputies, Old Halvor, twelve Dock Guild elders, and Marines along the stone pillars. King Henrik took the carved head chair and placed both palms flat on the oak table.
@@ -135,7 +135,7 @@ Roaring cheers shook the high stone ceiling as deputies and dockworkers rose aro
 ### Afternoon, The Crimson Gallery, Imperial Palace, Solmere
 
 ```fablefold-scene
-{"mood": "interior", "label": "The Crimson Gallery, Solmere", "effect": "none"}
+{"mood":"triumph","atmosphere":"vignette","tension":2,"label":"The Crimson Gallery, Solmere","effect":"none","locationId":"solmere","activeCharacters":["vane","aldric","yuume","yuusei"]}
 ```
 
 Two days later, pale February sunlight slanted into Solmere's red-draped throne gallery, warming beeswax and steamed eucalyptus leaves prepared for Emperor Aldric's chest.
@@ -263,7 +263,7 @@ Yuume tucked the warm red-sealed warrant inside her coat, catching Yuusei's tire
 ### Evening, Grand Senate and Consular Palace, Veloria
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Copper Dusk Over Veloria", "effect": "none"}
+{"mood":"sunset","atmosphere":"sparkles","tension":2,"label":"Copper Dusk Over Veloria","effect":"none","locationId":"veloria","activeCharacters":["yuumi","yuuko","corvi"]}
 ```
 
 Copper February dusk lay over Veloria's Grand Canal two days later as neighborhood bells rang up from the docks.

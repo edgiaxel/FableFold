@@ -3,7 +3,7 @@
 ### Night, February 25, Deck of VDN Stormhound
 
 ```fablefold-scene
-{"mood": "night", "label": "Muffled Boats in Cold Mist", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":2,"label":"Muffled Boats in Cold Mist","effect":"none","locationId":"lantern-strait","activeCharacters":["yuusha","yuuki"]}
 ```
 
 Cold mist clung to VDN *Stormhound*'s ropes as the warship glided south under shortened upper sails, her middle-deck lamps turned off. A few hundred yards to the right, VDN *Ironbreaker* moved through the dark rolling waves like a floating cliff.
@@ -109,7 +109,7 @@ Muffled oars dipped silently into the dark waves. Yuusha finished her tea, buckl
 ### Pre-Dawn, February 26, Alongside TRV Silver Tern
 
 ```fablefold-scene
-{"mood": "tension", "label": "Pre-Dawn Fog Off Silver Tern", "effect": "none"}
+{"mood":"tension","atmosphere":"fog","tension":2,"label":"Pre-Dawn Fog Off Silver Tern","effect":"none","locationId":"lantern-strait","activeCharacters":["yuuna","clara","yuura"]}
 ```
 
 Three hours before sunrise, flat dark waves rolled beneath a low sheet of silver fog south of Lantern Strait. A short distance behind, HIS *Sovereign Sun* glided silently under shortened upper sails, her cannon doors shut tight and her back lamps completely dark.
@@ -206,7 +206,7 @@ No handshake passed between them, and no fake smile tried to paint over nineteen
 ### Night, February 26, Cabin of KMS Blue Heron
 
 ```fablefold-scene
-{"mood": "interior", "label": "Cedar Cabin Aboard Blue Heron", "effect": "none"}
+{"mood":"cozy","atmosphere":"waterline","tension":1,"label":"Cedar Cabin Aboard Blue Heron","effect":"none","locationId":"lantern-strait","activeCharacters":["langley","yuuri","yuuka"]}
 ```
 
 By midnight, all four fleets held a silent half-circle along the misty outer mouth of Lantern Strait. Behind the dark warships glided KMS *Blue Heron*, trailed by neutral island fishing boats stacked high with waxed-cloth bundles of freshly printed news sheets.
@@ -268,7 +268,7 @@ L.A.N.G.L.E.Y.'s mainspring kept slow, steady time while *Blue Heron* rocked gen
 ### Autumn, Year 397, Lantern Haven, Beacon Isle
 
 ```fablefold-scene
-{"mood": "storm", "label": "Year 397, Storm Over Lantern Haven", "effect": "rumble"}
+{"mood":"dread","atmosphere":"thunderstorm","tension":3,"label":"Year 397, Storm Over Lantern Haven","effect":"rumble","locationId":"beacon-isle","activeCharacters":["mara","langley","yuuka","yuuri","yuuna"]}
 ```
 
 Driving storm rain hammered Lantern Haven's wooden dormitory shutters while heavy surf boomed against the cliffs below. Twelve-year-old Yuuri woke up choking as thick wood smoke poured through the roof beams and the bronze harbor bell clanged a wild alarm outside.
@@ -334,7 +334,7 @@ Two endless hours later, their boat drifted half-filled with seawater past the o
 ### First Light, February 27, Deck of KMS Blue Heron
 
 ```fablefold-scene
-{"mood": "dawn", "label": "First Light Over Beacon Isle", "effect": "glow"}
+{"mood":"dawn","atmosphere":"sunlight","tension":1,"label":"First Light Over Beacon Isle","effect":"glow","locationId":"beacon-isle","activeCharacters":["yuuka","yuuri","langley"]}
 ```
 
 Pale gray morning light crept across *Blue Heron*'s back windows, making the oil lamps look dim while the steady ticking held inside L.A.N.G.L.E.Y.'s chest. Nobody spoke for several heartbeats. Yuuri wiped one warm tear from her cheek and leaned forward to blow out the nearer flame as Queen Yuuka stood up with the lacquered box tucked firmly under her arm.

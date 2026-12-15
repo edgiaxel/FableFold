@@ -3,7 +3,7 @@
 ### October 16, Aboard KMS Blue Heron
 
 ```fablefold-scene
-{"mood": "day", "label": "Blue Heron on Open Water", "effect": "none"}
+{"mood":"day","atmosphere":"waterline","tension":0,"label":"Blue Heron on Open Water","effect":"none","locationId":"whitecliff","activeCharacters":["yuuka","yuuri"],"characterPositions":{"yuuka":{"x":66,"y":34},"yuuri":{"x":68,"y":36}}}
 ```
 
 A cool northeast wind filled the cream sails of KMS *Blue Heron*, pushing the sixteen-gun royal ship across deep blue waves toward the middle of the Nacrean Ocean. On her main mast, a white truce flag snapped above Amahara's dark blue banner.
@@ -75,7 +75,7 @@ Yuuka stared down at the names as sunlight tilted across the polished wood.
 ### October 18, Aboard HIS Sovereign Sun
 
 ```fablefold-scene
-{"mood": "interior", "label": "Sovereign Sun Map Cabin", "effect": "none"}
+{"mood":"interior","atmosphere":"waterline","tension":1,"label":"Sovereign Sun Map Cabin","effect":"none","locationId":"whitecliff","activeCharacters":["yuuna","yuusei","yuume","thorne"],"characterPositions":{"yuuna":{"x":38,"y":35},"yuusei":{"x":37,"y":37},"yuume":{"x":39,"y":37},"thorne":{"x":36,"y":34}}}
 ```
 
 Sixty miles west of the main trade lane, the seventy-four-gun heavy warship HIS *Sovereign Sun* drove through gray-green autumn waves. Her cannon doors stayed barred shut against flying spray while a white truce flag snapped above Solvara's crimson sunburst banner.
@@ -167,7 +167,7 @@ Thorne saluted and stepped out. Yuume watched Yuuna with a faint smirk.
 ### October 19, Aboard TRV Velorian Swan
 
 ```fablefold-scene
-{"mood": "day", "label": "Sunlit Crossing on Velorian Swan", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Sunlit Crossing on Velorian Swan","effect":"none","locationId":"whitecliff","activeCharacters":["yuumi","yuuko","yuura"],"characterPositions":{"yuumi":{"x":50,"y":54},"yuuko":{"x":52,"y":54},"yuura":{"x":48,"y":55}}}
 ```
 
 Clear autumn sun flashed across green water south of the central shallows as the twenty-four-gun consular ship TRV *Velorian Swan* flew north under full upper sails. Clean scrubbed teak gleamed between her white-and-teal side walls beneath a white truce flag.
@@ -239,7 +239,7 @@ At Yuura's wave, *Silver Tern*'s front upper sails snapped full, and the warship
 ### October 20, Aboard VDN Stormhound
 
 ```fablefold-scene
-{"mood": "storm", "label": "Stormhound in Northern Spray", "effect": "none"}
+{"mood":"storm","atmosphere":"waterline","tension":2,"label":"Stormhound in Northern Spray","effect":"none","locationId":"whitecliff","activeCharacters":["yuusha","yuurei"],"characterPositions":{"yuusha":{"x":51,"y":23},"yuurei":{"x":49,"y":23}}}
 ```
 
 Cold gray rolling waves pushed south from the Northern Passage, flinging spray across the winter-hardened pine deck of VDN *Stormhound*. The thirty-four-gun Veyr assault warship drove under shortened upper sails, assault rowboats lashed tight down the middle of the deck, a white truce flag whipping above her dark slate banner.
@@ -315,7 +315,7 @@ Yuurei laid one calm hand over the black leather.
 ### October 22, Whitecliff Neutral Port
 
 ```fablefold-scene
-{"mood": "day", "label": "Four Fleets Meet at Whitecliff", "effect": "none"}
+{"mood":"triumph","atmosphere":"sunlight","tension":1,"label":"Four Fleets Meet at Whitecliff","effect":"bloom","locationId":"whitecliff","activeCharacters":["falk","langley","yuuka","yuuna","yuumi","yuurei"]}
 ```
 
 Crisp October sunlight lit the pale limestone cliffs of Whitecliff Neutral Port, turning the curved bay bright silver. Red clay roofs rose above the Customs House, the eight-sided Treaty Hall, and the tall arched windows of the Whitecliff Maritime Library.

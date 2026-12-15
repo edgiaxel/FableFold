@@ -3,7 +3,7 @@
 ### Dawn, Kestrel Rock & Frostgate Sound
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Flares Over Frostgate Sound", "effect": "none"}
+{"mood":"dawn","atmosphere":"fog","tension":2,"label":"Flares Over Frostgate Sound","effect":"flash","locationId":"frostgate-sound","activeCharacters":["yuuki","durn"]}
 ```
 
 Thick salt fog hung over Frostgate Sound when the first signal flare tore the northern dark open.
@@ -179,7 +179,7 @@ A rare flicker of warmth touched Yuuki's dry eyes.
 ### Afternoon, Ironhaven Marine Wharf
 
 ```fablefold-scene
-{"mood": "day", "label": "Frost on the Marine Wharf", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":2,"label":"Frost on the Marine Wharf","effect":"none","locationId":"ironhaven","activeCharacters":["yuusha","yuuki"]}
 ```
 
 White frost crusted VDN *Stormhound*'s ropes as her heavy dock line grabbed the iron posts of Ironhaven Marine Wharf.
@@ -311,7 +311,7 @@ Yuusha wrapped a bronze cannonball inside the fake flag, tucked Durn's order und
 ### Midnight, November 19, Sub-Vault B, Iron Chancellery
 
 ```fablefold-scene
-{"mood": "night", "label": "Beneath the Iron Chancellery", "effect": "none"}
+{"mood":"night","atmosphere":"vignette","tension":2,"label":"Beneath the Iron Chancellery","effect":"none","locationId":"ironhaven","activeCharacters":["yuurei"]}
 ```
 
 Midnight cold rose through the granite beneath the Iron Chancellery, smelling of damp limestone, candle wax, and old parchment.
@@ -349,7 +349,7 @@ Her breath caught for two silent seconds.
 **Yuurei:** "Mara's third cylinder."
 
 ```fablefold-scene
-{"mood": "tension", "label": "State Chest Four Opened", "effect": "none"}
+{"mood":"eerie","atmosphere":"vignette","tension":3,"label":"State Chest Four Opened","effect":"shiver","locationId":"ironhaven","activeCharacters":["yuurei"]}
 ```
 
 One drum locked inside L.A.N.G.L.E.Y.'s chest at Whitecliff, one pulled from Gullsrest Harbor by Yuura and Yuusha, and here lay the third, cold in her glove after fifteen years buried beneath Veyr's own Chancellery.

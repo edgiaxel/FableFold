@@ -3,7 +3,7 @@
 ### Late Afternoon, Spring, Year 414, Beacon Isle
 
 ```fablefold-scene
-{"mood": "day", "label": "Spring Sun on Lantern Haven", "effect": "none"}
+{"mood":"fun","atmosphere":"sunlight","tension":0,"label":"Spring Sun on Lantern Haven","effect":"none","locationId":"beacon-isle","activeCharacters":["langley","falk","mina"]}
 ```
 
 Spring salt dried white on the fresh limestone paint of the rebuilt tower. Before checking on her students, L.A.N.G.L.E.Y. walked around the base to make sure the new copper rain pipes hung completely straight.
@@ -99,7 +99,7 @@ L.A.N.G.L.E.Y. tucked her brass oil case under her arm and walked out onto the g
 ### Golden Hour, The Basalt Pier
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Golden Hour on Basalt Pier", "effect": "none"}
+{"mood":"joyful","atmosphere":"petals","tension":0,"label":"Golden Hour on Basalt Pier","effect":"bloom","locationId":"beacon-isle","activeCharacters":["yuura","yuuna","yuumi","yuuko","yuuki","yuusei","yuusha","yuunagi","yuurei","yuuri","yuume","langley","yuuka"]}
 ```
 
 Low tide left flat rock pools shining along the sheltered side of the dark volcanic rocks, filling the air with the clean smell of seaweed and sun-warmed stone. Yuuri sat on a thick wooden tie-post halfway down the pier, her dark blue cloak folded across her knees and her archive bag resting beside her boots.
@@ -269,7 +269,7 @@ Yuuri slid Yuurei's bound history safely into her archive bag, pressed the fresh
 ### Dusk, The Lantern Gallery and Open Sea
 
 ```fablefold-scene
-{"mood": "interior", "label": "Inside the Lantern Gallery", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Inside the Lantern Gallery","effect":"none","locationId":"beacon-isle","activeCharacters":["yuuri","langley","yuuka"]}
 ```
 
 Cool limestone echoed beneath their boots as Yuuka, Yuuri, and L.A.N.G.L.E.Y. climbed the rebuilt spiral staircase inside Lantern Haven's tower. Through the narrow slit windows, the bay dropped away below them, showing the slate school roofs, the seven quiet warships, and the broad strait stretching toward all four horizons.
@@ -323,7 +323,7 @@ A low, even whir of gears rose through the stone. Slowly and smoothly, the stepp
 Golden light gathered across the stepped cut-glass rings, caught the silvered copper mirrors, and swept outward in a clear, powerful beam. Past the sheltered bay, past the dark rocky teeth of Sunken Crown Shoals, warm golden light stretched far across the darkening Nacrean Ocean and the Pearl Current.
 
 ```fablefold-scene
-{"mood": "night", "label": "Lantern Haven Sweeps the Strait", "effect": "glow"}
+{"mood":"triumph","atmosphere":"sparkles","tension":0,"label":"Lantern Haven Sweeps the Strait","effect":"glow","locationId":"beacon-isle","activeCharacters":["yuuri","langley","yuuka","yuuna","yuumi","yuurei"]}
 ```
 
 A faint cheer drifted up from the school courtyard below. Out in the bay, a ship's bell rang twice aboard *Sovereign Sun*. Seconds later, bright bronze bells answered from *Silver Tern*, *Sea Pine*, and *Ironbreaker*.

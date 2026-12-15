@@ -3,7 +3,7 @@
 ### Morning Storm, Sable Shoals
 
 ```fablefold-scene
-{"mood": "storm", "label": "Squall Line Over Sable Shoals", "effect": "none"}
+{"mood":"storm","atmosphere":"thunderstorm","tension":2,"label":"Squall Line Over Sable Shoals","effect":"none","locationId":"sable-shoals","activeCharacters":["yuuna","thorne"],"characterPositions":{"yuuna":{"x":58,"y":52},"thorne":{"x":56,"y":52}}}
 ```
 
 November twenty-eighth broke cold and gray over Sable Shoals.
@@ -67,7 +67,7 @@ Less than half a mile off *Sovereign Sun*'s front right side, a thick wall of st
 **Yuuna:** "Hold steady. Give the Thalassians a minute to read our flags."
 
 ```fablefold-scene
-{"mood": "tension", "label": "Shots Out of the Mist", "effect": "flash"}
+{"mood":"tension","atmosphere":"thunderstorm","tension":3,"label":"Shots Out of the Mist","effect":"flash","locationId":"sable-shoals","activeCharacters":["yuuna","thorne","yuura","clara"],"characterPositions":{"yuuna":{"x":58,"y":51},"thorne":{"x":56,"y":51},"yuura":{"x":65,"y":54},"clara":{"x":67,"y":55}}}
 ```
 
 *BOOM.*
@@ -117,7 +117,7 @@ Bosun's whistles shrieked as seventy-four heavy cannon doors thumped open along 
 ### Midday, The Battle
 
 ```fablefold-scene
-{"mood": "tension", "label": "Closing Ranges in the Rain", "effect": "none"}
+{"mood":"tension","atmosphere":"rain","tension":3,"label":"Closing Ranges in the Rain","effect":"none","locationId":"sable-shoals","activeCharacters":["yuura","clara","vico","yuuna","thorne"],"characterPositions":{"yuuna":{"x":60,"y":52},"yuura":{"x":64,"y":54},"clara":{"x":65,"y":55}}}
 ```
 
 Less than half a mile downwind, chaos hit the back deck of TRV *Silver Tern* like cold surf.
@@ -219,7 +219,7 @@ Wind pressed at Yuuna's back, driving Solvaran smoke straight into the enemy's e
 **Yuuna:** "Fire!"
 
 ```fablefold-scene
-{"mood": "tension", "label": "Full Double-Loaded Broadside", "effect": "rumble"}
+{"mood":"dread","atmosphere":"embers","tension":3,"label":"Full Double-Loaded Broadside","effect":"rumble","locationId":"sable-shoals","activeCharacters":["yuura","clara","vico","yuuna","thorne"]}
 ```
 
 Thirty-seven iron cannons roared in a rolling wall of orange fire from front to back. Recoil shoved the flagship three feet sideways as double-loaded guns slammed against Hargrave's patched stop-ropes with a violent groan of straining rope.
@@ -313,7 +313,7 @@ Yuura gently drew her crimson palms back from Beppo's shoulder, shaking once bef
 ### Afternoon Calm, Smoking Water
 
 ```fablefold-scene
-{"mood": "default", "label": "Calm Over Smoking Shoals", "effect": "none"}
+{"mood":"sad","atmosphere":"overcast","tension":2,"label":"Calm Over Smoking Shoals","effect":"none","locationId":"sable-shoals","activeCharacters":["yuunagi","yuuna","thorne"]}
 ```
 
 Less than half a mile east along Sable Shoals, the cedar-hulled frigate KMS *Sea Pine* rode lightly over the dying waves. Behind her, safe in four fathoms of shallow water, barely twenty-four feet deep where Solvara's deep hulls dared not follow, the six grain-and-iron cargo ships dropped their sails clear of the guns.

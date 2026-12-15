@@ -3,7 +3,7 @@
 ### Dawn, Lantern Strait Approaches
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Dawn Off Lantern Strait", "effect": "none"}
+{"mood":"dawn","atmosphere":"rain","tension":2,"label":"Dawn Off Lantern Strait","effect":"none","locationId":"lantern-strait","activeCharacters":["yuuna","thorne","holt"],"characterPositions":{"yuuna":{"x":61,"y":27},"thorne":{"x":59,"y":27},"holt":{"x":66,"y":23}}}
 ```
 
 Cold February rain whipped across the raised back deck of HIS *Sovereign Sun*. Her red war flag snapped stiff against low gray clouds.
@@ -141,6 +141,10 @@ Thirty-seven heavy cannons roared from front to back. Recoil slammed through Yuu
 
 ### Late Morning, The Northern Reef Channel
 
+```fablefold-scene
+{"mood":"storm","atmosphere":"snow","tension":3,"label":"Ambush in the Northern Reef Channel","effect":"rumble","locationId":"lantern-strait","activeCharacters":["yuuki","durn"],"characterPositions":{"yuuki":{"x":62,"y":21},"durn":{"x":65,"y":22}}}
+```
+
 Two miles north, sleet hissed across the dark pine side walls of VDN *Ironbreaker*.
 
 Commander Yuuki leaned by the back mast ropes, wool collar buttoned high, eyelids half-drooped as she measured the narrow gap between the outer reefs and the black seventy-four charging straight at them.
@@ -194,7 +198,7 @@ Ten minutes later, *Kestrel Crown* turned clumsily in the swirling current and l
 ### Midday, Southern Squall Line
 
 ```fablefold-scene
-{"mood": "storm", "label": "Squall Line and Sulfur Smoke", "effect": "none"}
+{"mood":"storm","atmosphere":"rain","tension":3,"label":"Squall Line and Sulfur Smoke","effect":"none","locationId":"lantern-strait","activeCharacters":["yuura","clara"],"characterPositions":{"yuura":{"x":62,"y":31},"clara":{"x":64,"y":31}}}
 ```
 
 Rain lashed TRV *Silver Tern*'s teal-and-white rails as she leaned hard into a southern gust. Grand Commodore Yuura leaned far over the wind-side railing, loose hair whipping across her eyes.
@@ -249,6 +253,10 @@ Yuura turned back toward *Black Cormorant*'s nose pushing through thinning yello
 
 ### Early Afternoon, The Sunken Crown Ledges
 
+```fablefold-scene
+{"mood":"tension","atmosphere":"waterline","tension":3,"label":"Cross-Tide on the Sunken Crown Ledges","effect":"none","locationId":"lantern-strait","activeCharacters":["yuunagi"],"characterPositions":{"yuunagi":{"x":68,"y":27}}}
+```
+
 Near Lantern Strait's eastern mouth, rough green waves boiled white over underwater black rock ledges barely fifteen feet deep. Royal Maritime Warden Yuunagi stood barefoot on KMS *Sea Pine*'s cedar back deck, one hand resting on a bamboo measuring pole over the jagged shelf of the Sunken Crown.
 
 A quarter-mile out to sea, two of Holt's black-painted Solvaran escort frigates, *Crimson Kite* and *Iron Spur*, drove under shortened upper sails, aiming to round the shelf and hit *Sovereign Sun*'s unguarded side.
@@ -296,7 +304,7 @@ Four blazing wooden hulks were driving straight downwind into the crowded channe
 ### Mid-Afternoon, The Fire Ships
 
 ```fablefold-scene
-{"mood": "tension", "label": "Fire Ships Down the Channel", "effect": "flash"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Fire Ships Down the Channel","effect":"flash","locationId":"lantern-strait","activeCharacters":["yuuki"]}
 ```
 
 Flames roared fifty feet up the bare masts of the four fire ships, fed by three hundred barrels of Cinder Point pine tar and resin-soaked rope. Iron hooks dangled from every crossbeam to snag ropes and lock a warship to a floating furnace.
@@ -340,7 +348,7 @@ With a sickening crack of iron and oak, the fourth fire ship slammed nose-first 
 ### Late Afternoon, Aboard Sovereign Sun
 
 ```fablefold-scene
-{"mood": "tension", "label": "Impact on HIS Gilded Stag", "effect": "rumble"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Impact on HIS Gilded Stag","effect":"rumble","locationId":"lantern-strait","activeCharacters":["yuuna","thorne","holt"]}
 ```
 
 The roar of burning tar drowned even the cannons. From *Sovereign Sun*'s raised back deck, Yuuna stared in horror as flaming iron hooks locked into *Gilded Stag*'s back ropes.
@@ -435,7 +443,7 @@ Covered by Durn's newly mounted shore cannons, *Red Bastion*, battered *Kestrel 
 ### Dusk, The Smoking Strait
 
 ```fablefold-scene
-{"mood": "night", "label": "Night Over the Smoking Strait", "effect": "none"}
+{"mood":"melancholy","atmosphere":"embers","tension":2,"label":"Night Over the Smoking Strait","effect":"none","locationId":"lantern-strait","activeCharacters":["yuunagi","yuuna","yuuki","yuura"]}
 ```
 
 Cold February night settled over Lantern Strait, turning the water black as oiled iron.

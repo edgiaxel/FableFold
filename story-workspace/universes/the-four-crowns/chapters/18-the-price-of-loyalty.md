@@ -3,7 +3,7 @@
 ### Dusk, December 14, Iron Chancellery, Ironhaven
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Snowy Dusk Over Ironhaven", "effect": "none"}
+{"mood":"sunset","atmosphere":"snow","tension":2,"label":"Snowy Dusk Over Ironhaven","effect":"none","locationId":"ironhaven","activeCharacters":["yuurei","durn"]}
 ```
 
 Wet snow drifted over Ironhaven's slate roofs. Beyond the arched windows of the Iron Chancellery, slush and sharp ice crept in from Frostgate Sound, narrowing the shipping lane yard by yard. Down below the silent wooden cranes, two small coastal ships unloaded salted herring instead of grain.
@@ -124,7 +124,7 @@ He bowed and slipped out the rear door, leaving Lord Vane's passes and Durn's de
 ### Midnight, December 14, Iron Chancellery, Ironhaven
 
 ```fablefold-scene
-{"mood": "night", "label": "Midnight Choice in Ironhaven", "effect": "none"}
+{"mood":"dread","atmosphere":"snow","tension":3,"label":"Midnight Choice in Ironhaven","effect":"shiver","locationId":"ironhaven","activeCharacters":["yuurei"]}
 ```
 
 Twelve muffled strokes from Ironhaven's harbor bell rolled through the snow. Peat coals glowed dim orange under gray ash, leaving the granite walls bitter cold.
@@ -174,7 +174,7 @@ He vanished into the blowing snow toward the pier. Out beyond the harbor bar, a 
 ### Afternoon, December 17, Maritime Ledger Hall, Veloria
 
 ```fablefold-scene
-{"mood": "tension", "label": "Aftermath in Maritime Ledger Hall", "effect": "none"}
+{"mood":"tension","atmosphere":"rain","tension":3,"label":"Aftermath in Maritime Ledger Hall","effect":"none","locationId":"veloria","activeCharacters":["yuumi","yuuko"]}
 ```
 
 Cold rain lashed the tall narrow windows of the Maritime Ledger Hall above Veloria's Grand Canal. Whale-oil lamps burned along the oak tables, smelling of damp wool and ink.
@@ -329,7 +329,7 @@ Bent over the lamp, Yuuko wrote in fast, fierce strokes: *Your Majesty, burn eve
 ### Late Evening, December 18, Cedar Palace, Hoshizora
 
 ```fablefold-scene
-{"mood": "interior", "label": "Rain Over Cedar Palace", "effect": "none"}
+{"mood":"sad","atmosphere":"rain","tension":2,"label":"Rain Over Cedar Palace","effect":"none","locationId":"hoshizora","activeCharacters":["yuuka","yuuri","yuunagi"]}
 ```
 
 Winter rain tapped along the cedar roof edges of Hoshizora's inner palace, misting the paper screens overlooking dark pines. Inside Queen Yuuka's study, a bronze charcoal heater glowed soft orange over white ash, yet chill hung in every corner.

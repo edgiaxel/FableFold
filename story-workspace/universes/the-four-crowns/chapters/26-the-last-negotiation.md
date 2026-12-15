@@ -3,7 +3,7 @@
 ### Morning, February 13, Aboard the Neutral Ship Albatross, Off Whitecliff
 
 ```fablefold-scene
-{"mood": "interior", "label": "Cabin Talks Aboard Albatross", "effect": "none"}
+{"mood":"interior","atmosphere":"waterline","tension":2,"label":"Cabin Talks Aboard Albatross","effect":"none","locationId":"whitecliff","activeCharacters":["falk","yuuka","yuuko","langley"]}
 ```
 
 Cold winter waves rolled beneath the neutral three-masted ship *Albatross*. Overhead, whale-oil lamps swung back and forth above a heavy oak table bolted straight into the floorboards.
@@ -85,7 +85,7 @@ Wooden benches scraped noisily across the pitching floor. As Yuuka stood up, her
 ### Afternoon, February 16, Main Cabin of Albatross
 
 ```fablefold-scene
-{"mood": "tension", "label": "Sleet and Deadlock Off Whitecliff", "effect": "none"}
+{"mood":"tension","atmosphere":"snow","tension":3,"label":"Sleet and Deadlock Off Whitecliff","effect":"none","locationId":"whitecliff","activeCharacters":["yuumi","yuuko","yuuka","mina","langley"]}
 ```
 
 Four days of rolling at anchor, freezing sleet tapping the roof, and dry ship bread had scraped every scrap of royal politeness out of *Albatross*'s cabin.
@@ -263,7 +263,7 @@ Yet as Falk sealed the temporary Charter of the Open Current inside its brass tu
 ### Evening, February 16, Wet Back Deck of Albatross
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Cold Dusk Off Whitecliff", "effect": "none"}
+{"mood":"sad","atmosphere":"waterline","tension":2,"label":"Cold Dusk Off Whitecliff","effect":"none","locationId":"whitecliff","activeCharacters":["yuurei","yuuko","yuuka"]}
 ```
 
 Cold dusk settled over Whitecliff's anchorage, flinging fine sea spray across *Albatross*'s slick back planks. Down below the side boarding rail, the last small boats rowed out toward *Velorian Swan* and the northern ship *Gray Gull*.

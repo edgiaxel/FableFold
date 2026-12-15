@@ -3,7 +3,7 @@
 ### Dawn, Beacon Ridge Battery
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Gray Fog on Beacon Ridge", "effect": "none"}
+{"mood":"dawn","atmosphere":"fog","tension":2,"label":"Gray Fog on Beacon Ridge","effect":"none","locationId":"beacon-isle","activeCharacters":["yuusha"]}
 ```
 
 Cold gray fog hung thick over Beacon Ridge as dawn broke across the eastern sea. Twenty yards behind the wet dirt wall stood the burned stone stump of Mara Veylen's lighthouse.
@@ -99,7 +99,7 @@ Panting in the cold wind, Yuusha walked back to the burned lighthouse wall and r
 Yuusha touched the glowing coal steady to the paper fuse. With a fierce hiss and white sparks, the bright green signal rocket tore high into the gray February dawn and burst wide above Beacon Ridge.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Signal Flare Over the Strait", "effect": "flash"}
+{"mood":"tension","atmosphere":"fog","tension":3,"label":"Signal Flare Over the Strait","effect":"flash","locationId":"beacon-isle","activeCharacters":["yuusha"]}
 ```
 
 ---
@@ -107,7 +107,7 @@ Yuusha touched the glowing coal steady to the paper fuse. With a fierce hiss and
 ### Morning, Lantern Strait
 
 ```fablefold-scene
-{"mood": "day", "label": "Morning Standoff in Lantern Strait", "effect": "none"}
+{"mood":"tension","atmosphere":"waterline","tension":3,"label":"Morning Standoff in Lantern Strait","effect":"none","locationId":"lantern-strait","activeCharacters":["yuuna","thorne","yuura","clara"],"characterPositions":{"yuuna":{"x":64,"y":28},"thorne":{"x":62,"y":28},"yuura":{"x":65,"y":31},"clara":{"x":66,"y":32}}}
 ```
 
 Half a mile west aboard HIS *Sovereign Sun*, High Admiral Yuuna watched the green flare blossom over Beacon Ridge and fade into the mist.
@@ -245,7 +245,7 @@ Heavy wooden doors clapped shut down both sides of *Sovereign Sun* as the cream-
 ### The Stand Between Crowns
 
 ```fablefold-scene
-{"mood": "tension", "label": "Crossing Under Loaded Cannons", "effect": "none"}
+{"mood":"triumph","atmosphere":"waterline","tension":3,"label":"Crossing Under Loaded Cannons","effect":"glow","locationId":"beacon-isle","activeCharacters":["langley","yuume","yuuri","yuuka","yuusei","holt","durn"]}
 ```
 
 Four hundred yards beside *Sovereign Sun*, water hissed past two swift six-oared rowboats pulling hard from KMS *Blue Heron*.
@@ -347,7 +347,7 @@ Five minutes after *Red Bastion*'s surrender, Durn's black flag tumbled off *Kes
 ### Noon, Beacon Isle Stone Pier
 
 ```fablefold-scene
-{"mood": "default", "label": "Peace on Beacon Isle Pier", "effect": "none"}
+{"mood":"triumph","atmosphere":"sunlight","tension":0,"label":"Peace on Beacon Isle Pier","effect":"bloom","locationId":"beacon-isle","activeCharacters":["mina","yuunagi","falk","yuuri","yuusha","yuuki","yuura","yuuna","yuusei","yuumi","yuume","yuuka","yuuko","langley"]}
 ```
 
 By noon, February haze burned away into crisp blue winter light. Silence rolled across the Nacrean Ocean for the first time in five months, broken only by circling gulls, lapping tidewater, and creaking ropes.

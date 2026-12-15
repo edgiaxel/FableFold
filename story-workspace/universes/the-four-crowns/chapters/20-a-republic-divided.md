@@ -3,7 +3,7 @@
 ### Morning, Grand Senate Chamber, Veloria
 
 ```fablefold-scene
-{"mood": "interior", "label": "Morning Roll Call in Veloria", "effect": "none"}
+{"mood":"tension","atmosphere":"rain","tension":2,"label":"Morning Roll Call in Veloria","effect":"none","locationId":"veloria","activeCharacters":["yuumi","valen","corvi"]}
 ```
 
 Cold rain beat against the tall glass windows of the Grand Senate on December twenty-seventh, throwing gray light over a hundred and twenty dark walnut benches.
@@ -135,7 +135,7 @@ Corvi pulled his coat collar up and ran down the wet stone steps.
 ### Afternoon, Trade Market Square and Printers' Alley, Veloria
 
 ```fablefold-scene
-{"mood": "tension", "label": "Printers' Alley and the Guilds", "effect": "none"}
+{"mood":"tension","atmosphere":"overcast","tension":3,"label":"Printers' Alley and the Guilds","effect":"none","locationId":"veloria","activeCharacters":["yuuko","corvi"]}
 ```
 
 Cold drizzle hung over Trade Market Square while fifty wet dockworkers pressed against the locked gate of a closed flour warehouse.
@@ -280,7 +280,7 @@ Yuuko watched the roaring square and the damp sheets pasted across every dock po
 ### Evening, Outer Lagoon Sandbar, Port Brass
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Winter Dusk Off Port Brass", "effect": "none"}
+{"mood":"sunset","atmosphere":"waterline","tension":2,"label":"Winter Dusk Off Port Brass","effect":"none","locationId":"port-brass","activeCharacters":["yuura","clara","vico"]}
 ```
 
 Winter dusk settled dark and cold over Port Brass's outer lagoon sandbar.
@@ -344,7 +344,7 @@ Foscari backed stiffly toward the ladder, pale with rage.
 The harbor boat pulled away, Foscari flashing a red lantern toward the circling privateers. Yuura turned back to her deck.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Drums Beat Outside the Chain", "effect": "none"}
+{"mood":"tension","atmosphere":"waterline","tension":3,"label":"Drums Beat Outside the Chain","effect":"rumble","locationId":"port-brass","activeCharacters":["yuura","clara","vico"]}
 ```
 
 **Yuura:** "Nino, pull down the harbor flag and raise my Grand Commodore command flag. Light every battle lantern. Clara, cut loose the anchor rope, drop the upper sails, and beat the battle drums. Roll out the left-side eighteen-pound cannons, loaded with two iron balls each, firing cords lit."

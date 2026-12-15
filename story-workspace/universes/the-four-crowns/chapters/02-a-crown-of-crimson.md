@@ -3,7 +3,7 @@
 ### Dawn, Port Aurelia Drydocks
 
 ```fablefold-scene
-{"mood": "dawn", "effect": "none"}
+{"mood":"dawn","atmosphere":"fog","tension":1,"label":"Dawn at Port Aurelia Drydocks","effect":"none","locationId":"port-aurelia","activeCharacters":["yuuna","thorne"]}
 ```
 
 Cold salt fog rolled off Red Spire Gulf at dawn, wrapping Port Aurelia's stone drydocks in gray mist and boiling tar smoke.
@@ -93,7 +93,7 @@ She tucked the dispatch inside her greatcoat and turned toward the brick supply 
 ### Midday, Port Aurelia Naval Supply Yards
 
 ```fablefold-scene
-{"mood": "day", "effect": "none"}
+{"mood":"interior","atmosphere":"overcast","tension":1,"label":"Port Aurelia Supply Yards","effect":"none","locationId":"port-aurelia","activeCharacters":["yuusei","yuuna"]}
 ```
 
 The accounting loft above Port Aurelia's naval supply yards smelled of salt-water barrels, wet ink, oak sap, and a bitter roasted barley drink steaming inside a chipped tin mug.
@@ -195,7 +195,7 @@ A crooked half-smile crossed Yuuna's mouth.
 ### Evening, The Privy Council Chamber, Solmere
 
 ```fablefold-scene
-{"mood": "interior", "label": "Privy Council Chamber, Solmere", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Privy Council Chamber, Solmere","effect":"none","locationId":"solmere","activeCharacters":["yuuna","vane","holt"]}
 ```
 
 Two hours in a fast Navy boat across Red Spire Gulf brought Yuuna beneath Solmere's white limestone terraces, where crimson flags snapped in the evening wind.
@@ -257,7 +257,7 @@ She marched out as the tall oak doors closed softly over Vane's polite cough.
 ### Late Night, The Slate Wing, Solmere
 
 ```fablefold-scene
-{"mood": "night", "label": "Beneath the Chancellery", "effect": "none"}
+{"mood":"mystery","atmosphere":"vignette","tension":2,"label":"Beneath the Chancellery","effect":"shiver","locationId":"solmere","activeCharacters":["yuume","yuuna"]}
 ```
 
 Two flights of cold limestone steps beneath the Chancellery, the Slate Wing smelled of damp stone, melted sealing wax, and candle smoke.

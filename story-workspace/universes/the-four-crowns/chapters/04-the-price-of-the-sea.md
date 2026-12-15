@@ -3,7 +3,7 @@
 ### Morning, Veloria Grand Trade Market
 
 ```fablefold-scene
-{"mood": "tension", "label": "Veloria Grand Trade Market", "effect": "none"}
+{"mood":"tension","atmosphere":"overcast","tension":2,"label":"Veloria Grand Trade Market","effect":"none","locationId":"veloria","activeCharacters":["yuumi","valen","corvi"]}
 ```
 
 By eight o'clock on the morning of October sixth, the shouting inside the Veloria Grand Trade Market sounded like a storm trapped under a marble roof.
@@ -111,7 +111,7 @@ Inside the tiled front hall, Yuumi paused at the clerks' table to stamp an order
 ### Afternoon, Maritime Ledger Hall, Veloria
 
 ```fablefold-scene
-{"mood": "interior", "label": "Maritime Ledger Hall, Veloria", "effect": "none"}
+{"mood":"mystery","atmosphere":"vignette","tension":1,"label":"Maritime Ledger Hall, Veloria","effect":"none","locationId":"veloria","activeCharacters":["yuuko","hale"]}
 ```
 
 Old bronze smelled strange after twenty years underwater.
@@ -239,7 +239,7 @@ Hale lifted his mug with his steady right hand, took one sip, and looked down at
 ### Evening, Port Brass Docks
 
 ```fablefold-scene
-{"mood": "night", "label": "Lanterns at Port Brass Docks", "effect": "none"}
+{"mood":"night","atmosphere":"waterline","tension":2,"label":"Lanterns at Port Brass Docks","effect":"none","locationId":"port-brass","activeCharacters":["yuura","clara","yuumi","yuuko"]}
 ```
 
 Tar smoke, wet stone, and turning tide hung thick over the Port Brass Docks as lanterns glowed along the piers.

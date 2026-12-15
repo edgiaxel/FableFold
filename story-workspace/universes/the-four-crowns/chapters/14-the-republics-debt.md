@@ -3,7 +3,7 @@
 ### Morning, Grand Senate Floor, Veloria
 
 ```fablefold-scene
-{"mood": "day", "label": "Rain Over the Grand Senate", "effect": "none"}
+{"mood":"tension","atmosphere":"rain","tension":2,"label":"Rain Over the Grand Senate","effect":"none","locationId":"veloria","activeCharacters":["yuumi","valen","corvi"]}
 ```
 
 Cold November rain tapped against the tall glass windows of the Grand Senate. Gray light spilled across a hundred and twenty walnut benches.
@@ -143,7 +143,7 @@ For five years, Yuumi had run the Republic like a clean account book, certain th
 ### Afternoon, Maritime Ledger Hall, Veloria
 
 ```fablefold-scene
-{"mood": "interior", "label": "Lamps in the Ledger Hall", "effect": "none"}
+{"mood":"interior","atmosphere":"rain","tension":2,"label":"Lamps in the Ledger Hall","effect":"none","locationId":"veloria","activeCharacters":["yuuko","yuumi","corvi"]}
 ```
 
 Oil lamps burned early along the oak worktables of the Maritime Ledger Hall. Outside the tall windows, steady rain blurred the Grand Canal.
@@ -323,7 +323,7 @@ Yuuko swung her cloak over her shoulders and locked her audit notes inside her s
 ### Evening, Port Brass Anchorage
 
 ```fablefold-scene
-{"mood": "night", "label": "Mast Lanterns at Port Brass", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":2,"label":"Mast Lanterns at Port Brass","effect":"none","locationId":"port-brass","activeCharacters":["yuura","clara","yuumi","yuuko"]}
 ```
 
 Salt mist curled over Port Brass's outer naval harbor, turning the anchored squadron's mast lanterns into pale yellow rings against the black tide.
@@ -411,7 +411,7 @@ Three brisk knocks rapped the door. Clara Bellini leaned inside, rain gleaming o
 Yuura cracked the wax, read the stiff sheets beneath the lamp, and laid them flat between Yuumi and Yuuko.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Delayed Convoy Orders Arrive", "effect": "none"}
+{"mood":"tension","atmosphere":"waterline","tension":3,"label":"Delayed Convoy Orders Arrive","effect":"none","locationId":"port-brass","activeCharacters":["yuura","clara","yuumi","yuuko"]}
 ```
 
 **Yuura:** "Dawn on November twentieth. *Silver Tern* and *Bronze Ledger* sail northeast to escort six Amaharan-Thalassian grain-and-iron cargo ships past Sable Shoals."

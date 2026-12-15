@@ -3,7 +3,7 @@
 ### Dawn, Ironhaven Citadel
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Before Sunrise at Ironhaven Citadel", "effect": "none"}
+{"mood":"dawn","atmosphere":"snow","tension":3,"label":"Before Sunrise at Ironhaven Citadel","effect":"none","locationId":"ironhaven","activeCharacters":["yuurei","durn"]}
 ```
 
 Before sunrise, two of the three Solvaran-cleared grain ships lay tied against Ironhaven's lower pier. Their brown sails hung stiff with freezing rain from the night run past Cinder Point.
@@ -129,7 +129,7 @@ She had broken faith with sisters who trusted her, believing cold math would kee
 ### Midday, Frostgate Sound and Inner Harbor Bar
 
 ```fablefold-scene
-{"mood": "storm", "label": "Sleet Over Frostgate Sound", "effect": "none"}
+{"mood":"storm","atmosphere":"snow","tension":3,"label":"Sleet Over Frostgate Sound","effect":"none","locationId":"frostgate-sound","activeCharacters":["yuuki"]}
 ```
 
 By noon, sleet slanted across Frostgate Sound, blurring Ironhaven's eighty-foot granite cliffs into dark wet stone.
@@ -318,7 +318,7 @@ Soren climbed back aboard, sleet crusted across his eyebrows.
 ### Evening, Ironhaven Municipal Grain Docks
 
 ```fablefold-scene
-{"mood": "night", "label": "Standoff at Municipal Grain Docks", "effect": "none"}
+{"mood":"tension","atmosphere":"snow","tension":3,"label":"Standoff at Municipal Grain Docks","effect":"none","locationId":"ironhaven","activeCharacters":["yuusha"]}
 ```
 
 Four nights later, wind howled off Frostgate Sound and drove dry snow sideways across Ironhaven's Municipal Grain Docks.

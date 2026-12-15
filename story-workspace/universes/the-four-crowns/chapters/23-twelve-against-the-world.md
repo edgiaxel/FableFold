@@ -3,7 +3,7 @@
 ### Morning, January 19, Salt Arch Stone Cave House
 
 ```fablefold-scene
-{"mood": "day", "label": "Reckoning in Salt Arch Cave House", "effect": "none"}
+{"mood":"sad","atmosphere":"overcast","tension":2,"label":"Reckoning in Salt Arch Cave House","effect":"none","locationId":"salt-arch","activeCharacters":["yuuka","yuuko","yuurei","yuunagi","yuusha","yuumi","yuura","yuuna","yuuki"]}
 ```
 
 Gray morning light slipped through the narrow stone windows of the fishermen's warehouse carved into the cliff above Salt Arch Cove. The cold room smelled of dried sea salt, dead ash, and damp wool.
@@ -105,7 +105,7 @@ Commander Yuuki exhaled dryly from the corner.
 ### Afternoon, January 19, Salt Arch Stone Cave House
 
 ```fablefold-scene
-{"mood": "interior", "label": "Council Around the Charcoal Pan", "effect": "none"}
+{"mood":"interior","atmosphere":"embers","tension":2,"label":"Council Around the Charcoal Pan","effect":"none","locationId":"salt-arch","activeCharacters":["yuuko","yuuna","yuume","yuusei","yuuka","yuuki","yuura","yuumi","yuuri","yuunagi","yuusha"]}
 ```
 
 Cold sleet tapped against the barred wooden shutters by afternoon, hissing down the chimney onto a shallow charcoal fire pan. Over the coals sat a dented kettle of roasted barley and bitter chicory.
@@ -199,7 +199,7 @@ From her barrel, Yuusha let out a rough laugh, wincing as her bandaged shoulder 
 ### Evening, January 21, Salt Arch Cove
 
 ```fablefold-scene
-{"mood": "night", "label": "Four Routes Out of Salt Arch", "effect": "none"}
+{"mood":"night","atmosphere":"waterline","tension":2,"label":"Four Routes Out of Salt Arch","effect":"none","locationId":"salt-arch","activeCharacters":["langley","yuuki","yuusha","yuuri","yuuko","yuunagi","yuuka","yuume","yuusei","yuuna","yuumi","yuura","yuurei"]}
 ```
 
 Two sleepless days of copying scrolls and testing codes left the warehouse smelling of candle wax, damp wool, and dark ink. Outside, winter night lay clear over Salt Arch Cove while muffled rowboats waited on the black pebble beach for the pre-dawn January twenty-second outgoing tide.

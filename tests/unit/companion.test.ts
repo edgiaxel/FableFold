@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
+import { parseChapterMarkdown } from "@/lib/reader/blocks";
 import { filterCompanionForChapter, type StoryCompanionData } from "@/lib/reader/companion";
 
 describe("filterCompanionForChapter (strict spoiler-free server gate)", () => {
@@ -149,6 +150,55 @@ describe("filterCompanionForChapter (strict spoiler-free server gate)", () => {
     expect(ch32?.stats.unlockedLocations).toBe(totalLocations);
     expect(ch32?.stats.unlockedCharacters).toBe(companionData.characters?.length);
     expect(ch32?.stats.unlockedCodex).toBe(companionData.codex?.length);
+    expect(ch32?.stats.unlockedTimeline).toBe(companionData.timeline?.length);
+    expect(ch32?.guideConfig.tabs.map).toBe("Nacrean Chart");
+    expect(ch32?.map?.mode).toBe("sea");
+  });
+
+  it("links every Four Crowns chapter scene strictly to unlocked map locations and characters", () => {
+    const rawJson = fs.readFileSync(companionPath, "utf8");
+    expect(rawJson).not.toMatch(/[—–]/);
+    expect(rawJson).not.toMatch(/(?<!-)--(?!-)/);
+    expect(rawJson).not.toMatch(/<[a-zA-Z][^>]*>/);
+
+    const chaptersDir = path.resolve(
+      process.cwd(),
+      "story-workspace/universes/the-four-crowns/chapters",
+    );
+    const files = fs
+      .readdirSync(chaptersDir)
+      .filter((f) => f.endsWith(".md"))
+      .sort();
+    expect(files).toHaveLength(32);
+
+    files.forEach((file, idx) => {
+      const chNum = idx + 1;
+      const filtered = filterCompanionForChapter(companionData, chNum)!;
+      const unlockedLocIds = new Set(
+        (filtered.map?.locations ?? []).filter((l) => !l.locked).map((l) => l.id),
+      );
+      const unlockedCharIds = new Set(filtered.characters.map((c) => c.id));
+
+      const raw = fs.readFileSync(path.join(chaptersDir, file), "utf8");
+      expect(raw).not.toMatch(/[—–]/);
+      expect(raw).not.toMatch(/(?<!-)--(?!-)/);
+      expect(raw).not.toMatch(/<[a-zA-Z][^>]*>/);
+
+      const body = raw.replace(/^# .*\n+/, "");
+      const blocks = parseChapterMarkdown(body);
+      expect(blocks.some((b) => b.type === "code")).toBe(false);
+
+      const scenes = blocks.filter((b) => b.type === "scene");
+      expect(scenes.length).toBeGreaterThanOrEqual(3);
+      for (const scene of scenes) {
+        if (scene.type !== "scene") continue;
+        expect(scene.locationId).toBeTruthy();
+        expect(unlockedLocIds.has(scene.locationId!)).toBe(true);
+        for (const cid of scene.activeCharacters ?? []) {
+          expect(unlockedCharIds.has(cid)).toBe(true);
+        }
+      }
+    });
   });
 
   it("returns null cleanly for missing companion data", () => {

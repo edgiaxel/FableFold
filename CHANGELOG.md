@@ -2,6 +2,14 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [0.4.1] - 2026-12-15
+
+### Added
+- **Immersive Upgrade on *The Four Crowns***:
+  - Upgraded `story-workspace/universes/the-four-crowns/COMPANION_DATA.json` with `guideConfig` (`Nacrean Chart`, `Admirals & Envoys`, `Fleets & Dossiers`, `Chronicle`), `map.mode: "sea"`, coastlines/Pearl Current scaled cleanly to the `100x68` viewport, chapter-gated `locationId` tracking for all 30 characters, and a 25-entry spoiler-gated Chronicle timeline across Chapters 1 to 32.
+  - Upgraded all 137 `fablefold-scene` directives across Chapters 1 to 32 with maritime moods, atmospheres (`waterline`, `rain`, `thunderstorm`, `fog`, `snow`, `embers`, `sunlight`, `petals`, `sparkles`, `overcast`, `vignette`), tension levels, one-shot effects, live `locationId` sync, `activeCharacters`, and fleet `characterPositions`.
+  - Extended `tests/unit/companion.test.ts` to verify all 32 chapters parse cleanly with strict spoiler-gated scene locations and characters.
+
 ## [0.4.0] - 2026-12-15
 
 ### Added

@@ -3,7 +3,7 @@
 ### Morning, Cedar Palace Council Hall
 
 ```fablefold-scene
-{"mood": "interior", "label": "Cedar Palace Council Hall", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Cedar Palace Council Hall","effect":"none","locationId":"hoshizora","activeCharacters":["yuuka","mori"]}
 ```
 
 Gray rain fell in steady lines over Hoshizora's dark blue roof tiles, carrying wet cedar and sea salt into the council hall.
@@ -123,7 +123,7 @@ When the cedar doors slid shut, Yuuka stayed alone at the low table. Her eyes li
 ### Afternoon, Palace Infirmary and Scroll Vaults
 
 ```fablefold-scene
-{"mood": "interior", "label": "Cedar Palace Inner Infirmary", "effect": "none"}
+{"mood":"cozy","atmosphere":"rain","tension":1,"label":"Cedar Palace Inner Infirmary","effect":"none","locationId":"hoshizora","activeCharacters":["yuuri","haruto"]}
 ```
 
 The Inner Infirmary smelled of steeped willow bark, boiled linen, vinegar, and pine sap. Rain tapped softly against oiled-paper windows as Yuuri knelt beside a cotton bed, unwrapping a stained bandage from a young sailor's forearm with slow, gentle fingers.
@@ -183,7 +183,7 @@ Callum rubbed a soot-stained thumb across his brow, looking ten years older, the
 Twenty minutes later, with all four sailors' matching signed marks witnessed by Old Mei and sealed inside her sleeve, Yuuri carried the harbor office's duplicate Sable Shoals log down the stone steps beneath the eastern wing.
 
 ```fablefold-scene
-{"mood": "night", "label": "Sealed Scroll Vaults Below", "effect": "none"}
+{"mood":"mystery","atmosphere":"vignette","tension":2,"label":"Sealed Scroll Vaults Below","effect":"none","locationId":"hoshizora","activeCharacters":["yuuri"]}
 ```
 
 The Sealed Scroll Vaults lay two stories below the gardens, carved into dry volcanic stone lined with cedar shelves. Lighting a brass oil lamp at the iron gate, Yuuri stepped into cool quiet smelling of camphor, cedar, and dry ink. Paper never shouted, and unlike palace nobles, old ink rarely lied twice in the same hand.
@@ -219,7 +219,7 @@ Locking the iron gate behind her, she hurried up into the gray rain with the sai
 ### Sunset, Kuroshio Watch
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Sunset at Kuroshio Watch", "effect": "none"}
+{"mood":"sunset","atmosphere":"waterline","tension":1,"label":"Sunset at Kuroshio Watch","effect":"none","locationId":"kuroshio-watch","activeCharacters":["yuunagi","yuuka"]}
 ```
 
 The autumn cross-tide foamed white over Kuroshio Reef as KMS *Sea Pine* sliced through the narrow stone channel. Bare-headed on the raised cedar back deck, Royal Maritime Warden Yuunagi braced one weathered palm against the back mast ropes while sea wind tugged loose hair across her collar. Sitting barely twelve feet deep in the water, her copper-bottomed twenty-eight-gun warship turned like a seabird where deep Solvaran hulls tore their bottoms open.

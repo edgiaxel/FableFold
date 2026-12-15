@@ -3,7 +3,7 @@
 ### Morning, Cedar Palace Council Hall, Hoshizora
 
 ```fablefold-scene
-{"mood": "interior", "label": "Council at Cedar Palace", "effect": "none"}
+{"mood":"interior","atmosphere":"overcast","tension":2,"label":"Council at Cedar Palace","effect":"none","locationId":"hoshizora","activeCharacters":["yuuka","mori","yuuri"]}
 ```
 
 November wind blew red maple leaves across the wooden porch of Cedar Palace, carrying kiln smoke and sea salt into the council hall.
@@ -137,7 +137,7 @@ Yuuka set her cup down slowly. For a brief heartbeat she looked just like the si
 ### Afternoon, Sora Bay, Aoi Chain
 
 ```fablefold-scene
-{"mood": "storm", "label": "November Squall Over Sora Bay", "effect": "none"}
+{"mood":"storm","atmosphere":"rain","tension":2,"label":"November Squall Over Sora Bay","effect":"none","locationId":"sora-bay","activeCharacters":["yuunagi"]}
 ```
 
 Two days later, gray November rainstorms swept across the outer Aoi Chain, whipping rolling waves into rough white water against black volcanic reefs.
@@ -171,7 +171,7 @@ Dead-quiet stillness dropped over Yuunagi's face, stripping away every trace of 
 **Yuunagi:** "No flag, no markings, and fire-pots on deck. Clear for action, Daichi. Untie both sides of cannons and hold fire until my hand drops."
 
 ```fablefold-scene
-{"mood": "tension", "label": "Running Goro's Gut Into Bay", "effect": "none"}
+{"mood":"tension","atmosphere":"waterline","tension":3,"label":"Running Goro's Gut Into Bay","effect":"none","locationId":"sora-bay","activeCharacters":["yuunagi"]}
 ```
 
 **Daichi:** "Yes, Warden! Clear the middle deck! Roll out the twelve-pound cannons!"
@@ -361,7 +361,7 @@ Back on *Sea Pine*'s wet back deck, she handed Daichi the tar-smeared rope and l
 ### Midnight, Sealed Scroll Vaults, Hoshizora
 
 ```fablefold-scene
-{"mood": "night", "label": "Midnight in the Scroll Vaults", "effect": "none"}
+{"mood":"mystery","atmosphere":"vignette","tension":2,"label":"Midnight in the Scroll Vaults","effect":"shiver","locationId":"hoshizora","activeCharacters":["yuuri"]}
 ```
 
 Cold sea mist drifted over Cedar Palace's roof edges after the midnight bell faded.

@@ -3,7 +3,7 @@
 ### Dusk, Whitecliff Back Streets
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Dusk in Whitecliff Alleys", "effect": "none"}
+{"mood":"sunset","atmosphere":"fog","tension":1,"label":"Dusk in Whitecliff Alleys","effect":"none","locationId":"whitecliff","activeCharacters":["yuume"]}
 ```
 
 Cold salt mist climbed Whitecliff's stone terraces as dusk settled on November first. Down in the bay, harbor bells rang the evening watch across four anchored fleets, their brass notes muffled by fog.
@@ -63,7 +63,7 @@ She pushed steadily against the swollen side door. The rusted bolt inside had ca
 ### Midnight, Foggy Lantern Warehouses
 
 ```fablefold-scene
-{"mood": "night", "label": "Midnight at the Rope Warehouse", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":2,"label":"Midnight at the Rope Warehouse","effect":"none","locationId":"whitecliff","activeCharacters":["yuume","yuuko","yuurei"]}
 ```
 
 Inside the closed ship supply warehouse, the air smelled of stale whale oil, wet rope, and cold iron.
@@ -89,7 +89,7 @@ She froze and aimed left. Before her finger met the trigger, a second dry *click
 Three loaded pistols in pitch dark, and none belonged to the men upstairs.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Three Pistols in the Dark", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Three Pistols in the Dark","effect":"shiver","locationId":"whitecliff","activeCharacters":["yuume","yuuko","yuurei"]}
 ```
 
 For three heartbeats, nobody moved. Then a gloved hand beneath the stairs cracked a pocket lantern open half an inch. A thin strip of amber light caught three startled faces at once: Yuuko behind the barrels, Solvara's Intelligence Director Yuume braced wide behind the ropes, and Grand Chancellor Yuurei motionless in slate wool under the beams, aiming a silver-trimmed pistol with chilling calm.
@@ -211,7 +211,7 @@ Yuurei slipped her pistol calmly inside her coat and looked up toward the limest
 ### Dawn, L.A.N.G.L.E.Y.'s Archival Room
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Dawn in L.A.N.G.L.E.Y.'s Archive", "effect": "none"}
+{"mood":"dawn","atmosphere":"sunlight","tension":1,"label":"Dawn in L.A.N.G.L.E.Y.'s Archive","effect":"glow","locationId":"whitecliff","activeCharacters":["langley","yuume","yuuko","yuurei","yuusha"]}
 ```
 
 Pale November dawn seeped through the arched windows of Whitecliff Maritime Library, mixing with the warm glow of three brass oil lamps.

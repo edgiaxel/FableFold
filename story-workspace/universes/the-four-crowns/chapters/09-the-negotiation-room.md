@@ -3,7 +3,7 @@
 ### Morning, October 26, Octagonal Treaty Hall, Whitecliff
 
 ```fablefold-scene
-{"mood": "interior", "label": "Octagonal Treaty Hall", "effect": "none"}
+{"mood":"interior","atmosphere":"overcast","tension":2,"label":"Octagonal Treaty Hall","effect":"none","locationId":"whitecliff","activeCharacters":["falk","yuumi","yuuka","yuuri","yuuna","yuume","yuuko","yuusha","yuura","yuunagi","yuurei","yuuki"]}
 ```
 
 Cold sea wind blew through the tall arched windows of the Octagonal Treaty Hall. It carried the smell of wet pine tar and burnt plaster up from the courtyard below.
@@ -109,7 +109,7 @@ Chairs scraped against limestone as the delegations rose into four careful clust
 ### Afternoon Break, Limestone Arches, Whitecliff
 
 ```fablefold-scene
-{"mood": "day", "label": "Sunlit Limestone Arches", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":1,"label":"Sunlit Limestone Arches","effect":"none","locationId":"whitecliff","activeCharacters":["yuuna","yuumi","yuuka","yuusei","yuuko","yuurei"]}
 ```
 
 Weak autumn sunlight warmed the pale stone arches along the south walkway above Whitecliff Bay. Past the white truce buoys swung four warships: *Sovereign Sun*, *Ironbreaker*, *Silver Tern*, and *Sea Pine*.
@@ -231,7 +231,7 @@ Yuurei nodded politely and walked beside them back toward the doors. For the fir
 ### Late Afternoon, October 29, Octagonal Treaty Hall and West Archway
 
 ```fablefold-scene
-{"mood": "interior", "label": "Signing the Maritime Standstill", "effect": "none"}
+{"mood":"interior","atmosphere":"rain","tension":2,"label":"Signing the Maritime Standstill","effect":"none","locationId":"whitecliff","activeCharacters":["falk","langley","yuurei","yuuki","yuusha","yuuna","yuuka"]}
 ```
 
 Three days of hard bargaining ended under steady rain tapping against the arched windows of the Octagonal Treaty Hall. Whale-oil lamps threw warm golden light over ink-stained parchment and four exhausted delegations.
@@ -287,7 +287,7 @@ Falk winced. Yuusha muffled a dry laugh behind her glove, earning a flat look fr
 L.A.N.G.L.E.Y. turned down the hall toward the Library, her steady clockwork tick fading under the rain.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Rain Under the West Arch", "effect": "none"}
+{"mood":"tension","atmosphere":"rain","tension":2,"label":"Rain Under the West Arch","effect":"shiver","locationId":"whitecliff","activeCharacters":["yuuna","yuuka","yuurei","falk"]}
 ```
 
 Outside in the wet courtyard, clerks hurried toward harbor boats. Yuurei paused under the covered west archway with Yuuki and Yuusha.

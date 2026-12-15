@@ -3,7 +3,7 @@
 ### Evening, The Slate Wing, Solmere
 
 ```fablefold-scene
-{"mood": "interior", "label": "Stolen Dispatches in the Slate Wing", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":2,"label":"Stolen Dispatches in the Slate Wing","effect":"none","locationId":"solmere","activeCharacters":["yuume","yuusei"]}
 ```
 
 January sleet tapped against the iron grates overhead, sending thin trails of meltwater down the limestone walls of the Slate Wing.
@@ -165,7 +165,7 @@ As Yuusei vanished back into the sleet, Yuume dipped her pen and wrote the warni
 ### Dawn, Frostgate Sound
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Battered Fishing Boat at Frostgate", "effect": "none"}
+{"mood":"dawn","atmosphere":"snow","tension":2,"label":"Battered Fishing Boat at Frostgate","effect":"none","locationId":"frostgate-sound","activeCharacters":["yuuki"]}
 ```
 
 Thin white frost coated the pine side walls of VDN *Ironbreaker*, crunching under Commander Yuuki's sea boots as pale gray winter dawn broke over Frostgate Sound.
@@ -282,7 +282,7 @@ Soren gave a tight, grim grin.
 ### Dusk, Kuroshio Watch, Aoi Chain
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Dusk Over Kuroshio Watch", "effect": "none"}
+{"mood":"sunset","atmosphere":"waterline","tension":2,"label":"Dusk Over Kuroshio Watch","effect":"none","locationId":"kuroshio-watch","activeCharacters":["yuunagi","mina"]}
 ```
 
 Cold February dusk turned the western sea dark purple as thin smudges of black smoke drifted far past the horizon of the Aoi Chain.
@@ -374,7 +374,7 @@ She lifted two shuttered brass signal lanterns from the bench and checked their 
 Yuunagi carried both brass lanterns onto the windy stone wall of Kuroshio Watch, Daichi close at her shoulder. Full night claimed the Aoi Chain. Far west, cold winter stars hung over the faint memory of pitch smoke.
 
 ```fablefold-scene
-{"mood": "night", "label": "Twin Green Flames at Kuroshio", "effect": "glow"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Twin Green Flames at Kuroshio","effect":"glow","locationId":"kuroshio-watch","activeCharacters":["yuunagi","mina"]}
 ```
 
 Outside Goro's Gut, the two fast neutral courier boats rocked under shortened sails, crews watching the fortress signal pole.

@@ -3,7 +3,7 @@
 ### Afternoon, Sunken Crown Shoals
 
 ```fablefold-scene
-{"mood": "day", "label": "Closing Sunken Crown Shoals", "effect": "none"}
+{"mood":"day","atmosphere":"waterline","tension":2,"label":"Closing Sunken Crown Shoals","effect":"none","locationId":"lantern-strait","activeCharacters":["yuuki","yuunagi"]}
 ```
 
 Cold February wind pushed gray clouds across Lantern Strait as the Veyr warship *Ironbreaker* glided toward the northern entrance of Sunken Crown Shoals. All sixty-eight of her cannons stayed tucked quietly behind closed wooden gun doors.
@@ -97,7 +97,7 @@ Across the gray water, a sharp-eyed lookout on *Kestrel Crown* finally spotted t
 *BOOM!*
 
 ```fablefold-scene
-{"mood": "tension", "label": "Range Shot From Beacon Ridge", "effect": "rumble"}
+{"mood":"tension","atmosphere":"waterline","tension":3,"label":"Range Shot From Beacon Ridge","effect":"rumble","locationId":"beacon-isle","activeCharacters":["yuuki","yuunagi"]}
 ```
 
 The thirty-two-pound iron ball howled over the strait and plunged into the waves four hundred yards short of *Ironbreaker*'s front. Nobody on deck even flinched. Soren checked the white splash through his telescope and scribbled on his slate.
@@ -125,7 +125,7 @@ One crisp green pulse blinked from *Ironbreaker*'s covered back lantern and fade
 ### Dusk, Southern Approaches to Beacon Isle
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Violet Dusk Off Beacon Isle", "effect": "none"}
+{"mood":"sunset","atmosphere":"waterline","tension":2,"label":"Violet Dusk Off Beacon Isle","effect":"none","locationId":"beacon-isle","activeCharacters":["yuumi","yuuko"]}
 ```
 
 Winter twilight deepened to violet along the southern approaches to Beacon Isle. Two miles clear of Beacon Ridge's cannons, the twenty-four-gun diplomatic warship TRV *Velorian Swan* waited quietly under tied-down upper sails while TRV *Silver Tern* held the wind advantage four hundred yards upwind, bronze front cannons cleared.
@@ -239,7 +239,7 @@ Yuuko sat back on the wet wooden bench and exhaled slowly into the cold violet d
 ### Midnight, Sea Cliffs Beneath Beacon Ridge
 
 ```fablefold-scene
-{"mood": "night", "label": "Sea Cliffs Beneath Beacon Ridge", "effect": "none"}
+{"mood":"night","atmosphere":"vignette","tension":3,"label":"Sea Cliffs Beneath Beacon Ridge","effect":"shiver","locationId":"beacon-isle","activeCharacters":["yuusha"]}
 ```
 
 Pitch darkness covered the seaward cliffs of Beacon Isle while cold white surf hammered the black volcanic ledges beneath Beacon Ridge. Thirty yards off the rocks rode four muffled assault boats from VDN *Stormhound*, every long oar wrapped in greased sheepskin so it barely made a hiss.

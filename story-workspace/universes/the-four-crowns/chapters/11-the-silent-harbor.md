@@ -3,7 +3,7 @@
 ### Morning, Central Nacrean Waters
 
 ```fablefold-scene
-{"mood": "day", "label": "Rendezvous West of Whitecliff", "effect": "none"}
+{"mood":"day","atmosphere":"waterline","tension":1,"label":"Rendezvous West of Whitecliff","effect":"none","locationId":"pearl-current","activeCharacters":["yuura","clara","vico","yuusha"],"characterPositions":{"yuura":{"x":44,"y":47},"clara":{"x":45,"y":48},"vico":{"x":43,"y":48},"yuusha":{"x":46,"y":46}}}
 ```
 
 November eighth broke gray and damp, three days' sail west of Whitecliff Neutral Port.
@@ -143,7 +143,7 @@ Watching the rowboat pull back across the gray waves, Yuura felt cold tension se
 ### Midday, Gullsrest Harbor
 
 ```fablefold-scene
-{"mood": "default", "label": "Quiet Oars Into Gullsrest Fog", "effect": "none"}
+{"mood":"mystery","atmosphere":"fog","tension":2,"label":"Quiet Oars Into Gullsrest Fog","effect":"none","locationId":"gullsrest","activeCharacters":["yuura","yuusha","vico"]}
 ```
 
 Inside the fog wall, the sea turned pale as milk.
@@ -197,7 +197,7 @@ Wooden crates stood stacked with smeared Velorian dock marks. One pried-open lid
 **Vico:** "Wait, Commodore. Listen."
 
 ```fablefold-scene
-{"mood": "tension", "label": "Raiders Slip the Western Gap", "effect": "none"}
+{"mood":"tension","atmosphere":"fog","tension":3,"label":"Raiders Slip the Western Gap","effect":"none","locationId":"gullsrest","activeCharacters":["yuura","yuusha","vico"]}
 ```
 
 A low wet rattle rolled from the western mist.
@@ -321,7 +321,7 @@ Yuusha spun and ran back as bright tar-fire climbed up the cedar doorframe.
 ### Afternoon, The Ruined Salt Sheds
 
 ```fablefold-scene
-{"mood": "interior", "label": "Inside the Charred Salt Shed", "effect": "none"}
+{"mood":"interior","atmosphere":"embers","tension":2,"label":"Inside the Charred Salt Shed","effect":"glow","locationId":"gullsrest","activeCharacters":["yuura","yuusha","mina"]}
 ```
 
 Smoke stung Yuura's throat before she reached the shed steps.

@@ -3,7 +3,7 @@
 ### Evening, Port Aurelia Admiralty Quarters
 
 ```fablefold-scene
-{"mood": "interior", "label": "Port Aurelia Admiralty Quarters", "effect": "none"}
+{"mood":"melancholy","atmosphere":"fog","tension":1,"label":"Port Aurelia Admiralty Quarters","effect":"none","locationId":"port-aurelia","activeCharacters":["yuuna","yuume"]}
 ```
 
 Cold October fog pressed tight against the tall glass windows of Port Aurelia's Admiralty quarters. Through the damp cracks came the sharp salt smell of Red Spire Gulf and the sour coal smoke of the royal shipyards.
@@ -162,7 +162,7 @@ Yuume folded the cream envoy list into four exact squares and tucked it deep ins
 ### Late Night, Consular Palace, Veloria
 
 ```fablefold-scene
-{"mood": "night", "label": "Consular Palace at Midnight", "effect": "none"}
+{"mood":"night","atmosphere":"waterline","tension":1,"label":"Consular Palace at Midnight","effect":"none","locationId":"veloria","activeCharacters":["yuumi","yuuko"]}
 ```
 
 Lantern light from the Grand Canal rippled in pale gold waves across the smooth ceiling of the First Consul's bedroom. Down below the tall arched windows, midnight water lapped softly against marble steps while shipyard bells chimed the half-hour from the Arsenale.
@@ -290,7 +290,7 @@ A brief, honest smile touched Yuumi's mouth before her calm consular mask settle
 ### Night, Cabin of VDN Ironbreaker, Frostgate Sound
 
 ```fablefold-scene
-{"mood": "storm", "label": "Sleet Off Frostgate Sound", "effect": "none"}
+{"mood":"storm","atmosphere":"snow","tension":2,"label":"Sleet Off Frostgate Sound","effect":"none","locationId":"frostgate-sound","activeCharacters":["yuuki","yuusha"]}
 ```
 
 Cold wind howled off the rocky cliffs of Frostgate Sound, rattling the heavy mast ropes of VDN *Ironbreaker* and throwing sharp sleet against her back cabin windows.
@@ -402,7 +402,7 @@ Heavy boots clattered up the cabin ladder, followed by the sharp trill of the bo
 ### Midnight, Sealed Scroll Vaults, Cedar Palace, Hoshizora
 
 ```fablefold-scene
-{"mood": "interior", "label": "Cedar Palace Scroll Vaults", "effect": "none"}
+{"mood":"mystery","atmosphere":"rain","tension":2,"label":"Cedar Palace Scroll Vaults","effect":"none","locationId":"hoshizora","activeCharacters":["yuuri","yuuka"]}
 ```
 
 Midnight rain whispered through the wet pine trees outside Cedar Palace, dripping off curved tiled roofs onto mossy stone lanterns.
@@ -538,7 +538,7 @@ There were no treaties and no political orders. Just a simple watch-roll dated *
 Below the last name sat three faded words in the same careful hand: *Keep the light.*
 
 ```fablefold-scene
-{"mood": "interior", "label": "Twelve Names in Yellow Lamplight", "effect": "glow"}
+{"mood":"eerie","atmosphere":"vignette","tension":2,"label":"Twelve Names in Yellow Lamplight","effect":"glow","locationId":"hoshizora","activeCharacters":["yuuri","yuuka"]}
 ```
 
 ```fablefold-document

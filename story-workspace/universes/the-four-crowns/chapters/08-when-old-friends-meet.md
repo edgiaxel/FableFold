@@ -3,7 +3,7 @@
 ### Afternoon, Whitecliff Treaty Hall Courtyard
 
 ```fablefold-scene
-{"mood": "day", "label": "Treaty Hall Courtyard", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":1,"label":"Treaty Hall Courtyard","effect":"none","locationId":"whitecliff","activeCharacters":["yuuka","yuuri","yuunagi","yuumi","yuuko","yuurei","falk"]}
 ```
 
 By early afternoon on October twenty-fourth, a cool sea wind snapped the blue-and-white flags above the stone courtyard of Whitecliff Neutral Port.
@@ -115,7 +115,7 @@ Yuunagi nodded back just as steadily, careful and respectful.
 ### Late Afternoon, Treaty Hall Terrace
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Shadows Along the Terrace", "effect": "none"}
+{"mood":"sunset","atmosphere":"overcast","tension":2,"label":"Shadows Along the Terrace","effect":"none","locationId":"whitecliff","activeCharacters":["yuuna","yuura","yuuko","yuume","yuusei"]}
 ```
 
 High Admiral Yuuna hated marble courtyards as much as silk neckties.
@@ -205,7 +205,7 @@ Behind them, Alderman Falk rang a brass handbell, calling the delegations inside
 ### Evening, Whitecliff Maritime Library Alcove
 
 ```fablefold-scene
-{"mood": "interior", "label": "Whitecliff Maritime Library", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":1,"label":"Whitecliff Maritime Library","effect":"glow","locationId":"whitecliff","activeCharacters":["langley","yuuka","yuuri","yuuki","yuuna","yuura","yuuko","yuunagi"]}
 ```
 
 Supper tasted of roasted sea bass, dry wine, and stiff silence.
@@ -309,7 +309,7 @@ Two sharp knocks hit the cedar doors as Willem called out that the night watch w
 ### Midnight, Whitecliff Treaty House and Harbor Pier
 
 ```fablefold-scene
-{"mood": "night", "label": "Fog Over the Treaty House", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":2,"label":"Fog Over the Treaty House","effect":"none","locationId":"whitecliff","activeCharacters":["yuumi","yuuka","yuuna","yuusha","yuunagi","yuura"]}
 ```
 
 By midnight, thick white fog rolled up from Whitecliff Bay, hiding the warships and blurring courtyard lanterns into orange halos.
@@ -331,7 +331,7 @@ A faint hiss split the air above the slate roof. Yuuna snapped her head up as tw
 Yuuna leaped over the railing onto the side stairs as the first clay jar smashed through the archive window. A roaring *whump* shook the stone, blasting orange flame and black pine-pitch smoke across the yard and knocking the nearest watchman flat.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Archive Wing Under Attack", "effect": "rumble"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Archive Wing Under Attack","effect":"rumble","locationId":"whitecliff","activeCharacters":["yuumi","yuuka","yuuna","yuusha","yuunagi","yuura","langley"]}
 ```
 
 Half a heartbeat later, the second fire-pot spun toward the archway where Yuumi and Yuuka stood. Yuumi caught the spark, grabbed Yuuka's sleeve, and yanked her behind a stone pillar as the jar burst four feet away.
