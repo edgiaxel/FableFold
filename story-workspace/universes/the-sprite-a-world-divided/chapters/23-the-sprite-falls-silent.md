@@ -3,7 +3,7 @@
 ### Night, January 24, Dam Gate Bridge and Middle Sector 7 Substation B
 
 ```fablefold-scene
-{"mood": "tension", "label": "Dam Gate Bridge and Substation B", "effect": "rumble"}
+{"mood":"tension","atmosphere":"snow","tension":3,"label":"Dam Gate Bridge and Substation B","effect":"rumble","locationId":"new-meridian","activeCharacters":["krell","vance","dante","yuusha","riko","yuuna","yuusei","tarek"]}
 ```
 
 Freezing sleet blew sideways across Dam Gate Bridge, coating concrete barriers gray under floodlights.
@@ -143,7 +143,7 @@ Together, Yuusei and Tarek threw all six massive oil-breaker switches onto isola
 ### Midnight, January 25, Central Spire Lift Core and Approaches
 
 ```fablefold-scene
-{"mood": "tension", "label": "Central Spire Lift Core and Approaches", "effect": "none"}
+{"mood":"tension","atmosphere":"flicker","tension":3,"label":"Central Spire Lift Core and Approaches","effect":"none","locationId":"central-spire","activeCharacters":["yuuka","okafor","axel","yuuki","yuuko","yuume","yuura","claire","yuurei","yuumi"]}
 ```
 
 River condensation dripped steadily down the concrete walls of Central Spire's lower blind shaft at midnight on January twenty-fifth.
@@ -260,7 +260,7 @@ All five slipped inside just as Yuuki's four-minute blind timer expired behind t
 ### 03:15 AM, January 26, Seed-01 Root Chamber
 
 ```fablefold-scene
-{"mood": "tension", "label": "Seed-01 Root Chamber", "effect": "none"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Seed-01 Root Chamber","effect":"none","locationId":"central-spire","activeCharacters":["legior","okafor","yuuka","axel","yuumi","yuuko"]}
 ```
 
 Clean white light filled the circular Seed-01 Root Chamber at three-fifteen on January twenty-sixth.
@@ -310,7 +310,7 @@ Dr. Legior Password studied Martin's tired face and Yuuka's calm eyes for three 
 **Legior:** "Then forgive me for protecting forty million lives who never voted to freeze for your philosophy."
 
 ```fablefold-scene
-{"mood": "tension", "label": "Glassline Override Surge", "effect": "flash"}
+{"mood":"tension","atmosphere":"flicker","tension":3,"label":"Glassline Override Surge","effect":"flash","locationId":"central-spire","activeCharacters":["legior","okafor","yuuka","axel","yuumi","yuuko"]}
 ```
 
 *Dr. Legior Password pressed his palm flat onto the manual Glassline override pad.*
@@ -352,7 +352,7 @@ He dropped backward onto tile clear of the pedestal, eyes still fixed quietly up
 Yuuka and Yuumi threw themselves across Martin's fallen body to block a second downward blow while Axel hauled Yuuko beneath his bruised arm, bracing one boot hard against the wedged wrench.
 
 ```fablefold-scene
-{"mood": "night", "label": "Central Spire Overwrite", "effect": "glow"}
+{"mood":"triumph","atmosphere":"sparkles","tension":1,"label":"Central Spire Overwrite","effect":"glow","locationId":"central-spire","activeCharacters":["legior","okafor","yuuka","axel","yuumi","yuuko","krell","vance","tarek","yuusei"]}
 ```
 
 Yuuko jammed both optical patch leads from Axel's bridged slate squarely onto the exposed 2074 wafer bridge, pushing imaginary glasses up her nose once with shaking knuckles before running blind keys through tears.

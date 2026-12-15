@@ -3,7 +3,7 @@
 ### Midmorning, June 8, Upper Layer Promenade and Compliance Court
 
 ```fablefold-scene
-{"mood": "day", "label": "Halcyon Heights Promenade", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":1,"label":"Halcyon Heights Promenade","effect":"none","locationId":"verdant-terrace","activeCharacters":["yuumi","claire"]}
 ```
 
 Bright morning sun turned the limestone arches of Halcyon Heights warm cream while a silver sky-train whispered along magnetic rails overhead without raising a breath of dust.
@@ -81,7 +81,7 @@ Yuumi stayed motionless beside the cedar planter while sunlight washed warm over
 ### Afternoon, June 9, Central Spire Botanical Atrium
 
 ```fablefold-scene
-{"mood": "interior", "label": "Central Spire Botanical Atrium", "effect": "none"}
+{"mood":"interior","atmosphere":"sparkles","tension":1,"label":"Central Spire Botanical Atrium","effect":"none","locationId":"central-spire","activeCharacters":["yuusei","yuumi","legior","yuuko"]}
 ```
 
 Inside the towering glass dome of Central Spire's Botanical Atrium, warm mist rose smoothly through full-grown coastal cedars and stone fern beds while sixty senior division directors gathered across curved limestone benches.
@@ -173,7 +173,7 @@ He checked his thin silver watch and closed his glass slate calmly.
 ### Evening, June 10, Private Observation Deck
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Private Observation Deck", "effect": "none"}
+{"mood":"sunset","atmosphere":"vignette","tension":2,"label":"Private Observation Deck","effect":"none","locationId":"central-spire","activeCharacters":["legior","yuumi","yuuko","yuusei"]}
 ```
 
 Copper sunset light spilled across the fifty-eighth-floor Private Observation Deck of Central Spire, painting distant ocean swells bright gold while thick gray smog rolled beneath the steel sky-arches like dark wool.
@@ -223,7 +223,7 @@ For a heartbeat, standing inside golden sunset light high above the city clouds,
 Legior inclined his silver head courteously toward all three and stepped toward the wide frosted glass doors opening onto the executive security corridor.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Executive Corridor Crossing", "effect": "none"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Executive Corridor Crossing","effect":"shiver","locationId":"central-spire","activeCharacters":["yuumi","yuuko","yuusei","krell"]}
 ```
 
 As the double glass panels parted smoothly to let Legior step into the amber-lit outer hall, heavy booted footsteps stopped cleanly on the marble threshold.

@@ -3,7 +3,7 @@
 ### Afternoon, July 14, Transit Spine Three Drain Corridors
 
 ```fablefold-scene
-{"mood": "day", "label": "Transit Spine Three Drain Corridors", "effect": "none"}
+{"mood":"day","atmosphere":"waterline","tension":1,"label":"Transit Spine Three Drain Corridors","effect":"none","locationId":"transit-spine-three","activeCharacters":["yuura"]}
 ```
 
 Gray daylight filtered down through broken sidewalk grates, painting wet stripes across the concrete ribs of Transit Spine Three. Below the half-collapsed mag-rail deck, storm water hissed through brick arches smelling of rust and wild mint.
@@ -67,7 +67,7 @@ She squeezed his good wrist, slipped back onto the wet culvert ledge, and trotte
 Halfway beneath Viaduct Arch Four, a shrill mosquito whine buzzed past ceiling grates ahead.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Viaduct Arch Four Sweep", "effect": "none"}
+{"mood":"tension","atmosphere":"fog","tension":2,"label":"Viaduct Arch Four Sweep","effect":"none","locationId":"transit-spine-three","activeCharacters":["yuura"]}
 ```
 
 *Two matte-white CorpSec micro-quads skimmed twelve inches off the upper rail bed, pale blue optical beams slicing down through cracked concrete gaps.*
@@ -113,7 +113,7 @@ She whispered her oldest sister's nickname once into damp stone, tucked the waxe
 ### Night, July 17, Wire Market Back Lanes
 
 ```fablefold-scene
-{"mood": "night", "label": "Wire Market Back Lanes", "effect": "none"}
+{"mood":"night","atmosphere":"flicker","tension":2,"label":"Wire Market Back Lanes","effect":"none","locationId":"wire-market","activeCharacters":["nadia","axel","yuurei","yuura"]}
 ```
 
 Three nights later, Wire Market beneath the West Viaduct looked half-shut and edgy under buzzing sodium bulbs. Half the outer tarps along the muddy central lane had rolled up early, and Marco stood grim beside the sandbags checking every chamber flag twice.
@@ -261,7 +261,7 @@ Axel packed the wireless-free slate deep inside oilcloth, nodded once toward Yuu
 ### Before Dawn, July 19, Transit Spine Three Blockade
 
 ```fablefold-scene
-{"mood": "tension", "label": "Siding Off Transit Spine Three", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Siding Off Transit Spine Three","effect":"none","locationId":"transit-spine-three","activeCharacters":["yuurei","yuura","axel"]}
 ```
 
 Daylight sweeps forced Axel, Yuurei, and Yuura to shelter through July 18 inside a blind brick switchyard siding fifty yards north of Wire Market's rear gate. Under wet thermal tarps, Yuurei and Yuura mapped every convoy tag, acoustic frequency, and culvert route onto Axel's offline slate before the pre-dawn sprint home.
@@ -302,7 +302,7 @@ At four-ten in the morning on July 19, pale amber phosphor lit their three tired
 Axel snapped the slate dark, slipped it inside dry cloth, and hoisted his short-barrel carbine onto one shoulder. Yuura slid out from beneath the rail cart first, checking the dark concrete viaduct throat forty yards ahead.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Transit Spine Three Blockade", "effect": "rumble"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Transit Spine Three Blockade","effect":"rumble","locationId":"transit-spine-three","activeCharacters":["yuurei","yuura","axel","krell"]}
 ```
 
 *Before Yuura reached the drainage ladder, deep iron vibration shuddered straight up through the soles of their boots.*

@@ -3,7 +3,7 @@
 ### Day 1, 17:55, West Office Fifth Floor and Metro Spire Plaza
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Second Supply Drop Over the Plaza", "effect": "none"}
+{"mood":"sunset","atmosphere":"overcast","tension":2,"label":"Second Supply Drop Over the Plaza","effect":"none","locationId":"metro-spire-plaza","activeCharacters":["yuurei","yuuki"]}
 ```
 
 Long orange shadows stretched across the wide stone tiles of Metro Spire Plaza as the island clock pushed toward six in the evening.
@@ -33,7 +33,7 @@ Yuuki tracked Yuumi's stride two paces ahead of the fountain step and squeezed t
 ### Day 1, 18:08, Metro Spire Plaza
 
 ```fablefold-scene
-{"mood": "tension", "label": "Sniper Crossfire and Betrayal", "effect": "flash"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Sniper Crossfire and Betrayal","effect":"flash","locationId":"metro-spire-plaza","activeCharacters":["yuumi","yuusei","yuurei","yuuki"]}
 ```
 
 *CRACK!*
@@ -75,7 +75,7 @@ Yuurei eased back silently from the glass blind, pulled her burgundy coat close,
 ### Day 1, 18:14, Sunken Fountain Rim
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Eight Minutes on the Clock", "effect": "rumble"}
+{"mood":"sunset","atmosphere":"vignette","tension":3,"label":"Eight Minutes on the Clock","effect":"rumble","locationId":"metro-spire-plaza","activeCharacters":["yuusei","yuuka","yuumi"]}
 ```
 
 Kanzaki Yuuka slid onto both knees beside the smoking supply crate two minutes later while Yuusei held a tight watch toward the dark West Office windows, carbine shouldered and eyes darting between every broken blind.
@@ -119,7 +119,7 @@ Yuumi closed her eyes briefly, swallowing bitter humiliation sharper than pain, 
 ### Day 1, 19:10, Mercy General Hospital East Wing
 
 ```fablefold-scene
-{"mood": "night", "label": "Quiet Sweep in the East Wing", "effect": "none"}
+{"mood":"night","atmosphere":"vignette","tension":1,"label":"Quiet Sweep in the East Wing","effect":"none","locationId":"mercy-hospital","activeCharacters":["yuuri"]}
 ```
 
 Far across the west plaza edge, darkness pooled deep beneath the broken awnings of Mercy General Hospital's abandoned outpatient wing.

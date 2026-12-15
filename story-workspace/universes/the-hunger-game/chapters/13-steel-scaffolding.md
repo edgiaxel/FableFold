@@ -3,7 +3,7 @@
 ### Day 2, 04:10, Tower 9 Second Floor Ramp
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Pre-Dawn Fog on the Steel Ramps", "effect": "none"}
+{"mood":"dawn","atmosphere":"fog","tension":2,"label":"Pre-Dawn Fog on the Steel Ramps","effect":"none","locationId":"tower-9","activeCharacters":["yuuna"]}
 ```
 
 Cold pre-dawn mist wrapped thickly around the exposed concrete bones of Tower 9 Construction, turning unfinished rebar cages into pale gray ribs against the sky.
@@ -31,7 +31,7 @@ At the exact instant the strobe flashed across Yuuna's dark jacket, two automate
 ### Day 2, 04:35, Tower 9 Crossfire
 
 ```fablefold-scene
-{"mood": "tension", "label": "Shattered Vest in the Mist", "effect": "flash"}
+{"mood":"tension","atmosphere":"fog","tension":3,"label":"Shattered Vest in the Mist","effect":"flash","locationId":"tower-9","activeCharacters":["yuuna","yuusei","yuuki"]}
 ```
 
 *Bzz-crack! Bzz-crack!*
@@ -81,7 +81,7 @@ She did not fire another shot. She watched breathless through glass lenses as wo
 ### Day 2, 05:15, Metro East Stairs and Parking B2 North Door
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Tourniquets and Disarmed Traps", "effect": "none"}
+{"mood":"sad","atmosphere":"fog","tension":2,"label":"Tourniquets and Disarmed Traps","effect":"none","locationId":"parking-b2","activeCharacters":["yuusei","yuuna","yuume","yuuko","yuunagi"]}
 ```
 
 Inside the damp concrete stairwell beneath North Metro's eastern entrance, Yuuna slumped heavily against the wall beside Yuusei, chest heaving raggedly as both their left wrist bands blinked desperate warning colors. Yuuna's sat dull crimson (`26 HP`); Yuusei's flashed rapid red (`12 HP`), barely steady enough to stay conscious.

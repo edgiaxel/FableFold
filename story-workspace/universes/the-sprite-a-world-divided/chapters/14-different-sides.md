@@ -3,7 +3,7 @@
 ### Afternoon, August 12, Abandoned South Pumping Station
 
 ```fablefold-scene
-{"mood": "interior", "label": "Abandoned South Pumping Station", "effect": "none"}
+{"mood":"tension","atmosphere":"overcast","tension":2,"label":"Abandoned South Pumping Station","effect":"none","locationId":"rustwell","activeCharacters":["yuuki","yuura","yuunagi","yuurei","riko","yuusha","yuuna","yuuka","axel"]}
 ```
 
 Dust hung thick inside the dry turbine pit of the Abandoned South Pumping Station, two miles north of Rustwell. Faint noon light slipped past boarded skylights onto silent cast-iron pump casings, cracked pressure gauges, and three shaded oil lamps set across an overturned wooden cable spool.
@@ -95,7 +95,7 @@ Yuuna drained her cold tin mug, wiped her mouth on a cuff, and tossed a folded d
 ### Night, August 15, Central Spire Network Floor
 
 ```fablefold-scene
-{"mood": "night", "label": "Central Spire Network Floor", "effect": "none"}
+{"mood":"night","atmosphere":"flicker","tension":2,"label":"Central Spire Network Floor","effect":"none","locationId":"central-spire","activeCharacters":["ben","yuuko"]}
 ```
 
 Three nights later at eleven-twenty, cool recycled air hummed quietly through the glass amphitheater of the Central Spire Network Floor, carrying faint ozone and roasted barley tea past Console Ring Four. Below the clean curved windows of Upper Layer towers, Middle Sector Seven glowed in neat amber street lines, hiding wet drainage vaults deep beneath smooth asphalt.
@@ -181,7 +181,7 @@ Ben nodded mildly and returned to his console while Yuuko hurried toward the pri
 ### 02:00 AM, August 18, Middle Sector 7 Service Corridor
 
 ```fablefold-scene
-{"mood": "tension", "label": "Middle Sector 7 Service Corridor", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Middle Sector 7 Service Corridor","effect":"none","locationId":"sector-seven","activeCharacters":["yuusei","axel","yuumi","yuuka","yuuko"]}
 ```
 
 At one-fifty-eight in the morning on August eighteenth, cold damp clung to the curved concrete ceiling of the Middle Sector 7 Service Corridor, forty feet directly beneath Tier Four residential sewers. Overhead, insulated municipal hot-water mains ticked softly inside steel brackets, carrying heat to sleeping families while leaving the dry maintenance gallery below dark.

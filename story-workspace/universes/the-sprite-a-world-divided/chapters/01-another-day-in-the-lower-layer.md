@@ -3,7 +3,7 @@
 ### Dawn, Rustwell Cistern Basin, Lower Layer
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Dawn Over Rustwell Cisterns", "effect": "none"}
+{"mood":"dawn","atmosphere":"fog","tension":0,"label":"Dawn Over Rustwell Cisterns","effect":"none","locationId":"rustwell","activeCharacters":["axel","kaelen"]}
 ```
 
 Gray mist hung beneath the concrete sky-pylons, smelling faintly of wet iron and cold river silt. High above the smog ceiling, invisible behind three hundred meters of reinforced steel trusses, the Upper Layer was already bright with clean morning sun.
@@ -51,7 +51,7 @@ A pair of sleepy perimeter guards leaned on pre-Fall pump shotguns by the North 
 ### Midmorning, Rustwell Market and Clinic Shed
 
 ```fablefold-scene
-{"mood": "day", "effect": "none"}
+{"mood":"cozy","atmosphere":"sunlight","tension":0,"label":"Rustwell Market & Clinic Shed","effect":"none","locationId":"rustwell","activeCharacters":["yuunagi","axel","kaelen","yuuri","yuuka","takahashi"]}
 ```
 
 ```fablefold-diagram
@@ -220,7 +220,7 @@ Axel looked down at his scarred left wrist, then tapped his knuckles lightly aga
 ### Dusk, Rustwell South Canal Gate
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Dusk at the South Canal Gate", "effect": "none"}
+{"mood":"sunset","atmosphere":"overcast","tension":1,"label":"Dusk at the South Canal Gate","effect":"none","locationId":"south-canal","activeCharacters":["yuume","yuurei","axel"]}
 ```
 
 By six in the evening, the damp stone corridors of Rustwell echoed with supper spoons scraping tin bowls and low radio static from the watch desk.
@@ -274,7 +274,7 @@ Before Axel could answer, the heavy steel shutter grate overlooking the dry Sout
 It wasn't a truck engine or human footsteps. Overhead, far up among the black undersides of the Upper Layer support arches, a thin whistling tear sliced through the damp evening air.
 
 ```fablefold-scene
-{"mood": "night", "label": "Something Drops Out of Dead Sky", "effect": "rumble"}
+{"mood":"tension","atmosphere":"flicker","tension":3,"label":"Something Drops Out of Dead Sky","effect":"rumble","locationId":"south-canal","activeCharacters":["yuume","yuurei","axel"]}
 ```
 
 *Axel dropped his tin spoon onto the concrete and grabbed the short-barrel carbine propped beside the gate frame.*

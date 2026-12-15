@@ -3,7 +3,7 @@
 ### Afternoon, November 25, Design Spire and Central Spire Security Audit
 
 ```fablefold-scene
-{"mood": "interior", "label": "Design Spire QA Gallery", "effect": "none"}
+{"mood":"interior","atmosphere":"vignette","tension":2,"label":"Design Spire QA Gallery","effect":"none","locationId":"central-spire","activeCharacters":["claire","yuumi"]}
 ```
 
 Four weeks after the explosion tore open Sector 4 Booster Hub, Design Spire still smelled of jasmine and warm cedar, yet nobody spoke above a murmur in the halls.
@@ -59,7 +59,7 @@ Yuumi pressed her thumb to the glass bar until a green chime sounded.
 Claire gave a polite nod and walked toward the marble lift. Yuumi stared at the amber lock bar sealing her steel drawer, every archway sensor lens feeling aimed straight at her neck.
 
 ```fablefold-scene
-{"mood": "interior", "label": "Central Spire Network Floor", "effect": "none"}
+{"mood":"interior","atmosphere":"flicker","tension":2,"label":"Central Spire Network Floor","effect":"none","locationId":"central-spire","activeCharacters":["ben","yuuko"]}
 ```
 
 Four floors below, cool air smelled of ozone inside the Central Spire Network Floor.
@@ -135,7 +135,7 @@ Right beneath it blinked a silent status line from Yuusei down at Mid-Tier Opera
 ### Sunset, November 28, Top-Floor Botanical Gallery, Central Spire
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Top-Floor Botanical Gallery", "effect": "none"}
+{"mood":"sunset","atmosphere":"vignette","tension":2,"label":"Top-Floor Botanical Gallery","effect":"none","locationId":"central-spire","activeCharacters":["krell","yuumi","legior","yuuko"]}
 ```
 
 Three days later, copper sunset light poured across the sixty-second-floor Top-Floor Botanical Gallery as the private lift opened at the crown of Central Spire.
@@ -197,7 +197,7 @@ Yuuko held her breath at Martin Okafor's name.
 Legior turned back toward them as the 2040s clips faded and warm cedar lamps glowed overhead.
 
 ```fablefold-scene
-{"mood": "interior", "label": "Top-Floor Botanical Gallery", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Top-Floor Botanical Gallery","effect":"none","locationId":"central-spire","activeCharacters":["legior","yuumi","yuuko"]}
 ```
 
 **Legior:** "By seventy-two, parliaments demanded manual backdoors to starve rival districts during price spikes. So I embedded hard override roots inside Seed-01 to keep elected boards from tearing down shared grids."
@@ -254,7 +254,7 @@ Carrying the heavy black slate between chilled fingers, both sisters bowed sligh
 ### Night, November 30, Sky Gallery and East Service Stairwell
 
 ```fablefold-scene
-{"mood": "tension", "label": "Top-Floor Botanical Gallery", "effect": "none"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Top-Floor Botanical Gallery","effect":"shiver","locationId":"central-spire","activeCharacters":["legior","yuumi","yuuko"]}
 ```
 
 Winter rain tapped the sixty-second-floor dome at ten-oh-five on the night of November thirtieth, streaking Halcyon Heights below in silver light.
@@ -310,7 +310,7 @@ Legior inclined his silver head kindly toward Yuuko, leaving zero room to argue.
 Yuumi bowed once with Design Spire poise, waited for Yuuko to gather her pad, and stepped onto the waiting lift.
 
 ```fablefold-scene
-{"mood": "tension", "label": "East Service Stairwell", "effect": "none"}
+{"mood":"tension","atmosphere":"flicker","tension":3,"label":"East Service Stairwell","effect":"none","locationId":"central-spire","activeCharacters":["yuumi","yuuko"]}
 ```
 
 The lift dropped without an alarm, yet the lobby panel showed two Compliance clerks waiting beside Ground Atrium doors. At the fiftieth-floor mechanical landing, Yuumi slapped the manual door stop before foyer sensors logged her badge.

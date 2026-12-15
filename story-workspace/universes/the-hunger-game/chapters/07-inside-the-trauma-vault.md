@@ -3,7 +3,7 @@
 ### Day 1, 11:35, Mercy General Hospital Second Floor
 
 ```fablefold-scene
-{"mood": "interior", "label": "Mercy General Floor 2 Hallway", "effect": "none"}
+{"mood":"interior","atmosphere":"flicker","tension":2,"label":"Mercy General Floor 2 Hallway","effect":"none","locationId":"mercy-hospital","activeCharacters":["yuunagi","yuuko"]}
 ```
 
 The single bronze bell note still seemed to vibrate in the glass panes of Mercy General's dark corridor when Tachibana Yuuko froze beside the nurses' telemetry cabinet, holding her submachine gun angled neatly across her chest.
@@ -61,7 +61,7 @@ Yuunagi studied Yuuko's calm calculation for two beats, then nodded once without
 ### Day 1, 12:35, Mercy General Trauma Vault
 
 ```fablefold-scene
-{"mood": "tension", "label": "Locking the Patrol Droid", "effect": "rumble"}
+{"mood":"tension","atmosphere":"flicker","tension":3,"label":"Locking the Patrol Droid","effect":"rumble","locationId":"mercy-hospital","activeCharacters":["yuuko","yuunagi"]}
 ```
 
 Twelve minutes later, inside the darkened Floor 1 surgical hallway, Yuunagi crouched behind a stainless medicine cart twenty paces down from the Trauma Vault's blast doors.
@@ -97,7 +97,7 @@ They stepped clear of the vault doorway three seconds before the heavy pneumatic
 ### Day 1, 13:35, Midorigaoka Edge and West Office Skyway
 
 ```fablefold-scene
-{"mood": "day", "label": "Watching the Skybridge Meet", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":1,"label":"Watching the Skybridge Meet","effect":"none","locationId":"midorigaoka-roof","activeCharacters":["yuuki"]}
 ```
 
 Four blocks north along the low brick parapet of Midorigaoka Apartment Three, Fujimoto Yuuki sat cross-legged inside the shade of a concrete elevator penthouse, cradling her scoped bolt-action rifle across her lap while chewing dry salt crackers she had pried from an apartment kitchen pantry below.

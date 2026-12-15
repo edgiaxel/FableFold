@@ -3,7 +3,7 @@
 ### Morning, September 18, New Meridian Border Gatehouse
 
 ```fablefold-scene
-{"mood": "day", "label": "New Meridian Border Gatehouse", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":2,"label":"New Meridian Border Gatehouse","effect":"none","locationId":"new-meridian","activeCharacters":["vance","takahashi","yuusha","riko","yuuki","yuuna","axel","yuuka"]}
 ```
 
 White water thundered through the lower spillways of New Meridian, shaking cold mist across the concrete rim of the border gatehouse. Sixty miles north of the smog belt, crisp pine air smelled of damp granite, foundry smoke, and rifle oil.
@@ -122,7 +122,7 @@ Yuuka glanced once across the steel table into Axel's steady eyes. Both knew tha
 ### Evening, September 22, Mid-Tier Operations Hub Server Closet
 
 ```fablefold-scene
-{"mood": "interior", "label": "Mid-Tier Hub Optical-Splitter Closet", "effect": "none"}
+{"mood":"interior","atmosphere":"flicker","tension":2,"label":"Mid-Tier Hub Optical-Splitter Closet","effect":"none","locationId":"sector-seven","activeCharacters":["yuusei","yuuko","yuumi"]}
 ```
 
 Four evenings later, rain streaked the high skylights above Mid-Tier Operations Hub as seven-forty shift bells faded down concrete catwalks.
@@ -146,7 +146,7 @@ Ten seconds later, she closed the partition cleanly, sent an unlogged building-m
 Without speaking past hall microphones, Yuusei ushered both sisters straight inside a cramped, soundproof optical-splitter closet tucked behind Conduit Rack Nine and threw the acoustic bolt shut.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Mid-Tier Hub Optical-Splitter Closet", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Mid-Tier Hub Optical-Splitter Closet","effect":"none","locationId":"sector-seven","activeCharacters":["yuusei","yuuko","yuumi"]}
 ```
 
 Thick foam baffled every sound inside the narrow four-foot locker, leaving only the dry hum of warm fiber bundles against their sleeves. A single bare bulb lit Yuumi's dove-gray coat and Yuuko's pale face behind imaginary glasses.
@@ -206,7 +206,7 @@ Heavy boots clicked past Conduit Rack Nine outside the foam seal, paused briefly
 ### Night, September 25, Soundproof Closet and New Meridian Radio Room
 
 ```fablefold-scene
-{"mood": "night", "label": "Mid-Tier Hub Optical-Splitter Closet", "effect": "none"}
+{"mood":"night","atmosphere":"vignette","tension":3,"label":"Mid-Tier Hub Optical-Splitter Closet","effect":"none","locationId":"sector-seven","activeCharacters":["yuusei","yuuko","yuumi"]}
 ```
 
 Three nights later at one-fifty-five in the morning on September twenty-fifth, the cramped soundproof optical-splitter closet smelled of warm dust and stale espresso.
@@ -242,7 +242,7 @@ Yuusei answered flatly without blinking.
 Yuuko wrapped the twelve-second drop inside `(  mesh_flow == 0  ){` with zero badge headers touching the wire. `BURST SENT // LINK BURNT` blinked dead across glass, and three sisters slipped out into dark halls separately with nothing left clean between their choices.
 
 ```fablefold-scene
-{"mood": "night", "label": "New Meridian Radio Room", "effect": "none"}
+{"mood":"night","atmosphere":"sparkles","tension":2,"label":"New Meridian Radio Room","effect":"glow","locationId":"new-meridian","activeCharacters":["axel","vance","yuurei","yuuka"]}
 ```
 
 Twenty minutes later, sixty miles north inside New Meridian's buried concrete Radio Room, deep hydro-turbine hum vibrated steadily through thick walls while shaded amber bulbs lit tactical maps pinned across cork board.

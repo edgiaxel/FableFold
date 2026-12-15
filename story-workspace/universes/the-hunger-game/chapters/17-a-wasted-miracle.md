@@ -3,7 +3,7 @@
 ### Day 2, 17:15, Bank Lobby and Plaza Arcade Apron
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Before the Five-O'Clock Ring Closes", "effect": "none"}
+{"mood":"sunset","atmosphere":"overcast","tension":2,"label":"Before the Five-O'Clock Ring Closes","effect":"none","locationId":"metro-spire-plaza","activeCharacters":["yuuka","yuume","yuunagi"]}
 ```
 
 Long gold rays cut obliquely across Metro Spire Plaza at quarter past five, painting broken window frames copper-red as the Bank Coalition packed every usable strap before Stage 5 sealed the perimeter at six.
@@ -33,7 +33,7 @@ Yuume patted her pockets once, feeling the pair of salvaged frag grenades clink 
 ### Day 2, 17:41 to 17:45, The Bait in Open Sight
 
 ```fablefold-scene
-{"mood": "tension", "label": "Twenty Seconds in the Smoke", "effect": "flash"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Twenty Seconds in the Smoke","effect":"flash","locationId":"metro-spire-plaza","activeCharacters":["yuuka","yuuko","yuunagi","yuume","yuurei"]}
 ```
 
 At `17:38`, Yuume crouched silently behind the third granite arch along the Plaza Arcade's covered walkway, peering carefully toward the dark revolving doors of West Office Annex fifty yards away.
@@ -93,7 +93,7 @@ Yuuka charged three yards into the dying smoke edge behind her own Heavy Plate, 
 ### Day 2, 17:55, Four Chimes at Dusk
 
 ```fablefold-scene
-{"mood": "night", "label": "The Fourth Bronze Chime", "effect": "rumble"}
+{"mood":"sad","atmosphere":"vignette","tension":3,"label":"The Fourth Bronze Chime","effect":"rumble","locationId":"metro-spire-plaza","activeCharacters":["yuunagi","yuusei","yuuko","yuuka"]}
 ```
 
 Inside the marble bank lobby, Yuuka slammed the heavy steel door bolt home and collapsed breathing heavily beside bleeding Yuunagi while Yuuko dropped instantly with clean gauze.

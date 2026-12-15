@@ -3,7 +3,7 @@
 ### Day 2, 21:45 to 22:00, Sunken Fountain Perimeter
 
 ```fablefold-scene
-{"mood": "storm", "label": "Stage 6 Final Circle", "effect": "rumble"}
+{"mood":"storm","atmosphere":"thunderstorm","tension":3,"label":"Stage 6 Final Circle","effect":"rumble","locationId":"metro-spire-plaza","activeCharacters":["yuusha","yuusei","yuuri","yuuka","yuunagi","yuuki"]}
 ```
 
 At quarter to ten, every intact speaker horn left standing around Metro Spire Plaza screamed awake with the final warning klaxon of the forty-eight-hour competition.
@@ -41,7 +41,7 @@ Up on the dark mezzanine balcony above them, Fujimoto Yuuki leaned lightly out f
 ### Day 2, 22:10 to 22:18, Killing the Titan
 
 ```fablefold-scene
-{"mood": "tension", "label": "Death of AEGIS-IX", "effect": "flash"}
+{"mood":"tension","atmosphere":"flicker","tension":3,"label":"Death of AEGIS-IX","effect":"flash","locationId":"metro-spire-plaza","activeCharacters":["yuusha","yuuki"]}
 ```
 
 At `22:11`, Yuuka and Yuunagi stepped out simultaneously from opposite colonnade pillars and opened coordinated five-five-six fire straight into The Warden's damaged right rotary shield (`Yuuka 14 -> 6 rds`, `Yuunagi 15 -> 5 rds` remaining)!
@@ -77,7 +77,7 @@ The blast wave hurled Kurose Yuusha twenty feet sideways off the tilting carapac
 ### Day 2, 22:19 to 22:28, Quiet Steam
 
 ```fablefold-scene
-{"mood": "night", "label": "The Seventh Bronze Chime", "effect": "none"}
+{"mood":"sad","atmosphere":"embers","tension":3,"label":"The Seventh Bronze Chime","effect":"none","locationId":"metro-spire-plaza","activeCharacters":["yuusei","yuusha","yuuri"]}
 ```
 
 Thick white steam drifted lazily across the dead steel ruin of AEGIS-IX while cold rain hissed softly over scorched armor plating.

@@ -3,7 +3,7 @@
 ### Afternoon, October 4, Rustwell Archive and Outer Drain Mouth
 
 ```fablefold-scene
-{"mood": "interior", "label": "Rustwell Archive Alcove", "effect": "none"}
+{"mood":"interior","atmosphere":"vignette","tension":2,"label":"Rustwell Archive Alcove","effect":"none","locationId":"rustwell","activeCharacters":["yuume","yuurei","yuunagi","kaelen","yuura"]}
 ```
 
 Water dripped down lime-washed brick behind Cistern Pump Two while the impeller shook steadily under Rustwell's archive floor.
@@ -33,7 +33,7 @@ Canvas parted behind her. Yuurei stepped inside in her brushed wool coat, carryi
 **Yuurei:** "You pulled the old pine crate out, Me-chan? Wait until I dust those lower..."
 
 ```fablefold-scene
-{"mood": "tension", "label": "Rustwell Archive and Outer Drain Mouth", "effect": "none"}
+{"mood":"tension","atmosphere":"overcast","tension":3,"label":"Rustwell Archive and Outer Drain Mouth","effect":"none","locationId":"rustwell","activeCharacters":["yuume","yuurei","yuunagi","kaelen","yuura"]}
 ```
 
 **Yuume:** "Don't touch it, Rei! Read page fourteen out loud right now!"
@@ -167,7 +167,7 @@ Yuurei swallowed bitter salt in her throat and knotted Yuura's bandage without l
 ### Night, October 8, Mid-Tier Operations Hub Gate
 
 ```fablefold-scene
-{"mood": "night", "label": "Mid-Tier Operations Hub Gate", "effect": "none"}
+{"mood":"sad","atmosphere":"rain","tension":2,"label":"Mid-Tier Operations Hub Gate","effect":"none","locationId":"sector-seven","activeCharacters":["yuusei"]}
 ```
 
 Autumn rain hammered the awning outside Mid-Tier Operations Hub Gate, turning wet concrete orange under buzzing sodium lamps.
@@ -255,7 +255,7 @@ Yuusei stood motionless in wet sodium light until his gray slicker vanished into
 ### Midnight, October 12, Rustwell Cistern Pump House
 
 ```fablefold-scene
-{"mood": "interior", "label": "Rustwell Cistern Pump House", "effect": "none"}
+{"mood":"cozy","atmosphere":"vignette","tension":1,"label":"Rustwell Cistern Pump House","effect":"glow","locationId":"rustwell","activeCharacters":["yuuka","axel"]}
 ```
 
 At twelve-fifteen on October twelfth, the stone room inside Rustwell Cistern Pump House smelled of iron grease, wet slate, and waxed canvas.

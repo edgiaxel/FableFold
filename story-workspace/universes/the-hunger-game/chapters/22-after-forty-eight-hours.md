@@ -3,7 +3,7 @@
 ### Day 3, 00:00, Sunken Fountain Basin
 
 ```fablefold-scene
-{"mood": "night", "label": "Hour 48:00: Silence After Midnight", "effect": "none"}
+{"mood":"melancholy","atmosphere":"overcast","tension":1,"label":"Hour 48:00: Silence After Midnight","effect":"none","locationId":"metro-spire-plaza","activeCharacters":["yuuri"]}
 ```
 
 At exactly midnight, forty-eight hours to the second after twelve sisters had woken across empty streets, the buzzing crimson perimeter wall snapped dead across Metro Spire Plaza.
@@ -51,7 +51,7 @@ She moved slowly across the cracked marble steps to where Kurose Yuusei lay besi
 ### Day 3, 04:30, Across Empty Kuroshima
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Walking the Quiet Streets", "effect": "none"}
+{"mood":"dawn","atmosphere":"fog","tension":0,"label":"Walking the Quiet Streets","effect":"none","locationId":"metro-spire-plaza","activeCharacters":["yuuri"]}
 ```
 
 Long before pale gray dawn touched the concrete skyline, Yuuri stood slowly and picked up her remaining nylon pack, leaving both pistols, every spent brass casing, and the useless steel blade behind in the fountain rain. She never wanted to touch a gun handle again as long as she lived.
@@ -85,7 +85,7 @@ She touched the broken glass edge gently with two fingers, turned back toward th
 ### Day 3, 06:15, Pier 1 West Breakwater
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Sunrise on the Seawall", "effect": "none"}
+{"mood":"dawn","atmosphere":"waterline","tension":0,"label":"Sunrise on the Seawall","effect":"bloom","locationId":"pier-1","activeCharacters":["yuuri"]}
 ```
 
 First pale gold sunlight broke through thin gray harbor clouds just past six in the morning, spilling cleanly over the six-meter concrete seawall of Pier 1 and turning dark ocean swells bright silver.

@@ -3,7 +3,7 @@
 ### Morning, January 8, New Meridian Hydro Basin and Machine Shops
 
 ```fablefold-scene
-{"mood": "day", "label": "New Meridian Hydro Basin and Machine Shops", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":1,"label":"New Meridian Hydro Basin and Machine Shops","effect":"none","locationId":"new-meridian","activeCharacters":["kaelen","axel","yuuna","riko","old-jin","yuuki","mei","sora","tarek","yuuri","takahashi","vance"]}
 ```
 
 Pale January sunlight struck granite peaks above New Meridian, flashing cold white off the towering concrete hydro-dam sealing the northern gorge.
@@ -105,7 +105,7 @@ Vance turned cleanly and marched up the stone steps toward Ironline Strategy Hal
 ### Afternoon, January 14, Ironline Strategy Hall
 
 ```fablefold-scene
-{"mood": "interior", "label": "Ironline Strategy Hall", "effect": "none"}
+{"mood":"interior","atmosphere":"vignette","tension":2,"label":"Ironline Strategy Hall","effect":"none","locationId":"new-meridian","activeCharacters":["yuuri","okafor","axel","vance","yuusha","dante","yuuna","yuusei","tarek","yuuka","yuuki","yuume","yuura","yuumi","yuurei","yuuko","yuunagi"]}
 ```
 
 Six days later on January fourteenth, pale afternoon glare slanted through narrow stone slits into Ironline Strategy Hall, casting sharp gray light across a long steel tactical table overlooking the canyon dam road.
@@ -232,7 +232,7 @@ Around the long steel table, twelve sisters and Axel bowed their heads once over
 ### Night, January 18, New Meridian Terrace Before Departure
 
 ```fablefold-scene
-{"mood": "night", "label": "New Meridian Terrace Before Departure", "effect": "none"}
+{"mood":"night","atmosphere":"snow","tension":2,"label":"New Meridian Terrace Before Departure","effect":"glow","locationId":"new-meridian","activeCharacters":["sora","yuuri","tarek","takahashi","yuunagi","yuuka","axel","yuuna"]}
 ```
 
 Clear mountain starlight froze crisp above New Meridian on the night of January eighteenth, six hours before the first strike teams stepped into cold drains.

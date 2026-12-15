@@ -3,7 +3,7 @@
 ### Morning, June 2073, Kurokawa Ward
 
 ```fablefold-scene
-{"mood": "day", "label": "Morning at the Five-Story House, June 2073", "effect": "none"}
+{"mood":"fun","atmosphere":"sunlight","tension":0,"label":"Morning at the Five-Story House, June 2073","effect":"none","locationId":"kurokawa-ward","activeCharacters":["axel","yuusei","yuuki","yuura","yuuka","yuusha","yuuko","yuuri","yuume","yuurei","yuunagi","yuumi","yuuna"]}
 ```
 
 Sunbeams hit the third-floor landing at 07:00 sharp, spilling across a lump of dark hair buried beneath three quilts.
@@ -145,7 +145,7 @@ Watching all twelve sisters bicker over toasters, utility bills, clean towels, a
 ### Four Years Later: Evening, October 19, 2077
 
 ```fablefold-scene
-{"mood": "storm", "label": "Rain and Lockout, October 19, 2077", "effect": "none"}
+{"mood":"storm","atmosphere":"rain","tension":2,"label":"Rain and Lockout, October 19, 2077","effect":"none","locationId":"kurokawa-ward","activeCharacters":["yuuka","yuurei","yuume","yuuko","axel","yuuna","yuumi","yuusei"]}
 ```
 
 Four years later, cold October rain slammed those same window panes until old putty rattled in its frames.
@@ -248,7 +248,7 @@ By the sofa, Yuusha gripped the leather strap of her travel bass beside twenty-t
 ### That Same Night, Kurokawa Ward Ruins
 
 ```fablefold-scene
-{"mood": "tension", "label": "Breach at Kurokawa Ward", "effect": "flash"}
+{"mood":"dread","atmosphere":"embers","tension":3,"label":"Breach at Kurokawa Ward","effect":"flash","locationId":"kurokawa-ward","activeCharacters":["axel","yuuri","yuume","yuuka","yuumi","yuuko","yuusei","yuuki","yuuna","yuusha","yuura","yuunagi","yuurei"]}
 ```
 
 Axel did not wait fifteen minutes.

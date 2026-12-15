@@ -2,6 +2,14 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [0.4.2] - 2026-12-15
+
+### Added
+- **Immersive Upgrade on *The Sprite: A World Divided* and *The Hunger Game***:
+  - Upgraded `story-workspace/universes/the-sprite-a-world-divided/COMPANION_DATA.json` with `guideConfig` (`Sprite Basin`, `Layers & Cast`, `Grid Intel`, `Collapse Log`), `map.mode: "world"`, three-tier `terrainPaths` scaled into `100x68`, chapter-gated `locationId` tracking for all 28 characters, a 20-entry Collapse Log timeline, and all 97 `fablefold-scene` directives across Chapters 1 to 24.
+  - Upgraded `story-workspace/universes/the-hunger-game/COMPANION_DATA.json` with `guideConfig` (`Kuroshima Map`, `Contestants`, `Arena Intel`, `48-Hour Clock`), `map.mode: "location"`, scaled island `terrainPaths`, chapter-gated `locationId` tracking for all 12 contestants, a 15-entry 48-Hour Clock timeline, and all 69 `fablefold-scene` directives across Chapters 1 to 22.
+  - Extended `tests/unit/the-sprite-companion.test.ts` and `tests/unit/the-hunger-game.test.ts` to validate every chapter scene's unlocked locations and active characters.
+
 ## [0.4.1] - 2026-12-15
 
 ### Added

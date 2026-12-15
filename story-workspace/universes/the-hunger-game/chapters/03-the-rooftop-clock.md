@@ -3,7 +3,7 @@
 ### Day 1, 03:40, North Rail Freight Yard
 
 ```fablefold-scene
-{"mood": "night", "label": "North Rail Freight Yard", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":2,"label":"North Rail Freight Yard","effect":"none","locationId":"north-rail-yard","activeCharacters":["yuusei","yuuka"]}
 ```
 
 Kurose Yuusei checked her bare left wrist as if a digital watch might magically appear beside the green biometric band, sighed through her nose, and kept moving along the gravel siding between rusted boxcars.
@@ -61,7 +61,7 @@ Yuuka gave one faint, tight smile that did not reach her eyes.
 ### Day 1, 04:15, Midorigaoka Residential Rooftop
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Pre-Dawn Over Midorigaoka", "effect": "none"}
+{"mood":"dawn","atmosphere":"fog","tension":1,"label":"Pre-Dawn Over Midorigaoka","effect":"none","locationId":"midorigaoka-roof","activeCharacters":["yuuki"]}
 ```
 
 Fujimoto Yuuki lay wrapped inside an oily gray canvas tarp behind an old rooftop water tank, glaring sleepily at the pale gray horizon as if the morning sky had personally woken her up four hours early.
@@ -101,7 +101,7 @@ Yuuki exhaled slowly, pulled her silver thermal blanket tighter over her chin, r
 ### Day 1, 04:50, Botanical Green Conservatory
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Botanical Glass Conservatory", "effect": "none"}
+{"mood":"dawn","atmosphere":"petals","tension":1,"label":"Botanical Glass Conservatory","effect":"none","locationId":"botanical-green","activeCharacters":["yuunagi"]}
 ```
 
 Pale mist clung softly to wild ferns and overgrown cedar saplings spilling across cracked stone planters inside the domed glass conservatory.

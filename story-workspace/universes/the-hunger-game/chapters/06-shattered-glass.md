@@ -3,7 +3,7 @@
 ### Day 1, 09:40, Sunmall Arcade Ground Floor
 
 ```fablefold-scene
-{"mood": "interior", "label": "Reunion in the Dark Arcade", "effect": "none"}
+{"mood":"cozy","atmosphere":"vignette","tension":1,"label":"Reunion in the Dark Arcade","effect":"none","locationId":"sunmall-arcade","activeCharacters":["yuura","yuume"]}
 ```
 
 Minase Yuume poked the tip of her salvaged steel combat knife gently along a jammed storefront shutter beside Sunmall's south food court, listening for copper tripwires before stepping clear of the storm drain manhole.
@@ -43,7 +43,7 @@ They crept north toward the central escalators, unaware that two sets of eyes al
 ### Day 1, 10:35, Sunmall Central Atrium
 
 ```fablefold-scene
-{"mood": "tension", "label": "Crossfire Under the Skylights", "effect": "flash"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Crossfire Under the Skylights","effect":"flash","locationId":"sunmall-arcade","activeCharacters":["yuusha","yuumi","yuura","yuume","yuuri"]}
 ```
 
 Up on the second-floor mezzanine, Tachibana Yuumi adjusted her stance beside the shattered rail, checking her fifteen-round submachine gun while Fujimoto Yuuri knelt quietly behind a thick decorative planter three paces back.
@@ -101,7 +101,7 @@ She bolted silently down the west service steps as Yuumi covered her retreat fro
 ### Day 1, 10:42 to 10:52, The Ten-Minute Window
 
 ```fablefold-scene
-{"mood": "night", "label": "First Countdown in Sunmall", "effect": "rumble"}
+{"mood":"sad","atmosphere":"vignette","tension":3,"label":"First Countdown in Sunmall","effect":"rumble","locationId":"sunmall-arcade","activeCharacters":["yuume","yuura","yuusei","yuuka"]}
 ```
 
 Down behind the ground pillar, Yuume dropped her knife, tore open her jacket pockets, and pressed both shaking palms desperately over Yuura's torn ribs.

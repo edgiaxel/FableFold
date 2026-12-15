@@ -3,7 +3,7 @@
 ### Day 2, 07:45, Metro Plaza Bank Lobby
 
 ```fablefold-scene
-{"mood": "dawn", "label": "No Medkits Left Inside", "effect": "none"}
+{"mood":"dawn","atmosphere":"rain","tension":2,"label":"No Medkits Left Inside","effect":"none","locationId":"bank-lobby","activeCharacters":["yuuna","yuuka","yuumi"]}
 ```
 
 Gray morning rain misted steadily over the empty granite tiles of Metro Spire Plaza as Kanzaki Yuuka barred the side bank lobby shutter behind her bleeding sisters.
@@ -45,7 +45,7 @@ Yuuna pulled her sleeve gently free before Yuuka could argue again, racked one s
 ### Day 2, 08:15 to 08:41, Plaza East Rim
 
 ```fablefold-scene
-{"mood": "storm", "label": "The Third Supply Drop", "effect": "rumble"}
+{"mood":"storm","atmosphere":"rain","tension":3,"label":"The Third Supply Drop","effect":"rumble","locationId":"metro-spire-plaza","activeCharacters":["yuuna"]}
 ```
 
 At `08:00`, the Stage 4 crimson barrier slammed inward with a heavy buzz of displaced air, sealing the outer hospital wings and crushing the far north rail platforms behind walls of glowing static. Fifteen minutes later, a heavy olive parachute dropped swiftly out of low gray clouds, smashing squarely against the cracked stone rim twenty yards east of the Sunken Fountain.
@@ -91,7 +91,7 @@ Across her left wrist, the bright amber-red `10:00` countdown began ticking rele
 ### Day 2, 08:44 to 08:51, Open Bait
 
 ```fablefold-scene
-{"mood": "tension", "label": "The Second Bronze Chime", "effect": "flash"}
+{"mood":"sad","atmosphere":"rain","tension":3,"label":"The Second Bronze Chime","effect":"flash","locationId":"metro-spire-plaza","activeCharacters":["yuusha","yuuka","yuumi","yuuna"]}
 ```
 
 From the shattered rubble ramps on Tower 9's west edge, Kurose Yuusha saw her cousin drop hard in the rain and tore down the concrete stairs without thinking twice (`87 HP`, `5.56 Rifle [30 rds]`, `2 Frags`).

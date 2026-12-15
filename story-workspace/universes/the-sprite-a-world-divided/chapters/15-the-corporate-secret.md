@@ -3,7 +3,7 @@
 ### Night, September 2, Central Spire Vault Level
 
 ```fablefold-scene
-{"mood": "interior", "label": "Central Spire Vault Level", "effect": "none"}
+{"mood":"interior","atmosphere":"vignette","tension":2,"label":"Central Spire Vault Level","effect":"none","locationId":"central-spire","activeCharacters":["ben","yuuko"]}
 ```
 
 Twelve floors beneath Halcyon Heights, the Central Spire Vault Level stayed chilled to fifty-eight degrees year-round. Thick white cooling manifolds hummed behind glass doors while amber floor strips lit narrow paths between mirrored server racks.
@@ -43,7 +43,7 @@ Beneath that clean mask, she entered her Principal Systems Architect master toke
 Then the core partition opened without tripping an upper bell, dropping her straight past Project Quiet Tide's public routing graphs into `Aegis-Core // Seed-01` deep tables.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Aegis-Core Deep Tables", "effect": "none"}
+{"mood":"dread","atmosphere":"flicker","tension":3,"label":"Aegis-Core Deep Tables","effect":"shiver","locationId":"central-spire","activeCharacters":["ben","yuuko"]}
 ```
 
 Cool blue screen glow washed over Yuuko's pale cheeks. She expected weapons tables for heavy combat walkers or acoustic shutoffs aimed at Lower Layer pump stations.
@@ -101,7 +101,7 @@ Working fast with stiff fingers, Yuuko piped a compressed copy of the Phase-2 Ro
 ### Afternoon, September 6, Northern Foothills Above New Meridian
 
 ```fablefold-scene
-{"mood": "day", "label": "Northern Foothills Above New Meridian", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":1,"label":"Northern Foothills Above New Meridian","effect":"none","locationId":"new-meridian","activeCharacters":["axel","yuura","yuuri","okafor"]}
 ```
 
 Four days later, crisp mountain wind rattled dry pine needles along granite ridges sixty miles north of the smog belt, carrying cold creek spray and the faint hum of distant hydro-turbines.
@@ -239,7 +239,7 @@ Martin eased both swollen feet onto the cedar log block just as Yuuri instructed
 ### Morning, September 9, Martin Okafor's Springhouse
 
 ```fablefold-scene
-{"mood": "interior", "label": "Martin Okafor's Springhouse", "effect": "none"}
+{"mood":"mystery","atmosphere":"overcast","tension":2,"label":"Martin Okafor's Springhouse","effect":"none","locationId":"new-meridian","activeCharacters":["yuura","axel","okafor","yuuri"]}
 ```
 
 Steady morning rain pattered over slate eaves at eight-fifteen on September ninth, filling Martin Okafor's stone springhouse with warm stove smell and bitter nettle tea.

@@ -3,7 +3,7 @@
 ### Day 1, 19:45, Storm Conduit North Junction
 
 ```fablefold-scene
-{"mood": "night", "label": "Darkness Under the Plaza", "effect": "none"}
+{"mood":"night","atmosphere":"waterline","tension":2,"label":"Darkness Under the Plaza","effect":"none","locationId":"storm-conduit","activeCharacters":["yuume"]}
 ```
 
 Water dripped slowly from rusted overhead pipe joints into ankle-deep silt, each splash carrying twenty yards down the curved concrete tunnel like a dull metronome.
@@ -29,7 +29,7 @@ Twenty yards farther down the tunnel, a heavy galvanized ladder climbed straight
 ### Day 1, 20:25, Underground Parking B2 Link
 
 ```fablefold-scene
-{"mood": "interior", "label": "Meeting in the Dark Conduit", "effect": "none"}
+{"mood":"mystery","atmosphere":"vignette","tension":2,"label":"Meeting in the Dark Conduit","effect":"none","locationId":"parking-b2","activeCharacters":["yuunagi","yuume","yuuko"]}
 ```
 
 *Clink-clatter!*
@@ -87,7 +87,7 @@ They climbed into the vast dark cavern of Parking Level B2 one after another, pu
 ### Day 1, 21:40, Underground Parking Level B3
 
 ```fablefold-scene
-{"mood": "tension", "label": "Hangar B Containment Doors", "effect": "rumble"}
+{"mood":"dread","atmosphere":"flicker","tension":3,"label":"Hangar B Containment Doors","effect":"rumble","locationId":"parking-b2","activeCharacters":["yuume","yuuko","yuunagi"]}
 ```
 
 Underground Parking Level B2 smelled of dead oil, dry brake dust, and stale concrete air trapped beneath thirty thousand tons of plaza stone. Rows of rusted support columns stretched into pitch blackness toward abandoned concrete ramps spiraling downward, lined with dusty sedans stripped down to empty steel frames.

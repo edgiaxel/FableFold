@@ -3,7 +3,7 @@
 ### Day 1, 01:35, Southwest Storm Conduit Steps
 
 ```fablefold-scene
-{"mood": "night", "label": "Storm Conduit Drainage Passage", "effect": "none"}
+{"mood":"night","atmosphere":"waterline","tension":2,"label":"Storm Conduit Drainage Passage","effect":"none","locationId":"storm-conduit","activeCharacters":["yuume"]}
 ```
 
 Wet concrete stank of mossy silt and cold rust three meters beneath street level.
@@ -45,7 +45,7 @@ She tested the blade edge carefully with her thumb, buckled the sheath tight ins
 ### Day 1, 02:10, Southeast Power and Foundry Complex
 
 ```fablefold-scene
-{"mood": "tension", "label": "Kuroshima Turbine Catwalk", "effect": "flash"}
+{"mood":"tension","atmosphere":"flicker","tension":3,"label":"Kuroshima Turbine Catwalk","effect":"flash","locationId":"power-foundry","activeCharacters":["yuusha"]}
 ```
 
 Kurose Yuusha gripped an iron railing with white knuckles while every muscle in her arms trembled from cold shock and sudden alcohol withdrawal.
@@ -95,7 +95,7 @@ She racked the pump halfway back just far enough to verify the brass rim seated 
 ### Day 1, 02:55, Mercy General Hospital Radiology Wing
 
 ```fablefold-scene
-{"mood": "interior", "label": "Mercy General Radiology Corridor", "effect": "none"}
+{"mood":"eerie","atmosphere":"vignette","tension":2,"label":"Mercy General Radiology Corridor","effect":"none","locationId":"mercy-hospital","activeCharacters":["yuuko"]}
 ```
 
 Tachibana Yuuko pushed her imaginary glasses up the bridge of her nose for the fourth time in ten minutes while squinting at the laminated floor map mounted inside the hospital reception glass.

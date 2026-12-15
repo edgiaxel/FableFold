@@ -3,7 +3,7 @@
 ### Day 1, 22:05, North Metro Elevated Viaduct
 
 ```fablefold-scene
-{"mood": "night", "label": "Stage 3 Seals the Northern Fringe", "effect": "flash"}
+{"mood":"night","atmosphere":"rain","tension":3,"label":"Stage 3 Seals the Northern Fringe","effect":"flash","locationId":"north-metro","activeCharacters":["yuuki"]}
 ```
 
 A shimmering red static wall rolled swiftly southward across Midorigaoka's brick apartment blocks at ten o'clock, filling the night wind with the sharp smell of burnt dust.
@@ -37,7 +37,7 @@ She unscrewed the bottle, drank two quick swallows without spilling a drop, tuck
 ### Day 1, 23:15, Metro Spire Plaza Bank Lobby
 
 ```fablefold-scene
-{"mood": "interior", "label": "Shelter Behind Marble Counters", "effect": "none"}
+{"mood":"interior","atmosphere":"rain","tension":1,"label":"Shelter Behind Marble Counters","effect":"none","locationId":"bank-lobby","activeCharacters":["yuusei","yuumi","yuuka"]}
 ```
 
 Two hundred yards south across the dark stone plaza, inside the cavernous marble lobby of Metro Commercial Bank, Kanzaki Yuuka checked the heavy steel drop-gates sealing the street windows for the second time in an hour.
@@ -89,7 +89,7 @@ Four heavy tripod laser turrets stood deployed cleanly on the four plaza corners
 ### Day 2, 00:25, Botanical North Maintenance Shed
 
 ```fablefold-scene
-{"mood": "night", "label": "Watching the Turret Gaps", "effect": "none"}
+{"mood":"night","atmosphere":"rain","tension":2,"label":"Watching the Turret Gaps","effect":"none","locationId":"botanical-green","activeCharacters":["yuuri"]}
 ```
 
 Three blocks south of the illuminated Plaza rim, inside a quiet wooden tool shed bordering the northern hedge of Botanical Green, Fujimoto Yuuri sat neatly cross-legged on an upside-down plastic bucket beside stacked fertilizer bags.

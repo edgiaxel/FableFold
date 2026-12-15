@@ -3,7 +3,7 @@
 ### Sunset, August 4, Bombed East Rail Freight Depot
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Bombed East Rail Freight Depot", "effect": "none"}
+{"mood":"sunset","atmosphere":"overcast","tension":2,"label":"Bombed East Rail Freight Depot","effect":"none","locationId":"rustwell","activeCharacters":["yuume","axel","yuurei","yuuka","yuuna"]}
 ```
 
 For two weeks after the July nineteenth culvert crawl, Rustwell welded boiler plate across every outer drain grate. Mayor Takahashi cut night water heaters so overhead blimps saw only cold brick, while Axel wired dry six-volt button cells onto Mei Haddad's freed cuff before returning to sump watches.
@@ -73,7 +73,7 @@ Yuuna glanced toward the doorway as sunset faded gray across dead gantry tracks.
 ### Night, East Rail Depot
 
 ```fablefold-scene
-{"mood": "tension", "label": "Night, East Rail Depot", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Night, East Rail Depot","effect":"none","locationId":"rustwell","activeCharacters":["axel","yuuna","yuume","yuuka","yuurei"]}
 ```
 
 Full dark closed over the yard, leaving only Yuuna's hooded bench lamp casting yellow light onto the tracked crane's lower tread.
@@ -187,7 +187,7 @@ Yuuna lifted her tin mug, looked briefly across Axel's carbine sling, and shook 
 ### Midnight, Depot Overpass
 
 ```fablefold-scene
-{"mood": "tension", "label": "Midnight, Depot Overpass", "effect": "flash"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Midnight, Depot Overpass","effect":"flash","locationId":"rustwell","activeCharacters":["yuura","yuusha","yuuna","axel","yuuka"]}
 ```
 
 Before Axel answered, gravel scattered sharply down the concrete ramp running beside the Depot Overpass.
@@ -257,7 +257,7 @@ Yuuna snatched her tin mug and `GL-DMP-04` case, dropping last behind Axel into 
 ### Dawn, August 6, East Rail Drainage Arch
 
 ```fablefold-scene
-{"mood": "dawn", "label": "East Rail Drainage Arch", "effect": "none"}
+{"mood":"dawn","atmosphere":"fog","tension":2,"label":"East Rail Drainage Arch","effect":"none","locationId":"rustwell","activeCharacters":["yuura","yuurei","yuuka","yuusha","dante","axel","yuuna","yuume"]}
 ```
 
 Daytime skimmers pinned all nine beneath wet tarps through August fifth. At pale gray dawn on August sixth, they crawled out beneath a cracked East Rail Drainage Arch smelling of sump silt and cold zinc smoke.

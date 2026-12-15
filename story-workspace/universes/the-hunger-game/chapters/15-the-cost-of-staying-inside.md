@@ -3,7 +3,7 @@
 ### Day 2, 09:20, Metro Plaza Bank Lobby
 
 ```fablefold-scene
-{"mood": "interior", "label": "Cold Rules Behind Marble Pillars", "effect": "none"}
+{"mood":"interior","atmosphere":"rain","tension":2,"label":"Cold Rules Behind Marble Pillars","effect":"none","locationId":"bank-lobby","activeCharacters":["yuusei","yuuka","yuumi"]}
 ```
 
 Gray rain tapped steadily against the locked steel shutters of Metro Commercial Bank, sealing the lobby in chilly half-darkness while the second bronze chime faded slowly into street static.
@@ -43,7 +43,7 @@ Before Yuuka could grab her sleeve, Yuumi slipped silently through the narrow st
 ### Day 2, 10:30, South Service Alley and Bank Loading Ramp
 
 ```fablefold-scene
-{"mood": "day", "label": "Coalition at the Service Gate", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":2,"label":"Coalition at the Service Gate","effect":"none","locationId":"bank-lobby","activeCharacters":["yuumi","yuunagi","yuuko","yuusei","yuuka","yuume"]}
 ```
 
 Light morning drizzle hissed over slick concrete outside the rear bank delivery dock as Yuumi crouched behind a rusted steel dumpster, keeping both eyes fixed on the heavy iron access door connecting Underground Parking B2's south maintenance tunnel. Rain soaked slowly through the worn shoulder of her beige trench coat, yet she held her posture straight without shivering.
@@ -97,7 +97,7 @@ She slipped cleanly out into the rainy alley before Yuuka could cross the marble
 ### Day 2, 12:15, East Plaza Rubble Shelter
 
 ```fablefold-scene
-{"mood": "day", "label": "Final Repairs Before Afternoon", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":1,"label":"Final Repairs Before Afternoon","effect":"none","locationId":"metro-spire-plaza","activeCharacters":["yuusha"]}
 ```
 
 Three blocks east beneath the collapsed concrete overhang of Tower 9's ground annex, Kurose Yuusha sat leaning against dry brick with a newly strapped dark Ballistic Helmet resting beside her knee (`30` durability).

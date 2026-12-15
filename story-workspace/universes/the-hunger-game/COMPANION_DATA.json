@@ -1,19 +1,23 @@
 {
   "map": {
     "title": "Kuroshima Urban Sector",
-    "subtitle": "Districts, tunnels, supply drops, and defensive hazards across the 48-hour competition.",
+    "subtitle": "Kuroshima Urban Sector zones, transit conduits, and contestant positions across the 48-hour clock.",
     "terrainPaths": [
       {
-        "d": "M 8 8 L 92 8 L 92 92 L 8 92 Z",
+        "d": "M 8 5 L 92 5 L 92 63 L 8 63 Z",
         "kind": "border"
       },
       {
-        "d": "M 10 10 L 90 10 L 90 90 L 10 90 Z",
+        "d": "M 10 7 L 90 7 L 90 61 L 10 61 Z",
         "kind": "land"
       },
       {
-        "d": "M 14 58 C 24 68 32 76 46 80",
+        "d": "M 14 40 C 24 46 32 52 46 54",
         "kind": "water"
+      },
+      {
+        "d": "M 36 27 L 64 27 L 64 43 L 36 43 Z",
+        "kind": "current"
       }
     ],
     "locations": [
@@ -373,7 +377,8 @@
         "dashed": false,
         "unlockChapter": 18
       }
-    ]
+    ],
+    "mode": "location"
   },
   "characters": [
     {
@@ -392,20 +397,38 @@
           "summary": "Partnered with Yuusei at North Metro Concourse to watch the dawn routes together."
         },
         {
+          "chapter": 5,
+          "locationId": "north-rail-yard"
+        },
+        {
           "chapter": 9,
           "role": "Coalition Leader",
           "faction": "Bank Coalition",
-          "summary": "Claimed heavy plate armor and a carbine at Drop #2, then spent Revival Kit #1 to save Yuumi."
+          "summary": "Claimed heavy plate armor and a carbine at Drop #2, then spent Revival Kit #1 to save Yuumi.",
+          "locationId": "metro-spire-plaza"
+        },
+        {
+          "chapter": 11,
+          "locationId": "bank-lobby"
         },
         {
           "chapter": 15,
           "summary": "Enforced strict survival rationing inside Metro Commercial Bank while guarding fading Yuusei."
         },
         {
+          "chapter": 18,
+          "locationId": "west-atrium"
+        },
+        {
+          "chapter": 20,
+          "locationId": "metro-spire-plaza"
+        },
+        {
           "chapter": 21,
           "summary": "Fell beside the Sunken Fountain marble lion at 23:16 after emptying her carbine in the final standoff."
         }
-      ]
+      ],
+      "locationId": "north-metro"
     },
     {
       "id": "yuuna",
@@ -420,21 +443,26 @@
       "updates": [
         {
           "chapter": 5,
-          "summary": "Escaped Pier 4 with a pistol, suffered a shoulder graze over Drop #1, and split furiously from Yuuka."
+          "summary": "Escaped Pier 4 with a pistol, suffered a shoulder graze over Drop #1, and split furiously from Yuuka.",
+          "locationId": "north-rail-yard"
         },
         {
           "chapter": 8,
-          "summary": "Salvaged a compact shotgun and teamed briefly with Yuusha to survive Foundry turrets."
+          "summary": "Salvaged a compact shotgun and teamed briefly with Yuusha to survive Foundry turrets.",
+          "locationId": "power-foundry"
         },
         {
           "chapter": 13,
-          "summary": "Survived heavy Tower 9 crossfire with a shattered vest and hauled wounded Yuusei back down to the Bank."
+          "summary": "Survived heavy Tower 9 crossfire with a shattered vest and hauled wounded Yuusei back down to the Bank.",
+          "locationId": "tower-9"
         },
         {
           "chapter": 14,
-          "summary": "Reached Supply Drop #3 for Yuusei before being shot into turret fire; permanently eliminated at 08:51."
+          "summary": "Reached Supply Drop #3 for Yuusei before being shot into turret fire; permanently eliminated at 08:51.",
+          "locationId": "metro-spire-plaza"
         }
-      ]
+      ],
+      "locationId": "pier-4"
     },
     {
       "id": "yuuri",
@@ -454,19 +482,31 @@
         },
         {
           "chapter": 9,
-          "summary": "Quietly scavenged Mercy General's East Wing for a suppressed pistol, Medkit, and bandages."
+          "summary": "Quietly scavenged Mercy General's East Wing for a suppressed pistol, Medkit, and bandages.",
+          "locationId": "mercy-hospital"
+        },
+        {
+          "chapter": 11,
+          "locationId": "botanical-green"
         },
         {
           "chapter": 19,
-          "summary": "Joined the seven-sister assault to distract AEGIS-IX sensors from fountain pillar cover."
+          "summary": "Joined the seven-sister assault to distract AEGIS-IX sensors from fountain pillar cover.",
+          "locationId": "west-atrium"
+        },
+        {
+          "chapter": 20,
+          "locationId": "metro-spire-plaza"
         },
         {
           "chapter": 22,
           "role": "Lone Survivor",
           "faction": "Survivor",
-          "summary": "Stood last beside Sunken Fountain at 23:58, gathered family keepsakes, and boarded the Pier 1 ferry at dawn."
+          "summary": "Stood last beside Sunken Fountain at 23:58, gathered family keepsakes, and boarded the Pier 1 ferry at dawn.",
+          "locationId": "pier-1"
         }
-      ]
+      ],
+      "locationId": "sunmall-arcade"
     },
     {
       "id": "yuumi",
@@ -480,21 +520,33 @@
       "summary": "Crossed from West Office Annex carrying a ceramic knife and a fifteen-round submachine gun; confronted Yuuri in Sunmall.",
       "updates": [
         {
+          "chapter": 4,
+          "locationId": "sunmall-arcade"
+        },
+        {
           "chapter": 8,
           "faction": "Elegance Accord",
-          "summary": "Partnered with Yuurei in West Office Annex, equipping a light ballistic vest and spare SMG magazine."
+          "summary": "Partnered with Yuurei in West Office Annex, equipping a light ballistic vest and spare SMG magazine.",
+          "locationId": "west-office"
         },
         {
           "chapter": 9,
           "faction": "Bank Coalition",
-          "summary": "Abandoned by Yuurei at Drop #2 and downed by Yuusei before being revived by Yuuka's Revival Kit #1."
+          "summary": "Abandoned by Yuurei at Drop #2 and downed by Yuusei before being revived by Yuuka's Revival Kit #1.",
+          "locationId": "metro-spire-plaza"
+        },
+        {
+          "chapter": 11,
+          "locationId": "bank-lobby"
         },
         {
           "chapter": 16,
           "faction": "Solo",
-          "summary": "Guided the Parking B2 trio to save Yuusei, then fought Yuurei alone in West Office and fell at 14:28."
+          "summary": "Guided the Parking B2 trio to save Yuusei, then fought Yuurei alone in West Office and fell at 14:28.",
+          "locationId": "west-office"
         }
-      ]
+      ],
+      "locationId": "west-office"
     },
     {
       "id": "yuume",
@@ -509,19 +561,27 @@
       "updates": [
         {
           "chapter": 6,
-          "summary": "Reunited with Yuura in Sunmall before losing her to collapsing glass; kept Yuura's yellow ribbon and frag grenade."
+          "summary": "Reunited with Yuura in Sunmall before losing her to collapsing glass; kept Yuura's yellow ribbon and frag grenade.",
+          "locationId": "sunmall-arcade"
         },
         {
           "chapter": 10,
           "faction": "Parking Trio",
-          "summary": "Linked up with Yuuko and Yuunagi in the Storm Conduit and guarded Underground Parking B2."
+          "summary": "Linked up with Yuuko and Yuunagi in the Storm Conduit and guarded Underground Parking B2.",
+          "locationId": "parking-b2"
+        },
+        {
+          "chapter": 15,
+          "locationId": "bank-lobby"
         },
         {
           "chapter": 17,
           "faction": "Bank Coalition",
-          "summary": "Ambushed outside Plaza Arcade, revived briefly with Kit #2, and killed in grenade follow-up fire at 17:55."
+          "summary": "Ambushed outside Plaza Arcade, revived briefly with Kit #2, and killed in grenade follow-up fire at 17:55.",
+          "locationId": "metro-spire-plaza"
         }
-      ]
+      ],
+      "locationId": "storm-conduit"
     },
     {
       "id": "yuusha",
@@ -535,22 +595,35 @@
       "summary": "Fought withdrawal shakes to crush a foundry patrol droid and recovered a four-shell twelve-gauge shotgun.",
       "updates": [
         {
+          "chapter": 6,
+          "locationId": "sunmall-arcade"
+        },
+        {
           "chapter": 8,
-          "summary": "Broke clear of withdrawal shakes while fighting Foundry turrets alongside Yuuna."
+          "summary": "Broke clear of withdrawal shakes while fighting Foundry turrets alongside Yuuna.",
+          "locationId": "power-foundry"
         },
         {
           "chapter": 12,
-          "summary": "Cleared a Tower 9 drone with a thrown steel pipe and looted a thirty-round rifle and two frag grenades."
+          "summary": "Cleared a Tower 9 drone with a thrown steel pipe and looted a thirty-round rifle and two frag grenades.",
+          "locationId": "tower-9"
         },
         {
           "chapter": 14,
-          "summary": "Recovered Revival Kit #3 and a Medkit under sniper fire beside the Plaza Fountain."
+          "summary": "Recovered Revival Kit #3 and a Medkit under sniper fire beside the Plaza Fountain.",
+          "locationId": "metro-spire-plaza"
+        },
+        {
+          "chapter": 18,
+          "locationId": "west-atrium"
         },
         {
           "chapter": 20,
-          "summary": "Revived Yuusei under walker fire and sacrificed herself at 22:18 electrocuting AEGIS-IX's hydraulic core."
+          "summary": "Revived Yuusei under walker fire and sacrificed herself at 22:18 electrocuting AEGIS-IX's hydraulic core.",
+          "locationId": "metro-spire-plaza"
         }
-      ]
+      ],
+      "locationId": "power-foundry"
     },
     {
       "id": "yuuko",
@@ -570,14 +643,25 @@
         },
         {
           "chapter": 10,
-          "summary": "Discovered the Hangar B AEGIS-IX bulkhead beneath Underground Parking B2."
+          "summary": "Discovered the Hangar B AEGIS-IX bulkhead beneath Underground Parking B2.",
+          "locationId": "parking-b2"
+        },
+        {
+          "chapter": 15,
+          "locationId": "bank-lobby"
+        },
+        {
+          "chapter": 18,
+          "locationId": "west-atrium"
         },
         {
           "chapter": 19,
           "faction": "Bank Coalition",
-          "summary": "Shorted the Plaza power junction to blind AEGIS-IX's radar for twenty seconds before falling at 21:01."
+          "summary": "Shorted the Plaza power junction to blind AEGIS-IX's radar for twenty seconds before falling at 21:01.",
+          "locationId": "metro-spire-plaza"
         }
-      ]
+      ],
+      "locationId": "mercy-hospital"
     },
     {
       "id": "yuusei",
@@ -591,23 +675,47 @@
       "summary": "Recovered a twenty-round carbine and smoke grenade in the freight yard before joining Yuuka at North Metro.",
       "updates": [
         {
+          "chapter": 3,
+          "locationId": "north-metro"
+        },
+        {
           "chapter": 5,
-          "summary": "Claimed Revival Kit #1 and extra rifle ammunition during the Drop #1 clash on North Rail Overpass."
+          "summary": "Claimed Revival Kit #1 and extra rifle ammunition during the Drop #1 clash on North Rail Overpass.",
+          "locationId": "north-rail-yard"
+        },
+        {
+          "chapter": 9,
+          "locationId": "metro-spire-plaza"
+        },
+        {
+          "chapter": 11,
+          "locationId": "bank-lobby"
         },
         {
           "chapter": 13,
           "faction": "Bank Coalition",
-          "summary": "Gravely wounded pulling Yuuna clear of Tower 9 crossfire; stabilized inside the Bank Lobby by Yuuko."
+          "summary": "Gravely wounded pulling Yuuna clear of Tower 9 crossfire; stabilized inside the Bank Lobby by Yuuko.",
+          "locationId": "tower-9"
+        },
+        {
+          "chapter": 14,
+          "locationId": "bank-lobby"
+        },
+        {
+          "chapter": 18,
+          "locationId": "west-atrium"
         },
         {
           "chapter": 19,
-          "summary": "Planted shaped charges under AEGIS-IX, shielded Yuuki, and was revived with Kit #3 by Yuusha."
+          "summary": "Planted shaped charges under AEGIS-IX, shielded Yuuki, and was revived with Kit #3 by Yuusha.",
+          "locationId": "metro-spire-plaza"
         },
         {
           "chapter": 21,
           "summary": "Charged Yuuka with a knife to protect Yuuki and fell at 23:02; eighth permanent elimination."
         }
-      ]
+      ],
+      "locationId": "north-rail-yard"
     },
     {
       "id": "yuuki",
@@ -626,17 +734,32 @@
         },
         {
           "chapter": 11,
-          "summary": "Shot down a tracking rail drone on North Metro Viaduct and scavenged a six-round compact pistol."
+          "summary": "Shot down a tracking rail drone on North Metro Viaduct and scavenged a six-round compact pistol.",
+          "locationId": "north-metro"
+        },
+        {
+          "chapter": 13,
+          "locationId": "tower-9"
+        },
+        {
+          "chapter": 16,
+          "locationId": "west-office"
+        },
+        {
+          "chapter": 19,
+          "locationId": "west-atrium"
         },
         {
           "chapter": 20,
-          "summary": "Fired her final rifle round straight into AEGIS-IX's smoking dorsal cooling vent."
+          "summary": "Fired her final rifle round straight into AEGIS-IX's smoking dorsal cooling vent.",
+          "locationId": "metro-spire-plaza"
         },
         {
           "chapter": 21,
           "summary": "Spent her last two pistol rounds shielding Yuuri inside the 25-meter ring before falling at 23:49."
         }
-      ]
+      ],
+      "locationId": "midorigaoka-roof"
     },
     {
       "id": "yuura",
@@ -651,9 +774,11 @@
       "updates": [
         {
           "chapter": 6,
-          "summary": "Shielded Yuume from collapsing atrium glass and shotgun blasts in Sunmall; first permanent elimination at 10:52."
+          "summary": "Shielded Yuume from collapsing atrium glass and shotgun blasts in Sunmall; first permanent elimination at 10:52.",
+          "locationId": "sunmall-arcade"
         }
-      ]
+      ],
+      "locationId": "botanical-green"
     },
     {
       "id": "yuunagi",
@@ -669,22 +794,41 @@
         {
           "chapter": 7,
           "faction": "Parking Trio",
-          "summary": "Claimed Heavy Tactical Plate and a five-five-six carbine from Mercy General's Trauma Vault."
+          "summary": "Claimed Heavy Tactical Plate and a five-five-six carbine from Mercy General's Trauma Vault.",
+          "locationId": "mercy-hospital"
+        },
+        {
+          "chapter": 10,
+          "locationId": "parking-b2"
         },
         {
           "chapter": 12,
           "summary": "Drove Yuurei out of Parking B2 before a three-count without yielding to intimidation."
         },
         {
+          "chapter": 15,
+          "locationId": "bank-lobby"
+        },
+        {
           "chapter": 17,
           "faction": "Bank Coalition",
-          "summary": "Risked sniper fire to revive Yuume with Kit #2, taking severe grenade shrapnel when Yuurei ambushed the smoke."
+          "summary": "Risked sniper fire to revive Yuume with Kit #2, taking severe grenade shrapnel when Yuurei ambushed the smoke.",
+          "locationId": "metro-spire-plaza"
+        },
+        {
+          "chapter": 18,
+          "locationId": "west-atrium"
+        },
+        {
+          "chapter": 20,
+          "locationId": "metro-spire-plaza"
         },
         {
           "chapter": 21,
           "summary": "Fell to Yuuri's left-handed suppressed pistol two minutes before midnight after closing with a knife."
         }
-      ]
+      ],
+      "locationId": "botanical-green"
     },
     {
       "id": "yuurei",
@@ -698,9 +842,14 @@
       "summary": "Scouted northern lanes from Tower 9 scaffolding using heavy binoculars and a scoped nine-millimeter pistol.",
       "updates": [
         {
+          "chapter": 5,
+          "locationId": "north-rail-yard"
+        },
+        {
           "chapter": 8,
           "faction": "Elegance Accord",
-          "summary": "Equipped a scoped three-zero-eight carbine in West Office Annex alongside Yuumi."
+          "summary": "Equipped a scoped three-zero-eight carbine in West Office Annex alongside Yuumi.",
+          "locationId": "west-office"
         },
         {
           "chapter": 9,
@@ -708,14 +857,25 @@
           "summary": "Abandoned Yuumi under sniper fire at Supply Drop #2 and slipped back down the West Office stairs."
         },
         {
+          "chapter": 12,
+          "locationId": "parking-b2"
+        },
+        {
+          "chapter": 16,
+          "locationId": "west-office"
+        },
+        {
           "chapter": 17,
-          "summary": "Executed Yuumi in West Office and turned Yuume into open bait to burn Revival Kit #2."
+          "summary": "Executed Yuumi in West Office and turned Yuume into open bait to burn Revival Kit #2.",
+          "locationId": "metro-spire-plaza"
         },
         {
           "chapter": 18,
-          "summary": "Trapped behind Atrium fire shutters by Yuuko and gunned down by Yuusha at 19:22."
+          "summary": "Trapped behind Atrium fire shutters by Yuuko and gunned down by Yuusha at 19:22.",
+          "locationId": "west-atrium"
         }
-      ]
+      ],
+      "locationId": "tower-9"
     }
   ],
   "relationships": [
@@ -891,6 +1051,239 @@
           "summary": "Destroyed inside Sunken Fountain at 22:18 via optic breach, shaped charges, dorsal vent shot, and live high-voltage core short."
         }
       ]
+    }
+  ],
+  "guideConfig": {
+    "tabs": {
+      "map": "Kuroshima Map",
+      "characters": "Contestants",
+      "codex": "Arena Intel",
+      "timeline": "48-Hour Clock"
+    },
+    "codexCategories": [
+      {
+        "id": "term",
+        "label": "Arena Rules & Gear"
+      },
+      {
+        "id": "clue",
+        "label": "Hazards & Intel"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "id": "hg-ch1",
+      "dateLabel": "Day 1, 00:00",
+      "title": "Twelve Contestants Awaken",
+      "summary": "All twelve sisters awaken across Kuroshima Island with biometric wrist bands and a forty-eight-hour single-survivor clock.",
+      "locationId": "north-metro",
+      "characterIds": [
+        "yuuka",
+        "yuuna",
+        "yuuri",
+        "yuumi"
+      ],
+      "unlockChapter": 1
+    },
+    {
+      "id": "hg-ch5",
+      "dateLabel": "Day 1, 06:00",
+      "title": "Stage 1 Contraction & Supply Drop #1",
+      "summary": "Outer seawalls close; Yuusei claims Revival Kit #1 under turret fire on North Rail Overpass while Yuuna splits furiously from Yuuka.",
+      "locationId": "north-rail-yard",
+      "characterIds": [
+        "yuusei",
+        "yuuka",
+        "yuuna",
+        "yuurei"
+      ],
+      "unlockChapter": 5
+    },
+    {
+      "id": "hg-ch6",
+      "dateLabel": "Day 1, 10:52",
+      "title": "First Bronze Bell at Sunmall",
+      "summary": "During crossfire beneath Sunmall's glass atrium, Minase Yuura shields Yuume from falling glass and becomes the first permanent elimination.",
+      "locationId": "sunmall-arcade",
+      "characterIds": [
+        "yuura",
+        "yuume",
+        "yuusha",
+        "yuumi",
+        "yuuri"
+      ],
+      "unlockChapter": 6
+    },
+    {
+      "id": "hg-ch7",
+      "dateLabel": "Day 1, 12:40",
+      "title": "Mercy General Trauma Vault Breached",
+      "summary": "Yuuko and Yuunagi lock the hospital patrol droid in the MRI bay, securing Revival Kit #2 and Hangar B routing sheets.",
+      "locationId": "mercy-hospital",
+      "characterIds": [
+        "yuuko",
+        "yuunagi"
+      ],
+      "unlockChapter": 7
+    },
+    {
+      "id": "hg-ch8",
+      "dateLabel": "Day 1, 14:00",
+      "title": "Stage 2 & Foundry Firefight",
+      "summary": "Yuurei and Yuumi seal an accord in West Office while Yuuna and Yuusha fight back-to-back through Kuroshima Power & Foundry.",
+      "locationId": "power-foundry",
+      "characterIds": [
+        "yuumi",
+        "yuurei",
+        "yuuna",
+        "yuusha"
+      ],
+      "unlockChapter": 8
+    },
+    {
+      "id": "hg-ch9",
+      "dateLabel": "Day 1, 18:19",
+      "title": "Drop #2 Betrayal & Revival Kit #1",
+      "summary": "Yuuki and Yuusei down Yuumi at Metro Spire Plaza; after Yuurei flees, Yuuka expends Revival Kit #1 to save Yuumi.",
+      "locationId": "metro-spire-plaza",
+      "characterIds": [
+        "yuumi",
+        "yuusei",
+        "yuuka",
+        "yuuki",
+        "yuurei"
+      ],
+      "unlockChapter": 9
+    },
+    {
+      "id": "hg-ch10",
+      "dateLabel": "Day 1, 21:40",
+      "title": "Hangar B Discovered Below Plaza",
+      "summary": "Yuume links with Yuuko and Yuunagi in the Storm Conduit and uncovers sealed Hangar B doors beneath Underground Parking B2.",
+      "locationId": "parking-b2",
+      "characterIds": [
+        "yuume",
+        "yuuko",
+        "yuunagi"
+      ],
+      "unlockChapter": 10
+    },
+    {
+      "id": "hg-ch14",
+      "dateLabel": "Day 2, 08:51",
+      "title": "Second Bronze Bell at Drop #3",
+      "summary": "Stage 4 rains sweep the square; Yuuna secures Revival Kit #3 for wounded Yuusei before Yuurei shoots her into turret fire.",
+      "locationId": "metro-spire-plaza",
+      "characterIds": [
+        "yuuna",
+        "yuusha",
+        "yuuka",
+        "yuumi",
+        "yuurei"
+      ],
+      "unlockChapter": 14
+    },
+    {
+      "id": "hg-ch16",
+      "dateLabel": "Day 2, 14:28",
+      "title": "Third Bronze Bell in West Office",
+      "summary": "Yuumi hunts Yuurei alone through fourth-floor cubicles and falls in a close-quarters flashbang duel before Yuuki reaches the stairs.",
+      "locationId": "west-office",
+      "characterIds": [
+        "yuumi",
+        "yuurei",
+        "yuuki"
+      ],
+      "unlockChapter": 16
+    },
+    {
+      "id": "hg-ch17",
+      "dateLabel": "Day 2, 17:55",
+      "title": "Fourth Bronze Bell & Wasted Kit #2",
+      "summary": "Yuurei uses downed Yuume as bait outside Plaza Arcade, forcing Yuunagi to burn Revival Kit #2 seconds before a fatal grenade strike.",
+      "locationId": "metro-spire-plaza",
+      "characterIds": [
+        "yuume",
+        "yuunagi",
+        "yuurei",
+        "yuuka",
+        "yuuko"
+      ],
+      "unlockChapter": 17
+    },
+    {
+      "id": "hg-ch18",
+      "dateLabel": "Day 2, 18:30 - 19:32",
+      "title": "Hangar B Opens & Fifth Bell",
+      "summary": "Stage 5 raises the seven-meter siege unit from Hangar B; Yuuko's shutter lockdown traps Yuurei for Yuusha inside West Atrium.",
+      "locationId": "west-atrium",
+      "characterIds": [
+        "yuuko",
+        "yuusha",
+        "yuunagi",
+        "yuurei"
+      ],
+      "unlockChapter": 18
+    },
+    {
+      "id": "hg-ch19",
+      "dateLabel": "Day 2, 20:38 - 21:01",
+      "title": "Seven Against Iron & Sixth Bell",
+      "summary": "The seven survivors coordinate against the siege machine; Yuusha revives Yuusei with Kit #3 before Yuuko falls shorting the north junction box.",
+      "locationId": "metro-spire-plaza",
+      "characterIds": [
+        "yuusha",
+        "yuusei",
+        "yuuko",
+        "yuuki",
+        "yuunagi",
+        "yuuri",
+        "yuuka"
+      ],
+      "unlockChapter": 19
+    },
+    {
+      "id": "hg-ch20",
+      "dateLabel": "Day 2, 22:18 - 22:28",
+      "title": "Siege Machine Destroyed & Seventh Bell",
+      "summary": "Under Stage 6's 120-meter basin ring, Yuuki pierces the dorsal vent and Yuusha shorts the hydraulic core, crushing herself in the blast.",
+      "locationId": "metro-spire-plaza",
+      "characterIds": [
+        "yuusha",
+        "yuuki",
+        "yuusei",
+        "yuuri",
+        "yuuka",
+        "yuunagi"
+      ],
+      "unlockChapter": 20
+    },
+    {
+      "id": "hg-ch21",
+      "dateLabel": "Day 2, 23:02 - 23:58",
+      "title": "Final Ring at Sunken Fountain",
+      "summary": "Inside the shrinking circle, Yuusei, Yuuka, Yuuki, and Yuunagi fall in rapid final clashes, leaving Fujimoto Yuuri standing alone.",
+      "locationId": "metro-spire-plaza",
+      "characterIds": [
+        "yuusei",
+        "yuuka",
+        "yuuki",
+        "yuunagi",
+        "yuuri"
+      ],
+      "unlockChapter": 21
+    },
+    {
+      "id": "hg-ch22",
+      "dateLabel": "Day 3, 00:00 - 06:15",
+      "title": "After Forty-Eight Hours",
+      "summary": "The perimeter drops at midnight; Yuuri gathers keepsakes across silent Kuroshima and boards the extraction ferry at Pier 1.",
+      "locationId": "pier-1",
+      "characterIds": [
+        "yuuri"
+      ],
+      "unlockChapter": 22
     }
   ]
 }

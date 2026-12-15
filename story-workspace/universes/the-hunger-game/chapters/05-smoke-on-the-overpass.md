@@ -3,7 +3,7 @@
 ### Day 1, 06:00, North Rail Viaduct Approach
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Stage 1 Contraction & Drop #1", "effect": "rumble"}
+{"mood":"dawn","atmosphere":"overcast","tension":2,"label":"Stage 1 Contraction & Drop #1","effect":"rumble","locationId":"north-rail-yard","activeCharacters":["yuusei","yuuka"]}
 ```
 
 At exactly six o'clock, a low humming vibration rolled through the concrete pillars of North Metro Station, followed by a shimmering red wall rising along the distant seawall edge like heat haze made solid.
@@ -33,7 +33,7 @@ Two blocks south of the rail viaduct, Shiraishi Yuurei stepped silently onto the
 ### Day 1, 06:18, North Rail Overpass
 
 ```fablefold-scene
-{"mood": "tension", "label": "Contest Over the First Crate", "effect": "flash"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Contest Over the First Crate","effect":"flash","locationId":"north-rail-yard","activeCharacters":["yuuna","yuusei","yuuka"]}
 ```
 
 Kanzaki Yuuna reached the south stairs of the overpass panting hard from a half-mile sprint out of the shrinking Pier 4 docks. Her boots thundered up rusted steel treads while ozone static from the creeping red wall still prickled sharp across the back of her neck. Her salvaged ballistic vest knocked solidly against her ribs with every step.
@@ -93,7 +93,7 @@ Thick sulfur-white smoke erupted instantly across the rails, swallowing the turr
 ### Day 1, 06:35, Print Shop Roof and South Overpass Stairs
 
 ```fablefold-scene
-{"mood": "day", "label": "After the Smoke Clears", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":2,"label":"After the Smoke Clears","effect":"none","locationId":"north-rail-yard","activeCharacters":["yuurei","yuuna","yuusei","yuuka"]}
 ```
 
 Three hundred yards south on the print shop roof, Yuurei lowered her binoculars smoothly as thick white smoke blended with dying green signal haze over the viaduct.

@@ -3,7 +3,7 @@
 ### Morning, March 14, Middle Sector 7 and Central Tribunal Hall
 
 ```fablefold-scene
-{"mood": "day", "label": "Middle Sector 7 and Central Tribunal Hall", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":1,"label":"Middle Sector 7 and Central Tribunal Hall","effect":"none","locationId":"central-spire","activeCharacters":["ben","takahashi","vance","tarek","sora","yuuka","axel","krell","legior","yuumi","yuuko"]}
 ```
 
 Pale March sunshine broke across half-dark Upper Layer glass towers six weeks after Seed-01 went silent, catching damp soot on dead sky-bridges where automated pods no longer ran.
@@ -93,7 +93,7 @@ Together, the four walked back out of Central Tribunal Hall into cold March sunl
 ### Afternoon, March 14, New Meridian Terrace and Machine Bay
 
 ```fablefold-scene
-{"mood": "day", "label": "New Meridian Terrace and Machine Bay", "effect": "none"}
+{"mood":"fun","atmosphere":"sunlight","tension":0,"label":"New Meridian Terrace and Machine Bay","effect":"none","locationId":"new-meridian","activeCharacters":["yuuri","yuunagi","yuusha","axel","yuuna","riko","kaelen","dante","yuuki","old-jin","sora","yuusei","yuuko","ben","yuumi"]}
 ```
 
 Warm afternoon sun dried frost off the granite rim of New Meridian Terrace, where spring runoff roared white down the dam spillway below.
@@ -185,7 +185,7 @@ Yuunagi watched her three former Spire sisters climb onto the slow wooden freigh
 ### Sunset, March 14, Rebuilt Cistern Garden House, Rustwell Edge
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Rebuilt Cistern Garden House", "effect": "glow"}
+{"mood":"joyful","atmosphere":"petals","tension":0,"label":"Rebuilt Cistern Garden House","effect":"bloom","locationId":"rustwell","activeCharacters":["yuume","yuuki","yuura","yuuri","yuurei","yuuka","yuuko","yuusei","yuusha","yuuna","yuumi","axel"]}
 ```
 
 Clear golden sunset spilled effortlessly across Rustwell Edge at six o'clock on March fourteenth, turning wet limestone warm amber now that thick Spire industrial haze no longer hung above the estuary.

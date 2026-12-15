@@ -3,7 +3,7 @@
 ### Day 2, 20:05, West Atrium Lower Colonnade
 
 ```fablefold-scene
-{"mood": "night", "label": "Seven Sisters Beneath the Arches", "effect": "none"}
+{"mood":"night","atmosphere":"rain","tension":2,"label":"Seven Sisters Beneath the Arches","effect":"none","locationId":"west-atrium","activeCharacters":["yuuri","yuusha","yuusei","yuuko","yuuki","yuunagi","yuuka"]}
 ```
 
 Gray concrete dust settled slowly over seven exhausted women crouched behind the collapsed marble colonnade arches along West Atrium's ground floor, twenty yards west of the shattered plaza tiles.
@@ -37,7 +37,7 @@ Kanzaki Yuuka leaned lightly against a fallen pillar (`100 HP`, `Heavy Plate [70
 ### Day 2, 20:30 to 20:43, Cracking the Armor
 
 ```fablefold-scene
-{"mood": "tension", "label": "Fire Under the Fountain Rim", "effect": "flash"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Fire Under the Fountain Rim","effect":"flash","locationId":"metro-spire-plaza","activeCharacters":["yuusei","yuuki","yuusha"]}
 ```
 
 Ten minutes later, Fujimoto Yuuki settled motionless behind a cracked concrete planter atop the Atrium's second-floor balcony, aligning her final two precious `.308` rounds (`2` -> `1 rd` left) dead center on the glowing amber lens beneath The Warden's left shoulder.
@@ -93,7 +93,7 @@ Yuusei jerked awake gasping violently for smoky air (`30 HP`), bruised head-to-t
 ### Day 2, 20:48 to 21:01, The Junction Box
 
 ```fablefold-scene
-{"mood": "night", "label": "Twenty Seconds of Blind Iron", "effect": "rumble"}
+{"mood":"sad","atmosphere":"rain","tension":3,"label":"Twenty Seconds of Blind Iron","effect":"rumble","locationId":"metro-spire-plaza","activeCharacters":["yuuko","yuunagi","yuuri"]}
 ```
 
 Forty yards north behind the damaged Walker's spinning radar tower, Tachibana Yuuko knew the dorsal cooling armor was cracked wide open, yet its thermal tracking dome was already locking cleanly back onto Yuusha and Yuusei pinned behind the fountain rim.

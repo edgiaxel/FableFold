@@ -3,7 +3,7 @@
 ### Morning, June 3, Verdant Terrace and Design Spire
 
 ```fablefold-scene
-{"mood": "day", "label": "Verdant Terrace and Design Spire", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Verdant Terrace and Design Spire","effect":"none","locationId":"central-spire","activeCharacters":["yuumi","claire"]}
 ```
 
 Morning sunlight slanted across the white marble walkway of Verdant Terrace, turning mist off the cedar planters into pale gold.
@@ -119,7 +119,7 @@ Yuumi stayed beside the yellow paint line until steel lift doors swallowed the g
 ### Afternoon, June 4, Central Spire Network Floor
 
 ```fablefold-scene
-{"mood": "interior", "label": "Central Spire Network Floor", "effect": "none"}
+{"mood":"interior","atmosphere":"sparkles","tension":1,"label":"Central Spire Network Floor","effect":"none","locationId":"central-spire","activeCharacters":["yuuko","ben"]}
 ```
 
 Three hundred meters below Design Spire's sunny terraces, the Central Spire Network Floor glowed cool blue and amber inside a windowless amphitheater of glass walls and quiet cooling racks.
@@ -221,7 +221,7 @@ Yuuko answered quickly, though her own voice sounded small inside the cold hum o
 ### 04:00 AM, June 5, Mid-Tier Operations Hub
 
 ```fablefold-scene
-{"mood": "night", "label": "Mid-Tier Operations Hub", "effect": "none"}
+{"mood":"night","atmosphere":"overcast","tension":2,"label":"Mid-Tier Operations Hub","effect":"none","locationId":"sector-seven","activeCharacters":["yuusei"]}
 ```
 
 Steel rafters groaned overhead whenever heavy freight trains crossed the viaduct above Mid-Tier Operations Hub, rattling empty mugs across Yuusei's dispatch desk at four in the morning.

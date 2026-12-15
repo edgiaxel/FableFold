@@ -3,7 +3,7 @@
 ### Evening, June 14, Outer Ring Rail Siding
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Outer Ring Rail Siding", "effect": "none"}
+{"mood":"sunset","atmosphere":"overcast","tension":1,"label":"Outer Ring Rail Siding","effect":"none","locationId":"outer-ring-rail","activeCharacters":["yuusha","riko","dante"]}
 ```
 
 Red sunset light slanted through high brick clerestory windows, turning coal dust orange inside the abandoned freight shed.
@@ -111,7 +111,7 @@ Yuusha slid her travel bass into its padded sleeve, checked the capacitor light 
 ### 01:30 AM, June 15, Viaduct Spur Four Freight Cut
 
 ```fablefold-scene
-{"mood": "night", "label": "Viaduct Spur Four Freight Cut", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":2,"label":"Viaduct Spur Four Freight Cut","effect":"none","locationId":"outer-ring-rail","activeCharacters":["yuusha","riko","dante"]}
 ```
 
 Cold wind cut down the concrete trench of Viaduct Spur Four, twenty feet below rusted road girders. Eighty yards west inside a collapsed grain chute, Soren idled Rig One behind wool sound baffles.
@@ -155,7 +155,7 @@ Bram lifted his rubber-tipped hook onto the sill to pull the front pallet.
 The instant weight eased off the latch, a relay clicked twice behind a heavy cargo baffle bolted inside the rear bulkhead of Car Two, right across the short gangway linking the cars.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Ambush at Spur Four", "effect": "flash"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Ambush at Spur Four","effect":"flash","locationId":"outer-ring-rail","activeCharacters":["yuusha","riko","dante"]}
 ```
 
 White sparks tore across the gangway arch as the cargo baffle crashed flat onto steel decking, opening a hidden escort bay.
@@ -235,7 +235,7 @@ Soren threw the electric drive silent beneath broken concrete pilings before the
 ### Afternoon, June 16, Brass Jacks Depot
 
 ```fablefold-scene
-{"mood": "interior", "label": "Brass Jacks Depot", "effect": "none"}
+{"mood":"cozy","atmosphere":"embers","tension":1,"label":"Brass Jacks Depot","effect":"none","locationId":"outer-ring-rail","activeCharacters":["yuusha","riko","dante"]}
 ```
 
 Water dripped from cracked arches inside The Brass Jacks Depot, an old sunken rail-repair tunnel buried beneath collapsed highway spans and draped in thermal camo mesh.

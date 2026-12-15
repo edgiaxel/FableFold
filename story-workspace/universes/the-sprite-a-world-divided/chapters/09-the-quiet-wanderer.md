@@ -3,7 +3,7 @@
 ### Late Morning, June 19, Hollow Shaft Level Three
 
 ```fablefold-scene
-{"mood": "interior", "label": "Hollow Shaft Level Three", "effect": "none"}
+{"mood":"cozy","atmosphere":"fog","tension":1,"label":"Hollow Shaft Level Three","effect":"none","locationId":"hollow-shaft","activeCharacters":["yuuki","old-jin"]}
 ```
 
 Warm steam hissed behind six inches of insulated iron, keeping the wall beside Yuuki's bunk at twenty-two degrees while Level Three smelled of damp slate.
@@ -139,7 +139,7 @@ She smiled faintly as Tomo reached shamelessly for the ladle while Jin leaned ba
 ### Night, June 20, North Vent Tunnel
 
 ```fablefold-scene
-{"mood": "night", "label": "North Vent Tunnel Seismic Watch", "effect": "rumble"}
+{"mood":"night","atmosphere":"flicker","tension":2,"label":"North Vent Tunnel Seismic Watch","effect":"rumble","locationId":"hollow-shaft","activeCharacters":["yuuki"]}
 ```
 
 Twenty-eight hours later, at eleven-forty Thursday night, the stone ceiling above the North Vent Tunnel shook hard enough to drop dry lime grit onto Yuuki's hood.
@@ -181,7 +181,7 @@ Yuuki spun the wheel lever, shoved the heavy steel door open, caught his wet col
 She kicked the steel gate shut, spun the brass locking wheel tight, and dropped the inner baffle latch across the frame. Down the dark pipe outside the slats, a high whine rose fast like hornets trapped in tin.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Pursuing Micro-Quads at the Vent", "effect": "none"}
+{"mood":"tension","atmosphere":"waterline","tension":3,"label":"Pursuing Micro-Quads at the Vent","effect":"none","locationId":"hollow-shaft","activeCharacters":["yuuki"]}
 ```
 
 Yuuki dragged him behind a concrete pillar, tore a wet thermal tarp off its wall peg, and shrouded both of them before warm skin could bleed heat toward the steel slats.
@@ -235,7 +235,7 @@ She hoisted Jiro half-upright under the dripping tarp and backed carefully down 
 ### Before Dawn, June 21, Hollow Shaft Valve Chamber
 
 ```fablefold-scene
-{"mood": "tension", "label": "Hollow Shaft Valve Chamber", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Hollow Shaft Valve Chamber","effect":"none","locationId":"hollow-shaft","activeCharacters":["yuuki","old-jin"]}
 ```
 
 By one-fifteen in the morning, the brass-lined Valve Chamber behind Level Two smelled sharply of hot pipe oil and sweat.

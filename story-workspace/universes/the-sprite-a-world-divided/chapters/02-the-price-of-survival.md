@@ -3,7 +3,7 @@
 ### Morning, West Viaduct and Wire Market
 
 ```fablefold-scene
-{"mood": "day", "label": "West Viaduct and Wire Market", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":1,"label":"West Viaduct and Wire Market","effect":"none","locationId":"wire-market","activeCharacters":["axel","yuume","kaelen","nadia"]}
 ```
 
 Gray morning drizzle slickened the broken concrete ramp leading toward the West Viaduct. Two days after the matte-black drone crashed outside Rustwell's south canal, Axel still caught the sharp smell of scorched resin whenever wind stirred his wet collar.
@@ -152,7 +152,7 @@ Kaelen nodded proudly and jogged swiftly east into gray mist along the broken cu
 ### Afternoon, The Sunken Yards Substation
 
 ```fablefold-scene
-{"mood": "interior", "label": "The Sunken Yards Substation", "effect": "none"}
+{"mood":"interior","atmosphere":"waterline","tension":1,"label":"The Sunken Yards Substation","effect":"none","locationId":"sunken-yards","activeCharacters":["yuunagi","yuume","axel","kaelen"]}
 ```
 
 Brackish estuary water lapped against rotting pier pilings beneath a leaning iron gantry crane. Three hundred yards of flat black reeds and sunken barges stretched straight out toward Marker Twelve.
@@ -254,7 +254,7 @@ Before those ripples brushed the outer pilings, a deep mechanical rumble vibrate
 ### Late Afternoon, Marker Twelve Containment Line
 
 ```fablefold-scene
-{"mood": "tension", "label": "Marker Twelve Containment Line", "effect": "rumble"}
+{"mood":"dread","atmosphere":"fog","tension":3,"label":"Marker Twelve Containment Line","effect":"rumble","locationId":"marker-twelve","activeCharacters":["kaelen","axel","yuume","yuunagi","krell","nadia"]}
 ```
 
 **Kaelen:** "Past Marker Twelve? Nobody patrols this far inside Zone Nine."

@@ -3,7 +3,7 @@
 ### Day 1, 14:05, West Office Annex Fifth Floor
 
 ```fablefold-scene
-{"mood": "day", "label": "Executive Suite Bargain", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":1,"label":"Executive Suite Bargain","effect":"none","locationId":"west-office","activeCharacters":["yuumi","yuurei"]}
 ```
 
 Afternoon sunlight slanted sharply through tall dusty blinds onto the mahogany conference table of West Office's fifth floor, turning floating dust motes gold above a spread of salvaged hardware.
@@ -37,7 +37,7 @@ Across the table, Shiraishi Yuurei calmly seated a ten-round box magazine into t
 ### Day 1, 14:50, Kuroshima Power and Foundry West Gate
 
 ```fablefold-scene
-{"mood": "tension", "label": "Stage 2 Seals the Industrial Edge", "effect": "rumble"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Stage 2 Seals the Industrial Edge","effect":"rumble","locationId":"power-foundry","activeCharacters":["yuuna","yuusha"]}
 ```
 
 Ten blocks southeast, the Stage 2 crimson boundary swept steadily across the outer dockyards and deep industrial scrap yards, filling the damp air with sharp ozone static that made hair stand straight off Kanzaki Yuuna's forearms.
@@ -71,7 +71,7 @@ Yuuna opened her mouth to yell back when a sudden loud click echoed across the v
 ### Day 1, 15:15, Turbine Hall Crossfire
 
 ```fablefold-scene
-{"mood": "tension", "label": "Back-to-Back Under Turret Fire", "effect": "flash"}
+{"mood":"tension","atmosphere":"flicker","tension":3,"label":"Back-to-Back Under Turret Fire","effect":"flash","locationId":"power-foundry","activeCharacters":["yuusha","yuuna"]}
 ```
 
 Before either sister could dive sideways, the eastern ceiling turret tracked Yuusha's sudden step and spat an ear-splitting five-round burst across the steel tool table.

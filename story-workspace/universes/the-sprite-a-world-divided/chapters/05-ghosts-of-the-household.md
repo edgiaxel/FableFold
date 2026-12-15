@@ -3,7 +3,7 @@
 ### Night, May 28, Middle Sector 7 Utility Culvert
 
 ```fablefold-scene
-{"mood": "night", "label": "Middle Sector 7 Utility Culvert", "effect": "none"}
+{"mood":"night","atmosphere":"waterline","tension":2,"label":"Middle Sector 7 Utility Culvert","effect":"none","locationId":"sector-seven","activeCharacters":["yuume","yuuri","axel"]}
 ```
 
 Black runoff pulled cold around Yuuri's shins inside the narrow drainage spillway.
@@ -111,7 +111,7 @@ She slid her pry bar beneath a rusted silt shield hiding the gap, lifted it asid
 ### Midnight, Junction Node Alpha-Seven
 
 ```fablefold-scene
-{"mood": "interior", "label": "Junction Node Alpha-Seven", "effect": "none"}
+{"mood":"mystery","atmosphere":"flicker","tension":2,"label":"Junction Node Alpha-Seven","effect":"none","locationId":"sector-seven","activeCharacters":["yuume","yuuri","axel"]}
 ```
 
 Past the iron grate, rusted rungs climbed twenty feet up a dry shaft toward an old steel hatch.
@@ -228,7 +228,7 @@ Yuume stepped over fast, catching her breath as all three bent over the sheet to
 **Axel:** "Drop your voices right now. Listen."
 
 ```fablefold-scene
-{"mood": "tension", "label": "Automated Patrol Sweep", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Automated Patrol Sweep","effect":"shiver","locationId":"sector-seven","activeCharacters":["yuume","yuuri","axel"]}
 ```
 
 Sharp mechanical whirs and track clicks echoed straight down the ladder shaft from the Sector 7 grate overhead.
@@ -266,7 +266,7 @@ He folded the side hatch shut until it clicked, pulled his brass shim clear with
 ### Morning, May 30, Rustwell Cisterns
 
 ```fablefold-scene
-{"mood": "interior", "label": "Rustwell Archive Alcove", "effect": "none"}
+{"mood":"melancholy","atmosphere":"overcast","tension":2,"label":"Rustwell Archive Alcove","effect":"none","locationId":"rustwell","activeCharacters":["yuunagi","yuuri","yuurei","yuuka","yuume","axel"]}
 ```
 
 Daytime rail sweeps held Middle Sector 7's grates locked through May 29, pinning Axel, Yuume, and Yuuri under thermal tarps inside a blind storm pipe until dark.

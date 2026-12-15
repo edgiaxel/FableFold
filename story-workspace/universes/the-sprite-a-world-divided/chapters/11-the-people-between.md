@@ -3,7 +3,7 @@
 ### Morning, July 3, Middle Layer Sector 7, Tier 4
 
 ```fablefold-scene
-{"mood": "interior", "label": "Haddad Apartment, Sector 7 Tier 4", "effect": "none"}
+{"mood":"sad","atmosphere":"overcast","tension":2,"label":"Haddad Apartment, Sector 7 Tier 4","effect":"none","locationId":"sector-seven","activeCharacters":["mei","tarek","sora"]}
 ```
 
 Warm water hissed through the brass radiator beneath Apartment 412's kitchen window, keeping early July dampness out while commuter sky-trains rolled past Sector Seven arches.
@@ -136,7 +136,7 @@ Mei smiled brightly, hooked her satchel onto her right shoulder, and hurried out
 ### Night, July 5, Sector 7 Drainage Rim
 
 ```fablefold-scene
-{"mood": "tension", "label": "Sector 7 Drainage Rim", "effect": "none"}
+{"mood":"tension","atmosphere":"rain","tension":3,"label":"Sector 7 Drainage Rim","effect":"none","locationId":"sector-seven","activeCharacters":["mei","tarek","sora"]}
 ```
 
 Cold wind rattled loose tin along the concrete Drainage Rim behind Sector Seven Annex Four, turning wet soot dark beneath dead service lamps.
@@ -244,7 +244,7 @@ They dropped into the dark stone culvert beneath the city, trading warm badges a
 ### Morning, July 8, Rustwell Clinic Shed
 
 ```fablefold-scene
-{"mood": "interior", "label": "Rustwell Clinic Shed", "effect": "none"}
+{"mood":"cozy","atmosphere":"embers","tension":1,"label":"Rustwell Clinic Shed","effect":"none","locationId":"rustwell","activeCharacters":["yuuri","mei","tarek","axel","sora","yuuka","takahashi"]}
 ```
 
 Two nights and two gray days later, gate sentries spotted three mud-caked strangers stumbling up to Rustwell's side blast-gate and hurried them inside before patrol blimps scanned the canal.

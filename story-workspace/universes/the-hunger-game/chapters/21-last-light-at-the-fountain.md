@@ -3,7 +3,7 @@
 ### Day 2, 22:50, Sunken Fountain Basin
 
 ```fablefold-scene
-{"mood": "night", "label": "Five Left Inside the Crimson Wall", "effect": "none"}
+{"mood":"night","atmosphere":"rain","tension":3,"label":"Five Left Inside the Crimson Wall","effect":"none","locationId":"metro-spire-plaza","activeCharacters":["yuuri","yuunagi","yuuka","yuusei","yuuki"]}
 ```
 
 Rain drummed steadily against the scorched steel ribs of the dead Warden, sending warm greasy steam curling through the cold air inside the final sixty-meter ring.
@@ -29,7 +29,7 @@ Yuuka's voice sounded hollow, worn raw from forty-seven hours of holding fractur
 ### Day 2, 23:00 to 23:26, Breaking the Circle
 
 ```fablefold-scene
-{"mood": "tension", "label": "Four Shots in the Rain", "effect": "flash"}
+{"mood":"tension","atmosphere":"rain","tension":3,"label":"Four Shots in the Rain","effect":"flash","locationId":"metro-spire-plaza","activeCharacters":["yuusei","yuuki","yuunagi","yuuka"]}
 ```
 
 **Yuusei:** "Kii-chan, drop!"
@@ -65,7 +65,7 @@ Sixteen minutes earlier at **`23:12`**, the **eighth bronze bell** tolled for Ku
 ### Day 2, 23:30 to 23:49, Protecting the Quiet Sister
 
 ```fablefold-scene
-{"mood": "tension", "label": "Final Twenty-Five Meters", "effect": "flash"}
+{"mood":"sad","atmosphere":"rain","tension":3,"label":"Final Twenty-Five Meters","effect":"flash","locationId":"metro-spire-plaza","activeCharacters":["yuuri","yuuki","yuunagi"]}
 ```
 
 Only three remained inside the buzzing red cage around Sunken Fountain: Fujimoto Yuuki (`64 HP`, `2 rds` left in pistol), Fujimoto Yuuri (`100 HP`, `Suppressed 9mm [11 rds]`, `6-rd Pistol`), and Shiraishi Yuunagi (`70 HP`, `Heavy Plate [30]`, `Carbine [3 rds]`, `Knife`).
@@ -97,7 +97,7 @@ Ten minutes later at **`23:49`**, while rain fell cold across stone, **the tenth
 ### Day 2, 23:42 to 23:58, Ten Meters Left
 
 ```fablefold-scene
-{"mood": "tension", "label": "Duel Against the Red Wall", "effect": "rumble"}
+{"mood":"melancholy","atmosphere":"rain","tension":3,"label":"Duel Against the Red Wall","effect":"rumble","locationId":"metro-spire-plaza","activeCharacters":["yuunagi","yuuri"]}
 ```
 
 There was no ten-minute pause left at the fountain rim. The red perimeter wall squeezed violently inward down to ten meters across, static humming loud as angry hornets barely five feet behind Yuuri's sneakers!

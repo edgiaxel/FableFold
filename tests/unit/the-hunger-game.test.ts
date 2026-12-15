@@ -129,5 +129,33 @@ describe("The Hunger Game: Twelve Women, One Survivor (Chapters 1 to 22)", () =>
     expect(ch22?.stats.unlockedLocations).toBe(companionData.map?.locations.length);
     expect(ch22?.stats.unlockedCharacters).toBe(companionData.characters?.length);
     expect(ch22?.stats.unlockedCodex).toBe(companionData.codex?.length);
+    expect(ch22?.stats.unlockedTimeline).toBe(companionData.timeline?.length);
+    expect(ch22?.guideConfig.tabs.map).toBe("Kuroshima Map");
+    expect(ch22?.map?.mode).toBe("location");
+
+    const chaptersDir = path.join(STORY_DIR, "chapters");
+    const mdFiles = fs.readdirSync(chaptersDir).filter((f) => f.endsWith(".md")).sort();
+    mdFiles.forEach((file, idx) => {
+      const chNum = idx + 1;
+      const filtered = filterCompanionForChapter(companionData, chNum)!;
+      const unlockedLocIds = new Set(
+        (filtered.map?.locations ?? []).filter((l) => !l.locked).map((l) => l.id),
+      );
+      const unlockedCharIds = new Set(filtered.characters.map((c) => c.id));
+      const body = fs
+        .readFileSync(path.join(chaptersDir, file), "utf8")
+        .replace(/^# .*\n+/, "");
+      const blocks = parseChapterMarkdown(body);
+      const scenes = blocks.filter((b) => b.type === "scene");
+      expect(scenes.length).toBeGreaterThanOrEqual(3);
+      for (const scene of scenes) {
+        if (scene.type !== "scene") continue;
+        expect(scene.locationId).toBeTruthy();
+        expect(unlockedLocIds.has(scene.locationId!)).toBe(true);
+        for (const cid of scene.activeCharacters ?? []) {
+          expect(unlockedCharIds.has(cid)).toBe(true);
+        }
+      }
+    });
   });
 });

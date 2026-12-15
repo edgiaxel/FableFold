@@ -3,7 +3,7 @@
 ### Day 2, 18:00 to 18:30, Metro Spire Plaza and West Atrium
 
 ```fablefold-scene
-{"mood": "storm", "label": "Stage 5 Seals the Heart of Kuroshima", "effect": "rumble"}
+{"mood":"dread","atmosphere":"thunderstorm","tension":3,"label":"Stage 5 Seals the Heart of Kuroshima","effect":"rumble","locationId":"metro-spire-plaza","activeCharacters":["yuuko","yuusei","yuuka"]}
 ```
 
 At six o'clock sharp, the Stage 5 crimson wall closed relentlessly around the stone throat of Metro Spire Plaza, sealing off every side boulevard, subway entrance, and construction alley behind a shimmering curtain of high-voltage red static (`-15 HP/min` outside).
@@ -39,7 +39,7 @@ The Warden's radar dome locked instantaneously onto the bank's side steel securi
 ### Day 2, 18:35, Shattered Facade
 
 ```fablefold-scene
-{"mood": "tension", "label": "The Walker Clears the Square", "effect": "flash"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"The Walker Clears the Square","effect":"flash","locationId":"metro-spire-plaza","activeCharacters":["yuuka","yuunagi","yuuko"]}
 ```
 
 *BRRRRRRRRRRT!*
@@ -67,7 +67,7 @@ Underneath the West Atrium arcade arches, Yuuka gripped Yuusei's jacket shoulder
 ### Day 2, 19:15 to 19:32, Cornered in West Atrium
 
 ```fablefold-scene
-{"mood": "tension", "label": "Shutters Behind the Architect", "effect": "flash"}
+{"mood":"tension","atmosphere":"flicker","tension":3,"label":"Shutters Behind the Architect","effect":"flash","locationId":"west-atrium","activeCharacters":["yuurei","yuuko","yuunagi","yuusha"]}
 ```
 
 Twenty minutes later inside the second-floor glass corridor of West Atrium, Shiraishi Yuurei moved swiftly past overturned security desks with her burgundy coat torn at the hem by falling window glass (`77 HP`, `.308 [3 rds]`, `Scoped 9mm [9 rds]`).

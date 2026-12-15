@@ -3,7 +3,7 @@
 ### Night, October 24, Sector 4 Booster Hub Aqueduct Approaches
 
 ```fablefold-scene
-{"mood": "night", "label": "Sector 4 Booster Hub Aqueduct Approaches", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":2,"label":"Sector 4 Booster Hub Aqueduct Approaches","effect":"none","locationId":"sector-four-hub","activeCharacters":["axel","yuusha","dante","riko","yuuna","yuume"]}
 ```
 
 Cold October wind smelled of wet iron and diesel exhaust along the flooded culvert beneath Pier Seven.
@@ -114,7 +114,7 @@ At the steel junction box guarding the hub doorway, Axel pried open a damp gaske
 ### Midnight, Booster Hub Cryo-Cell Deck
 
 ```fablefold-scene
-{"mood": "tension", "label": "Booster Hub Cryo-Cell Deck", "effect": "rumble"}
+{"mood":"tension","atmosphere":"flicker","tension":3,"label":"Booster Hub Cryo-Cell Deck","effect":"rumble","locationId":"sector-four-hub","activeCharacters":["riko","yuusha","dante","axel","yuume","yuuna"]}
 ```
 
 Heavy sixty-hertz transformer hum vibrated up through their boot soles the second Yuusha eased the outer steel inspection hatch open into the Booster Hub Cryo-Cell Deck.
@@ -242,7 +242,7 @@ Heavy bronze blades slammed cleanly apart inside dry quench chambers. The yellow
 **Axel:** "Hook pole locked! Clear back from the center rack!"
 
 ```fablefold-scene
-{"mood": "tension", "label": "Cryo-Cell Bus-Bar Arc", "effect": "flash"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Cryo-Cell Bus-Bar Arc","effect":"flash","locationId":"sector-four-hub","activeCharacters":["riko","yuusha","dante","axel","yuume","yuuna"]}
 ```
 
 Axel wedged the copper jaw onto the primary 600-volt Cryo-Cell load-dump lever while Yuuna slammed her salvaged copper shunt bar squarely across the cooling manifold tie.
@@ -262,7 +262,7 @@ Axel dropped the blistering fiberglass pole and bolted back through the wedged b
 ### Dawn, October 27, Aqueduct Retreat
 
 ```fablefold-scene
-{"mood": "tension", "label": "Aqueduct Retreat", "effect": "none"}
+{"mood":"sad","atmosphere":"overcast","tension":3,"label":"Aqueduct Retreat","effect":"none","locationId":"sector-four-hub","activeCharacters":["yuume","axel","vance","yuusha","dante","riko","krell","yuuna"]}
 ```
 
 Seconds after Axel and Yuuna cleared the steel catwalk onto the outer aqueduct stairs, the entire upper crown of Sector 4 Booster Hub blew skyward in three stacked blue arc explosions.

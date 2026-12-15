@@ -3,7 +3,7 @@
 ### Day 2, 13:45, West Office Annex Fourth Floor
 
 ```fablefold-scene
-{"mood": "interior", "label": "Hunting Through Broken Glass", "effect": "none"}
+{"mood":"interior","atmosphere":"vignette","tension":2,"label":"Hunting Through Broken Glass","effect":"none","locationId":"west-office","activeCharacters":["yuurei","yuumi"]}
 ```
 
 Wind whistled low through shattered outer curtain glass along the fourth floor of West Office Annex, skittering dried memos and broken ceiling tiles across dark gray carpet.
@@ -29,7 +29,7 @@ Tachibana Yuumi stepped smoothly out from behind the dark conference room column
 ### Day 2, 14:05 to 14:18, Fourth Floor Cubicle Duel
 
 ```fablefold-scene
-{"mood": "tension", "label": "Flashbang in the Cubicle Lane", "effect": "flash"}
+{"mood":"tension","atmosphere":"flicker","tension":3,"label":"Flashbang in the Cubicle Lane","effect":"flash","locationId":"west-office","activeCharacters":["yuurei","yuumi"]}
 ```
 
 Yuurei did not flinch or drop her voice an octave. Instead, she angled her shoulders slightly sideways behind a steel filing cabinet, keeping her scoped pistol poised near her hip.
@@ -77,7 +77,7 @@ Even motionless against broken glass, her chin remained lifted slightly, as thou
 ### Day 2, 14:20 to 14:28, Too Late on the Stairs
 
 ```fablefold-scene
-{"mood": "sunset", "label": "The Third Bronze Chime", "effect": "rumble"}
+{"mood":"sad","atmosphere":"overcast","tension":3,"label":"The Third Bronze Chime","effect":"rumble","locationId":"west-office","activeCharacters":["yuurei","yuuki"]}
 ```
 
 Yuurei wasted zero seconds kneeling beside the red glow. She holstered her smoking pistol, grabbed the concrete stair rail with her left hand, and descended swiftly two flights to the darkened second-floor utility restroom.

@@ -3,7 +3,7 @@
 ### Morning, Rustwell Archive Room
 
 ```fablefold-scene
-{"mood": "interior", "label": "Rustwell Archive Alcove", "effect": "none"}
+{"mood":"interior","atmosphere":"vignette","tension":1,"label":"Rustwell Archive Alcove","effect":"none","locationId":"rustwell","activeCharacters":["axel","yuurei","yuuka"]}
 ```
 
 Behind the sweating brick wall of Cistern Pump Two sat a dry stone alcove barely wide enough for two folding tables and a pine shelf.
@@ -117,7 +117,7 @@ Yuuka studied both tired faces before nodding once.
 ### Evening, Wire Market Backroom
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Dusk Approach to Wire Market", "effect": "none"}
+{"mood":"sunset","atmosphere":"fog","tension":1,"label":"Dusk Approach to Wire Market","effect":"none","locationId":"wire-market","activeCharacters":["yuurei","axel"]}
 ```
 
 Gray sunset light soaked broken concrete beneath the West Viaduct at seven o'clock on Friday evening, May 24. Damp river wind carried the sour smell of cold coal smoke and fried cabbage up the cracked freight ramp, while Axel's scratched wristwatch ticked steadily against his scarred left wrist.
@@ -137,7 +137,7 @@ At the sandbag gate, neutral guard Marco slid yellow chamber flags into Axel's c
 Yuurei bowed politely as Marco waved them under the dripping highway ribs. Fewer sodium lanterns burned along the muddy stalls than Tuesday morning, and vendors watched the shadows overhead whenever concrete dust drifted down from passing rail crawlers.
 
 ```fablefold-scene
-{"mood": "night", "label": "Nadia's Shielded Backroom", "effect": "none"}
+{"mood":"night","atmosphere":"vignette","tension":2,"label":"Nadia's Shielded Backroom","effect":"none","locationId":"wire-market","activeCharacters":["yuurei","axel","nadia"]}
 ```
 
 Down the dim muddy aisle, Nadia Kowalski hunched behind her steel mesh cage beneath pier six, chewing a wooden toothpick over a humming green oscilloscope. Her shutters hung half-drawn, bolted on the lower rail with fresh iron pins.
@@ -215,7 +215,7 @@ Behind the locked steel screen, Nadia waited until their boots faded past the sa
 ### Late Night, Mayor Takahashi's Council Room
 
 ```fablefold-scene
-{"mood": "night", "label": "Bench Decode After Midnight", "effect": "none"}
+{"mood":"mystery","atmosphere":"flicker","tension":2,"label":"Bench Decode After Midnight","effect":"none","locationId":"rustwell","activeCharacters":["takahashi","axel","yuurei","yuuka","yuume"]}
 ```
 
 Sixteen slow hours on May 25 passed inside the dry alcove behind Pump Two before Axel coaxed the last encrypted header safely off the tiny ceramic ring. He stripped the wireless crystal clean out of his field slate, packed the empty slot tight with beeswax, and monitored Nadia's stepped bridge with bare fingertips so no voltage spike could cook the contacts.
@@ -237,7 +237,7 @@ Yuuka sat beside Takahashi with her May ration binder, while Yuume leaned forwar
 Amber phosphor buzzed softly across the dark glass, washing five tight faces in pale yellow glow. Vector grids scrolled clear above municipal river lines before locking onto a crisp header stamp: `PROJECT QUIET TIDE // PHASE 1 AQUIFER CONTAINMENT`.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Project Quiet Tide Exposed", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Project Quiet Tide Exposed","effect":"shiver","locationId":"aquifer-seven","activeCharacters":["takahashi","axel","yuurei","yuuka","yuume"]}
 ```
 
 ```fablefold-diagram

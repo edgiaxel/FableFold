@@ -3,7 +3,7 @@
 ### Day 1, 01:30, Sunmall Central Pharmacy
 
 ```fablefold-scene
-{"mood": "interior", "label": "Standoff Under the Mezzanine", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Standoff Under the Mezzanine","effect":"none","locationId":"sunmall-arcade","activeCharacters":["yuumi","yuuri"]}
 ```
 
 Tachibana Yuumi kept her boots planted evenly on the second-floor marble rail, holding the compact submachine gun angled toward the pharmacy floor without letting her shoulder droop an inch.
@@ -53,7 +53,7 @@ Yuuri twisted the cap quietly and drank slow sips while watching Yuumi check the
 ### Day 1, 05:15, Tower 9 Construction Site
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Tower 9 Steel Scaffolding", "effect": "none"}
+{"mood":"dawn","atmosphere":"overcast","tension":1,"label":"Tower 9 Steel Scaffolding","effect":"none","locationId":"tower-9","activeCharacters":["yuurei"]}
 ```
 
 Cold morning wind rattled loose plastic sheeting across the fourth-floor scaffolding of Tower 9, carrying the smell of wet cement and harbor salt.
@@ -93,7 +93,7 @@ She tucked the pistol firmly inside her coat holster, folded the blueprint scrap
 ### Day 1, 05:45, Sunmall Upper Gallery and Island Perimeter
 
 ```fablefold-scene
-{"mood": "tension", "label": "Stage 1 Warning Klaxon", "effect": "flash"}
+{"mood":"tension","atmosphere":"flicker","tension":3,"label":"Stage 1 Warning Klaxon","effect":"flash","locationId":"sunmall-arcade","activeCharacters":["yuuri","yuumi"]}
 ```
 
 Pale gray morning light filtered through Sunmall's dusty skylights as Yuumi checked the bolt on the upper security corridor door for the third time.

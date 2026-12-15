@@ -3,7 +3,7 @@
 ### Dusk, November 8, East Estuary Overlook and Rustwell Approach
 
 ```fablefold-scene
-{"mood": "sunset", "label": "East Estuary Overlook", "effect": "none"}
+{"mood":"sunset","atmosphere":"overcast","tension":2,"label":"East Estuary Overlook","effect":"none","locationId":"rustwell","activeCharacters":["yuuna","axel","yuuki","yuusha","dante","riko"]}
 ```
 
 Low November sun painted copper across the broken concrete of the East Estuary Overlook.
@@ -65,7 +65,7 @@ Diesel motors coughed inside a chute behind the crane. Yuusha trotted up the slo
 **Yuusha:** "Then we buy Mayor Takahashi evacuation time on this bridge, or Krell parks thirty-millimeter guns over Rustwell's blast gate by dawn."
 
 ```fablefold-scene
-{"mood": "tension", "label": "Rustwell Approach Viaduct", "effect": "rumble"}
+{"mood":"dread","atmosphere":"embers","tension":3,"label":"Rustwell Approach Viaduct","effect":"rumble","locationId":"rustwell","activeCharacters":["yuuna","axel","yuuki","yuusha","dante","riko"]}
 ```
 
 Minutes later, Axel, Yuuna, and The Brass Jacks crouched behind concrete barriers along the Rustwell Approach Viaduct. Riko hid her six-wheel rig behind a pier under wet sound baffles.
@@ -159,7 +159,7 @@ Axel watched mortar flashes walk south under Krell's flares.
 ### Night, November 12, Rustwell Clinic Shed and Sump Hall
 
 ```fablefold-scene
-{"mood": "storm", "label": "Rustwell Clinic Shed and Sump Hall", "effect": "none"}
+{"mood":"storm","atmosphere":"thunderstorm","tension":3,"label":"Rustwell Clinic Shed and Sump Hall","effect":"none","locationId":"rustwell","activeCharacters":["yuuri","sora","mei","tarek","yuunagi","kaelen"]}
 ```
 
 Freezing rain drummed overhead four nights later, leaking mud down brick seams.
@@ -191,7 +191,7 @@ Beyond the curtain in Sump Hall, two hundred neighbors huddled near charcoal war
 *Then the stone floor jumped sideways.*
 
 ```fablefold-scene
-{"mood": "tension", "label": "Rustwell Clinic Triage", "effect": "flash"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Rustwell Clinic Triage","effect":"flash","locationId":"rustwell","activeCharacters":["yuuri","sora","mei","tarek","yuunagi","kaelen"]}
 ```
 
 Three concussion mortar airbursts hammered outside North Blast Gate. Ceiling bulbs flared blinding white and snapped onto dim red backup bars.
@@ -303,7 +303,7 @@ Her fingers stopped shaking once she touched boiled saline. Working calmly besid
 ### Morning, November 16, Northern Drainage Cutoff Toward New Meridian
 
 ```fablefold-scene
-{"mood": "day", "label": "Northern Drainage Cutoff", "effect": "none"}
+{"mood":"melancholy","atmosphere":"overcast","tension":2,"label":"Northern Drainage Cutoff","effect":"none","locationId":"new-meridian","activeCharacters":["yuuka","yuurei","takahashi","yuura","tarek","kaelen","axel"]}
 ```
 
 Pale daylight fell across mud at the Northern Drainage Cutoff, four days after Pump Two drowned.
@@ -341,7 +341,7 @@ Up the slick bank rolled the last handcarts. Yuuri walked beside the stretcher c
 Across the basin toward the East Viaduct culvert barricade, rifle fire cracked against heavy cannon thunder.
 
 ```fablefold-scene
-{"mood": "tension", "label": "East Viaduct Culvert Barricade", "effect": "none"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"East Viaduct Culvert Barricade","effect":"none","locationId":"new-meridian","activeCharacters":["yuusha","yuume","riko","vance","yuuna"]}
 ```
 
 Yuuka gripped Yuurei's sleeve as two Goliath walkers crested the bluff behind Gen-4 shields four hundred yards behind the carts.

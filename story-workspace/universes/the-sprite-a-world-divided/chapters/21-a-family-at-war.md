@@ -3,7 +3,7 @@
 ### Night, December 10, Snowy Outer Rail Yard
 
 ```fablefold-scene
-{"mood": "night", "label": "Snowy Outer Rail Yard", "effect": "none"}
+{"mood":"night","atmosphere":"snow","tension":2,"label":"Snowy Outer Rail Yard","effect":"none","locationId":"outer-ring-rail","activeCharacters":["yuumi","yuusei","yuuko","axel","yuuna","yuuka"]}
 ```
 
 Freezing December slush soaked the hem of Yuumi's tailored dove-gray wool coat, turning fine cloth stiff around her calves.
@@ -45,7 +45,7 @@ Before 06:00 AM on December first, they had climbed down blind freight shafts, c
 Four slow knocks hit the rear tin door, pause, then two quick raps. Yuumi slid the rusted bar back and pulled the door wide.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Abandoned Switch House", "effect": "none"}
+{"mood":"tension","atmosphere":"snow","tension":3,"label":"Abandoned Switch House","effect":"none","locationId":"outer-ring-rail","activeCharacters":["yuumi","yuusei","yuuko","axel","yuuna","yuuka"]}
 ```
 
 Sleet blew across the sill as Axel, Yuuka, Yuuna, and Yuurei stepped inside and bolted the latch behind them.
@@ -115,7 +115,7 @@ Yuusei stopped shivering just enough to lift her gray face from her collar. Yuuk
 ### Dawn, December 12, Abandoned Switch House
 
 ```fablefold-scene
-{"mood": "interior", "label": "Abandoned Switch House", "effect": "none"}
+{"mood":"sad","atmosphere":"snow","tension":2,"label":"Abandoned Switch House","effect":"none","locationId":"outer-ring-rail","activeCharacters":["yuuka","yuusei","yuumi","yuuna","yuuko","yuurei","axel"]}
 ```
 
 Gray dawn on December twelfth crept through shutter cracks, catching wisps of cedar smoke curling past the rusted stove baffle.
@@ -187,7 +187,7 @@ Yuumi stared sharply across the fire at poised Yuurei.
 Ten cold seconds dragged past while wind rattled shutters. Real pain sat uncovered around the stove, refusing easy pardon or neat heroes.
 
 ```fablefold-scene
-{"mood": "tension", "label": "Abandoned Switch House", "effect": "none"}
+{"mood":"tension","atmosphere":"embers","tension":3,"label":"Abandoned Switch House","effect":"none","locationId":"outer-ring-rail","activeCharacters":["yuuka","yuusei","yuumi","yuuna","yuuko","yuurei","axel"]}
 ```
 
 Yuuka exhaled slowly and tapped planks beside Yuuko's knee.
@@ -233,7 +233,7 @@ Yuuka folded stiff hands as wind shook frozen switch rods outside. They held the
 ### Afternoon, December 15, Mountain Relay Post
 
 ```fablefold-scene
-{"mood": "day", "label": "Mountain Relay Post", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":1,"label":"Mountain Relay Post","effect":"none","locationId":"new-meridian","activeCharacters":["axel","vance","yuuko","yuuka","yuumi","yuusei","yuuri","yuunagi","yuuna"]}
 ```
 
 Three days later on December fifteenth, piercing sun glared off snow along the pine ridge above the switch house.

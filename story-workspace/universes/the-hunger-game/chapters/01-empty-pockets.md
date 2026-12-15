@@ -3,7 +3,7 @@
 ### Day 1, 00:00, North Metro Ticket Concourse
 
 ```fablefold-scene
-{"mood": "night", "label": "Hour 00:00 at North Metro Station", "effect": "none"}
+{"mood":"night","atmosphere":"flicker","tension":1,"label":"Hour 00:00 at North Metro Station","effect":"none","locationId":"north-metro","activeCharacters":["yuuka"]}
 ```
 
 Cold terrazzo tile pressed against Kanzaki Yuuka's cheek before her eyes even opened.
@@ -43,7 +43,7 @@ Yuuka tightened her grip on the iron bar and backed toward the stairwell leading
 ### Day 1, 00:35, Pier 4 Harbor Crane Yard
 
 ```fablefold-scene
-{"mood": "night", "label": "Pier 4 Shipping Docks", "effect": "rumble"}
+{"mood":"night","atmosphere":"waterline","tension":2,"label":"Pier 4 Shipping Docks","effect":"rumble","locationId":"pier-4","activeCharacters":["yuuna"]}
 ```
 
 Salt wind slapped Kanzaki Yuuna awake beside a rusted shipping container painted peeling brick red.
@@ -87,7 +87,7 @@ She crept low along the shadow line beneath the container overhang, moving south
 ### Day 1, 01:05, Sunmall Arcade and West Skybridge
 
 ```fablefold-scene
-{"mood": "interior", "label": "Sunmall Pharmacy Corridor", "effect": "none"}
+{"mood":"interior","atmosphere":"vignette","tension":1,"label":"Sunmall Pharmacy Corridor","effect":"none","locationId":"sunmall-arcade","activeCharacters":["yuuri","yuumi"]}
 ```
 
 Fujimoto Yuuri kept both hands tucked inside her cream knit cardigan sleeves while creeping past darkened shop mannequins along the ground floor of Sunmall Arcade.
@@ -135,6 +135,10 @@ Yuuri shut her eyes tight, pulled her sleeve down over her green wrist band, and
 ---
 
 ### Day 1, 01:25, West Office Annex Entry (Earlier, 00:25)
+
+```fablefold-scene
+{"mood":"mystery","atmosphere":"vignette","tension":2,"label":"West Office Skybridge & Mezzanine","effect":"none","locationId":"west-office","activeCharacters":["yuumi","yuuri"]}
+```
 
 Half an hour before reaching the mall gallery, Tachibana Yuumi had woken cleanly inside the glass lobby of the West Office Annex, brushing dust from her beige trench coat before touching a single doorknob.
 

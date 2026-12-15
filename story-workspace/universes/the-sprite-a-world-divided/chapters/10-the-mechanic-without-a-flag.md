@@ -3,7 +3,7 @@
 ### Morning, June 25, Iron Slag Strip Dry-Bay
 
 ```fablefold-scene
-{"mood": "day", "label": "Iron Slag Strip Dry-Bay", "effect": "none"}
+{"mood":"day","atmosphere":"overcast","tension":1,"label":"Iron Slag Strip Dry-Bay","effect":"none","locationId":"iron-slag-strip","activeCharacters":["yuuna"]}
 ```
 
 Pale June sunlight cut through roof slits onto a corrugated sheet-iron barge shed welded onto rusted dock pilings. Outside, brackish estuary tide slapped along Iron Slag Strip.
@@ -121,7 +121,7 @@ Yuuna glanced once at the four charged lithium packs resting beside her mug. Two
 ### Afternoon, June 26, Salt Marsh Wreck Site
 
 ```fablefold-scene
-{"mood": "tension", "label": "Salt Marsh Wreck Site", "effect": "none"}
+{"mood":"tension","atmosphere":"fog","tension":2,"label":"Salt Marsh Wreck Site","effect":"none","locationId":"iron-slag-strip","activeCharacters":["yuuna"]}
 ```
 
 Sulfur steam drifted over black mud at the Salt Marsh Wreck Site. Gray clouds hung low above stagnant tidal channels.
@@ -261,7 +261,7 @@ Turbine thunder hammered the marsh seconds later. Twin recovery skimmers roared 
 ### Night, June 27, Iron Slag Strip Dry-Bay
 
 ```fablefold-scene
-{"mood": "night", "label": "Iron Slag Strip Dry-Bay", "effect": "none"}
+{"mood":"mystery","atmosphere":"flicker","tension":2,"label":"Iron Slag Strip Dry-Bay","effect":"glow","locationId":"iron-slag-strip","activeCharacters":["yuuna"]}
 ```
 
 Midnight rain hammered the corrugated roof while wind rattled dock pilings outside.

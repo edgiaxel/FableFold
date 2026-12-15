@@ -3,7 +3,7 @@
 ### Day 2, 01:00, Underground Parking Level B2
 
 ```fablefold-scene
-{"mood": "night", "label": "Footsteps on the North Ramp", "effect": "none"}
+{"mood":"night","atmosphere":"vignette","tension":2,"label":"Footsteps on the North Ramp","effect":"none","locationId":"parking-b2","activeCharacters":["yuurei"]}
 ```
 
 An hour past midnight, Underground Parking Level B2 lay drowned in cold stone silence broken only by slow water droplets falling down the storm drain shaft behind pillar C4.
@@ -27,7 +27,7 @@ Down the wide concrete ramp stepped Shiraishi Yuurei alone, dark burgundy long c
 ### Day 2, 01:15, Parking B2 Standoff
 
 ```fablefold-scene
-{"mood": "tension", "label": "Leave Before I Count to Three", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Leave Before I Count to Three","effect":"shiver","locationId":"parking-b2","activeCharacters":["yuuko","yuurei","yuunagi"]}
 ```
 
 Yuume stayed crouched completely invisible inside the deep shadow behind the delivery van's rear axle, gripping a wire cutter in her left hand and her knife in her right while watching her cousin's younger sister walk smoothly forward out of the dark.
@@ -75,7 +75,7 @@ Up on the dark middle landing out of sight, Yuurei paused calmly for twelve seco
 ### Day 2, 02:45, Tower 9 Construction Site
 
 ```fablefold-scene
-{"mood": "night", "label": "Climbing the Unfinished Tower", "effect": "flash"}
+{"mood":"night","atmosphere":"embers","tension":3,"label":"Climbing the Unfinished Tower","effect":"flash","locationId":"tower-9","activeCharacters":["yuusha"]}
 ```
 
 Three blocks east across wet asphalt, Kurose Yuusha reached the third-floor concrete slab of Tower 9 Construction breathing steadily through cold mist, leather mechanic gloves coated in rust dust from climbing four dark interior stair flights without power.

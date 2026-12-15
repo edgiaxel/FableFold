@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
+import { parseChapterMarkdown } from "@/lib/reader/blocks";
 import { filterCompanionForChapter, type StoryCompanionData } from "@/lib/reader/companion";
 
 describe("The Sprite Story Guide (strict zero-spoiler chapter gating)", () => {
@@ -89,5 +90,46 @@ describe("The Sprite Story Guide (strict zero-spoiler chapter gating)", () => {
     expect(ch24?.stats.unlockedLocations).toBe(totalLocations);
     expect(ch24?.stats.unlockedCharacters).toBe(companionData.characters?.length);
     expect(ch24?.stats.unlockedCodex).toBe(companionData.codex?.length);
+    expect(ch24?.stats.unlockedTimeline).toBe(companionData.timeline?.length);
+    expect(ch24?.guideConfig.tabs.map).toBe("Sprite Basin");
+    expect(ch24?.map?.mode).toBe("world");
+  });
+
+  it("links every Sprite chapter scene strictly to unlocked map locations and characters", () => {
+    const chaptersDir = path.resolve(
+      process.cwd(),
+      "story-workspace/universes/the-sprite-a-world-divided/chapters",
+    );
+    const files = fs
+      .readdirSync(chaptersDir)
+      .filter((f) => f.endsWith(".md"))
+      .sort();
+    expect(files).toHaveLength(24);
+
+    files.forEach((file, idx) => {
+      const chNum = idx + 1;
+      const filtered = filterCompanionForChapter(companionData, chNum)!;
+      const unlockedLocIds = new Set(
+        (filtered.map?.locations ?? []).filter((l) => !l.locked).map((l) => l.id),
+      );
+      const unlockedCharIds = new Set(filtered.characters.map((c) => c.id));
+
+      const body = fs
+        .readFileSync(path.join(chaptersDir, file), "utf8")
+        .replace(/^# .*\n+/, "");
+      const blocks = parseChapterMarkdown(body);
+      expect(blocks.some((b) => b.type === "code")).toBe(false);
+
+      const scenes = blocks.filter((b) => b.type === "scene");
+      expect(scenes.length).toBeGreaterThanOrEqual(3);
+      for (const scene of scenes) {
+        if (scene.type !== "scene") continue;
+        expect(scene.locationId).toBeTruthy();
+        expect(unlockedLocIds.has(scene.locationId!)).toBe(true);
+        for (const cid of scene.activeCharacters ?? []) {
+          expect(unlockedCharIds.has(cid)).toBe(true);
+        }
+      }
+    });
   });
 });
