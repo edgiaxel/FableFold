@@ -3,7 +3,7 @@
 ### June 17, 2031, 02:35, Level -1 Bunk Corridor (Sector C)
 
 ```fablefold-scene
-{"mood": "night", "label": "Freezing Air in the Sleeping Wing", "effect": "rumble"}
+{"mood":"eerie","atmosphere":"snow","tension":2,"label":"Freezing Air in the Sleeping Wing","effect":"shiver","floorId":"level-1","locationId":"sector-c-bunks","activeCharacters":["yuume","yuuna","yuura"]}
 ```
 
 Minase Yuume woke her own boots straight off the cold steel grate at two-thirty in the morning when white mist suddenly puffed out in front of her flashlight lens inside Sector C.
@@ -39,7 +39,7 @@ Beside the doorway, bunk doors slammed open one by one as shivering sisters tumb
 ### June 17, 2031, 03:15, Level -1 Mess Galley
 
 ```fablefold-scene
-{"mood": "tension", "label": "Suspicion Around the Steel Table", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Suspicion Around the Steel Table","effect":"none","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["yuuna","yuusei","yuumi","yuurei","yuuka","yuusha"]}
 ```
 
 Forty minutes later, all twelve human sisters crowded tightly around the long steel galley table clutching hot water mugs while L.A.N.G.L.E.Y. hovered silently near the ceiling vent above the stove, her screen eyes dim and narrow.

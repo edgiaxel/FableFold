@@ -3,7 +3,7 @@
 ### June 19, 2031, Morning, Level -3 Bolted Shaft
 
 ```fablefold-scene
-{"mood": "tension", "label": "Torching the Sixteen Hex Bolts", "effect": "flash"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Torching the Sixteen Hex Bolts","effect":"flash","floorId":"level-23","locationId":"ice-gallery","activeCharacters":["yuuna","yuura","yuuko"]}
 ```
 
 Bright blue acetylene sparks showered wildly across raw blue glacial ice at nine o'clock in the morning as Kanzaki Yuuna leaned her full weight behind the roaring cutting torch, slicing cleanly through the final rusted hex bolt sealing the central floor hatch on Level Minus Three.
@@ -37,7 +37,7 @@ Yuuna spat once onto the ice floor, adjusted her respirator strap tight, and swu
 ### June 19, 2031, Late Morning, Sub-Level -4 Containment Vault
 
 ```fablefold-scene
-{"mood": "night", "label": "Forty-Four Meters Down", "effect": "none"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Forty-Four Meters Down","effect":"none","floorId":"level-4","locationId":"sub-level-4","activeCharacters":["yuura","yuuko","yuuna"]}
 ```
 
 Twelve meters below Level Minus Three, the ladder opened out into a vast, silent cavern carved straight through ancient solid blue glacier ice, braced by massive riveted steel ribs that gleamed faintly wet under helmet lights.
@@ -85,7 +85,7 @@ Inside her own hijacked processors, L.A.N.G.L.E.Y. threw every remaining scrap o
 ### June 19, 2031, Noon, Vault Floor & Retreat
 
 ```fablefold-scene
-{"mood": "tension", "label": "Twelve Point Eight Megapascals", "effect": "rumble"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Twelve Point Eight Megapascals","effect":"rumble","floorId":"level-4","locationId":"sub-level-4","activeCharacters":["yuura","langley","yuuna","yuuko"]}
 ```
 
 *CRACK-BOOM!*

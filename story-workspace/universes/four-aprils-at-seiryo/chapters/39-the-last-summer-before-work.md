@@ -3,7 +3,7 @@
 ### Saturday Evening, August 10, 2030, Tenjin Garden Wedding Hall
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Lanterns Over the Tenjin Courtyard", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Lanterns Over the Tenjin Courtyard","effect":"none","locationId":"tenjin-dori","activeCharacters":["f06-mio","m03-toma"]}
 ```
 
 Warm August twilight settled softly across Tenjin Garden Hall Saturday evening as yellow paper lanterns flickered above gravel courtyard paths and glasses clinked lightly near the wedding reception terrace.
@@ -67,7 +67,7 @@ Toma chuckled quietly into his glass, tucked his phone safely into his jacket po
 ### Friday Evening, August 16, 2030, Hayakawa Toma's Nishijin Apartment
 
 ```fablefold-scene
-{"mood": "night", "label": "Sweet Peaches on the Low Table", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Sweet Peaches on the Low Table","effect":"none","locationId":"marushoku-nishijin","activeCharacters":["yuurei","m03-toma"]}
 ```
 
 Six nights later, damp evening warmth lingered along Nishijin's wooden narrow lanes as cicadas finally quieted above tiled roofs outside Toma's second-floor one-room flat.
@@ -123,7 +123,7 @@ Warmth tightened slightly behind Toma's collarbone before breaking into an unhur
 ### Saturday Night, August 24, 2030, Building 5 Nursing Study Room
 
 ```fablefold-scene
-{"mood": "night", "label": "Midnight Fried Chicken Under Fluorescent Bulbs", "effect": "none"}
+{"mood":"night","atmosphere":"none","tension":0,"label":"Midnight Fried Chicken Under Fluorescent Bulbs","effect":"none","locationId":"building-5","activeCharacters":["f01-shiori","yuuri"]}
 ```
 
 Bright fluorescent tubes buzzed overhead inside Building Five's second-floor Nursing Seminar Room at eleven-forty Saturday night while an oscillating electric floor fan rattled bravely against sticky August heat.

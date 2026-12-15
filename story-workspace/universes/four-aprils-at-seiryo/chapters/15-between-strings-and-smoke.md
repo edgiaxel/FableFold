@@ -3,7 +3,7 @@
 ### Friday Late Night, July 28, 2028, Livehouse Gekko Alley and Stairwell
 
 ```fablefold-scene
-{"mood": "night", "label": "Stairwell Heat Behind Gekko", "effect": "flash"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Stairwell Heat Behind Gekko","effect":"flash","locationId":"livehouse-gekko","activeCharacters":["f03-karin","m04-daiki","yuusha"]}
 ```
 
 Even past midnight, summer heat clung thick and damp to the narrow concrete alley behind Livehouse *Gekko* in Daimyo, smelling sharply of stale cigarette smoke, wet mop water, and fried bar snacks.
@@ -59,7 +59,7 @@ Without waiting for another word, she yanked *Onikoro*'s strap brutally onto one
 ### Tuesday Afternoon, August 8, 2028, Building 4 Architecture Lab
 
 ```fablefold-scene
-{"mood": "day", "label": "Brass Hinges on the Drafting Table", "effect": "none"}
+{"mood":"day","atmosphere":"none","tension":0,"label":"Brass Hinges on the Drafting Table","effect":"none","locationId":"building-4","activeCharacters":["f10-yuzu","m02-sosuke","yuuna"]}
 ```
 
 Blistering August sunlight slanted through the tall dusty glass bays of Building Four's Architecture Studio, turning sawdust dust motes bright gold over long wooden drafting tables.
@@ -105,7 +105,7 @@ Yuuna swung squarely around the plywood partition and shoved the heavy steel sta
 ### Friday Evening, August 18, 2028, Tenjin Café
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Iced Coffee and Smooth Answers", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Iced Coffee and Smooth Answers","effect":"none","locationId":"tenjin-dori","activeCharacters":["m06-keigo","yuuka"]}
 ```
 
 Inside a cool, quiet glass-fronted café two streets east of Watanabe-dori, faint jazz played cleanly over ice clinking in tall glasses while late afternoon commuters hurried past sunny shop windows.

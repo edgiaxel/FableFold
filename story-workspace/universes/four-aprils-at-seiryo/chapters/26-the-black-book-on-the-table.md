@@ -3,7 +3,7 @@
 ### Sunday Afternoon, June 10, 2029, Meinohama Apartment 202 and Seiryo-ryo
 
 ```fablefold-scene
-{"mood": "interior", "label": "Tea Leaves and Margin Tabs", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Tea Leaves and Margin Tabs","effect":"none","locationId":"meinohama-district","activeCharacters":["yuurei"]}
 ```
 
 Warm June mist clung to the iron railing outside Shiraishi Yuurei's second-floor Meinohama apartment Sunday afternoon while wet umbrellas dripped beside her entryway mat.
@@ -33,7 +33,7 @@ Yuurei locked the leather book inside her canvas satchel beside the household st
 ### Tuesday Night, June 19, 2029, Seiryo-ryo Second-Floor Study Lounge
 
 ```fablefold-scene
-{"mood": "tension", "label": "Case Files Across the Oak Table", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Case Files Across the Oak Table","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuume","yuura","yuumi","yuurei","langley","yuuki"]}
 ```
 
 Nine days later, heavy June rain hammered the second-floor study lounge windows at eight-thirty Tuesday night.
@@ -93,7 +93,7 @@ Yuurei lifted her chin slightly, though pale spots showed high along both cheeks
 ### Tuesday Night, June 19, 2029, Seiryo-ryo Study Lounge (Continued)
 
 ```fablefold-scene
-{"mood": "interior", "label": "Tea Tin Left Unopened", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Tea Tin Left Unopened","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuurei","yuunagi","yuuka","yuuri","yuusei","yuume"]}
 ```
 
 Silence hung thick over the lounge while rain drummed steadily against dark window glass behind Yuunagi.
@@ -141,7 +141,7 @@ Without waiting for stiff apologies around the table, Yuurei picked up her dark 
 ### Thursday Evening, June 28, 2029, Outside Furuhon Kawa Bookstore
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Light Rain on Old Stone Steps", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Light Rain on Old Stone Steps","effect":"none","locationId":"furuhon-kawa","activeCharacters":["m03-toma","yuurei"]}
 ```
 
 Warm June drizzle fell lightly along Nishijin's side street Thursday evening, darkening asphalt beneath closed shutters.

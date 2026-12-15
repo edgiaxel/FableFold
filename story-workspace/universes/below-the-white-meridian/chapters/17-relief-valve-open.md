@@ -3,7 +3,7 @@
 ### June 21, 2031, 12:10, Sub-Level -4 Dome Cap
 
 ```fablefold-scene
-{"mood": "tension", "label": "Spinning the Frozen Relief Wheel", "effect": "rumble"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Spinning the Frozen Relief Wheel","effect":"rumble","floorId":"level-4","locationId":"sub-level-4","activeCharacters":["yuuna","yuusha","yuume"]}
 ```
 
 Forty-four meters under snow, the instant the indicator bulb beside the central stainless dome cap switched from solid crimson to bright green, a loud metallic *clack* echoed out of the solenoid collar.
@@ -33,7 +33,7 @@ Up the iron ladder shaft on Level Minus Three, Minase Yuura leaned over the free
 ### June 21, 2031, 12:12, Surface Bleed Stack & Bridge
 
 ```fablefold-scene
-{"mood": "storm", "label": "Beacon Flame in Polar Night", "effect": "flash"}
+{"mood":"storm","atmosphere":"embers","tension":3,"label":"Beacon Flame in Polar Night","effect":"flash","floorId":"surface","locationId":"bleed-stack","activeCharacters":["yuuki","yuusei","yuuka"]}
 ```
 
 One hundred twenty meters north of Hatch Alpha in screaming black gale, the walkie-talkie clipped inside Kurose Yuusei's collar barked alive with Yuuki's tight voice straight from the cupola wire.
@@ -61,7 +61,7 @@ Back inside Level Minus One's Command Bridge, Yuuka stared wide-eyed at the prim
 ### June 21, 2031, 12:15, Sub-Level -4 & Medical Bay
 
 ```fablefold-scene
-{"mood": "interior", "label": "Last Sweep Through Rising Brine", "effect": "none"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Last Sweep Through Rising Brine","effect":"none","floorId":"level-4","locationId":"sub-level-4","activeCharacters":["yuurei","yuuna","yuumi","yuume","yuuri"]}
 ```
 
 Down inside the noisy ice cavern of Sub-Level Four, spinning the relief wheel fully open drained dangerous gas safely upward through the vertical relief riser, yet rising displaced brine water flooded ankle-deep across the tilted floor grating in icy gray waves.
@@ -95,7 +95,7 @@ Yet up in the quiet, cold radar cupola above their heads, L.A.N.G.L.E.Y.'s small
 ### June 21, 2031, Evening, Radar Cupola Watch
 
 ```fablefold-scene
-{"mood": "night", "label": "Waiting on Silent Silicon", "effect": "none"}
+{"mood":"storm","atmosphere":"snow","tension":3,"label":"Waiting on Silent Silicon","effect":"none","floorId":"level-1","locationId":"radar-cupola","activeCharacters":["yuuko","yuuki","yuuna","yuuri","yuusha","yuusei"]}
 ```
 
 At eight o'clock that evening, Fujimoto Yuuki sat alone under three wool blankets on the cupola floor beside L.A.N.G.L.E.Y.'s silent shell, keeping one gentle fingertip resting on the cold aluminum edge of the hover skirt while Tachibana Yuuko paced slowly between the desk and the ladder.

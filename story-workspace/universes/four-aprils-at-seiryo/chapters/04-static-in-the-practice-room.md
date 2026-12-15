@@ -3,7 +3,7 @@
 ### Monday Night, May 24, 2027, Seiryo-ryo Coin Laundry and Room 312
 
 ```fablefold-scene
-{"mood": "storm", "label": "Rainy Season Dryer War on Floor One", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Rainy Season Dryer War on Floor One","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuusei","yuuki","yuuna","langley"]}
 ```
 
 Four straight days of Fukuoka rainy-season drizzle turned Seiryo-ryo's ground-floor coin laundry into a steam-filled bottleneck by ten o'clock on Monday night.
@@ -63,7 +63,7 @@ Langley vanished back down the hall toward 303 before Yuuna could squint after h
 ### Friday Night, June 4, 2027, Club Wing Basement Studio
 
 ```fablefold-scene
-{"mood": "interior", "label": "Damp Concrete Below the Club Wing", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Damp Concrete Below the Club Wing","effect":"none","locationId":"club-wing","activeCharacters":["f03-karin","m04-daiki","yuusha"]}
 ```
 
 Below the Student Union Club Wing, Basement Room B smelled of wet canvas jackets, hot amp tubes, and dusty carpet squares taped over concrete.
@@ -115,7 +115,7 @@ Yuusha swiped both portal emails straight off her lock screen, shook her shoulde
 ### Friday Afternoon, June 18, 2027, Meinohama Home Center
 
 ```fablefold-scene
-{"mood": "day", "label": "Hardware Aisles in Late Afternoon Rain", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Hardware Aisles in Late Afternoon Rain","effect":"none","locationId":"meinohama-district","activeCharacters":["yuuna","m02-sosuke"]}
 ```
 
 By late June, constant gray drizzle made Meinohama Home Center smell of damp pine boards and rubber floor mats.

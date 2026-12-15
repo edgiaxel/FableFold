@@ -3,7 +3,7 @@
 ### June 21, 2031, 11:45, Level -1 Bridge & Radar Cupola
 
 ```fablefold-scene
-{"mood": "interior", "label": "Wiring the Shared Memory Bus", "effect": "none"}
+{"mood":"storm","atmosphere":"snow","tension":3,"label":"Wiring the Shared Memory Bus","effect":"none","floorId":"level-1","locationId":"radar-cupola","activeCharacters":["yuuka","yuumi","yuurei","yuuko","yuuki","langley"]}
 ```
 
 Every heater inside the radar cupola had been switched off to keep clean amperage reserved for the bench power supply.
@@ -43,7 +43,7 @@ Up at the stairwell door, Yuuka held her breath beside Yuumi's stiff shoulder, w
 ### June 21, 2031, 12:08, Breaking Protocol Glass-Zero
 
 ```fablefold-scene
-{"mood": "tension", "label": "Forty Milliseconds of Fire", "effect": "flash"}
+{"mood":"tension","atmosphere":"flicker","tension":3,"label":"Forty Milliseconds of Fire","effect":"flash","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["yuuko","yuuka","yuuki","yuumi","yuuri","yuunagi"]}
 ```
 
 *Yuuki pressed the Enter key cleanly down.*

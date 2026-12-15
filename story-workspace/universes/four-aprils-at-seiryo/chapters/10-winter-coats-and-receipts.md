@@ -3,7 +3,7 @@
 ### Monday Night, December 6, 2027, Nishijin Marushoku Supermarket and Muromi Street
 
 ```fablefold-scene
-{"mood": "night", "label": "December Rain Outside Marushoku", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"December Rain Outside Marushoku","effect":"none","locationId":"marushoku-nishijin","activeCharacters":["yuume","m07-haruto"]}
 ```
 
 December rain rattled coldly against the automatic glass doors of Nishijin Marushoku Supermarket, carrying damp wind down the covered shopping arcade every time a shopper stepped through.
@@ -59,7 +59,7 @@ Yuume opened her mouth to argue once more, caught the plain steadiness in his ey
 ### Wednesday Evening, December 15, 2027, Tea Circle Tatami Room and Muromi Path
 
 ```fablefold-scene
-{"mood": "interior", "label": "Matcha Steam and Quiet Footsteps", "effect": "none"}
+{"mood":"interior","atmosphere":"waterline","tension":0,"label":"Matcha Steam and Quiet Footsteps","effect":"none","locationId":"muromi-river","activeCharacters":["f06-mio","m03-toma","yuuri","f01-shiori","yuunagi","yuuka"]}
 ```
 
 Inside Building 1's Tea Circle tatami room, warm charcoal scent from the sunken hearth mixed cleanly with sweet roasted chestnuts as winter dusk darkened the paper screens.
@@ -113,7 +113,7 @@ Yuuka slipped cleanly behind Room 204's door. Yuunagi exchanged one quiet, knowi
 ### Thursday Evening, December 23, 2027, Room 312 and Second-Floor Kitchenette
 
 ```fablefold-scene
-{"mood": "interior", "label": "Winter Break Closure on Floor Two", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Winter Break Closure on Floor Two","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuunagi","yuuki","yuusei"]}
 ```
 
 By ten o'clock on the night before Winter Break, half of South Wing smelled of cardboard tape and clean laundry detergent as students packed overnight bags for morning buses home.

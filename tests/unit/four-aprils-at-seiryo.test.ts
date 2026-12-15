@@ -215,5 +215,40 @@ describe("Four Aprils at Seiryo (Chapters 1 to 46)", () => {
     expect(ch46?.stats.unlockedLocations).toBe(rawLocations.length);
     expect(ch46?.stats.unlockedCharacters).toBe(rawCharacters.length);
     expect(ch46?.stats.unlockedCodex).toBe(rawCodex.length);
+    expect(ch46?.guideConfig.tabs.map).toBe("Fukuoka Atlas");
+    expect(ch46?.map?.mode).toBe("location");
+    expect(ch46?.timeline).toHaveLength(20);
+  });
+
+  it("ensures every chapter scene directive uses strictly unlocked locations and active characters", () => {
+    const companionData = JSON.parse(
+      fs.readFileSync(path.join(STORY_DIR, "COMPANION_DATA.json"), "utf8"),
+    ) as StoryCompanionData;
+    const files = fs
+      .readdirSync(path.join(STORY_DIR, "chapters"))
+      .filter((file) => file.endsWith(".md"))
+      .sort();
+
+    files.forEach((file, idx) => {
+      const chNum = idx + 1;
+      const content = fs.readFileSync(path.join(STORY_DIR, "chapters", file), "utf8");
+      const blocks = parseChapterMarkdown(content);
+      const filtered = filterCompanionForChapter(companionData, chNum)!;
+      const unlockedLocIds = new Set(
+        (filtered.map?.locations ?? []).filter((l) => !l.locked).map((l) => l.id),
+      );
+      const unlockedCharIds = new Set(filtered.characters.map((c) => c.id));
+
+      const scenes = blocks.filter((b) => b.type === "scene");
+      expect(scenes.length).toBeGreaterThan(0);
+      for (const sc of scenes) {
+        if (sc.locationId) {
+          expect(unlockedLocIds.has(sc.locationId)).toBe(true);
+        }
+        for (const cid of sc.activeCharacters ?? []) {
+          expect(unlockedCharIds.has(cid)).toBe(true);
+        }
+      }
+    });
   });
 });

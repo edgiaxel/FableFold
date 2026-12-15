@@ -3,7 +3,7 @@
 ### Saturday Afternoon, February 10 to Tuesday Evening, March 20, 2029, Nishijin Coffee Shop and Hakata Platform
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Nozomi Track Fourteen at Dusk", "effect": "none"}
+{"mood":"sunset","atmosphere":"snow","tension":0,"label":"Nozomi Track Fourteen at Dusk","effect":"none","locationId":"hakata-station-district","activeCharacters":["m03-toma","yuurei","f06-mio","m08-kazuo"]}
 ```
 
 Pale February rain tapped lightly against the wooden mullion window of a quiet coffee counter two blocks off Nishijin's covered arcade Saturday afternoon.
@@ -57,7 +57,7 @@ Yuurei held her neat, polite smile straight through the departure chime and unti
 ### Wednesday Night, March 21, 2029, Room 405
 
 ```fablefold-scene
-{"mood": "night", "label": "Last of the Thirteen Turns Twenty", "effect": "glow"}
+{"mood":"joyful","atmosphere":"sparkles","tension":0,"label":"Last of the Thirteen Turns Twenty","effect":"glow","locationId":"seiryo-ryo","activeCharacters":["yuuki","f09-mizuki","yuusei"]}
 ```
 
 Fluorescent bulbs buzzed softly down Seiryo-ryo's fourth-floor hallway Wednesday night as Kurose Yuusei climbed the final concrete steps at nine-fifteen, lugging two plastic bags of convenience-store clearance rice balls and dry laundry detergent.
@@ -115,7 +115,7 @@ Inside sat three thick pairs of cushioned charcoal running socks built for six-h
 ### Sunday Afternoon, March 25, 2029, Building 2 Hallway
 
 ```fablefold-scene
-{"mood": "interior", "label": "Empty Locker Before Junior Spring", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Empty Locker Before Junior Spring","effect":"none","locationId":"building-2","activeCharacters":["yuuka","f08-maya"]}
 ```
 
 Late March sunshine filtered pale and clear across Building Two's second-floor corridor Sunday afternoon, warming quiet gray tile where students would soon crowd again in crisp April suits and fresh class lists.

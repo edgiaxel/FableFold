@@ -3,7 +3,7 @@
 ### Monday Evening, March 17, 2031, Seiryo-ryo Second-Floor Common Kitchen
 
 ```fablefold-scene
-{"mood": "interior", "label": "Four Burners and One Last Curry Pot", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Four Burners and One Last Curry Pot","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuura","yuunagi","yuuka","m01-ren","f04-mahiro","f02-reina"]}
 ```
 
 Steam fogged the narrow window above Seiryo-ryo's second-floor sinks Monday evening while four induction burners hummed under two dented aluminum stockpots.
@@ -59,7 +59,7 @@ Half an hour later, Haruto, Sosuke, Ren, and Takumi piled the big pots into the 
 ### Monday Night, March 17, 2031, Seiryo-ryo Rooftop Terrace
 
 ```fablefold-scene
-{"mood": "night", "label": "Old Quotes Under Terrace String Lights", "effect": "glow"}
+{"mood":"joyful","atmosphere":"sparkles","tension":0,"label":"Old Quotes Under Terrace String Lights","effect":"glow","locationId":"seiryo-ryo","activeCharacters":["yuusha","f03-karin","yuusei","yuumi","f01-shiori","langley"]}
 ```
 
 March wind smelled faintly of river mud and plum buds across Seiryo-ryo's rooftop terrace as voices settled onto folding chairs, milk crates, and two thick blankets carried up from Floor Three.
@@ -125,7 +125,7 @@ Four years ago she had stood in Room Three-Oh-Three's doorway holding two lemon 
 ### Late Monday Night to Tuesday Morning, March 17 to March 18, 2031, South Wing 4F and 1F Lobby
 
 ```fablefold-scene
-{"mood": "night", "label": "Lights Out Down South Wing", "effect": "none"}
+{"mood":"night","atmosphere":"none","tension":0,"label":"Lights Out Down South Wing","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuusha","yuusei","fujisaki"]}
 ```
 
 By eleven-thirty, Dorm Manager Fujisaki's lobby lock clicked downstairs just as non-resident guests stepped out into cool Muromi night air.

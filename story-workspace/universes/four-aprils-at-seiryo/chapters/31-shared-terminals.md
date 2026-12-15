@@ -3,7 +3,7 @@
 ### Saturday Night, November 24 to Monday Night, November 26, 2029, Room 303
 
 ```fablefold-scene
-{"mood": "interior", "label": "Two Gray Crates Inside Three-Oh-Three", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Two Gray Crates Inside Three-Oh-Three","effect":"none","locationId":"seiryo-ryo"}
 ```
 
 Cold November wind rattled the third-floor hallway vents at Seiryo-ryo Saturday evening, carrying the wet chill of early winter off the Muromi River.
@@ -42,7 +42,7 @@ Hauling two gray folding crates from the hall closet, she started sorting spare 
 ### Tuesday Night, December 4, 2029, Central Library Server Room and Room 303 Hallway
 
 ```fablefold-scene
-{"mood": "night", "label": "Hot Corn Soup Outside Three-Oh-Three", "effect": "none"}
+{"mood":"night","atmosphere":"none","tension":0,"label":"Hot Corn Soup Outside Three-Oh-Three","effect":"none","locationId":"central-library","activeCharacters":["yuuki","m09-shuhei","yuuna","langley"]}
 ```
 
 Four nights after turning twenty-one curled under two blankets with cinnamon toast, Fujimoto Yuuki trudged into Central Library's server room Tuesday evening wearing her gray fleece hoodie and canvas sneakers.
@@ -126,7 +126,7 @@ Langley stared down at her messy sweater draped across the bed, swallowed hard o
 ### Friday Afternoon, December 14 to Tuesday, December 18, 2029, Central Library 1F Server Desk
 
 ```fablefold-scene
-{"mood": "day", "label": "Shared Terminals Before Winter Break", "effect": "none"}
+{"mood":"day","atmosphere":"none","tension":0,"label":"Shared Terminals Before Winter Break","effect":"none","locationId":"central-library","activeCharacters":["yuuko","langley","yuuki","m09-shuhei"]}
 ```
 
 Pale December glare cut across Seiryo Central Library ten days later as students crammed silent carrels for winter finals. Down in the 1F IT Helpdesk bay, Tachibana Yuuko checked subnet logs at Terminal C beside Langley at Terminal A and Shuhei at Terminal B while Yuuki napped upright in the corner armchair.

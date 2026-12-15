@@ -3,7 +3,7 @@
 ### June 20, 2031, Morning, Level -2 & Level -3 Junction
 
 ```fablefold-scene
-{"mood": "tension", "label": "Trapped Behind Bulkhead 3B", "effect": "rumble"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Trapped Behind Bulkhead 3B","effect":"rumble","floorId":"level-23","locationId":"ice-gallery","activeCharacters":["yuuna","yuuko","yuusha","yuuri","yuunagi"]}
 ```
 
 By dawn on the seventh morning of Polar Night, Outpost Shirahoshi felt like a wounded submarine sinking slowly under dark ice.
@@ -41,7 +41,7 @@ All five heads snapped toward Fujimoto Yuuri. Wearing a thin fitted thermal flee
 ### June 20, 2031, Late Morning, Inside the Forty-Meter Vent
 
 ```fablefold-scene
-{"mood": "night", "label": "Forty Meters in Pitch Dark", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Forty Meters in Pitch Dark","effect":"shiver","floorId":"level-23","locationId":"ice-gallery","activeCharacters":["yuuri","yuume"]}
 ```
 
 Minutes later, hoisted gently up to the ceiling grille by Yuusha and Yuuna, Fujimoto Yuuri squeezed flat onto her stomach inside the freezing aluminum air duct.
@@ -71,7 +71,7 @@ She kicked the fragile louver pins loose with both soft sneakers, dropped lightl
 ### June 20, 2031, Noon, Pulling the Tether
 
 ```fablefold-scene
-{"mood": "tension", "label": "Breaking the Bus Lock", "effect": "flash"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Breaking the Bus Lock","effect":"flash","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["yuuri","langley","yuuna","yuume","yuuko","yuusha"]}
 ```
 
 Ten feet down the dark corridor beside the Sub-Level Four ladder rim, L.A.N.G.L.E.Y. hovered rigidly in front of the glowing yellow junction cabinet, her USB tail spitting faint blue arcs as `GLASS-ZERO` drove station oxygen valves wide open upstairs.

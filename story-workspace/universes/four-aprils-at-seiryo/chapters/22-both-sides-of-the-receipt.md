@@ -3,7 +3,7 @@
 ### Monday Afternoon, January 8, 2029, Outside Fukuoka Civic Hall
 
 ```fablefold-scene
-{"mood": "day", "label": "Furisode Sleeves and Stray Whispers", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":0,"label":"Furisode Sleeves and Stray Whispers","effect":"none","locationId":"fukuoka-civic-hall","activeCharacters":["f06-mio","f08-maya"]}
 ```
 
 Sharp January sunlight polished the brick courtyard outside Fukuoka Civic Hall as bright red, emerald, and plum *furisode* sleeves swirled across the stone steps for Coming-of-Age Day.
@@ -61,7 +61,7 @@ Slowly, Maya laid the Tenjin dinner slip beside her seminar calendar notebook, p
 ### Friday Afternoon, January 19, 2029, Hakata Café
 
 ```fablefold-scene
-{"mood": "interior", "label": "Two Receipts Beside Iced Tea", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Two Receipts Beside Iced Tea","effect":"none","locationId":"hakata-station-district","activeCharacters":["m06-keigo","f08-maya"]}
 ```
 
 Bright afternoon glare washed clean through the tall street-facing glass of the quiet Hakata café, rattling gently whenever a bus rolled past Chikushi Exit.
@@ -107,7 +107,7 @@ She slid out of the booth before Keigo could catch his breath, dropped her dark 
 ### Saturday Afternoon, January 20 to Wednesday, January 24, 2029, Seiryo Courtyard
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Clean Facts Under Bare Trees", "effect": "none"}
+{"mood":"sunset","atmosphere":"snow","tension":0,"label":"Clean Facts Under Bare Trees","effect":"none","locationId":"seiryo-ryo","activeCharacters":["f08-maya","yuuka"]}
 ```
 
 By four-thirty Saturday afternoon, cold golden light slanted long across Seiryo's bare central courtyard as students hurried out from Saturday exam-prep sessions toward Nishijin.

@@ -3,7 +3,7 @@
 ### Wednesday Afternoon, October 18, 2028, Seiryo-ryo Common Study Hall
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Two-Word Replies Across the Study Hall", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Two-Word Replies Across the Study Hall","effect":"none","locationId":"seiryo-ryo","activeCharacters":["m01-ren","yuura","f04-mahiro","m05-ryosuke","f07-hina"]}
 ```
 
 Late afternoon sun slanted low across Seiryo-ryo's ground-floor common hall, lighting up empty vending cups and stacked Festival Event Ops wrist-band cartons along the center table.
@@ -65,7 +65,7 @@ She turned back toward the South Wing hallway. Alone beneath the humming fluores
 ### Tuesday Evening, October 24, 2028, Building 2 Courtyard and Bike Sheds
 
 ```fablefold-scene
-{"mood": "tension", "label": "Receipts Under the Bike Shed Lamp", "effect": "none"}
+{"mood":"melancholy","atmosphere":"vignette","tension":2,"label":"Receipts Under the Bike Shed Lamp","effect":"none","locationId":"building-2","activeCharacters":["m01-ren","yuuka","yuumi","yuura"]}
 ```
 
 Six nights later, brisk October wind swept dry leaves across Building Two's stone courtyard just past five-thirty, turning the campus lawns gray beneath orange walkway lamps.
@@ -125,7 +125,7 @@ She unlocked her rear wheel, swung onto the bicycle seat without looking back, a
 ### Wednesday Afternoon, October 25, 2028, North Wing Room 218
 
 ```fablefold-scene
-{"mood": "interior", "label": "Empty Keyring on the Desk", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Empty Keyring on the Desk","effect":"none","locationId":"seiryo-ryo","activeCharacters":["m01-ren","yuura"]}
 ```
 
 By four-fifteen on Wednesday afternoon, North Wing's second-floor hallway smelled faintly of damp laundry detergent and cold concrete.

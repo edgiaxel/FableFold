@@ -3,7 +3,7 @@
 ### Friday Afternoon, November 3, 2028, West Atelier Runway Pavilion
 
 ```fablefold-scene
-{"mood": "interior", "label": "Crisp Fabric Under Stage Lights", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Crisp Fabric Under Stage Lights","effect":"none","locationId":"west-atelier","activeCharacters":["f02-reina","m10-takumi","yuumi"]}
 ```
 
 Clear autumn sun flooded West Atelier's north windows on opening afternoon of Year Two *Seiryosai*, warming racks of wool coats and linen trousers.
@@ -45,7 +45,7 @@ Yuumi took a slow bite of sweet bread, surprised by how steady the loft felt bes
 ### Sunday Evening, November 5, 2028, Campus Lawn Food Stall
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Polite Distance Across Shared Tables", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Polite Distance Across Shared Tables","effect":"none","locationId":"campus-lawn","activeCharacters":["f04-mahiro","yuura","m05-ryosuke","yuumi","yuunagi","yuume"]}
 ```
 
 By five-thirty on Sunday afternoon, orange twilight stretched across the trampled lawn as three festival days wound down into folded canvas tarps, broom bristles, and greasy iron griddles.
@@ -103,7 +103,7 @@ Near the dorm bike racks, he pulled the warm aluminum can from his pocket and pr
 ### Tuesday Night, November 14 to Thursday, November 16, 2028, Seiryo-ryo Lounge and Meinohama Udon Counter
 
 ```fablefold-scene
-{"mood": "night", "label": "Warm Broth Past Ten on November Fourteenth", "effect": "glow"}
+{"mood":"joyful","atmosphere":"sparkles","tension":0,"label":"Warm Broth Past Ten on November Fourteenth","effect":"glow","locationId":"meinohama-district","activeCharacters":["yuunagi","yuuka","yuume","langley","m09-shuhei"]}
 ```
 
 Cold wind rattled bare zelkova branches along Muromi River past nine-forty Tuesday night as Langley Verica trudged through Seiryo-ryo's keycard lobby with her heavy messenger bag, the silver cat pin clicking faintly against her coat zipper.

@@ -3,7 +3,7 @@
 ### June 22, 2031, Morning, Level -2 Engineering Workbench
 
 ```fablefold-scene
-{"mood": "interior", "label": "Twelve Hours Without a Voice", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":1,"label":"Twelve Hours Without a Voice","effect":"none","floorId":"level-23","locationId":"engineering-bay","activeCharacters":["yuuna","yuume","langley"]}
 ```
 
 By nine o'clock on the ninth morning, Outpost Shirahoshi sounded quiet enough to hear tea simmering two rooms away.
@@ -39,7 +39,7 @@ Two thin horizontal lines of bright **teal** light flickered erratically across 
 ### June 22, 2031, Late Morning, Aftermath in the Bay
 
 ```fablefold-scene
-{"mood": "interior", "label": "Missing Logs, Same Sister", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":1,"label":"Missing Logs, Same Sister","effect":"none","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["langley","yuuki","yuuka","yuurei","yuunagi"]}
 ```
 
 A loud, ragged cheer exploded straight through the small steel Engineering room, rattling spare wrenches off the wall pegboard!
@@ -75,7 +75,7 @@ Even Yuuna let out a rough, relieved snort from behind the tool rack, wiping soo
 ### June 23, 2031, Noon, White Meridian Surface Apron
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Cobalt Twilight on the Horizon", "effect": "none"}
+{"mood":"triumph","atmosphere":"sunlight","tension":0,"label":"Cobalt Twilight on the Horizon","effect":"bloom","floorId":"surface","locationId":"surface-apron","activeCharacters":["yuumi","yuuka","yuusei","yuusha","yuume","yuuri"]}
 ```
 
 Thirty-six hours later, the howling katabatic gale finally broke into crystal-clear polar stillness.

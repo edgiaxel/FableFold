@@ -3,7 +3,7 @@
 ### Friday Afternoon, February 8, 2030, Kaze-no-oka Bakery and Seiryo-ryo Second-Floor Kitchenette
 
 ```fablefold-scene
-{"mood": "day", "label": "Two Cups in the Second-Floor Kitchen", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":0,"label":"Two Cups in the Second-Floor Kitchen","effect":"none","locationId":"kaze-no-oka","activeCharacters":["yuura","yuumi"]}
 ```
 
 Bright February sun angled low across Nishijin's covered arcade Friday afternoon, catching flour dust on the front glass of *Kaze-no-oka Bakery*.
@@ -67,7 +67,7 @@ Yuura let out a small, real breath of laughter and pushed the open paper bag acr
 ### Saturday Evening, February 16, 2030, Kaze-no-oka Bakery and Muromi Bridge
 
 ```fablefold-scene
-{"mood": "sunset", "label": "No Jokes on Muromi Bridge", "effect": "none"}
+{"mood":"sunset","atmosphere":"waterline","tension":1,"label":"No Jokes on Muromi Bridge","effect":"none","locationId":"kaze-no-oka","activeCharacters":["m05-ryosuke","yuura"]}
 ```
 
 Cold wind swept off Hakata Bay Saturday dusk, turning the Muromi River slate gray beneath pale pink streaks above the western hills.
@@ -135,7 +135,7 @@ Ryosuke blinked once before warm relief crossed his face. He laced his fingers f
 ### Tuesday Night, February 26, 2030, Livehouse Gekko, Daimyo
 
 ```fablefold-scene
-{"mood": "night", "label": "Clean Pocket at Livehouse Gekko", "effect": "none"}
+{"mood":"melancholy","atmosphere":"snow","tension":0,"label":"Clean Pocket at Livehouse Gekko","effect":"none","locationId":"livehouse-gekko","activeCharacters":["yuusha","f03-karin","m04-daiki"]}
 ```
 
 Cold late-February drizzle dampened Daimyo's brick alleys Tuesday night as neon beer signs glowed pink above basement stairwells.

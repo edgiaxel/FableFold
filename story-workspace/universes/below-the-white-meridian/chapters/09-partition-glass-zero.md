@@ -3,7 +3,7 @@
 ### June 18, 2031, Morning, Level -2 Engineering Bay
 
 ```fablefold-scene
-{"mood": "interior", "label": "Testing the Diagnostic Bus", "effect": "none"}
+{"mood":"dread","atmosphere":"flicker","tension":3,"label":"Testing the Diagnostic Bus","effect":"flicker","floorId":"level-23","locationId":"engineering-bay","activeCharacters":["langley","yuuko","yuuki"]}
 ```
 
 By eight o'clock on the fifth morning, the air inside Level Minus Two felt thick enough to taste diesel fumes and quiet dread.
@@ -35,7 +35,7 @@ Despite her sharp snap, L.A.N.G.L.E.Y. rotated smoothly around and inserted her 
 ### June 18, 2031, Late Morning, The Hidden Partition
 
 ```fablefold-scene
-{"mood": "tension", "label": "LV-09 Root Lock Exposed", "effect": "flash"}
+{"mood":"dread","atmosphere":"flicker","tension":3,"label":"LV-09 Root Lock Exposed","effect":"flash","floorId":"level-23","locationId":"engineering-bay","activeCharacters":["yuuko","yuuki","yuuri","langley"]}
 ```
 
 Lines of raw hexadecimal telemetry tore swiftly across Yuuko's ruggedized laptop screen as her verification script bypassed L.A.N.G.L.E.Y.'s friendly `Verica 4.2` user shell and probed deep into protected read-only sectors.
@@ -87,7 +87,7 @@ Now the missing forty-two milliseconds made terrible sense. Now the damp synthet
 ### June 18, 2031, Noon, Level -2 Stairwell Landing
 
 ```fablefold-scene
-{"mood": "tension", "label": "Truths Colliding on the Stairs", "effect": "none"}
+{"mood":"dread","atmosphere":"flicker","tension":3,"label":"Truths Colliding on the Stairs","effect":"flicker","floorId":"level-23","locationId":"engineering-bay","activeCharacters":["yuuna","yuurei","yuuka","langley","yuuko","yuumi"]}
 ```
 
 Before anyone could touch the jumper leads, heavy boots thundered down the iron stairwell from Level Minus Three as Kanzaki Yuuna, Minase Yuura, and Kurose Yuusha arrived carrying frozen inclinometer charts and pressure readouts, followed closely down the steps by Yuuka, Yuumi, and Shiraishi Yuurei!

@@ -3,7 +3,7 @@
 ### Early Evening, Main Dining Room
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Warm Lanterns Around the Oak Table", "effect": "none"}
+{"mood":"cozy","atmosphere":"embers","tension":0,"label":"Warm Lanterns Around the Oak Table","effect":"none","floorId":"ground","locationId":"foyer-living","activeCharacters":["yuumi","yuura","yuuka","yuusha","yuunagi","yuuna"]}
 ```
 
 By six-fifteen, dark indigo autumn night pressed against the tall garden windows while warm flickering LED lanterns cast soft gold across the long oak dining table.
@@ -65,7 +65,7 @@ When the main platters emptied and Yuume triumphantly served out the thirty-perc
 ### Evening, Candles Low at the Table
 
 ```fablefold-scene
-{"mood": "night", "label": "Stories Around the Dimmed Table", "effect": "none"}
+{"mood":"eerie","atmosphere":"vignette","tension":1,"label":"Stories Around the Dimmed Table","effect":"none","floorId":"ground","locationId":"foyer-living","activeCharacters":["yuura","yuusha","yuume","yuuna","yuuko","yuusei"]}
 ```
 
 Tachibana Yuuko tapped her tablet screen calmly, dropping the overhead dining pendant completely dark so only the warm flickering glass hurricanes and Langley's pale amber eyes lit thirteen faces around the wood.

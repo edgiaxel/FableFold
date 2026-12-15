@@ -3,7 +3,7 @@
 ### June 17, 2031, 04:10, Level -1 Sector C Valve & Medical Bay
 
 ```fablefold-scene
-{"mood": "interior", "label": "Scratches Above Head Height", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":1,"label":"Scratches Above Head Height","effect":"none","floorId":"level-1","locationId":"sector-c-bunks","activeCharacters":["yuuri","yuuko","yuuki"]}
 ```
 
 While the rest of the galley argued themselves hoarse over coffee pots and corporate contracts, Fujimoto Yuuri slipped quietly out the back door carrying a small pocket penlight and a steel folding step stool.
@@ -45,7 +45,7 @@ Yuuki stared cleanly at the sketch for three full seconds, all trace of sleepine
 ### June 17, 2031, 05:00, Level -3 Ice Gallery Seam
 
 ```fablefold-scene
-{"mood": "tension", "label": "The Bulging Glacier Floor", "effect": "rumble"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"The Bulging Glacier Floor","effect":"rumble","floorId":"level-23","locationId":"ice-gallery","activeCharacters":["yuura","yuuna","yuusha","yuunagi"]}
 ```
 
 At the exact same hour two decks below, Minase Yuura knelt beside the western blue ice wall of Level Minus Three wearing bright yellow thermal coveralls, squinting closely at a brass laser inclinometer clipped onto a tripod leg.

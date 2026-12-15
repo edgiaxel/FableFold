@@ -3,7 +3,7 @@
 ### Monday Morning, March 4, 2030, Seiryo Career Center and Room 312
 
 ```fablefold-scene
-{"mood": "day", "label": "Black Suits on the Eight-Thirty-Eight Train", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Black Suits on the Eight-Thirty-Eight Train","effect":"none","locationId":"building-2","activeCharacters":["yuuki","yuusei","yuura","m05-ryosuke"]}
 ```
 
 Since March first opened Japan's national job-hunting season on Friday, half the Kuko Line morning cars looked like a black-suited funeral procession carrying matching leather totes toward Tenjin and Hakata.
@@ -73,7 +73,7 @@ Yuuki watched him disappear downstairs, swallowed the last bite of her rice ball
 ### Tuesday Evening, March 12, 2030, Seiryo-ryo Room 204 and Second-Floor Corridor
 
 ```fablefold-scene
-{"mood": "interior", "label": "Five Quiet Minutes at the Ironing Board", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Five Quiet Minutes at the Ironing Board","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuuka","yuuna"]}
 ```
 
 Warm orange hallway lights hummed gently outside Room Two-Oh-Four Tuesday evening as most of Seiryo-ryo's second floor cleared out toward evening shifts and library study rooms.
@@ -131,7 +131,7 @@ Yuuna stared down at the dark pen and paper bakery bag in her calloused palms, s
 ### Friday Afternoon, March 22, 2030, Seiryo Main Courtyard Lawn
 
 ```fablefold-scene
-{"mood": "day", "label": "Warm Sun Over the Graduation Lawn", "effect": "glow"}
+{"mood":"joyful","atmosphere":"sparkles","tension":0,"label":"Warm Sun Over the Graduation Lawn","effect":"bloom","locationId":"campus-lawn","activeCharacters":["f09-mizuki","yuusei","yuuki","yuura","yuume","yuuko"]}
 ```
 
 Bright Friday sun warmed Seiryo's main zelkova courtyard March twenty-second as dark graduation gowns, cream hakama sashes, and proud family cameras filled every stone bench between Building One and Building Two.

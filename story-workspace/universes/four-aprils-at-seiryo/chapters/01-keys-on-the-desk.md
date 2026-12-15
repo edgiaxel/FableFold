@@ -3,7 +3,7 @@
 ### Thursday Morning, April 1, 2027, Seiryo-ryo Lobby and Second Floor
 
 ```fablefold-scene
-{"mood": "day", "label": "Move-In Morning at Seiryo-ryo", "effect": "none"}
+{"mood":"cozy","atmosphere":"petals","tension":0,"label":"Move-In Morning at Seiryo-ryo","effect":"none","locationId":"seiryo-ryo","activeCharacters":["fujisaki","yuuka","yuusha","yuusei","yuurei","yuunagi"]}
 ```
 
 Cardboard boxes blocked the sliding glass doors of Seiryo-ryo before nine-thirty in the morning.
@@ -107,6 +107,10 @@ Yuuka checked her watch and felt her tight shoulders drop. On Floor 2, at least,
 
 ### Early Afternoon, April 1, 2027, South Wing Third Floor and Room 312
 
+```fablefold-scene
+{"mood":"cozy","atmosphere":"petals","tension":0,"label":"Unpacking South Wing Room 312","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuuna","yuuki","yuuko","yuumi","f02-reina"]}
+```
+
 By one-thirty, the single elevator stopped moving altogether, jammed at the ground floor behind a tall mini-fridge.
 
 Kanzaki Yuuna climbed three concrete flights carrying a twelve-kilogram steel toolbox in her left hand and her younger sister Yuuki's rolled gray futon under her right arm. Two years working back-room repairs at Kuroki PC in Nishijin had hardened her wrists, yet hauling boxes beside squeaky freshman luggage still put a permanent scowl between her brows.
@@ -182,7 +186,7 @@ Yuuna didn't say another word while pressing the two hooks onto the closet wood.
 ### Early Evening, April 1, 2027, Room 303 and Third-Floor Sink Lounge
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Boxes Cleared Before Dusk", "effect": "none"}
+{"mood":"sunset","atmosphere":"petals","tension":0,"label":"Boxes Cleared Before Dusk","effect":"none","locationId":"seiryo-ryo","activeCharacters":["f07-hina","langley","yuura","yuuka","yuusha","yuume"]}
 ```
 
 By five-thirty, orange sunset light hit the stairwell glass and flattened stray cardboard outside the elevator into neat tied bundles.

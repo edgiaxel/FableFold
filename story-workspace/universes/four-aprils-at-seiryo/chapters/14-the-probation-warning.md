@@ -3,7 +3,7 @@
 ### Thursday Night, June 22, 2028, Room 312
 
 ```fablefold-scene
-{"mood": "tension", "label": "Yellow Slip Beneath Instant Noodles", "effect": "none"}
+{"mood":"tension","atmosphere":"overcast","tension":2,"label":"Yellow Slip Beneath Instant Noodles","effect":"shiver","locationId":"seiryo-ryo","activeCharacters":["yuuki","langley","yuusei"]}
 ```
 
 June rain hissed softly against Room Three-Twelve's high windowpane while Fujimoto Yuuki sat cross-legged inside a thick gray wool blanket cocoon, squinting dimly at a failing terminal script.
@@ -49,7 +49,7 @@ Yuuki stared hard at her scratched mousepad without answering, her jaw tight whi
 ### Tuesday Night, July 4 to Friday, July 7, 2028, Central Library Fourth-Floor Carrels
 
 ```fablefold-scene
-{"mood": "night", "label": "Lockdown Under Fourth-Floor Lamps", "effect": "none"}
+{"mood":"night","atmosphere":"none","tension":0,"label":"Lockdown Under Fourth-Floor Lamps","effect":"none","locationId":"central-library","activeCharacters":["m09-shuhei","yuuki","langley"]}
 ```
 
 On the third night of the four-evening library camp, Central Library's silent fourth floor smelled faintly of damp canvas coats, dry archival paper, and strong thermos coffee.
@@ -95,7 +95,7 @@ Yuuki wiped one sleeve quietly across her eyes, picked her gel pen back up, and 
 ### Sunday Evening, July 16, 2028, Central Library Stairs and Room 405
 
 ```fablefold-scene
-{"mood": "interior", "label": "Locked Doors and Hot Soup on Floor Four", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Locked Doors and Hot Soup on Floor Four","effect":"none","locationId":"central-library","activeCharacters":["yuuki","yuusei"]}
 ```
 
 By Sunday evening, midsummer humidity hung thick and heavy inside Seiryo-ryo's un-airconditioned stairwells as final July midterm grading wrapped up across campus.

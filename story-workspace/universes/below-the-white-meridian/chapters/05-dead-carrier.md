@@ -3,7 +3,7 @@
 ### June 16, 2031, Morning, Level -1 Bridge & Radar Dome
 
 ```fablefold-scene
-{"mood": "tension", "label": "Silence on Shortwave", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Silence on Shortwave","effect":"none","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["yuusei","yuuki","yuuka","yuuna","langley"]}
 ```
 
 At seven in the morning, the steady green carrier hiss from Outpost Shirahoshi's surface shortwave console flatlined into dead white static.
@@ -41,7 +41,7 @@ L.A.N.G.L.E.Y. drifted calmly into the hallway, tilting one cat-ear toward the h
 ### June 16, 2031, Late Morning, Level 0 Radio Mast Catwalk
 
 ```fablefold-scene
-{"mood": "storm", "label": "Clean Cut Three Meters Up", "effect": "flash"}
+{"mood":"storm","atmosphere":"snow","tension":2,"label":"Clean Cut Three Meters Up","effect":"shiver","floorId":"surface","locationId":"radio-mast","activeCharacters":["yuusha","yuusei"]}
 ```
 
 Outside Hatch Alpha, the polar night sky looked like an overturned inkwell torn apart by blowing snow crystals. Even with thick heated goggles sealed over her cheeks, cold bit straight through three layers of fleece within twenty seconds.
@@ -79,7 +79,7 @@ Yuusha hauled herself swiftly up beside her biological sister, shining her wide 
 ### June 16, 2031, Noon, Level -2 Engineering Dock
 
 ```fablefold-scene
-{"mood": "interior", "label": "Ozone by the Charging Cradle", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":1,"label":"Ozone by the Charging Cradle","effect":"none","floorId":"level-23","locationId":"engineering-bay","activeCharacters":["yuuko","yuuna"]}
 ```
 
 While Yuusei and Yuusha thawed frozen eyelashes inside Hatch Alpha, Kanzaki Yuuna knelt silently beside the open breaker panel on Level Minus Two, inspecting L.A.N.G.L.E.Y.'s empty wall charging dock with narrowed eyes.

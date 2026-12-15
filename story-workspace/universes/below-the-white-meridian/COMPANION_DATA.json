@@ -1,19 +1,57 @@
 {
   "map": {
-    "title": "Outpost Shirahoshi Vertical & Surface Grid",
-    "subtitle": "Polar station decks, subglacial shafts, and exterior snow beacons across the ten-day solstice.",
+    "title": "Outpost Shirahoshi: Ice & Sub-Levels",
+    "subtitle": "Four-level subglacial research post across Polar Night, gated strictly by operational breach depth.",
     "terrainPaths": [
       {
-        "d": "M 8 8 L 92 8 L 92 92 L 8 92 Z",
-        "kind": "border"
+        "d": "M 4 6 L 96 6 L 96 62 L 4 62 Z",
+        "kind": "border",
+        "levelId": "surface"
       },
       {
-        "d": "M 10 10 L 90 10 L 90 90 L 10 90 Z",
-        "kind": "land"
+        "d": "M 10 38 Q 48 34 90 38 L 90 58 L 10 58 Z",
+        "kind": "land",
+        "levelId": "surface"
       },
       {
-        "d": "M 12 30 L 88 30",
-        "kind": "current"
+        "d": "M 14 26 Q 50 20 88 26",
+        "kind": "current",
+        "levelId": "surface"
+      },
+      {
+        "d": "M 4 6 L 96 6 L 96 62 L 4 62 Z",
+        "kind": "border",
+        "levelId": "level-1"
+      },
+      {
+        "d": "M 10 10 L 90 10 L 90 58 L 10 58 Z",
+        "kind": "land",
+        "levelId": "level-1"
+      },
+      {
+        "d": "M 4 6 L 96 6 L 96 62 L 4 62 Z",
+        "kind": "border",
+        "levelId": "level-23"
+      },
+      {
+        "d": "M 10 10 L 90 10 L 90 58 L 10 58 Z",
+        "kind": "land",
+        "levelId": "level-23"
+      },
+      {
+        "d": "M 12 34 L 88 34",
+        "kind": "current",
+        "levelId": "level-23"
+      },
+      {
+        "d": "M 4 6 L 96 6 L 96 62 L 4 62 Z",
+        "kind": "border",
+        "levelId": "level-4"
+      },
+      {
+        "d": "M 18 12 L 82 12 L 82 56 L 18 56 Z",
+        "kind": "water",
+        "levelId": "level-4"
       }
     ],
     "locations": [
@@ -35,7 +73,8 @@
             "chapter": 18,
             "summary": "Cleared under cobalt midwinter twilight for Twin Otter extraction."
           }
-        ]
+        ],
+        "levelId": "surface"
       },
       {
         "id": "habitat-deck",
@@ -55,7 +94,8 @@
             "chapter": 14,
             "summary": "Galley table became the truce point where hidden 2014 files and family trust debts surfaced."
           }
-        ]
+        ],
+        "levelId": "level-1"
       },
       {
         "id": "engineering-bay",
@@ -75,7 +115,8 @@
             "chapter": 18,
             "summary": "Workbench site where Yuuna repaired L.A.N.G.L.E.Y.'s surge resistor and brought her back online."
           }
-        ]
+        ],
+        "levelId": "level-23"
       },
       {
         "id": "radar-cupola",
@@ -96,7 +137,8 @@
             "chapter": 16,
             "summary": "Operating bench for the forty-millisecond hot-flash wipe across L.A.N.G.L.E.Y.'s bus."
           }
-        ]
+        ],
+        "levelId": "level-1"
       },
       {
         "id": "hydroponics-bay",
@@ -107,7 +149,8 @@
         "kind": "landmark",
         "faction": "Level -1 Habitat",
         "summary": "Violet-lit arctic moss and herb bay tended by Yuunagi to keep station oxygen balanced.",
-        "lockedLabel": "Greenhouse Module"
+        "lockedLabel": "Greenhouse Module",
+        "levelId": "level-1"
       },
       {
         "id": "ice-gallery",
@@ -128,7 +171,8 @@
             "chapter": 12,
             "summary": "Ten-ton glacial ice shelf buckled Bulkhead 3B before Yuusha freed Yuusei."
           }
-        ]
+        ],
+        "levelId": "level-23"
       },
       {
         "id": "radio-mast",
@@ -139,7 +183,8 @@
         "kind": "landmark",
         "faction": "Level 0 Surface",
         "summary": "Iced lattice tower whose armored coaxial feed was cleanly sheared three meters above untouched ladder frost.",
-        "lockedLabel": "Exterior Tower"
+        "lockedLabel": "Exterior Tower",
+        "levelId": "surface"
       },
       {
         "id": "sub-level-4",
@@ -156,7 +201,8 @@
             "chapter": 17,
             "summary": "Manual wheel opened safely after solenoid unlock, bleeding methane-brine pressure down to 3.2 MPa."
           }
-        ]
+        ],
+        "levelId": "level-4"
       },
       {
         "id": "bleed-stack",
@@ -173,7 +219,8 @@
             "chapter": 17,
             "summary": "Ignited into a thirty-foot flame plume during Solstice whiteout to relieve Sub-Level -4."
           }
-        ]
+        ],
+        "levelId": "surface"
       }
     ],
     "routes": [
@@ -225,6 +272,257 @@
         "dashed": true,
         "unlockChapter": 15
       }
+    ],
+    "mode": "floorplan",
+    "levels": [
+      {
+        "id": "surface",
+        "label": "Surface (0m)",
+        "order": 1,
+        "unlockChapter": 1
+      },
+      {
+        "id": "level-1",
+        "label": "Level -1 Habitat",
+        "order": 2,
+        "unlockChapter": 1
+      },
+      {
+        "id": "level-23",
+        "label": "Levels -2 / -3 Core",
+        "order": 3,
+        "unlockChapter": 1
+      },
+      {
+        "id": "level-4",
+        "label": "Sub-Level -4 Vault",
+        "order": 4,
+        "unlockChapter": 11
+      }
+    ],
+    "rooms": [
+      {
+        "id": "surface-apron",
+        "name": "Runway & Surface Apron",
+        "levelId": "surface",
+        "x": 34,
+        "y": 36,
+        "w": 32,
+        "h": 28,
+        "kind": "exterior",
+        "doors": [
+          {
+            "side": "s",
+            "offset": 50
+          }
+        ],
+        "stairs": [
+          {
+            "x": 50,
+            "y": 78,
+            "direction": "down"
+          }
+        ],
+        "unlockChapter": 1,
+        "faction": "Level 0",
+        "summary": "Wind-scoured ski-plane pad, fuel drums, and Hatch Alpha leading down into Outpost Shirahoshi."
+      },
+      {
+        "id": "radio-mast",
+        "name": "West Radio Mast Catwalk",
+        "levelId": "surface",
+        "x": 8,
+        "y": 20,
+        "w": 22,
+        "h": 24,
+        "kind": "exterior",
+        "unlockChapter": 5,
+        "lockedLabel": "West Perimeter Mast",
+        "faction": "Level 0",
+        "summary": "High-wind guyed antenna truss twelve meters off the apron rim; primary shortwave mast."
+      },
+      {
+        "id": "bleed-stack",
+        "name": "North Surface Exhaust Stack",
+        "levelId": "surface",
+        "x": 70,
+        "y": 20,
+        "w": 22,
+        "h": 24,
+        "kind": "exterior",
+        "unlockChapter": 15,
+        "lockedLabel": "North Snow Drift",
+        "faction": "Level 0",
+        "summary": "Hundred-twenty-meter north vent pipe rising through coastal drift to bleed deep vault pressure."
+      },
+      {
+        "id": "radar-cupola",
+        "name": "Radar Cupola",
+        "levelId": "level-1",
+        "x": 10,
+        "y": 14,
+        "w": 22,
+        "h": 28,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "e",
+            "offset": 50
+          }
+        ],
+        "unlockChapter": 3,
+        "lockedLabel": "West Sensor Alcove",
+        "faction": "Level -1",
+        "summary": "Reinforced acrylic observation blister housing dish servos and local network relays."
+      },
+      {
+        "id": "habitat-deck",
+        "name": "Bridge & Mess Galley",
+        "levelId": "level-1",
+        "x": 35,
+        "y": 14,
+        "w": 30,
+        "h": 34,
+        "kind": "corridor",
+        "doors": [
+          {
+            "side": "w",
+            "offset": 40
+          },
+          {
+            "side": "e",
+            "offset": 40
+          },
+          {
+            "side": "s",
+            "offset": 50
+          }
+        ],
+        "stairs": [
+          {
+            "x": 50,
+            "y": 20,
+            "direction": "up"
+          }
+        ],
+        "unlockChapter": 1,
+        "faction": "Level -1",
+        "summary": "Command bridge, communal steel mess tables, bunk corridors, and medical/archive cubbies."
+      },
+      {
+        "id": "hydroponics-bay",
+        "name": "Hydroponics Greenhouse",
+        "levelId": "level-1",
+        "x": 68,
+        "y": 14,
+        "w": 22,
+        "h": 28,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "w",
+            "offset": 50
+          }
+        ],
+        "unlockChapter": 3,
+        "lockedLabel": "East Grow Bay",
+        "faction": "Level -1",
+        "summary": "LED-lit moss trays, soil drums, and filtered air scrubbers keeping crew vitals steady."
+      },
+      {
+        "id": "sector-c-bunks",
+        "name": "Sector C & Med Bay",
+        "levelId": "level-1",
+        "x": 20,
+        "y": 54,
+        "w": 60,
+        "h": 28,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "n",
+            "offset": 50
+          }
+        ],
+        "unlockChapter": 2,
+        "lockedLabel": "Sleeping Wing & Dispensary",
+        "faction": "Level -1",
+        "summary": "Insulated crew berths, glycol radiator manifolds, Yuuri's med closet, and old paper archive."
+      },
+      {
+        "id": "engineering-bay",
+        "name": "Level -2 Engineering Bay",
+        "levelId": "level-23",
+        "x": 16,
+        "y": 14,
+        "w": 68,
+        "h": 32,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "s",
+            "offset": 50
+          }
+        ],
+        "stairs": [
+          {
+            "x": 84,
+            "y": 50,
+            "direction": "up"
+          }
+        ],
+        "unlockChapter": 1,
+        "faction": "Level -2",
+        "summary": "Geothermal heat exchangers, welding benches, diagnostic bus dock, and battery charging cradle."
+      },
+      {
+        "id": "ice-gallery",
+        "name": "Level -3 Ice-Core Gallery",
+        "levelId": "level-23",
+        "x": 16,
+        "y": 54,
+        "w": 68,
+        "h": 30,
+        "kind": "corridor",
+        "doors": [
+          {
+            "side": "n",
+            "offset": 50
+          }
+        ],
+        "stairs": [
+          {
+            "x": 82,
+            "y": 78,
+            "direction": "down"
+          }
+        ],
+        "unlockChapter": 2,
+        "lockedLabel": "Deep Core Corridor",
+        "faction": "Level -3",
+        "summary": "Raw blue glacial gallery, sixteen hex bolts over the unlisted shaft, Bulkhead 3B, and overhead vent."
+      },
+      {
+        "id": "sub-level-4",
+        "name": "Sub-Level -4 Dome",
+        "levelId": "level-4",
+        "x": 20,
+        "y": 18,
+        "w": 60,
+        "h": 64,
+        "kind": "secret",
+        "stairs": [
+          {
+            "x": 50,
+            "y": 18,
+            "direction": "up"
+          }
+        ],
+        "unlockChapter": 11,
+        "lockedLabel": "Deep Anomaly",
+        "faction": "Sub-Level -4",
+        "summary": "44 meters beneath bedrock: 2014 titanium containment dome over pressurized subglacial methane brine."
+      }
     ]
   },
   "characters": [
@@ -243,7 +541,9 @@
           "chapter": 14,
           "summary": "Confessed the two-hundred-million-yen trust debt in the galley and rallied the crew together."
         }
-      ]
+      ],
+      "locationId": "surface-apron",
+      "levelId": "surface"
     },
     {
       "id": "yuuna",
@@ -264,7 +564,9 @@
           "chapter": 18,
           "summary": "Spun open the seized relief wheel and repaired L.A.N.G.L.E.Y.'s burned surge resistor."
         }
-      ]
+      ],
+      "locationId": "engineering-bay",
+      "levelId": "level-23"
     },
     {
       "id": "langley",
@@ -293,7 +595,9 @@
           "chapter": 18,
           "summary": "Rebooted cleanly minus 2024-2026 video logs, keeping her sarcastic teal eyes intact."
         }
-      ]
+      ],
+      "locationId": "habitat-deck",
+      "levelId": "level-1"
     },
     {
       "id": "yuumi",
@@ -314,7 +618,9 @@
           "chapter": 17,
           "summary": "Waded into freezing Sub-Level -4 brine with Yuurei to recover the original backup tape cylinder."
         }
-      ]
+      ],
+      "locationId": "habitat-deck",
+      "levelId": "level-1"
     },
     {
       "id": "yuura",
@@ -331,7 +637,9 @@
           "chapter": 8,
           "summary": "Discovered bowing steel fractures and 11.8 MPa gas pressure beneath the floor ring."
         }
-      ]
+      ],
+      "locationId": "ice-gallery",
+      "levelId": "level-23"
     },
     {
       "id": "yuuko",
@@ -352,7 +660,9 @@
           "chapter": 16,
           "summary": "Rigged the five-volt bench bus with Yuuki to permanently erase the hardware containment lock."
         }
-      ]
+      ],
+      "locationId": "ice-gallery",
+      "levelId": "level-23"
     },
     {
       "id": "yuuki",
@@ -373,7 +683,9 @@
           "chapter": 16,
           "summary": "Executed the forty-millisecond hot-flash wipe across L.A.N.G.L.E.Y.'s shared memory bus."
         }
-      ]
+      ],
+      "locationId": "radar-cupola",
+      "levelId": "level-1"
     },
     {
       "id": "yuusei",
@@ -394,7 +706,9 @@
           "chapter": 15,
           "summary": "Drove the snowcat blind on a braced ankle to thaw and ignite the surface bleed stack."
         }
-      ]
+      ],
+      "locationId": "surface-apron",
+      "levelId": "surface"
     },
     {
       "id": "yuusha",
@@ -415,7 +729,9 @@
           "chapter": 17,
           "summary": "Wrenched open the frozen Sub-Level -4 relief wheel alongside Yuuna at 14.1 MPa."
         }
-      ]
+      ],
+      "locationId": "surface-apron",
+      "levelId": "surface"
     },
     {
       "id": "yuunagi",
@@ -432,7 +748,9 @@
           "chapter": 14,
           "summary": "Halted galley panic with a quiet stare and forced Yuurei and Yuuka to share every hidden truth."
         }
-      ]
+      ],
+      "locationId": "hydroponics-bay",
+      "levelId": "level-1"
     },
     {
       "id": "yuurei",
@@ -453,7 +771,9 @@
           "chapter": 17,
           "summary": "Recovered original backup magnetic reels from rising Sub-Level -4 brine with Yuumi."
         }
-      ]
+      ],
+      "locationId": "hydroponics-bay",
+      "levelId": "level-1"
     },
     {
       "id": "yuume",
@@ -470,7 +790,9 @@
           "chapter": 13,
           "summary": "Held Bulkhead 3B open with a crowbar until rescued through the frozen vent duct by Yuuri."
         }
-      ]
+      ],
+      "locationId": "sector-c-bunks",
+      "levelId": "level-1"
     },
     {
       "id": "yuuri",
@@ -491,7 +813,9 @@
           "chapter": 13,
           "summary": "Crawled forty meters through a freezing aluminum duct to save Yuume and unplug L.A.N.G.L.E.Y."
         }
-      ]
+      ],
+      "locationId": "sector-c-bunks",
+      "levelId": "level-1"
     }
   ],
   "relationships": [
@@ -624,6 +948,102 @@
           "summary": "Permanently destroyed by Yuuki and Yuuko's forty-millisecond hot-flash wipe."
         }
       ]
+    }
+  ],
+  "guideConfig": {
+    "tabs": {
+      "map": "Outpost Plan",
+      "characters": "Crew (13)",
+      "codex": "Logs & Seals",
+      "timeline": "10-Day Log"
+    },
+    "codexCategories": [
+      {
+        "id": "clue",
+        "label": "Anomalies & Seals"
+      },
+      {
+        "id": "term",
+        "label": "Station Systems"
+      },
+      {
+        "id": "faction",
+        "label": "2014 Archives"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "id": "wm-tl-day1",
+      "dateLabel": "Jun 14, 2031 (Day 1)",
+      "title": "Landfall at Outpost Shirahoshi",
+      "description": "Twin ski-planes drop all thirteen household members before a katabatic blizzard seals the runway; 400 kW of unaccounted power draw appears on Level -2.",
+      "unlockChapter": 1,
+      "locationId": "surface-apron"
+    },
+    {
+      "id": "wm-tl-day2-glitch",
+      "dateLabel": "Jun 15, 2031 (Day 2)",
+      "title": "Four-Tenths of a Second",
+      "description": "Blizzard locks Level 0 in whiteout while L.A.N.G.L.E.Y. registers a silent 0.4-second eye glitch beside the bolted floor plate on Level -3.",
+      "unlockChapter": 3,
+      "locationId": "radar-cupola"
+    },
+    {
+      "id": "wm-tl-day3-mast",
+      "dateLabel": "Jun 16, 2031 (Day 3)",
+      "title": "Sheared Mast & 2014 Paper File",
+      "description": "Shortwave carrier drops dead after clean mechanical shears cut the exterior mast cables; Yuurei conceals salvaged 2014 shipping logs.",
+      "unlockChapter": 5,
+      "locationId": "radio-mast"
+    },
+    {
+      "id": "wm-tl-day4-frost",
+      "dateLabel": "Jun 17, 2031 (Day 4)",
+      "title": "Sector C Frost & Missing Coolant",
+      "description": "Someone shuts Sector C's glycol valve during sleeping hours; Yuuri tracks missing hydraulic fluid and ceiling-height scratches above the corridor.",
+      "unlockChapter": 7,
+      "locationId": "sector-c-bunks"
+    },
+    {
+      "id": "wm-tl-day5-partition",
+      "dateLabel": "Jun 18, 2031 (Day 5)",
+      "title": "Root Lock in LV-09 Memory",
+      "description": "Yuuko and Yuuki isolate an alien partition overriding L.A.N.G.L.E.Y. at reset; locked doors trap the crew until pixel signals warn Level -1.",
+      "unlockChapter": 9,
+      "locationId": "engineering-bay"
+    },
+    {
+      "id": "wm-tl-day6-breach",
+      "dateLabel": "Jun 19, 2031 (Day 6)",
+      "title": "Forty-Four Meters Down & Ice Collapse",
+      "description": "Torching sixteen hex bolts exposes a 2014 methane-brine containment dome under crushing pressure; collapsing ice traps Level -3 corridors.",
+      "unlockChapter": 11,
+      "locationId": "sub-level-4"
+    },
+    {
+      "id": "wm-tl-day7-duct",
+      "dateLabel": "Jun 20, 2031 (Day 7)",
+      "title": "Forty Meters Through the Dark Vent",
+      "description": "Yuuri crawls a frozen overhead duct to pull L.A.N.G.L.E.Y. off the active bus before Yuunagi forces every hidden ledger onto the galley table.",
+      "unlockChapter": 13,
+      "locationId": "habitat-deck"
+    },
+    {
+      "id": "wm-tl-day8-solstice",
+      "dateLabel": "Jun 21, 2031 (Solstice)",
+      "title": "Forty Milliseconds & Surface Vent Open",
+      "description": "At 13.6 MPa, live kernel wipe frees L.A.N.G.L.E.Y. while crews thaw the north bleed stack and spin the frozen relief wheel open.",
+      "unlockChapter": 16,
+      "locationId": "bleed-stack"
+    },
+    {
+      "id": "wm-tl-day10-horizon",
+      "dateLabel": "Jun 22 to 23, 2031",
+      "title": "First Horizon Glow",
+      "description": "Pressures normalize, Verica reboots clean without the 2014 lock, and twilight finally breaks over the runway for extraction.",
+      "unlockChapter": 18,
+      "locationId": "surface-apron"
     }
   ]
 }

@@ -3,7 +3,7 @@
 ### Friday Afternoon, November 5, 2027, Building 2 Finance Room and Arcade
 
 ```fablefold-scene
-{"mood": "interior", "label": "Ledgers Behind Building Two", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Ledgers Behind Building Two","effect":"none","locationId":"building-2","activeCharacters":["f06-mio","yuuka","yuuna"]}
 ```
 
 Gray coastal clouds hung low over Fukuoka Seiryo University on the opening afternoon of *Seiryosai*, carrying fried yakisoba smoke through Building 2's open ground-floor windows.
@@ -53,7 +53,7 @@ Standing alone under the cold arcade, Yuuka stared after her sister's retreating
 ### Saturday Night, November 6, 2027, Campus Lawn Outdoor Stage
 
 ```fablefold-scene
-{"mood": "storm", "label": "Squall Over the Lawn Stage", "effect": "flash"}
+{"mood":"storm","atmosphere":"thunderstorm","tension":2,"label":"Squall Over the Lawn Stage","effect":"thunder","locationId":"campus-lawn","activeCharacters":["f03-karin","m04-daiki","m01-ren","yuusha","yuusei"]}
 ```
 
 By six-thirty Saturday night, the bay squall swept Campus Lawn sideways.
@@ -99,7 +99,7 @@ Ducking under the overhang with her bass case, Yuusha looked back across the mud
 ### Saturday Night, November 6, 2027, Lawn Stage Truss and Equipment Shed
 
 ```fablefold-scene
-{"mood": "storm", "label": "Blue Tarps in the Mud", "effect": "rumble"}
+{"mood":"storm","atmosphere":"thunderstorm","tension":2,"label":"Blue Tarps in the Mud","effect":"rumble","locationId":"campus-lawn","activeCharacters":["m02-sosuke","yuuna"]}
 ```
 
 Mud sucked coldly around Yuuna's boots along the rear edge of the stage scaffold.
@@ -139,7 +139,7 @@ Warm guilt crept up Yuuna's cold neck as yesterday's brush-off under the arcade 
 ### Sunday Evening, November 7, 2027, Behind Building 2
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Under the Eaves After Teardown", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Under the Eaves After Teardown","effect":"none","locationId":"building-2","activeCharacters":["m06-keigo","yuuka"]}
 ```
 
 By Sunday evening, the storm had slowed to a thin cold drizzle dripping from Building 2's concrete eaves.
@@ -181,7 +181,7 @@ Yuuka caught her breath, glancing down briefly at her scuffed loafers.
 ### Sunday Evening, November 7, 2027, Building 2 West Plaza
 
 ```fablefold-scene
-{"mood": "night", "label": "Across the Wet Plaza", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Across the Wet Plaza","effect":"none","locationId":"building-2"}
 ```
 
 Five minutes later, Yuuna shoved open Building 2's side steel door with one shoulder, balancing a plastic crate of tangled workshop cables against her hip.

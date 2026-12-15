@@ -3,7 +3,7 @@
 ### Thursday Night, November 30 to Friday Evening, December 1, 2028, Room 312 and Hakata Station Café Street
 
 ```fablefold-scene
-{"mood": "night", "label": "Instant Udon and Neon Steam", "effect": "none"}
+{"mood":"night","atmosphere":"none","tension":0,"label":"Instant Udon and Neon Steam","effect":"none","locationId":"hakata-station-district","activeCharacters":["yuuki","yuuri","yuuna","yuusei","langley"]}
 ```
 
 Steam from cheap kitsune udon drifted past Fujimoto Yuuri's face as she balanced a cardboard tray of convenience-store snacks against her hip outside Room Three-Twelve.
@@ -61,7 +61,7 @@ Yet the next morning at Saturday breakfast toast in Seiryo-ryo, when Yuuka stopp
 ### Wednesday Night, December 6, 2028, Room 402
 
 ```fablefold-scene
-{"mood": "interior", "label": "Sepia Ink and Crossed Dates", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Sepia Ink and Crossed Dates","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuurei","yuuri"]}
 ```
 
 By Wednesday night, Yuuri couldn't swallow miso soup without her hands shaking.
@@ -135,7 +135,7 @@ Yuuri nodded slowly, wiping one sleeve roughly across her cheeks, though every b
 ### Tuesday Afternoon, December 12, 2028, Building 2 Arcade and Second-Floor Kitchenette
 
 ```fablefold-scene
-{"mood": "day", "label": "Warm Scarf Before the Storm", "effect": "none"}
+{"mood":"day","atmosphere":"none","tension":0,"label":"Warm Scarf Before the Storm","effect":"none","locationId":"building-2","activeCharacters":["yuuka","yuume","yuuri","yuurei","yuuna"]}
 ```
 
 Bright winter sun cut sideways across Building Two's arcade Tuesday afternoon as sophomore accounting exams finished for the term.

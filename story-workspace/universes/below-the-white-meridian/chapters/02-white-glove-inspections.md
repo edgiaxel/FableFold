@@ -3,7 +3,7 @@
 ### June 14, 2031, Night, Level -1 Habitat Corridor
 
 ```fablefold-scene
-{"mood": "interior", "label": "Inspecting the Polar Quarters", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":1,"label":"Inspecting the Polar Quarters","effect":"none","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["yuumi","yuura"]}
 ```
 
 Tachibana Yuumi peeled off one pristine white cotton inspection glove beside Bunk Row Four and sighed with quiet, wounded dignity at a faint gray boot smudge near the locker trim.
@@ -37,7 +37,7 @@ Down the hall in the narrow galley, warm steam carrying roasted garlic and soy s
 ### June 14, 2031, Late Evening, Level -1 Mess Galley & Ice Map
 
 ```fablefold-scene
-{"mood": "interior", "label": "First Warm Meal Below the Ice", "effect": "none"}
+{"mood":"cozy","atmosphere":"none","tension":0,"label":"First Warm Meal Below the Ice","effect":"none","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["yuuko","yuumi","langley","yuuka","yuuna"]}
 ```
 
 Within ten minutes, long steel benches along both sides of the mess table held bowls, steaming rice mugs, and twelve distinct voices overlapping at once while L.A.N.G.L.E.Y. hovered cleanly above the end of the table beside the thermostat dial.
@@ -100,7 +100,7 @@ The table went quiet for two beats as every eye turned toward the corridor frame
 ### June 14, 2031, Midnight, Level -3 Ice-Core Gallery
 
 ```fablefold-scene
-{"mood": "night", "label": "Frost Plate Above the Unlisted Shaft", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":1,"label":"Frost Plate Above the Unlisted Shaft","effect":"none","floorId":"level-23","locationId":"ice-gallery","activeCharacters":["yuura","yuuna","yuuko"]}
 ```
 
 At midnight, while half the crew turned in for first sleep shift, Yuuko, Yuuna, and Yuura climbed down the frosty iron ladder into Level Minus Three carrying bright LED work lamps.

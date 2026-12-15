@@ -121,5 +121,43 @@ describe("Below the White Meridian (Chapters 1 to 18)", () => {
     expect(ch18?.stats.unlockedLocations).toBe(companionData.map?.locations.length);
     expect(ch18?.stats.unlockedCharacters).toBe(companionData.characters?.length);
     expect(ch18?.stats.unlockedCodex).toBe(companionData.codex?.length);
+    expect(ch18?.guideConfig.tabs.map).toBe("Outpost Plan");
+    expect(ch18?.map?.mode).toBe("floorplan");
+    expect(ch18?.map?.levels).toHaveLength(4);
+    expect(ch18?.map?.rooms).toHaveLength(10);
+    expect(ch18?.timeline).toHaveLength(9);
+  });
+
+  it("ensures every chapter scene uses unlocked Outpost Shirahoshi rooms/locations and zero spoilers", () => {
+    const companionData = JSON.parse(
+      fs.readFileSync(path.join(STORY_DIR, "COMPANION_DATA.json"), "utf8"),
+    ) as StoryCompanionData;
+    const files = fs
+      .readdirSync(path.join(STORY_DIR, "chapters"))
+      .filter((file) => file.endsWith(".md"))
+      .sort();
+
+    files.forEach((file, idx) => {
+      const chNum = idx + 1;
+      const content = fs.readFileSync(path.join(STORY_DIR, "chapters", file), "utf8");
+      const blocks = parseChapterMarkdown(content);
+      const filtered = filterCompanionForChapter(companionData, chNum)!;
+      const unlockedPlaceIds = new Set([
+        ...(filtered.map?.locations ?? []).filter((l) => !l.locked).map((l) => l.id),
+        ...(filtered.map?.rooms ?? []).filter((r) => !r.locked).map((r) => r.id),
+      ]);
+      const unlockedCharIds = new Set(filtered.characters.map((c) => c.id));
+
+      const scenes = blocks.filter((b) => b.type === "scene");
+      expect(scenes.length).toBeGreaterThan(0);
+      for (const sc of scenes) {
+        if (sc.locationId) {
+          expect(unlockedPlaceIds.has(sc.locationId)).toBe(true);
+        }
+        for (const cid of sc.activeCharacters ?? []) {
+          expect(unlockedCharIds.has(cid)).toBe(true);
+        }
+      }
+    });
   });
 });

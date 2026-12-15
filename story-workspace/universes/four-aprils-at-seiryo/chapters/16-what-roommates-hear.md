@@ -3,7 +3,7 @@
 ### Tuesday Afternoon, August 22, 2028, Room 408 and South Wing Fourth-Floor Hall
 
 ```fablefold-scene
-{"mood": "tension", "label": "Packed Synth Stand in Room Four-Oh-Eight", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Packed Synth Stand in Room Four-Oh-Eight","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuusha","f03-karin","yuusei","yuuka"]}
 ```
 
 Late August heat sat thick in Seiryo-ryo's fourth-floor stairwell, smelling of wet concrete and warm dust.
@@ -69,7 +69,7 @@ By the stairs, Yuuka looked once from Yuusei's closed door to Yuusha's, pressed 
 ### Tuesday Evening, September 5, 2028, Seiryo-ryo Stairwell and Room 405
 
 ```fablefold-scene
-{"mood": "interior", "label": "Closed Doors on Floor Four", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Closed Doors on Floor Four","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuusei","yuusha","f09-mizuki"]}
 ```
 
 Two weeks later, September air stayed humid inside Seiryo-ryo's stairwells even after evening rain cooled the river outside.
@@ -129,7 +129,7 @@ The deadbolt clicked shut. Beyond the wood, Yuusha stood silent for ten seconds 
 ### Saturday Evening, September 9 to Tuesday, September 12, 2028, Hakata Waterfront and Seiryo-ryo
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Harbor Lights on September Ninth", "effect": "glow"}
+{"mood":"joyful","atmosphere":"sparkles","tension":0,"label":"Harbor Lights on September Ninth","effect":"glow","locationId":"hakata-station-district","activeCharacters":["m08-kazuo","yuurei"]}
 ```
 
 Saturday breeze blew warm salt air off Hakata Bay, carrying ferry horns across the timber deck outside Bayside Place.

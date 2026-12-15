@@ -3,7 +3,7 @@
 ### Late Morning, Imajuku Road and Local Supermarket
 
 ```fablefold-scene
-{"mood": "day", "label": "Saturday Errand Run in Nishi Ward", "effect": "none"}
+{"mood":"fun","atmosphere":"sunlight","tension":0,"label":"Saturday Errand Run in Nishi Ward","effect":"none","floorId":"imajuku","locationId":"imajuku-run","activeCharacters":["yuusei","yuusha","yuume","yuuri"]}
 ```
 
 Crisp twenty-one-degree autumn sunlight flooded the Nishi Ward road toward Imajuku as the **Toyota Innova Zenix** rolled smoothly past neighborhood hedges and coastal breeze-swept power lines.
@@ -95,7 +95,7 @@ Yuusha groaned dramatically, climbed into the middle row beside Yuuri, and leane
 ### Early Afternoon, Mansion Garden and Greenhouse
 
 ```fablefold-scene
-{"mood": "day", "label": "Autumn Air Behind the Glass", "effect": "none"}
+{"mood":"fun","atmosphere":"petals","tension":0,"label":"Autumn Air Behind the Glass","effect":"none","floorId":"ground","locationId":"garden-greenhouse","activeCharacters":["yuumi","yuunagi","yuura","yuume","yuuri"]}
 ```
 
 Back at the Nishi Ward mansion, the fenced backyard stayed quiet except for dry wind rustling across the cedar eaves and the gentle rhythmic snip of pruning shears.

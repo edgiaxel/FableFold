@@ -3,7 +3,7 @@
 ### Friday Evening, May 10, 2030, Seiryo-ryo Room 312
 
 ```fablefold-scene
-{"mood": "interior", "label": "An Unexpected Call Under Gray Blankets", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"An Unexpected Call Under Gray Blankets","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuuki"]}
 ```
 
 Warm May rain drummed lightly against the third-floor window of Room Three-Twelve Friday afternoon while Fujimoto Yuuki sat half-buried inside her thick gray fleece blanket sorting test assertions on her laptop.
@@ -45,7 +45,7 @@ Yuuki tugged off her blanket, grabbed two soy-sauce instant ramen packs, three e
 ### Friday Night, May 10, 2030, Nishijin Convenience Store and Meinohama Apartment 201
 
 ```fablefold-scene
-{"mood": "night", "label": "Noodles and Eight Hours on the Floor", "effect": "none"}
+{"mood":"night","atmosphere":"none","tension":0,"label":"Noodles and Eight Hours on the Floor","effect":"none","locationId":"meinohama-district","activeCharacters":["yuusei","yuuki"]}
 ```
 
 Three hours earlier in the back storage room behind Nishijin's convenience store, Kurose Yuusei sat slumped on an empty beverage crate staring grimly at lukewarm milk tea.
@@ -111,7 +111,7 @@ Yuusei stared at her immovable friend lying halfway curled in her spare fleece b
 ### Tuesday Afternoon, June 4, 2030, University Hospital and Muromi River Path
 
 ```fablefold-scene
-{"mood": "day", "label": "Green Evaluations Beside the Water", "effect": "glow"}
+{"mood":"joyful","atmosphere":"sparkles","tension":0,"label":"Green Evaluations Beside the Water","effect":"glow","locationId":"university-hospital","activeCharacters":["f01-shiori","yuuri","langley","yuuki"]}
 ```
 
 Bright early-June sunshine gleamed off the tiled courtyard outside Fukuoka University Teaching Hospital Tuesday afternoon as Fujimoto Yuuri stepped through the heavy glass clinic doors beside Morimoto Shiori carrying two crisp manila evaluation folders.

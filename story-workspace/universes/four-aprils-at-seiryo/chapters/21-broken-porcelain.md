@@ -3,7 +3,7 @@
 ### Thursday Evening, December 14, 2028, Room 204 and Second-Floor Kitchenette
 
 ```fablefold-scene
-{"mood": "tension", "label": "Dates Laid Across the Oak Table", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Dates Laid Across the Oak Table","effect":"shiver","locationId":"seiryo-ryo","activeCharacters":["yuuka","yuurei","yuuri"]}
 ```
 
 Bright desk lamplight fell across neat accounting printouts inside Room Two-Oh-Four as Kanzaki Yuuka folded her navy cardigan at six-fifteen Thursday evening.
@@ -61,7 +61,7 @@ Yuurei's composed jaw tightened slightly as she snapped the brass clasp shut wit
 ### Thursday Night, December 14, 2028, Second-Floor Kitchenette
 
 ```fablefold-scene
-{"mood": "tension", "label": "Quiet Wrath in the Kitchenette", "effect": "rumble"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Quiet Wrath in the Kitchenette","effect":"rumble","locationId":"seiryo-ryo","activeCharacters":["yuuna","yuuka","yuurei","yuunagi","yuume"]}
 ```
 
 Boots thudded up the stairwell landing right as the second-floor hall door swung open.
@@ -123,7 +123,7 @@ Yuume blinked hard in quiet shock, nodded once immediately without cracking a si
 ### Wednesday Evening, December 20 to Sunday Night, December 24, 2028, Campus Embankment and Room 204
 
 ```fablefold-scene
-{"mood": "night", "label": "Cold Wind Along the Embankment", "effect": "none"}
+{"mood":"sad","atmosphere":"overcast","tension":1,"label":"Cold Wind Along the Embankment","effect":"none","locationId":"muromi-river","activeCharacters":["yuunagi","yuuka"]}
 ```
 
 December blew cold and dry across Christmas week, stinging bare ears along Muromi River before five.

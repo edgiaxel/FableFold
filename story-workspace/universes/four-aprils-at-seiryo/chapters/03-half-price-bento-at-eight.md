@@ -3,7 +3,7 @@
 ### Wednesday Evening, April 21, 2027, Nishijin Marushoku Supermarket
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Closing Rush at Nishijin Marushoku", "effect": "none"}
+{"mood":"sunset","atmosphere":"petals","tension":0,"label":"Closing Rush at Nishijin Marushoku","effect":"none","locationId":"marushoku-nishijin","activeCharacters":["yuume","m07-haruto"]}
 ```
 
 Bright yellow discount stickers crackled between Minase Yuume's thumb and forefinger the second the wall clock above the meat case hit nineteen-fifty.
@@ -61,7 +61,7 @@ She slipped out the side door fast before her red cheeks gave anything away, her
 ### Friday Evening, April 30, 2027, Hakata Juku Tutoring Corridor
 
 ```fablefold-scene
-{"mood": "interior", "label": "Evening Prep at Hakata Juku", "effect": "none"}
+{"mood":"sunset","atmosphere":"petals","tension":0,"label":"Evening Prep at Hakata Juku","effect":"none","locationId":"hakata-station-district","activeCharacters":["m08-kazuo","yuuko"]}
 ```
 
 Inside the third-floor tutoring wing near Hakata Station, chalk dust hung under narrow white ceiling lamps while high school students shuffled out after the five-thirty bell.
@@ -115,7 +115,7 @@ He picked up his coffee and walked down the carpet toward the station stairs, le
 ### Saturday Evening, May 8, 2027, Seiryo-ryo Rooftop Terrace
 
 ```fablefold-scene
-{"mood": "night", "label": "Twenty Years Old Under Rooftop String Lights", "effect": "glow"}
+{"mood":"triumph","atmosphere":"sparkles","tension":0,"label":"Twenty Years Old Under Rooftop String Lights","effect":"glow","locationId":"seiryo-ryo","activeCharacters":["yuura","yuusha","yuuka","yuuri","yuunagi","yuuki"]}
 ```
 
 By six-fifteen on Saturday evening, Muromi Flower & Greenhouse Shop locked its glass sliding doors behind the last Mother's Day carnation rush.

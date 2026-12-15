@@ -3,7 +3,7 @@
 ### Sunday Evening, May 14, 2028, Hakata Juku Corridor and Seiryo-ryo Kitchenette
 
 ```fablefold-scene
-{"mood": "interior", "label": "Drafts Deleted After Tutoring", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Drafts Deleted After Tutoring","effect":"none","locationId":"hakata-station-district","activeCharacters":["m08-kazuo","yuuko","yuunagi","yuuri","f04-mahiro","yuura"]}
 ```
 
 Bright fluorescent tubes hummed softly above the third-floor corridor of the Hakata prep school as evening geometry classes cleared out toward the elevator.
@@ -73,7 +73,7 @@ Yuuko spun cleanly on her heel and marched upstairs to Room Three-Oh-Nine before
 ### Friday Afternoon, May 26, 2028, Tenjin Tea House
 
 ```fablefold-scene
-{"mood": "day", "label": "Matcha Steam and Careful Distances", "effect": "none"}
+{"mood":"day","atmosphere":"none","tension":0,"label":"Matcha Steam and Careful Distances","effect":"none","locationId":"tenjin-dori","activeCharacters":["m08-kazuo","yuurei"]}
 ```
 
 Late afternoon sunlight filtered through slatted cedar blinds inside a quiet side-street tea house off Tenjin Nishidori, far from crowded student burger counters.
@@ -117,7 +117,7 @@ Stepping out into warm late-May sunlight beside Kazuo's tall shoulder, Yuurei qu
 ### Thursday Evening, June 1 to Monday, June 5, 2028, Room 211 and Campus Lawn
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Apricot Tart on June First", "effect": "glow"}
+{"mood":"joyful","atmosphere":"sparkles","tension":0,"label":"Apricot Tart on June First","effect":"glow","locationId":"campus-lawn","activeCharacters":["yuume","yuura","f04-mahiro","m01-ren","yuumi"]}
 ```
 
 By six o'clock on the evening of Thursday, June first, Room Two-Eleven looked like a bright paper craft explosion.

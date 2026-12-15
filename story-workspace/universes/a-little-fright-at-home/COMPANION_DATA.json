@@ -1,19 +1,42 @@
 {
   "map": {
-    "title": "Nishi Ward Halloween Night Map (2026-10-31)",
-    "subtitle": "Spaces across the partially settled Nishi Ward mansion and Imajuku errand loop on Saturday, October 31, 2026.",
+    "title": "Yuu Household: Halloween Floorplan",
+    "subtitle": "Three architectural levels plus Nishi Ward errands across Saturday, October 31, 2026.",
     "terrainPaths": [
       {
-        "d": "M 8 14 Q 44 10 90 18 L 92 40 Q 54 38 8 42 Z",
-        "kind": "water"
+        "d": "M 6 6 L 94 6 L 94 62 L 6 62 Z",
+        "kind": "border",
+        "levelId": "ground"
       },
       {
-        "d": "M 8 40 Q 50 38 92 40 L 92 92 Q 48 94 8 90 Z",
-        "kind": "land"
+        "d": "M 10 10 L 90 10 L 90 58 L 10 58 Z",
+        "kind": "land",
+        "levelId": "ground"
       },
       {
-        "d": "M 14 48 L 86 48 L 86 88 L 14 88 Z",
-        "kind": "border"
+        "d": "M 6 6 L 94 6 L 94 62 L 6 62 Z",
+        "kind": "border",
+        "levelId": "upper"
+      },
+      {
+        "d": "M 14 10 L 86 10 L 86 58 L 14 58 Z",
+        "kind": "land",
+        "levelId": "upper"
+      },
+      {
+        "d": "M 6 6 L 94 6 L 94 62 L 6 62 Z",
+        "kind": "border",
+        "levelId": "imajuku"
+      },
+      {
+        "d": "M 8 44 Q 46 38 92 46",
+        "kind": "current",
+        "levelId": "imajuku"
+      },
+      {
+        "d": "M 8 10 L 92 10 L 92 22 L 8 22 Z",
+        "kind": "water",
+        "levelId": "imajuku"
       }
     ],
     "locations": [
@@ -39,7 +62,8 @@
             "chapter": 8,
             "summary": "Quiet midnight island where Yuume leaves the last tartlet for Yuuka as November begins."
           }
-        ]
+        ],
+        "levelId": "ground"
       },
       {
         "id": "foyer-living",
@@ -59,7 +83,8 @@
             "chapter": 7,
             "summary": "Converted into a cozy floor-cushion movie fort running cleanly off a ground-floor surge strip."
           }
-        ]
+        ],
+        "levelId": "ground"
       },
       {
         "id": "imajuku-run",
@@ -70,7 +95,8 @@
         "kind": "port",
         "faction": "Fukuoka West",
         "summary": "Saturday grocery loop driven by Yuusei in the Toyota Innova Zenix, yielding kabocha, oats, and thirty-percent-off chestnut pastries.",
-        "lockedLabel": "Morning Errand Route"
+        "lockedLabel": "Morning Errand Route",
+        "levelId": "imajuku"
       },
       {
         "id": "garden-greenhouse",
@@ -81,7 +107,8 @@
         "kind": "landmark",
         "faction": "Nishi Ward Mansion",
         "summary": "Rosemary border, dried hydrangeas, and cool autumn lawn where Yve tests her loose orange-and-charcoal plaid bandana.",
-        "lockedLabel": "Outdoor Grounds"
+        "lockedLabel": "Outdoor Grounds",
+        "levelId": "ground"
       },
       {
         "id": "second-floor-stairs",
@@ -102,7 +129,8 @@
             "chapter": 7,
             "summary": "Restored to warm sconce light and calmed instantly by Yuunagi's Quiet Wrath."
           }
-        ]
+        ],
+        "levelId": "upper"
       },
       {
         "id": "third-floor-echo",
@@ -113,7 +141,8 @@
         "kind": "reef",
         "faction": "Nishi Ward Mansion",
         "summary": "Bare drywall room awaiting next week's soundproofing; its shared fifteen-amp wall outlet triggers the Halloween blackout.",
-        "lockedLabel": "Echoing Upper Floor"
+        "lockedLabel": "Echoing Upper Floor",
+        "levelId": "upper"
       },
       {
         "id": "basement-panel",
@@ -124,7 +153,8 @@
         "kind": "landmark",
         "faction": "Nishi Ward Mansion",
         "summary": "Steel distribution cabinet where Yuuna and Yuuko verify a clean thermal trip on Spur Four before restoring upper power.",
-        "lockedLabel": "Lower Utility Room"
+        "lockedLabel": "Lower Utility Room",
+        "levelId": "upper"
       }
     ],
     "routes": [
@@ -168,6 +198,180 @@
         "dashed": true,
         "unlockChapter": 7
       }
+    ],
+    "mode": "floorplan",
+    "levels": [
+      {
+        "id": "ground",
+        "label": "1F & Garden",
+        "order": 1,
+        "unlockChapter": 1
+      },
+      {
+        "id": "upper",
+        "label": "2F, 3F & Sub",
+        "order": 2,
+        "unlockChapter": 1
+      },
+      {
+        "id": "imajuku",
+        "label": "Imajuku Errand",
+        "order": 3,
+        "unlockChapter": 2
+      }
+    ],
+    "rooms": [
+      {
+        "id": "foyer-living",
+        "name": "Foyer & Living Room",
+        "levelId": "ground",
+        "x": 12,
+        "y": 14,
+        "w": 36,
+        "h": 42,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "e",
+            "offset": 50
+          },
+          {
+            "side": "s",
+            "offset": 40
+          }
+        ],
+        "stairs": [
+          {
+            "x": 42,
+            "y": 22,
+            "direction": "up"
+          }
+        ],
+        "unlockChapter": 1,
+        "faction": "Ground Floor",
+        "summary": "Main oak dining table, low hearth lounge, mudroom boxes, and draped tall windows overlooking the front drive."
+      },
+      {
+        "id": "ground-kitchen",
+        "name": "Kitchen & Island",
+        "levelId": "ground",
+        "x": 52,
+        "y": 14,
+        "w": 36,
+        "h": 42,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "w",
+            "offset": 50
+          }
+        ],
+        "unlockChapter": 1,
+        "faction": "Ground Floor",
+        "summary": "Marble prep island, Yuume's 5,000-Yen receipt ledger, ovens for kabocha gratin, and garden terrace slider."
+      },
+      {
+        "id": "garden-greenhouse",
+        "name": "Garden & Greenhouse",
+        "levelId": "ground",
+        "x": 12,
+        "y": 62,
+        "w": 76,
+        "h": 24,
+        "kind": "exterior",
+        "doors": [
+          {
+            "side": "n",
+            "offset": 50
+          }
+        ],
+        "unlockChapter": 2,
+        "lockedLabel": "Back Terrace Lawn",
+        "faction": "Exterior",
+        "summary": "Rosemary bushes, late hydrangeas, clay pumpkins, and Yuunagi's glasshouse of autumn herbs."
+      },
+      {
+        "id": "second-floor-stairs",
+        "name": "2F Hallway & Stairwell",
+        "levelId": "upper",
+        "x": 16,
+        "y": 14,
+        "w": 68,
+        "h": 26,
+        "kind": "corridor",
+        "stairs": [
+          {
+            "x": 24,
+            "y": 26,
+            "direction": "down"
+          },
+          {
+            "x": 76,
+            "y": 26,
+            "direction": "up"
+          }
+        ],
+        "unlockChapter": 3,
+        "lockedLabel": "Upper Hallway",
+        "faction": "Second Floor",
+        "summary": "Long upper gallery linking bedroom doors, the central stair landing, and costume fitting mirrors."
+      },
+      {
+        "id": "third-floor-echo",
+        "name": "3F Loft Landing",
+        "levelId": "upper",
+        "x": 16,
+        "y": 46,
+        "w": 32,
+        "h": 36,
+        "kind": "room",
+        "stairs": [
+          {
+            "x": 24,
+            "y": 64,
+            "direction": "down"
+          }
+        ],
+        "unlockChapter": 6,
+        "lockedLabel": "Unfinished Top Floor",
+        "faction": "Third Floor",
+        "summary": "Un-soundproofed third-floor studio alcove where borrowed equipment draws heavy evening wattage."
+      },
+      {
+        "id": "basement-panel",
+        "name": "Lower Breaker Room",
+        "levelId": "upper",
+        "x": 52,
+        "y": 46,
+        "w": 32,
+        "h": 36,
+        "kind": "secret",
+        "stairs": [
+          {
+            "x": 60,
+            "y": 64,
+            "direction": "up"
+          }
+        ],
+        "unlockChapter": 7,
+        "lockedLabel": "Lower Service Door",
+        "faction": "Sub-Level",
+        "summary": "Steel service cabinet beside winter boxes housing the labelled sub-circuits for upper floors."
+      },
+      {
+        "id": "imajuku-run",
+        "name": "Imajuku Market Route",
+        "levelId": "imajuku",
+        "x": 24,
+        "y": 26,
+        "w": 52,
+        "h": 44,
+        "kind": "exterior",
+        "unlockChapter": 2,
+        "lockedLabel": "Nishi Ward Road",
+        "faction": "Nishi Ward",
+        "summary": "Imajuku station stretch along Hakata Bay where markdown baskets keep dinner cleanly inside budget."
+      }
     ]
   },
   "characters": [
@@ -190,7 +394,9 @@
           "chapter": 8,
           "summary": "Closes out October at the quiet kitchen island with Yuuna and Yuume's saved tartlet."
         }
-      ]
+      ],
+      "locationId": "foyer-living",
+      "levelId": "ground"
     },
     {
       "id": "yuura",
@@ -207,7 +413,9 @@
           "chapter": 4,
           "summary": "Wears a bright orange pumpkin apron and mismatched socks while snapping the foyer group photo."
         }
-      ]
+      ],
+      "locationId": "ground-kitchen",
+      "levelId": "ground"
     },
     {
       "id": "yuume",
@@ -228,7 +436,9 @@
           "chapter": 8,
           "summary": "Begins midnight watch with knitting needles and quietly gives Yuuka the last expiring tartlet."
         }
-      ]
+      ],
+      "locationId": "ground-kitchen",
+      "levelId": "ground"
     },
     {
       "id": "yuumi",
@@ -249,7 +459,9 @@
           "chapter": 8,
           "summary": "Drapes a warm cream wool throw smoothly over Yuume's knees during the late movie."
         }
-      ]
+      ],
+      "locationId": "foyer-living",
+      "levelId": "ground"
     },
     {
       "id": "yuuki",
@@ -270,7 +482,9 @@
           "chapter": 7,
           "summary": "Makes up for the fishing-line sound cue by launching a safe ground-floor movie fort."
         }
-      ]
+      ],
+      "locationId": "ground-kitchen",
+      "levelId": "ground"
     },
     {
       "id": "yuuna",
@@ -291,7 +505,9 @@
           "chapter": 7,
           "summary": "Resets tripped sub-breaker four in the basement and traces the fifteen-amp spike with Yuuko."
         }
-      ]
+      ],
+      "locationId": "ground-kitchen",
+      "levelId": "ground"
     },
     {
       "id": "yuuko",
@@ -308,7 +524,9 @@
           "chapter": 7,
           "summary": "Verifies the 20:45 wattage overload spike on her tablet telemetry log."
         }
-      ]
+      ],
+      "locationId": "ground-kitchen",
+      "levelId": "ground"
     },
     {
       "id": "yuusei",
@@ -329,7 +547,9 @@
           "chapter": 8,
           "summary": "Falls asleep sideways onto Yuuki's blanket-wrapped shoulder mid-movie."
         }
-      ]
+      ],
+      "locationId": "ground-kitchen",
+      "levelId": "ground"
     },
     {
       "id": "yuuri",
@@ -346,7 +566,9 @@
           "chapter": 6,
           "summary": "Navigates the chilly basement rack clue safely beside Yuuna's coveralls."
         }
-      ]
+      ],
+      "locationId": "ground-kitchen",
+      "levelId": "ground"
     },
     {
       "id": "yuusha",
@@ -363,7 +585,9 @@
           "chapter": 6,
           "summary": "Plugs an old hot clamp lamp into the unfinished third-floor spur and trips the upper sub-breaker."
         }
-      ]
+      ],
+      "locationId": "ground-kitchen",
+      "levelId": "ground"
     },
     {
       "id": "yuurei",
@@ -380,7 +604,9 @@
           "chapter": 7,
           "summary": "Calmly unhooks her fishing-line cotton bedsheet once upper hallway lights return."
         }
-      ]
+      ],
+      "locationId": "ground-kitchen",
+      "levelId": "ground"
     },
     {
       "id": "yuunagi",
@@ -397,7 +623,9 @@
           "chapter": 7,
           "summary": "Silences a three-floor shouting match in one whisper with Quiet Wrath when barking distresses Yve."
         }
-      ]
+      ],
+      "locationId": "ground-kitchen",
+      "levelId": "ground"
     },
     {
       "id": "langley",
@@ -414,7 +642,9 @@
           "chapter": 8,
           "summary": "Logs one tripped breaker and zero paranormal anomalies before resetting her eyes to calm teal."
         }
-      ]
+      ],
+      "locationId": "ground-kitchen",
+      "levelId": "ground"
     },
     {
       "id": "yve",
@@ -425,7 +655,9 @@
       "x": 16,
       "y": 80,
       "unlockChapter": 1,
-      "summary": "Enjoys a loose orange-and-charcoal autumn bandana, safe pumpkin-oat bone biscuits, and hearthside naps."
+      "summary": "Enjoys a loose orange-and-charcoal autumn bandana, safe pumpkin-oat bone biscuits, and hearthside naps.",
+      "locationId": "ground-kitchen",
+      "levelId": "ground"
     }
   ],
   "relationships": [
@@ -506,6 +738,94 @@
       "category": "clue",
       "unlockChapter": 7,
       "summary": "Grandma's spare white cotton sheet hung from a wire coat hanger along clear nylon line with a scheduled three-knock speaker cue."
+    }
+  ],
+  "guideConfig": {
+    "tabs": {
+      "map": "Mansion Plan",
+      "characters": "Household (14)",
+      "codex": "Rules & Clues",
+      "timeline": "Oct 31 Night"
+    },
+    "codexCategories": [
+      {
+        "id": "term",
+        "label": "House Rules & Setup"
+      },
+      {
+        "id": "clue",
+        "label": "Clues & Stunts"
+      },
+      {
+        "id": "faction",
+        "label": "Teams & Duties"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "id": "lf-tl-1",
+      "dateLabel": "08:30 to 10:30",
+      "title": "The Five-Thousand-Yen Ledger",
+      "description": "Yuura pitches an impromptu Halloween night while Yuume locks the household budget at five thousand yen around the kitchen island.",
+      "unlockChapter": 1,
+      "locationId": "ground-kitchen"
+    },
+    {
+      "id": "lf-tl-2",
+      "dateLabel": "10:45 to 13:30",
+      "title": "Imajuku Errands & Herb Garden",
+      "description": "Half the house hunts markdown stickers on Imajuku Road while Yuunagi gathers rosemary, dried hydrangeas, and Yve's plaid bandana.",
+      "unlockChapter": 2,
+      "locationId": "imajuku-run"
+    },
+    {
+      "id": "lf-tl-3",
+      "dateLabel": "14:00 to 16:15",
+      "title": "Amber Lamps & Quiet Stairwell Whispers",
+      "description": "Yuuna tunes ambient lights, Langley inspects clearances, and quiet conspirators murmur near the second-floor stairs.",
+      "unlockChapter": 3,
+      "locationId": "second-floor-stairs"
+    },
+    {
+      "id": "lf-tl-4",
+      "dateLabel": "16:30 to 17:45",
+      "title": "Costume Reveal at Sunset",
+      "description": "Thirteen handmade, low-budget costumes plus one tartan terrier assemble across the living room at five-thirty dusk.",
+      "unlockChapter": 4,
+      "locationId": "foyer-living"
+    },
+    {
+      "id": "lf-tl-5",
+      "dateLabel": "18:00 to 19:45",
+      "title": "Kabocha Gratin & Old Ghost Stories",
+      "description": "Safe tea-lights warm the oak table before Yuurei pulls out childhood memories of the house.",
+      "unlockChapter": 5,
+      "locationId": "foyer-living"
+    },
+    {
+      "id": "lf-tl-6",
+      "dateLabel": "20:00 to 21:15",
+      "title": "Third-Floor Tripped Circuit at 20:45",
+      "description": "During the scavenger test, an upper-floor overload plunges the house dark and sets a pale shape gliding across the stairs.",
+      "unlockChapter": 6,
+      "locationId": "third-floor-echo"
+    },
+    {
+      "id": "lf-tl-7",
+      "dateLabel": "21:15 to 22:30",
+      "title": "Breaker Reset & Unmasking",
+      "description": "Flashlights trace the lower service panel while Yuunagi restores calm after the stair decoy comes down.",
+      "unlockChapter": 7,
+      "locationId": "basement-panel"
+    },
+    {
+      "id": "lf-tl-8",
+      "dateLabel": "22:45 to 00:15",
+      "title": "Cocoa & October Turning to November",
+      "description": "Under blankets with a horror-comedy playing softly, the household winds down safely past midnight.",
+      "unlockChapter": 8,
+      "locationId": "foyer-living"
     }
   ]
 }

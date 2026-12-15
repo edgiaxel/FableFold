@@ -3,7 +3,7 @@
 ### Monday Morning, January 10, 2028, Fukuoka Civic Hall Courtyard
 
 ```fablefold-scene
-{"mood": "day", "label": "Coming-of-Age Day in Tenjin", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":0,"label":"Coming-of-Age Day in Tenjin","effect":"none","locationId":"fukuoka-civic-hall","activeCharacters":["yuuna","yuuri","yuume","yuusha","yuusei","langley"]}
 ```
 
 Sharp January sunshine washed across the wide brick courtyard outside Fukuoka Civic Hall, turning breath white in the morning wind while dozens of twenty-year-old women in bright silk *furisode* sleeves gathered beside the granite steps.
@@ -53,7 +53,7 @@ Yuuna crouched behind the planter box, kicked off the miserable formal sandals, 
 ### Friday Evening, February 18, 2028, Seiryo-ryo Second-Floor Kitchenette
 
 ```fablefold-scene
-{"mood": "interior", "label": "Chestnut Pastries on Floor Two", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Chestnut Pastries on Floor Two","effect":"none","locationId":"seiryo-ryo","activeCharacters":["m06-keigo","yuuka","yuura","yuuko","yuuki","langley"]}
 ```
 
 By mid-February, winter exams had finally cleared out the worst of the midnight cramming, leaving Seiryo-ryo's second-floor kitchen smelling pleasantly of roasted barley tea and sweet tangerine peel.
@@ -105,7 +105,7 @@ Even as laughter picked right back up around the open chestnut pastries, Yuuka s
 ### Tuesday Evening, February 29, 2028, Nishijin Bakery and Seiryo-ryo Kitchen
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Leap Day, Twenty Years Old", "effect": "glow"}
+{"mood":"joyful","atmosphere":"sparkles","tension":0,"label":"Leap Day, Twenty Years Old","effect":"glow","locationId":"marushoku-nishijin","activeCharacters":["yuume","m07-haruto","yuura","yuusei"]}
 ```
 
 Late February wind cut cold and crisp down Nishijin's side alleys at six in the evening, though bright spring twilight lingered pink behind the tiled roofs longer than it had all winter.

@@ -3,7 +3,7 @@
 ### Night, Ground-Floor Living Room Briefing
 
 ```fablefold-scene
-{"mood": "night", "label": "Flashlights and Four Clue Teams", "effect": "none"}
+{"mood":"eerie","atmosphere":"vignette","tension":2,"label":"Flashlights and Four Clue Teams","effect":"none","floorId":"ground","locationId":"foyer-living","activeCharacters":["yuusha","yuuna","yuuka","langley"]}
 ```
 
 Within ten minutes, Yuura and Yuusha had cleared the oak table and spread four hand-folded index cards across the dark wood beneath a single dim amber lamp.
@@ -46,7 +46,7 @@ Twenty-forty-five was only twenty-two minutes away.
 ### Night, Second-Floor Corridor and Ground Study
 
 ```fablefold-scene
-{"mood": "night", "label": "Shadows Along the Unfinished Halls", "effect": "none"}
+{"mood":"eerie","atmosphere":"vignette","tension":2,"label":"Shadows Along the Unfinished Halls","effect":"none","floorId":"upper","locationId":"second-floor-stairs","activeCharacters":["yuuri","yuuna","yuume","yuumi","yuusei","yuuki"]}
 ```
 
 Without bright ceiling fluorescents, the large modern mansion changed character fast. Tall glass windows reflected pale dark garden hedges outside, timber stairs creaked sharply under careful boots, and every whisper carried twice as far along open hallways.
@@ -104,7 +104,7 @@ Downstairs by the living room rug, Yuuka glanced briefly toward the empty chair 
 ### Night, Third-Floor Landing (20:45)
 
 ```fablefold-scene
-{"mood": "tension", "label": "Overload on the Unfinished Spur", "effect": "rumble"}
+{"mood":"tension","atmosphere":"flicker","tension":3,"label":"Overload on the Unfinished Spur","effect":"flicker","floorId":"upper","locationId":"third-floor-echo","activeCharacters":["yuusha","yuuka","langley","yuura","yuuko","yuume"]}
 ```
 
 Up on the third floor, the unfinished corner music room still smelled faintly of raw timber framing and dry paint. Without acoustic wall foam or rubber door seals installed yet, every boot step echoed sharp and hollow off bare drywall.

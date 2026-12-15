@@ -3,7 +3,7 @@
 ### Thursday Evening, August 12, 2027, Central Library and Seiryo-ryo Dining Hall
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Empty Obon Corridors and Chilled Udon", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Empty Obon Corridors and Chilled Udon","effect":"none","locationId":"central-library","activeCharacters":["langley","m09-shuhei","yuuna"]}
 ```
 
 During Obon week, Seiryo Central Library ran so quiet that Langley Verica heard the vending machine hum two floors below the IT desk.
@@ -67,7 +67,7 @@ River crickets clicked steadily outside the dark glass while three bowls emptied
 ### Wednesday Afternoon, August 18, 2027, Furuhon Kawa Used Bookstore
 
 ```fablefold-scene
-{"mood": "day", "label": "Cedar Dust and Paperbacks in Nishijin", "effect": "none"}
+{"mood":"day","atmosphere":"none","tension":0,"label":"Cedar Dust and Paperbacks in Nishijin","effect":"none","locationId":"furuhon-kawa","activeCharacters":["m03-toma","yuurei","yuuri"]}
 ```
 
 By mid-August, Nishijin shopping arcade trapped thick afternoon heat beneath its glass roof, smelling of roasted tea leaves and hot croquette oil.
@@ -131,7 +131,7 @@ Yuurei stepped back outside into bright arcade light, mildly surprised at how qu
 ### Sunday Evening, August 29, 2027, Momochihama Boardwalk and Room 204
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Salt Wind Over Hakata Bay", "effect": "none"}
+{"mood":"sunset","atmosphere":"waterline","tension":0,"label":"Salt Wind Over Hakata Bay","effect":"none","locationId":"momochihama-bay","activeCharacters":["m06-keigo","yuuka"]}
 ```
 
 On the last Sunday of summer break, humid evening wind rolled off Hakata Bay while wide orange clouds stretched behind the towers along Momochihama Boardwalk.

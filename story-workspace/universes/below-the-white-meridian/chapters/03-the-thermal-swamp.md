@@ -3,7 +3,7 @@
 ### June 15, 2031, Morning, Level -1 Radar Cupola
 
 ```fablefold-scene
-{"mood": "storm", "label": "Blizzard Cuts the Runway", "effect": "rumble"}
+{"mood":"storm","atmosphere":"snow","tension":2,"label":"Blizzard Cuts the Runway","effect":"rumble","floorId":"level-1","locationId":"radar-cupola","activeCharacters":["yuuki","langley"]}
 ```
 
 By eight o'clock on the second morning, wind across the surface apron screamed past ninety-five kilometers an hour, shaking the thick steel hull of Outpost Shirahoshi like a ship caught in packed winter surf.
@@ -55,7 +55,7 @@ L.A.N.G.L.E.Y. hovered half a foot closer to the curved glass screen, her digita
 ### June 15, 2031, Afternoon, Level 0 Snowcat Bay & Hatch Alpha
 
 ```fablefold-scene
-{"mood": "storm", "label": "Hauling Drums in Whiteout", "effect": "flash"}
+{"mood":"storm","atmosphere":"snow","tension":2,"label":"Hauling Drums in Whiteout","effect":"flash","floorId":"surface","locationId":"surface-apron","activeCharacters":["yuusei","yuusha"]}
 ```
 
 Outside in the howling black whiteout of the surface apron, snow whipped horizontally across twin yellow halogen floodlights, cutting visibility down to four paces.
@@ -95,7 +95,7 @@ Yuusha ripped off her goggles, dark eyebrows furious under ice-crusted bangs as 
 ### June 15, 2031, Evening, Level -1 Hydroponics Greenhouse
 
 ```fablefold-scene
-{"mood": "interior", "label": "Green Light Under Polar Night", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":1,"label":"Green Light Under Polar Night","effect":"none","floorId":"level-1","locationId":"hydroponics-bay","activeCharacters":["yuurei","yuunagi"]}
 ```
 
 While blizzard winds battered the steel roof thirty feet overhead, the narrow hydroponics bay on Level Minus One glowed warm violet-white under suspended full-spectrum LED bars.

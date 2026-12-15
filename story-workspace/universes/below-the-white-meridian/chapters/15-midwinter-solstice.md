@@ -3,7 +3,7 @@
 ### June 21, 2031, Morning, Level 0 Hatch Alpha & Snowcat Bay
 
 ```fablefold-scene
-{"mood": "storm", "label": "Solstice Whiteout at Minus Sixty-Four", "effect": "rumble"}
+{"mood":"storm","atmosphere":"snow","tension":3,"label":"Solstice Whiteout at Minus Sixty-Four","effect":"rumble","floorId":"surface","locationId":"surface-apron","activeCharacters":["yuusha","yuusei","yuuka","yuumi"]}
 ```
 
 June twenty-first brought Midwinter Solstice without a single drop of sunlight anywhere across the horizon. Outside Hatch Alpha, thermometer needles sat buried against minus sixty-four Celsius while eighty-knot winds threw ice pebbles hard enough to score polycarbonate goggles.
@@ -33,7 +33,7 @@ Within ninety seconds, Hatch Alpha's outer hydraulic doors groaned open into scr
 ### June 21, 2031, Late Morning, Sub-Level -4 Approach
 
 ```fablefold-scene
-{"mood": "tension", "label": "Cutting Through Brine Mist", "effect": "flash"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Cutting Through Brine Mist","effect":"flash","floorId":"level-4","locationId":"sub-level-4","activeCharacters":["yuura","yuuna","yuusha"]}
 ```
 
 Forty-four meters beneath the howling snowdrifts, the ice vault of `Sub-Level -4` trembled continuously like a kettle moments from boiling over.
@@ -67,7 +67,7 @@ Yuusha kicked thick rubber cleats solidly against the bottom ladder steps to chi
 ### June 21, 2031, Noon, Surface Bleed Stack (120m North)
 
 ```fablefold-scene
-{"mood": "storm", "label": "Thawing the Surface Vent", "effect": "none"}
+{"mood":"storm","atmosphere":"embers","tension":3,"label":"Thawing the Surface Vent","effect":"none","floorId":"surface","locationId":"bleed-stack","activeCharacters":["yuusei","yuura","yuunagi","yuuri"]}
 ```
 
 Out in howling darkness one hundred twenty meters north of the buried station cupola, the snowcat's dual halogen beams cut barely six feet through whipping white ice smoke.

@@ -3,7 +3,7 @@
 ### June 16, 2031, Afternoon, Level -1 Archive Room
 
 ```fablefold-scene
-{"mood": "interior", "label": "Paper That Survived Seventeen Years", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":1,"label":"Paper That Survived Seventeen Years","effect":"none","floorId":"level-1","locationId":"sector-c-bunks","activeCharacters":["yuurei"]}
 ```
 
 Inside the cramped metal archive room next to the command bridge, dust motes drifted gently under a single warm desk lamp as Shiraishi Yuurei turned brittle 2014 paper pages with silk-gloved fingertips.
@@ -43,7 +43,7 @@ Yuurei closed the black binder effortlessly in one smooth motion, slid it flat b
 ### June 16, 2031, Late Afternoon, Archive Confrontation
 
 ```fablefold-scene
-{"mood": "tension", "label": "Corporate Lies and Private Leverage", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Corporate Lies and Private Leverage","effect":"none","floorId":"level-1","locationId":"sector-c-bunks","activeCharacters":["yuumi","yuurei","yuuka"]}
 ```
 
 Tachibana Yuumi shut the heavy steel archive door behind her with a crisp click, her immaculate posture taut under her tailored navy turtleneck.
@@ -81,7 +81,7 @@ Kanzaki Yuuka stood squarely in the threshold, coat collar unfastened and tired 
 ### June 16, 2031, Evening, Corridor Threshold
 
 ```fablefold-scene
-{"mood": "interior", "label": "Half-Truths Behind Closed Doors", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":1,"label":"Half-Truths Behind Closed Doors","effect":"none","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["yuumi","yuurei","yuuka"]}
 ```
 
 For three tense heartbeats, nobody breathed inside the small steel room.

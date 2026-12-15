@@ -3,7 +3,7 @@
 ### Saturday Morning, October 31, 2026, Ground-Floor Kitchen and Living Room
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Crisp Saturday Morning in Nishi Ward", "effect": "none"}
+{"mood":"dawn","atmosphere":"sunlight","tension":0,"label":"Crisp Saturday Morning in Nishi Ward","effect":"none","floorId":"ground","locationId":"ground-kitchen","activeCharacters":["yuura","yuuka","yuume","langley","yuumi","yuuki"]}
 ```
 
 Bright October sunlight slanted cleanly across the wide oak dining table, catching dust motes above three stacked cardboard boxes still waiting beside the mudroom wall.
@@ -91,7 +91,7 @@ Yuuna dropped into a dining chair without ceremony, grabbed a plain rice ball of
 ### Late Morning, Kitchen Island Planning Board
 
 ```fablefold-scene
-{"mood": "interior", "label": "Splitting the Saturday Assignments", "effect": "none"}
+{"mood":"fun","atmosphere":"none","tension":0,"label":"Splitting the Saturday Assignments","effect":"none","floorId":"ground","locationId":"ground-kitchen","activeCharacters":["yuusha","yuuna","yuurei","yuumi","yuuka","yuume"]}
 ```
 
 Within twenty minutes, the rest of the Saturday morning household drifted cleanly back toward the kitchen warmth.

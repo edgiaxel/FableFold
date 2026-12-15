@@ -3,7 +3,7 @@
 ### Tuesday Evening, June 18, 2030, Tenjin Select Shop
 
 ```fablefold-scene
-{"mood": "day", "label": "Showroom Glass Over Tenjin Street", "effect": "none"}
+{"mood":"day","atmosphere":"none","tension":0,"label":"Showroom Glass Over Tenjin Street","effect":"none","locationId":"tenjin-dori","activeCharacters":["m10-takumi","yuumi"]}
 ```
 
 Warm June daylight lingered late against the tall street-facing glass of Tenjin Select Shop Tuesday evening as Tachibana Yuumi pinned a pale linen summer jacket cleanly onto the front torso form and stepped back two paces to check the shoulder line.
@@ -51,7 +51,7 @@ Opening her tablet on the steel desk, Yuumi drafted a crisp three-line message d
 ### Wednesday Afternoon, July 3, 2030, Fukuoka Prefectural Museum Archive
 
 ```fablefold-scene
-{"mood": "interior", "label": "Catalog Trays in Cool Archive Air", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Catalog Trays in Cool Archive Air","effect":"none","locationId":"fukuoka-archive","activeCharacters":["yuurei"]}
 ```
 
 Cool climate-controlled air hummed quietly inside the basement reading annex of Fukuoka Prefectural Museum Archive Wednesday afternoon as Shiraishi Yuurei slid a cotton-gloved finger carefully along the spine of an eighteen-ninety Hakata port shipping ledger.
@@ -87,7 +87,7 @@ Left alone at the long pale oak table, Yuurei pulled out the Kyoto fellowship wi
 ### Monday Afternoon, July 15, 2030, Building 4 Architecture Lab
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Two Maps Across the Studio Bench", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Two Maps Across the Studio Bench","effect":"none","locationId":"building-4","activeCharacters":["yuuna","m02-sosuke"]}
 ```
 
 Late afternoon sun baked the tall west windows of Building Four's empty Architecture Lab Monday as Marine Day quiet kept most undergraduates down by the beach or out in Nishijin arcades.

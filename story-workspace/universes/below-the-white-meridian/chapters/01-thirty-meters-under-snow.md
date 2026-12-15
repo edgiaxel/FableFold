@@ -3,7 +3,7 @@
 ### June 14, 2031, Afternoon, White Meridian Surface Apron
 
 ```fablefold-scene
-{"mood": "storm", "label": "Arrival at Outpost Shirahoshi", "effect": "rumble"}
+{"mood":"storm","atmosphere":"snow","tension":2,"label":"Arrival at Outpost Shirahoshi","effect":"rumble","floorId":"surface","locationId":"surface-apron","activeCharacters":["yuuka","langley","yuuna"]}
 ```
 
 Wind off the White Meridian Ice Shelf hit Kanzaki Yuuka's face like ground glass the instant the ski-plane's side hatch rolled open.
@@ -51,7 +51,7 @@ Fujimoto Yuuki blinked half-open eyes out of a giant charcoal hood, clutching a 
 ### June 14, 2031, Late Afternoon, Level -2 Engineering Bay
 
 ```fablefold-scene
-{"mood": "interior", "label": "Geothermal Deck Beneath the Ice", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":1,"label":"Geothermal Deck Beneath the Ice","effect":"none","floorId":"level-23","locationId":"engineering-bay","activeCharacters":["yuuna","langley"]}
 ```
 
 Twenty-two meters beneath packed surface snow, Level Minus Two smelled of warm diesel soot, old rubber gaskets, and stale copper pipes waking up after seventeen years of cold standby.
@@ -87,7 +87,7 @@ Yuuna walked straight over to the open steel breaker cabinet and squinted closel
 ### June 14, 2031, Evening, Level -1 Command Bridge
 
 ```fablefold-scene
-{"mood": "interior", "label": "The Commander's Private Ledger", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":1,"label":"The Commander's Private Ledger","effect":"none","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["yuuka","yuuna","langley"]}
 ```
 
 Up on Level Minus One, Kanzaki Yuuka sat alone behind a narrow steel communications desk before the rest of the sisters finished hauling trunks down the stairs, keeping her parka zipped against the lingering chill in the unheated room.

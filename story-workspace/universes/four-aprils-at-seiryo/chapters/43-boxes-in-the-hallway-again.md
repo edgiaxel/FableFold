@@ -3,7 +3,7 @@
 ### Wednesday Afternoon, January 15, 2031, Building 4 Engineering Presentation Room
 
 ```fablefold-scene
-{"mood": "day", "label": "Bound Theses on the Seminar Table", "effect": "none"}
+{"mood":"day","atmosphere":"snow","tension":0,"label":"Bound Theses on the Seminar Table","effect":"none","locationId":"building-4","activeCharacters":["yuuki","m09-shuhei","langley","yuuko","yuuna"]}
 ```
 
 Pale January glare slanted through the tall concrete windows of Building Four's seminar hall Wednesday afternoon as the last project slide clicked off behind Fujimoto Yuuki.
@@ -37,7 +37,7 @@ Kanzaki Yuuna stepped out carrying her bound Applied Systems thesis under one fo
 ### Tuesday Afternoon, February 4, 2031, Seiryo-ryo 2F Corridor and Room 208
 
 ```fablefold-scene
-{"mood": "interior", "label": "Two Nursing Jackets Beside Open Boxes", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Two Nursing Jackets Beside Open Boxes","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuuri","f01-shiori","yuunagi"]}
 ```
 
 Three weeks later, cardboard dust hung faintly in Seiryo-ryo's second-floor hallway Tuesday afternoon as wooden doors stayed propped open with sneakers and packing tape hissed across shipping flaps.
@@ -73,7 +73,7 @@ Out in the narrow hallway, Yuunagi poked her head briefly past Two-Oh-Four's doo
 ### Sunday Afternoon, February 16, 2031, Kuroki Shop and Seiryo-ryo Room 312
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Toolboxes and Checkout Slips", "effect": "none"}
+{"mood":"sunset","atmosphere":"snow","tension":0,"label":"Toolboxes and Checkout Slips","effect":"none","locationId":"meinohama-district","activeCharacters":["yuuna","m02-sosuke","f02-reina","m10-takumi","yuumi","yuuki"]}
 ```
 
 Bright late-winter light stretched down Nishijin's covered arcade Sunday afternoon as Kanzaki Yuuna wiped machine oil off her last pair of needle-nose pliers and dropped them into the top tray of her twelve-kilogram steel toolbox.

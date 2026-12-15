@@ -3,7 +3,7 @@
 ### Thursday Night, July 8, 2027, Seiryo-ryo Second-Floor Study Lounge and Common Hall
 
 ```fablefold-scene
-{"mood": "interior", "label": "Exam Week Cramming at Seiryo-ryo", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Exam Week Cramming at Seiryo-ryo","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuura","yuume","f04-mahiro","m01-ren"]}
 ```
 
 Once June drizzle cleared, Fukuoka heat settled into the brick walls of Seiryo-ryo like warm laundry steam.
@@ -79,7 +79,7 @@ Climbing back toward Room 211 with her binder hugged tight against her chest, Yu
 ### Friday Night, July 23, 2027, Livehouse Gekko and Room 408
 
 ```fablefold-scene
-{"mood": "night", "label": "Twenty Years Old Under Basement Neon", "effect": "none"}
+{"mood":"joyful","atmosphere":"sparkles","tension":0,"label":"Twenty Years Old Under Basement Neon","effect":"glow","locationId":"livehouse-gekko","activeCharacters":["yuusha","m04-daiki","f03-karin","yuuka"]}
 ```
 
 Two weeks later, red stage bulbs hummed above the scarred wooden bar inside Livehouse Gekko in Daimyo.
@@ -155,7 +155,7 @@ Yuusha slumped onto her mattress still wearing jeans, pressing one forearm hard 
 ### Saturday Night, July 24, 2027, Seiryo-ryo Rooftop Terrace
 
 ```fablefold-scene
-{"mood": "night", "label": "Chamomile Tea Above the Muromi River", "effect": "none"}
+{"mood":"night","atmosphere":"none","tension":0,"label":"Chamomile Tea Above the Muromi River","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuunagi","yuuri"]}
 ```
 
 By Saturday evening, July heat lingered in the stairwells while half the South Wing hallways emptied out.

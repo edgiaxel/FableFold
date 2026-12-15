@@ -3,7 +3,7 @@
 ### Thursday Morning, March 20, 2031, Zelkova Promenade and Building Two Steps
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Early Blossoms on the Zelkova Gate", "effect": "none"}
+{"mood":"dawn","atmosphere":"petals","tension":0,"label":"Early Blossoms on the Zelkova Gate","effect":"none","locationId":"building-2","activeCharacters":["yuumi","yuuka","fujisaki","yuunagi","yuuna"]}
 ```
 
 Pale dawn light filtered through early white cherry blossoms along Seiryo's Zelkova Promenade at eight-thirty Thursday morning, scattering thin petals across dark coats and bright *hakama* hems.
@@ -47,7 +47,7 @@ Two years earlier, Yuuka would have insisted she could manage alone. Today, she 
 ### Thursday Midday, March 20, 2031, Main Auditorium Lawn
 
 ```fablefold-scene
-{"mood": "day", "label": "Holding Hands Across the Courtyard", "effect": "none"}
+{"mood":"day","atmosphere":"petals","tension":0,"label":"Holding Hands Across the Courtyard","effect":"none","locationId":"campus-lawn","activeCharacters":["yuume","m07-haruto","langley","m03-toma","yuurei"]}
 ```
 
 Bright noon sunshine warmed the crowded grass outside the Main Auditorium as formal sleeves fluttered in mild bay wind and families traded tripod spots around the stone fountain.
@@ -93,7 +93,7 @@ Two years ago, walking toward Fujita Kazuo had felt like stepping onto measured 
 ### Thursday Early Afternoon, March 20, 2031, Building Four Archway and Zelkova Path
 
 ```fablefold-scene
-{"mood": "day", "label": "Juniors Waiting by the Archway", "effect": "none"}
+{"mood":"day","atmosphere":"petals","tension":0,"label":"Juniors Waiting by the Archway","effect":"none","locationId":"building-4","activeCharacters":["f10-yuzu","f02-reina","m10-takumi","m02-sosuke","yuuna"]}
 ```
 
 By one-thirty, bright sun slanted straight across Building Four's gray concrete plaza as engineering graduates filed out toward the bike racks carrying wrapped flower tubes and thick yearbooks.
@@ -133,7 +133,7 @@ Five paces past the concrete steps, Sosuke glanced sideways down past her traili
 ### Thursday Late Afternoon, March 20, 2031, Zelkova Main Gate
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Past the Stone Gate Together", "effect": "glow"}
+{"mood":"triumph","atmosphere":"petals","tension":0,"label":"Past the Stone Gate Together","effect":"bloom","locationId":"zelkova-gate","activeCharacters":["f01-shiori","yuuri","yuuki","yuusei"]}
 ```
 
 By four-thirty, late afternoon sun turned the brick pillars of Seiryo's main gate copper while the courtyard thinned to small groups lingering beneath shedding cherry branches.

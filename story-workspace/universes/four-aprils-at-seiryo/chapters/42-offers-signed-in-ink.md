@@ -3,7 +3,7 @@
 ### Thursday Afternoon, November 28, 2030, Hakata Office Lobby
 
 ```fablefold-scene
-{"mood": "day", "label": "Crisp Ink Inside the Hakata Lobby", "effect": "none"}
+{"mood":"day","atmosphere":"none","tension":0,"label":"Crisp Ink Inside the Hakata Lobby","effect":"none","locationId":"hakata-station-district","activeCharacters":["yuuka","f08-maya"]}
 ```
 
 Pale winter sun poured across the polished stone floor of *Kyushu Regional Finance*'s Hakata lobby Thursday afternoon as Kanzaki Yuuka checked the ink line on her employment agreement one final time.
@@ -41,7 +41,7 @@ Maya raised two fingers in an easy wave before heading down the Kuko Line stairs
 ### Friday Night, December 13, 2030, Nishijin Marushoku Register
 
 ```fablefold-scene
-{"mood": "night", "label": "Last Half-Price Stickers at Eight", "effect": "none"}
+{"mood":"night","atmosphere":"none","tension":0,"label":"Last Half-Price Stickers at Eight","effect":"none","locationId":"marushoku-nishijin","activeCharacters":["yuume","m07-haruto"]}
 ```
 
 Bright fluorescent tubes hummed over the tiled deli counter inside *Nishijin Marushoku Supermarket* at seven-fifty Friday evening as Minase Yuume loaded the last roll of bright yellow fifty-percent discount stickers into her hand labeler.
@@ -81,7 +81,7 @@ Haruto shifted the heavy crate bag into one hand, caught her cold knuckles insid
 ### Sunday Evening, December 22, 2030, Seiryo-ryo Second-Floor Kitchenette
 
 ```fablefold-scene
-{"mood": "interior", "label": "Thirteen Postcodes Around the Oak Table", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Thirteen Postcodes Around the Oak Table","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuusei","yuuki","yuusha","yuuka","yuume","yuumi"]}
 ```
 
 Warm yellow ceiling lights glowed across Seiryo-ryo's second-floor kitchenette Sunday evening as all thirteen women crowded around the scarred oak dining table for the last night before New Year family breaks. Winter coats hung two-deep across wooden chair backs while heavy boots and sneakers filled the threshold mat outside the sink.

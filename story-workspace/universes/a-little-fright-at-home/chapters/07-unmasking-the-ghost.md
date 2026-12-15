@@ -3,7 +3,7 @@
 ### Night, Second-Floor Landing and Basement Breaker Cabinet
 
 ```fablefold-scene
-{"mood": "interior", "label": "Flashlights Toward the Basement Panel", "effect": "flash"}
+{"mood":"tension","atmosphere":"flicker","tension":2,"label":"Flashlights Toward the Basement Panel","effect":"flash","floorId":"upper","locationId":"basement-panel","activeCharacters":["yuuna","yuume","yuuko"]}
 ```
 
 For three long seconds after the upper lights died, nobody on the dark stairwell breathed.
@@ -43,7 +43,7 @@ Yuuna slammed the steel panel shut with one heavy thumb and marched straight bac
 ### Night, Main Stairwell and Ground-Floor Living Room
 
 ```fablefold-scene
-{"mood": "interior", "label": "Quiet Wrath on the Landing", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Quiet Wrath on the Landing","effect":"glow","floorId":"upper","locationId":"second-floor-stairs","activeCharacters":["yuusha","yuuna","langley","yuume","yuurei","yuuki"]}
 ```
 
 Up on the restored amber stairwell, the entire conspiracy stood illuminated in plain sight.

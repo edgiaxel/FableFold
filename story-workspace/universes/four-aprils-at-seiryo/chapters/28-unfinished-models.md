@@ -3,7 +3,7 @@
 ### Friday Afternoon, September 14, 2029, Building 4 Architecture Studio Loft
 
 ```fablefold-scene
-{"mood": "interior", "label": "Balsa Dust and Kumamoto Receipts", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Balsa Dust and Kumamoto Receipts","effect":"none","locationId":"building-4","activeCharacters":["m02-sosuke","f10-yuzu"]}
 ```
 
 Warm September dust floated across Building Four's Architecture Loft while cicadas still droned outside along the western lawn.
@@ -59,7 +59,7 @@ Sosuke packed his straightedge into his canvas bag and headed downstairs for the
 ### Tuesday Night, September 25, 2029, Meinohama Home Center and Seiryo-ryo Walkway
 
 ```fablefold-scene
-{"mood": "night", "label": "Aisle Eleven After Nine", "effect": "none"}
+{"mood":"night","atmosphere":"none","tension":0,"label":"Aisle Eleven After Nine","effect":"none","locationId":"meinohama-district","activeCharacters":["yuuna","m02-sosuke"]}
 ```
 
 Fluorescent bulbs buzzed softly over Aisle Eleven inside Meinohama Home Center Tuesday evening while rain-cooled night wind rattled the sliding delivery doors at the back of the store.
@@ -113,7 +113,7 @@ Staring at the four bright brass screws holding the roof corner true, he knew ho
 ### Thursday Afternoon, October 4, 2029, Building 4 Architecture Studio Loft
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Clean Lines Beside the Cutting Mats", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Clean Lines Beside the Cutting Mats","effect":"none","locationId":"building-4","activeCharacters":["f10-yuzu","m02-sosuke"]}
 ```
 
 Low October sun slanted warm across Building Four's drafting loft Thursday after five-o'clock studio hours cleared. Sosuke stayed by the back sink scraping dried glue off a steel straightedge until sneakers paused near the center cutting tables.

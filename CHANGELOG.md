@@ -2,6 +2,15 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [0.4.4] - 2026-12-16
+
+### Added
+- **Immersive Upgrade on *Four Aprils at Seiryo*, *Below the White Meridian*, and *A Little Fright at Home***:
+  - Upgraded `story-workspace/universes/four-aprils-at-seiryo/COMPANION_DATA.json` (`Fukuoka Atlas`, `Cast (34)`, `Notes & Circles`, `4-Year Arc`, chapter-gated `locationId` tracking across 34 characters, 20 timeline milestones) and all `144` `fablefold-scene` directives across Chapters 1 to 46 (including filling the missing directive in Ch 1 Section 2).
+  - Upgraded `story-workspace/universes/below-the-white-meridian/COMPANION_DATA.json` (`Outpost Plan` 4-level architectural `floorplan`, 10 rooms, `Crew (13)`, `Logs & Seals`, `10-Day Log`, 9 timeline milestones) and all `53` `fablefold-scene` directives across Chapters 1 to 18.
+  - Upgraded `story-workspace/universes/a-little-fright-at-home/COMPANION_DATA.json` (`Mansion Plan` 3-level architectural `floorplan`, 7 rooms, `Household (14)`, `Rules & Clues`, `Oct 31 Night`, 8 timeline entries) and all `16` `fablefold-scene` directives across Chapters 1 to 8.
+  - Extended `tests/unit/four-aprils-at-seiryo.test.ts`, `tests/unit/below-the-white-meridian.test.ts`, and `tests/unit/a-little-fright-at-home.test.ts` to assert chapter-gated scene locations and active character sync across every chapter.
+
 ## [0.4.3] - 2026-12-15
 
 ### Added

@@ -3,7 +3,7 @@
 ### Thursday Morning, May 3, 2029, Seiryo-ryo Stairwell and Sawara Clinic
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Zero-Six-Hundred on the Concrete Landing", "effect": "none"}
+{"mood":"dread","atmosphere":"vignette","tension":3,"label":"Zero-Six-Hundred on the Concrete Landing","effect":"shiver","locationId":"sawara-clinic","activeCharacters":["yuusei","yuusha","f09-mizuki"]}
 ```
 
 Gray Golden Week light filtered flatly through the wired stairwell glass at Seiryo-ryo just before six Thursday morning.
@@ -67,7 +67,7 @@ Yuusha's eyes snapped wide in alarm.
 ### Friday Morning, May 4, 2029, Room 204
 
 ```fablefold-scene
-{"mood": "interior", "label": "Closed Wallet Inside Two-Oh-Four", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Closed Wallet Inside Two-Oh-Four","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuusha","yuuka","yuunagi"]}
 ```
 
 Bright May sun warmed the herb pots along Room Two-Oh-Four's windowsill Friday morning while Kanzaki Yuuka stacked crisp green committee spreadsheets beside her desk lamp.
@@ -121,7 +121,7 @@ Yuusha opened her mouth for one last sharp retort, caught Yuuka's completely unb
 ### Saturday Afternoon, May 5 to Friday Afternoon, May 25, 2029, Club Wing Steps and Room 408
 
 ```fablefold-scene
-{"mood": "day", "label": "Down the Drain in Plain Daylight", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Down the Drain in Plain Daylight","effect":"none","locationId":"club-wing","activeCharacters":["yuusha","f03-karin"]}
 ```
 
 Hot midday sun dried the concrete stairs outside the Club Wing Saturday afternoon while May breeze shook dark camellia leaves over the bicycle racks.

@@ -114,5 +114,43 @@ describe("A Little Fright at Home (Sacred Timeline Story 003)", () => {
     expect(ch8?.stats.unlockedLocations).toBe(companionData.map?.locations.length);
     expect(ch8?.stats.unlockedCharacters).toBe(companionData.characters?.length);
     expect(ch8?.stats.unlockedCodex).toBe(companionData.codex?.length);
+    expect(ch8?.guideConfig.tabs.map).toBe("Mansion Plan");
+    expect(ch8?.map?.mode).toBe("floorplan");
+    expect(ch8?.map?.levels).toHaveLength(3);
+    expect(ch8?.map?.rooms).toHaveLength(7);
+    expect(ch8?.timeline).toHaveLength(8);
+  });
+
+  it("ensures every Halloween night scene uses strictly unlocked rooms and characters", () => {
+    const companionData = JSON.parse(
+      fs.readFileSync(path.join(STORY_DIR, "COMPANION_DATA.json"), "utf8"),
+    ) as StoryCompanionData;
+    const files = fs
+      .readdirSync(path.join(STORY_DIR, "chapters"))
+      .filter((file) => file.endsWith(".md"))
+      .sort();
+
+    files.forEach((file, idx) => {
+      const chNum = idx + 1;
+      const content = fs.readFileSync(path.join(STORY_DIR, "chapters", file), "utf8");
+      const blocks = parseChapterMarkdown(content);
+      const filtered = filterCompanionForChapter(companionData, chNum)!;
+      const unlockedPlaceIds = new Set([
+        ...(filtered.map?.locations ?? []).filter((l) => !l.locked).map((l) => l.id),
+        ...(filtered.map?.rooms ?? []).filter((r) => !r.locked).map((r) => r.id),
+      ]);
+      const unlockedCharIds = new Set(filtered.characters.map((c) => c.id));
+
+      const scenes = blocks.filter((b) => b.type === "scene");
+      expect(scenes.length).toBeGreaterThan(0);
+      for (const sc of scenes) {
+        if (sc.locationId) {
+          expect(unlockedPlaceIds.has(sc.locationId)).toBe(true);
+        }
+        for (const cid of sc.activeCharacters ?? []) {
+          expect(unlockedCharIds.has(cid)).toBe(true);
+        }
+      }
+    });
   });
 });

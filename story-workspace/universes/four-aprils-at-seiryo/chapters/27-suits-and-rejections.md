@@ -3,7 +3,7 @@
 ### Thursday Afternoon, July 12, 2029, Hakata Job Fair and Building 2 Career Center
 
 ```fablefold-scene
-{"mood": "day", "label": "Stiff Blazers in July Humidity", "effect": "none"}
+{"mood":"day","atmosphere":"none","tension":0,"label":"Stiff Blazers in July Humidity","effect":"none","locationId":"building-2","activeCharacters":["yuuko","langley"]}
 ```
 
 Muggy July heat pressed hard across Seiryo's central lawn as Tachibana Yuuko marched straight into Building Two's Career Center clutching a sweat-damp black internship folder.
@@ -66,7 +66,7 @@ Yuuko stared down at the scuffed toes of her cheap black pumps, remembering how 
 ### Thursday Night, July 26, 2029, Nishijin Subway Platform and Exit Three
 
 ```fablefold-scene
-{"mood": "night", "label": "Blistered Heels Outside Exit Three", "effect": "none"}
+{"mood":"sad","atmosphere":"overcast","tension":1,"label":"Blistered Heels Outside Exit Three","effect":"none","locationId":"marushoku-nishijin","activeCharacters":["yuura","yuume","m05-ryosuke","m07-haruto"]}
 ```
 
 Two weeks later, late Thursday air smelled of damp concrete dust and sweet bakery grease down inside Nishijin Subway Station.
@@ -128,7 +128,7 @@ Yuume pressed her hot wet face hard against the cotton collar over his collarbon
 ### Tuesday Dusk, August 14, 2029, Muromi River Steps
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Cold Melon Soda at Dusk", "effect": "none"}
+{"mood":"sunset","atmosphere":"waterline","tension":0,"label":"Cold Melon Soda at Dusk","effect":"none","locationId":"muromi-river","activeCharacters":["f02-reina","yuura","m05-ryosuke"]}
 ```
 
 Warm orange Obon sunset spread across Muromi River Tuesday evening while small midges drifted lazily above dry bank reeds.

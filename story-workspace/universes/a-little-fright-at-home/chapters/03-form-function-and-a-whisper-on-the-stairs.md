@@ -3,7 +3,7 @@
 ### Early Afternoon, Ground-Floor Foyer and Living Room
 
 ```fablefold-scene
-{"mood": "interior", "label": "Smart Lights Against Dried Hydrangeas", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Smart Lights Against Dried Hydrangeas","effect":"none","floorId":"ground","locationId":"foyer-living","activeCharacters":["yuuko","yuumi","yuuna","langley","yuura","yuuka"]}
 ```
 
 By two-fifteen in the afternoon, the living room smelled faintly of crushed rosemary leaves and warm kitchen butter.
@@ -79,7 +79,7 @@ Langley tilted backward forty-five degrees instantaneously, backing smoothly cle
 ### Mid-Afternoon, Prep Kitchen and Second-Floor Stairwell
 
 ```fablefold-scene
-{"mood": "interior", "label": "Cinnamon, Kabocha, and Quiet Plans", "effect": "none"}
+{"mood":"mystery","atmosphere":"none","tension":1,"label":"Cinnamon, Kabocha, and Quiet Plans","effect":"none","floorId":"upper","locationId":"second-floor-stairs","activeCharacters":["yuuri","yuura","yuuka","yuusei","yuuki","yuurei"]}
 ```
 
 Inside the bright ground-floor kitchen, afternoon warmth settled comfortably over cutting boards and simmering pots.

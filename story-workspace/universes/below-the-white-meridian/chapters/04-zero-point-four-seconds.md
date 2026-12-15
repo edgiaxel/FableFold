@@ -3,7 +3,7 @@
 ### June 15, 2031, 02:15, Level -1 Security Corridor
 
 ```fablefold-scene
-{"mood": "night", "label": "Night Watch Under the Ice", "effect": "none"}
+{"mood":"night","atmosphere":"fog","tension":1,"label":"Night Watch Under the Ice","effect":"none","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["yuume","yuusha"]}
 ```
 
 Every night watch from midnight until six in the morning belonged to Minase Yuume, just like back at the house when everyone else slept through creaking window latches.
@@ -39,7 +39,7 @@ Yuume glared down the empty stairwell after Yuusha vanished toward the bunk corr
 ### June 15, 2031, 02:45, Level -1 Medical Bay
 
 ```fablefold-scene
-{"mood": "interior", "label": "Quiet Figures in the Supply Log", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":1,"label":"Quiet Figures in the Supply Log","effect":"none","floorId":"level-1","locationId":"sector-c-bunks","activeCharacters":["yuuri","yuunagi"]}
 ```
 
 Inside the white-walled medical bay across from the mess galley, Fujimoto Yuuri sat hunched gently over a stainless supply cart, both cream fleece sleeves pulled comfortably over her wrists while she counted blister packs of altitude tablets and frostbite ointment tubes in a whisper too soft for the hallway.
@@ -77,7 +77,7 @@ Yuunagi frowned gently, stepping inside to set the warm mug beside Yuuri's ledge
 ### June 15, 2031, 03:10, Level -3 Bolted Floor Plate
 
 ```fablefold-scene
-{"mood": "tension", "label": "Zero-Point-Four Seconds", "effect": "flash"}
+{"mood":"eerie","atmosphere":"flicker","tension":2,"label":"Zero-Point-Four Seconds","effect":"flicker","floorId":"level-23","locationId":"ice-gallery","activeCharacters":["langley"]}
 ```
 
 Thirty-two meters beneath the blizzard, L.A.N.G.L.E.Y. hovered three feet above the dark concrete floor of Level Minus Three, her internal thrusters tuned down to an almost silent hum so nobody upstairs complained about hallway noise.

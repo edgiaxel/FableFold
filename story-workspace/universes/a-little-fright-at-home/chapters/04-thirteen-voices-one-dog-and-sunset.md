@@ -3,7 +3,7 @@
 ### Late Afternoon, Second-Floor Corridor and Living Room
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Five-Thirty Sunset Across Nishi Ward", "effect": "none"}
+{"mood":"joyful","atmosphere":"sparkles","tension":0,"label":"Five-Thirty Sunset Across Nishi Ward","effect":"bloom","floorId":"upper","locationId":"second-floor-stairs","activeCharacters":["yuumi","yuurei","yuume","yuunagi","yuura","yuusha"]}
 ```
 
 Fukuoka's late-October sun dropped swiftly behind the western hills around five-thirty, draining warm gold off the living room floorboards and leaving cool fourteen-degree dusk creeping along the garden glass.

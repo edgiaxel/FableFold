@@ -3,7 +3,7 @@
 ### Wednesday Night, January 9, 2030, Furuhon Kawa Bookstore
 
 ```fablefold-scene
-{"mood": "night", "label": "Sleet Against the Bookstore Glass", "effect": "none"}
+{"mood":"melancholy","atmosphere":"snow","tension":0,"label":"Sleet Against the Bookstore Glass","effect":"none","locationId":"furuhon-kawa","activeCharacters":["m03-toma","yuurei"]}
 ```
 
 Wet January sleet tapped steadily against the front glass of *Furuhon Kawa* past eight Wednesday evening, blurring Nishijin's arcade lights into damp streaks along the curb.
@@ -67,7 +67,7 @@ A slow, genuine smile warmed Toma's mouth as he slid his left hand straight acro
 ### Friday Evening, January 18, 2030, Seiryo-ryo North Wing Room 302
 
 ```fablefold-scene
-{"mood": "interior", "label": "Ginger Broth Outside Three-Oh-Two", "effect": "none"}
+{"mood":"interior","atmosphere":"snow","tension":0,"label":"Ginger Broth Outside Three-Oh-Two","effect":"none","locationId":"seiryo-ryo","activeCharacters":["m07-haruto","yuume"]}
 ```
 
 Cold dusk faded early behind the Muromi embankment Friday evening as exam-week quiet pressed over both wings of Seiryo-ryo.
@@ -127,7 +127,7 @@ Haruto dipped his spoon into hot soup, smiled faintly past pale lips, and ate be
 ### Thursday Night, January 31, 2030, Seiryo-ryo Room 204
 
 ```fablefold-scene
-{"mood": "night", "label": "Matching Mugs by the Herb Pots", "effect": "none"}
+{"mood":"melancholy","atmosphere":"snow","tension":0,"label":"Matching Mugs by the Herb Pots","effect":"none","locationId":"seiryo-ryo","activeCharacters":["langley","yuunagi","yuuka"]}
 ```
 
 Winter exams wrapped up Thursday afternoon, leaving quiet relief across Seiryo-ryo's second floor by eight-thirty.

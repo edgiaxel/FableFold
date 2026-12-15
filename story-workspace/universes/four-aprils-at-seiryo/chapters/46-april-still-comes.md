@@ -3,7 +3,7 @@
 ### Saturday Afternoon, April 5, 2031, Kuko Line and Nishijin Arcade
 
 ```fablefold-scene
-{"mood": "day", "label": "First Week Trains Under Fresh Cherry Trees", "effect": "none"}
+{"mood":"day","atmosphere":"petals","tension":0,"label":"First Week Trains Under Fresh Cherry Trees","effect":"none","locationId":"marushoku-nishijin","activeCharacters":["m05-ryosuke","yuura","yuumi","yuume","m07-haruto"]}
 ```
 
 Two weeks past graduation afternoon and five days into formal April payroll, pale white cherry petals still blew sideways down the concrete stairs of Nishijin Subway Station whenever a fast Kuko Line train cleared the tunnel.
@@ -39,7 +39,7 @@ At the next window end, Minase Yuume leaned against the glass doors in her scuff
 ### Saturday Late Afternoon, April 5, 2031, Muromi Two-Bedroom Apartment and Rooftop Deck
 
 ```fablefold-scene
-{"mood": "interior", "label": "Folding Chairs on the Muromi Deck", "effect": "none"}
+{"mood":"interior","atmosphere":"petals","tension":0,"label":"Folding Chairs on the Muromi Deck","effect":"none","locationId":"muromi-flat","activeCharacters":["yuuna","yuuka","m02-sosuke","yuuki","yuuko","yuusha"]}
 ```
 
 Three blocks north of Muromi Station, late afternoon sun flooded the freshly swept living room of Yuuka and Yuunagi's fourth-floor two-bedroom apartment, bouncing warmly off bare oak flooring and neat lines of unpacked green stoneware mugs resting beside a quiet stainless kettle.
@@ -79,7 +79,7 @@ Not one chipped teacup sat broken under anyone's chair, and nobody stood guarded
 ### Saturday Sunset into Evening, April 5, 2031, Muromi Rooftop Balcony Deck
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Thirteen Postcodes Under One April Sky", "effect": "glow"}
+{"mood":"triumph","atmosphere":"petals","tension":0,"label":"Thirteen Postcodes Under One April Sky","effect":"bloom","locationId":"muromi-flat","activeCharacters":["langley","yuunagi","yuuri","f01-shiori","yuuka","yuusei"]}
 ```
 
 Copper sunset spilled wide across the flat gray ribbon of the Muromi River and distant Hakata Bay towers as cool bay wind carried faint cherry petals past the fourth-floor railing.

@@ -3,7 +3,7 @@
 ### Saturday Night, September 23, 2028, Tenjin Select Shop and Station Concourse
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Silk Wrapped Outside Tenjin Station", "effect": "glow"}
+{"mood":"joyful","atmosphere":"sparkles","tension":0,"label":"Silk Wrapped Outside Tenjin Station","effect":"glow","locationId":"tenjin-dori","activeCharacters":["m01-ren","yuumi"]}
 ```
 
 By nine-fifteen on Saturday evening, autumn rain had washed the wide glass storefronts along Tenjin clean, reflecting neon street signs across wet dark paving stones.
@@ -47,7 +47,7 @@ Neither of them glanced up at the far escalator landing behind the pillar, where
 ### Thursday Evening, September 28, 2028, Second-Floor Kitchenette
 
 ```fablefold-scene
-{"mood": "interior", "label": "Steam by the Boiling Kettle", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Steam by the Boiling Kettle","effect":"none","locationId":"seiryo-ryo","activeCharacters":["f04-mahiro","yuura","yuuka","yuunagi","yuuko"]}
 ```
 
 Five nights later, Seiryo-ryo's second-floor kitchenette smelled warmly of dashi broth, simmering squash, and damp cotton coats drying near the heater vent.
@@ -114,7 +114,7 @@ Yuura didn't look back or wait for bowls. She wiped her palms once cleanly on he
 ### Saturday Night, October 14, 2028, Marushoku Back Alley and Nishijin Arcade
 
 ```fablefold-scene
-{"mood": "night", "label": "Track Bags Beside the Loading Dock", "effect": "none"}
+{"mood":"night","atmosphere":"none","tension":0,"label":"Track Bags Beside the Loading Dock","effect":"none","locationId":"marushoku-nishijin","activeCharacters":["yuume","m07-haruto"]}
 ```
 
 Two weeks later, sharp mid-October chill swept under the metal awning behind Nishijin Marushoku Supermarket, smelling faintly of cold cardboard and damp cabbage crates.

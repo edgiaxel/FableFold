@@ -3,7 +3,7 @@
 ### Saturday Afternoon, September 18, 2027, Tenjin Select Shop and West Atelier Courtyard
 
 ```fablefold-scene
-{"mood": "day", "label": "Crisp Displays and Crooked Chalk Lines", "effect": "none"}
+{"mood":"day","atmosphere":"none","tension":0,"label":"Crisp Displays and Crooked Chalk Lines","effect":"none","locationId":"west-atelier","activeCharacters":["yuuko","yuume","yuumi"]}
 ```
 
 Fall term opened in sticky September sun, making Tenjin Select Shop feel icy beneath wide overhead vents.
@@ -57,7 +57,7 @@ Yuuko stood frozen with her metal tape hanging from one finger, stinging hotter 
 ### Monday Evening, October 4, 2027, West Atelier and Building 2 Stairwell
 
 ```fablefold-scene
-{"mood": "storm", "label": "Cold Rain Outside Building Two", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Cold Rain Outside Building Two","effect":"none","locationId":"west-atelier","activeCharacters":["m01-ren","yuumi"]}
 ```
 
 By Monday evening in early October, autumn turned sharp and wet without warning.
@@ -123,7 +123,7 @@ Yuumi smiled quietly beneath her blanket and tapped back carefully in the dark, 
 ### Tuesday Noon, October 5, 2027, Seiryo Shokudo Bakery Counter
 
 ```fablefold-scene
-{"mood": "day", "label": "Tuesday Lunch Bench at Seiryo Shokudo", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Tuesday Lunch Bench at Seiryo Shokudo","effect":"none","locationId":"seiryo-ryo","activeCharacters":["f04-mahiro","yuura","m01-ren"]}
 ```
 
 By noon the next day, bright October sunlight dried every campus puddle, carrying fresh melon bread scent straight out from Seiryo Shokudo's east doors.

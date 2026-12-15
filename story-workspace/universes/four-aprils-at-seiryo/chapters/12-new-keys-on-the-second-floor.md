@@ -3,7 +3,7 @@
 ### Monday Afternoon, April 3, 2028, Seiryo-ryo Lobby and Second-Floor Corridor
 
 ```fablefold-scene
-{"mood": "day", "label": "Freshman Boxes in April Wind", "effect": "none"}
+{"mood":"cozy","atmosphere":"petals","tension":0,"label":"Freshman Boxes in April Wind","effect":"none","locationId":"seiryo-ryo","activeCharacters":["fujisaki","f10-yuzu","yuunagi","m10-takumi","m09-shuhei","m02-sosuke"]}
 ```
 
 Warm April wind blew cherry petals straight through Seiryo-ryo's open lobby doors, scattering pink confetti around stacked cardboard boxes.
@@ -57,7 +57,7 @@ Yuunagi glanced once at Yuuri's easy shoulders, glad her friend looked steadier 
 ### Wednesday Afternoon, April 12, 2028, West Atelier Courtyard
 
 ```fablefold-scene
-{"mood": "day", "label": "Critiques Beside the Display Boards", "effect": "none"}
+{"mood":"cozy","atmosphere":"petals","tension":0,"label":"Critiques Beside the Display Boards","effect":"none","locationId":"west-atelier","activeCharacters":["yuura","f02-reina","yuumi","m10-takumi"]}
 ```
 
 Nine days into classes, warm sun hit West Atelier's concrete steps while design students taped linen swatches onto wooden panels for the club showcase.
@@ -101,7 +101,7 @@ Yuura giggled into her napkin as Takumi trailed Reina inside, teasing Yuumi gent
 ### Tuesday Afternoon, April 18, 2028, Building 3 Law Seminar Hallway
 
 ```fablefold-scene
-{"mood": "interior", "label": "Quiet Laughter Behind Glass Doors", "effect": "none"}
+{"mood":"cozy","atmosphere":"petals","tension":0,"label":"Quiet Laughter Behind Glass Doors","effect":"none","locationId":"building-3","activeCharacters":["yuurei","m08-kazuo","yuuko"]}
 ```
 
 Tachibana Yuuko checked her clipboard margin twice while hurrying down Building 3's quiet second-floor hall after systems class.
@@ -139,7 +139,7 @@ Walking down three flights alone, she shoved the *juku* sheets deep behind her r
 ### Saturday Evening, April 22, 2028, Midori-no-Naka Coffee and Seiryo-ryo Rooftop
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Twenty on the Rooftop Terrace", "effect": "glow"}
+{"mood":"sunset","atmosphere":"petals","tension":0,"label":"Twenty on the Rooftop Terrace","effect":"glow","locationId":"seiryo-ryo","activeCharacters":["yuunagi","yuuka","yuume","yuuna","yuura","yuurei"]}
 ```
 
 Late afternoon sea wind cooled Momochihama boardwalk as Yuunagi wiped the espresso bar inside Midori-no-Naka Coffee.

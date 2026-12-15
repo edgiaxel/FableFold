@@ -3,7 +3,7 @@
 ### Thursday Night, October 3, 2030, Central Library 4F
 
 ```fablefold-scene
-{"mood": "night", "label": "Packet Traces Past Midnight", "effect": "none"}
+{"mood":"night","atmosphere":"none","tension":0,"label":"Packet Traces Past Midnight","effect":"none","locationId":"central-library","activeCharacters":["yuuko","yuuki","langley","m09-shuhei"]}
 ```
 
 Desk lamps cast pale circles across Central Library's fourth-floor study tables at midnight as Tachibana Yuuko stared at a frozen red progress bar on her laptop.
@@ -63,7 +63,7 @@ At one-thirty, the terminal printed a clean green *Simulation Complete: Zero Dro
 ### Friday Evening, October 18, 2030, Nishijin Coffee Counter and Walkway
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Coffee Rings on the Nishijin Table", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Coffee Rings on the Nishijin Table","effect":"none","locationId":"kamome-coffee","activeCharacters":["yuuko","langley","yuuki","m09-shuhei"]}
 ```
 
 Late October light slanted through the street window of *Kamome Coffee* near Nishijin Station Friday evening as roasted espresso steam drifted past the counter.
@@ -133,7 +133,7 @@ Warmth lit Shuhei's face at once. He caught her bare hand inside his warm pocket
 ### Monday Afternoon, October 28, 2030, Seiryo-ryo Rooftop Herb Planters
 
 ```fablefold-scene
-{"mood": "day", "label": "Greenhouse Keys on the Rooftop", "effect": "none"}
+{"mood":"day","atmosphere":"none","tension":0,"label":"Greenhouse Keys on the Rooftop","effect":"none","locationId":"seiryo-ryo","activeCharacters":["f10-yuzu","yuunagi","m10-takumi"]}
 ```
 
 Clear October sky stretched above Seiryo-ryo's rooftop terrace Monday afternoon as crisp wind stirred empty clotheslines beside terracotta herb planters.

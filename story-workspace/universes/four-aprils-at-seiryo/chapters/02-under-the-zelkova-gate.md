@@ -3,7 +3,7 @@
 ### Monday Morning, April 5, 2027, Zelkova Promenade and Building 5
 
 ```fablefold-scene
-{"mood": "day", "label": "Entrance Ceremony Under the Cherry Trees", "effect": "none"}
+{"mood":"cozy","atmosphere":"petals","tension":0,"label":"Entrance Ceremony Under the Cherry Trees","effect":"bloom","locationId":"building-5","activeCharacters":["f01-shiori","yuuri"]}
 ```
 
 Pale cherry petals blew ankle-deep along the brick curb of Zelkova Promenade before eight-thirty on Monday morning.
@@ -61,7 +61,7 @@ Yuuri tucked her chin behind her collar with a small, relieved smile, already st
 ### Wednesday Afternoon, April 7, 2027, Nishijin Subway Platform and Kuko Line
 
 ```fablefold-scene
-{"mood": "day", "label": "Afternoon Commute on the Kuko Line", "effect": "none"}
+{"mood":"cozy","atmosphere":"petals","tension":0,"label":"Afternoon Commute on the Kuko Line","effect":"none","locationId":"kuko-line","activeCharacters":["yuume","yuura","m05-ryosuke"]}
 ```
 
 Wednesday's rush smelled of damp umbrellas and hot pretzel oil blowing down the stairs of Nishijin Subway Station.
@@ -119,7 +119,7 @@ Yuura chattered straight through the ride without pausing for breath, and when t
 ### Friday Evening, April 9, 2027, Campus Lawn Shinkan Booths
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Shinkan Welcome Mixer by the Lawn", "effect": "none"}
+{"mood":"sunset","atmosphere":"petals","tension":0,"label":"Shinkan Welcome Mixer by the Lawn","effect":"none","locationId":"campus-lawn","activeCharacters":["yuusei","f06-mio","yuusha","m04-daiki","f03-karin","yuuna"]}
 ```
 
 String bulbs strung between bamboo poles buzzed warmly along the west edge of the Campus Lawn as Friday classes finally wrapped at six-thirty.

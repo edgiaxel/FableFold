@@ -3,7 +3,7 @@
 ### Friday Night, October 12, 2029, Kuroki PC and Appliance Repair Awning
 
 ```fablefold-scene
-{"mood": "storm", "label": "Downpour Outside the Repair Shutter", "effect": "none"}
+{"mood":"rain","atmosphere":"rain","tension":1,"label":"Downpour Outside the Repair Shutter","effect":"none","locationId":"meinohama-district","activeCharacters":["yuuna","m02-sosuke"]}
 ```
 
 Heavy October rain drummed loud against the corrugated tin awning of Kuroki PC and Appliance Repair Friday evening, flooding the narrow Nishijin side street with cold runoff.
@@ -71,7 +71,7 @@ Yuuna stared at him for two long beats, then blew out a shaky breath, shoved her
 ### Tuesday Afternoon, October 23, 2029, University Hospital Ward Four
 
 ```fablefold-scene
-{"mood": "tension", "label": "Red Call Light on Ward Four", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":2,"label":"Red Call Light on Ward Four","effect":"none","locationId":"university-hospital","activeCharacters":["f01-shiori","yuuri"]}
 ```
 
 Antiseptic air and quiet shoe soles filled Fukuoka University Teaching Hospital's fourth-floor surgical recovery corridor Tuesday afternoon.
@@ -132,7 +132,7 @@ Later that night back in Room Two-Oh-Seven, Yuuri tucked her stamped evaluation 
 ### Thursday Night, October 25 to Sunday Dusk, October 28, 2029, Seiryo-ryo Kitchenette and Courtyard
 
 ```fablefold-scene
-{"mood": "interior", "label": "Warm Tea and Quiet Doorways", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Warm Tea and Quiet Doorways","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuuka","yuuri","yuuna"]}
 ```
 
 Cool late-October air drifted cleanly through the cracked window above Seiryo-ryo's second-floor sink Thursday evening as Kanzaki Yuuka aligned three crisp junior festival accounting binders along the oak table.

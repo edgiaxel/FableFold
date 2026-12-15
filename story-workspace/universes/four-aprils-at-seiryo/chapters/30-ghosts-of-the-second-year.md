@@ -3,7 +3,7 @@
 ### Friday Afternoon, November 2, 2029, Building 3 Law Panel and Courtyard
 
 ```fablefold-scene
-{"mood": "day", "label": "Crisp Suit Jackets in Building Three", "effect": "none"}
+{"mood":"day","atmosphere":"none","tension":0,"label":"Crisp Suit Jackets in Building Three","effect":"none","locationId":"building-3","activeCharacters":["m08-kazuo","yuurei","yuuko","yuuri","m03-toma"]}
 ```
 
 Bright November sun slanted through clean glass along Building Three's second-floor corridor as Fukuoka Seiryo's third *Seiryosai* opened beneath clear sky and cool autumn wind.
@@ -59,7 +59,7 @@ Across the lawn beside Building One's awning, Hayakawa Toma knelt tying twine ar
 ### Saturday Afternoon, November 3, 2029, Building 2 Stair Landing and Campus Lawn
 
 ```fablefold-scene
-{"mood": "interior", "label": "One Sentence on the Second-Floor Landing", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"One Sentence on the Second-Floor Landing","effect":"none","locationId":"building-2","activeCharacters":["yuuka","m06-keigo","f08-maya"]}
 ```
 
 By Saturday afternoon, bright festival sun warmed the concrete stairs of Building Two as grilled yakisoba smoke drifted steadily across the central quad from twenty crowded student stalls.
@@ -109,7 +109,7 @@ Yuuka handed the empty tray to a committee runner and walked straight toward the
 ### Sunday Dusk, November 4 to Saturday Evening, November 10, 2029, Lawn Stage Lights and Nishijin Arcade
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Warm Soup Under Amber Floodlights", "effect": "glow"}
+{"mood":"joyful","atmosphere":"sunlight","tension":0,"label":"Warm Soup Under Amber Floodlights","effect":"glow","locationId":"marushoku-nishijin","activeCharacters":["m10-takumi","yuumi","f02-reina","yuura"]}
 ```
 
 Cold twilight settled blue behind the zelkova trees Sunday evening as campus stage floodlights clicked warm amber over trampled grass and folding plastic booths.

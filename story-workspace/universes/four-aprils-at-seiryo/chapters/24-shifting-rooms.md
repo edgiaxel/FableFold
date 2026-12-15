@@ -3,7 +3,7 @@
 ### Monday Afternoon, April 2, 2029, Meinohama Apartments and Room 303
 
 ```fablefold-scene
-{"mood": "day", "label": "Cardboard Boxes Off the Kuko Line", "effect": "none"}
+{"mood":"cozy","atmosphere":"petals","tension":0,"label":"Cardboard Boxes Off the Kuko Line","effect":"none","locationId":"meinohama-district","activeCharacters":["m09-shuhei","langley","yuuki","yuusei","yuurei","f09-mizuki"]}
 ```
 
 Afternoon wind rattled the metal railing along the second-floor walkway of a narrow tan apartment building ten minutes west of Meinohama Station.
@@ -57,7 +57,7 @@ She scrolled slowly through floor plans, rent deposits, and south-facing balcony
 ### Tuesday Afternoon, April 10, 2029, West Atelier Courtyard and Seiryo-ryo Lobby
 
 ```fablefold-scene
-{"mood": "day", "label": "Half-Empty Van Behind West Atelier", "effect": "none"}
+{"mood":"cozy","atmosphere":"petals","tension":0,"label":"Half-Empty Van Behind West Atelier","effect":"none","locationId":"west-atelier","activeCharacters":["yuuna","yuumi","f02-reina","m10-takumi","m05-ryosuke","yuuka"]}
 ```
 
 By the second week of April, campus cherry petals had mostly blown into damp street gutters along Zelkova Promenade.
@@ -111,7 +111,7 @@ Yuuna's jaw tightened automatically. She pushed open the heavy third-floor fire 
 ### Thursday Afternoon, April 19, 2029, Room 408 and Nishijin Pawn Shop
 
 ```fablefold-scene
-{"mood": "tension", "label": "Empty Stand in Room Four-Oh-Eight", "effect": "none"}
+{"mood":"cozy","atmosphere":"petals","tension":0,"label":"Empty Stand in Room Four-Oh-Eight","effect":"none","locationId":"marushoku-nishijin","activeCharacters":["fujisaki","yuusha"]}
 ```
 
 Kurose Yuusha woke at twelve-forty Thursday afternoon with a dry sour taste behind her tongue and a sliver of bright April glare slicing straight between mismatched curtains.

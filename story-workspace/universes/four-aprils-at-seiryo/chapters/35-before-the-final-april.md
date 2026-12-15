@@ -3,7 +3,7 @@
 ### Tuesday Afternoon, March 26, 2030, Seiryo-ryo Roof Drying Terrace Planters
 
 ```fablefold-scene
-{"mood": "day", "label": "Chamomile Seedlings Above the River", "effect": "none"}
+{"mood":"day","atmosphere":"none","tension":0,"label":"Chamomile Seedlings Above the River","effect":"none","locationId":"seiryo-ryo","activeCharacters":["f01-shiori","yuuri","f10-yuzu"]}
 ```
 
 Warm late-March sunlight slanted softly across Seiryo-ryo's rooftop drying terrace Tuesday afternoon, shaking pale pink buds swelling tight along the zelkova and cherry branches beside the Muromi River below.
@@ -41,7 +41,7 @@ Downstairs through an open fourth-floor window drifted clean, steady bass scales
 ### Sunday Late Afternoon, March 31, 2030, Seiryo-ryo Kitchenette and Roof Terrace Arrival
 
 ```fablefold-scene
-{"mood": "interior", "label": "Bringing Thirteen Chairs to the Roof", "effect": "none"}
+{"mood":"cozy","atmosphere":"petals","tension":0,"label":"Bringing Thirteen Chairs to the Roof","effect":"none","locationId":"seiryo-ryo","activeCharacters":["yuuka","yuunagi","yuusei","yuusha","yuume","yuuna"]}
 ```
 
 By four-thirty Sunday afternoon, clean river wind swept across Seiryo-ryo's second-floor kitchen as Shiraishi Yuunagi lifted two tall insulated jugs of hot roasted barley tea off burner two.
@@ -99,7 +99,7 @@ Two years ago, Langley would have hovered near the stairwell pipe counting heads
 ### Sunday Sunset, March 31, 2030, Seiryo-ryo Roof Drying Terrace
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Thirteen Silhouettes Against March Pink", "effect": "glow"}
+{"mood":"sunset","atmosphere":"petals","tension":0,"label":"Thirteen Silhouettes Against March Pink","effect":"glow","locationId":"seiryo-ryo","activeCharacters":["yuura","yuumi","yuume","yuuko","langley","yuuri"]}
 ```
 
 Bright copper sunset stretched across Hakata Bay and the flat slate ribbon of the Muromi River below as cool March dusk dropped quickly along the fourth-floor railing.

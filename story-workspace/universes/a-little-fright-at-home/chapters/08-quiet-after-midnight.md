@@ -3,7 +3,7 @@
 ### Late Night, Ground-Floor Living Room
 
 ```fablefold-scene
-{"mood": "night", "label": "Blankets, Cocoa, and Late October Wind", "effect": "none"}
+{"mood":"cozy","atmosphere":"embers","tension":0,"label":"Blankets, Cocoa, and Late October Wind","effect":"none","floorId":"ground","locationId":"foyer-living","activeCharacters":["yuuko","yuumi","yuusha","yuuki","yuura","yuuka"]}
 ```
 
 By eleven-fifteen, the fierce Halloween energy that had rattled the kitchen since nine in the morning melted smoothly into blankets, warm stoneware mugs, and low laughter beneath the pale glow of the living room projector.
@@ -55,7 +55,7 @@ When the movie credits rolled smoothly onto black at eleven-forty-five, Yuuko cl
 ### Midnight, Ground-Floor Kitchen and Terrace Glass
 
 ```fablefold-scene
-{"mood": "night", "label": "October Turns Into November", "effect": "none"}
+{"mood":"cozy","atmosphere":"none","tension":0,"label":"October Turns Into November","effect":"glow","floorId":"ground","locationId":"ground-kitchen","activeCharacters":["yuuna","yuuka","yuume","langley"]}
 ```
 
 By twelve-oh-five on Sunday, November first, only three human sisters and one floating droid remained awake downstairs.

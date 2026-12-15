@@ -3,7 +3,7 @@
 ### Saturday Afternoon, November 2, 2030, West Atelier Runway Pavilion
 
 ```fablefold-scene
-{"mood": "day", "label": "Clean Drape Under West Atelier Lights", "effect": "none"}
+{"mood":"day","atmosphere":"none","tension":0,"label":"Clean Drape Under West Atelier Lights","effect":"none","locationId":"west-atelier","activeCharacters":["f02-reina","m10-takumi","yuumi","yuume","yuuko"]}
 ```
 
 Bright north windows bathed West Atelier's concrete floor in crisp November sun Saturday afternoon as the final look of Tachibana Yuumi's graduation showcase rounded the narrow plywood runway.
@@ -63,7 +63,7 @@ Reina slung her coiled cable onto the crate and stepped close enough to bump Yuu
 ### Sunday Afternoon, November 3, 2030, Campus Lawn Outdoor Stage
 
 ```fablefold-scene
-{"mood": "day", "label": "One Last Encore Under Crisp Autumn Sky", "effect": "glow"}
+{"mood":"triumph","atmosphere":"sunlight","tension":0,"label":"One Last Encore Under Crisp Autumn Sky","effect":"bloom","locationId":"campus-lawn","activeCharacters":["f03-karin","m04-daiki","yuusha","yuusei"]}
 ```
 
 Dry autumn sunshine warmed the crowded Campus Lawn Sunday afternoon as yellow banners snapped above food tents and *Stray Wire* checked mic levels for their final *Seiryosai* set.
@@ -115,7 +115,7 @@ At the bottom of the wooden stage steps, Yuusei waited holding two warm cans of 
 ### Monday Dusk, November 4, 2030, Campus Lawn Booths and Muromi Path
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Steamed Buns Along the Dusk Path", "effect": "none"}
+{"mood":"sunset","atmosphere":"waterline","tension":0,"label":"Steamed Buns Along the Dusk Path","effect":"none","locationId":"muromi-river","activeCharacters":["m01-ren","yuura","m05-ryosuke"]}
 ```
 
 Pale violet dusk settled gently over Campus Lawn Monday evening as festival crews coiled string lights and folded wooden stall benches under cooling bay breeze.

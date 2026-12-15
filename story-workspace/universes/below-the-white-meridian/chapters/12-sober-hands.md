@@ -3,7 +3,7 @@
 ### June 19, 2031, Afternoon, Level -3 Corridor & Bulkhead 3B
 
 ```fablefold-scene
-{"mood": "tension", "label": "Ice Collapse on Level Three", "effect": "rumble"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Ice Collapse on Level Three","effect":"rumble","floorId":"level-23","locationId":"ice-gallery","activeCharacters":["yuume","yuusei"]}
 ```
 
 Three hours after the climb up from Sub-Level Four, the entire lower floor of Outpost Shirahoshi groaned continuously like an overloaded wooden ship trapped in pack ice.
@@ -41,7 +41,7 @@ Yuume threw her flashlight into her teeth, jammed her heavy iron crowbar straigh
 ### June 19, 2031, Late Afternoon, Dumping the Flask
 
 ```fablefold-scene
-{"mood": "tension", "label": "No Buzz Left to Hide Behind", "effect": "flash"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"No Buzz Left to Hide Behind","effect":"flash","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["yuusha","yuusei","yuuna"]}
 ```
 
 Up at the shattered stairwell landing twenty feet away, Kurose Yuusha skidded down the iron stairs carrying her heavy rigging pack (`broad shoulders filling the narrow tunnel mouth`) right as Kanzaki Yuuna reached the crushed girder gap from the upper brace bay.
@@ -75,7 +75,7 @@ When Kurose Yuusha looked up again into Yuuna's flashlight beam, every trace of 
 ### June 19, 2031, Evening, Freeing the Corridor
 
 ```fablefold-scene
-{"mood": "interior", "label": "Surgical Cut Under Ten Tons of Ice", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Surgical Cut Under Ten Tons of Ice","effect":"none","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["yuusha","yuume","yuusei","yuuna","yuunagi"]}
 ```
 
 Working with breathtaking, stone-cold precision, Yuusha crawled halfway into the frozen rubble gap, unbuckled the thick padded nylon strap off her battered travel bass case (`Onikoro`'s sling she kept clipped on her rigging pack), and lashed a tight secondary steel turnbuckle straight from the ceiling anchor bolt to the jammed girder so the beam would pivot outward rather than dropping downward once cut.

@@ -3,7 +3,7 @@
 ### Friday Night, October 22, 2027, Second-Floor Kitchenette and Room 306
 
 ```fablefold-scene
-{"mood": "interior", "label": "Through the Viewfinder on Floors Two and Three", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":0,"label":"Through the Viewfinder on Floors Two and Three","effect":"none","locationId":"seiryo-ryo","activeCharacters":["f04-mahiro","yuura","f02-reina","yuumi"]}
 ```
 
 Kato Reina liked holding a camera in front of her eyes precisely because nobody paid attention to someone behind a black lens once they got used to the shutter click.
@@ -61,7 +61,7 @@ Yuumi's hairbrush paused above her knee. Her dark eyes sharpened cleanly across 
 ### Thursday Night, October 28, 2027, Tenjin Bistro Breakroom
 
 ```fablefold-scene
-{"mood": "night", "label": "Closing Shift Behind Tenjin", "effect": "none"}
+{"mood":"night","atmosphere":"none","tension":0,"label":"Closing Shift Behind Tenjin","effect":"none","locationId":"tenjin-dori","activeCharacters":["m01-ren"]}
 ```
 
 Six nights later, the back prep room of the Tenjin bistro smelled sharply of bleach, lemon rind, and damp towels.
@@ -115,7 +115,7 @@ Feeling relieved by the tidy postponement, he tapped fast replies to both thread
 ### Monday Afternoon, November 1, 2027, Campus Lawn Booths
 
 ```fablefold-scene
-{"mood": "day", "label": "Canvas Tents Before Opening Week", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Canvas Tents Before Opening Week","effect":"none","locationId":"campus-lawn","activeCharacters":["m02-sosuke","m01-ren","yuuka","f06-mio","f07-hina","yuura"]}
 ```
 
 Four days before *Seiryosai* opened, brisk November gusts swept yellow zelkova leaves across the Campus Lawn while freshman crews hammered wooden tent posts into damp turf.

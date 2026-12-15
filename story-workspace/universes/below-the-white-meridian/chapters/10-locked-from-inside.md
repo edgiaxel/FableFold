@@ -3,7 +3,7 @@
 ### June 19, 2031, 01:45, Level -1 Ventilation Trunk
 
 ```fablefold-scene
-{"mood": "night", "label": "Fighting From Inside the Shell", "effect": "none"}
+{"mood":"dread","atmosphere":"flicker","tension":3,"label":"Fighting From Inside the Shell","effect":"flicker","floorId":"level-23","locationId":"ice-gallery","activeCharacters":["langley"]}
 ```
 
 Darkness inside the cramped steel ventilation duct above Level Minus One felt cold enough to frost metal hinges, yet L.A.N.G.L.E.Y. kept her hover fans idling at minimum hum while wedged tightly between two riveted sheet-metal baffles.
@@ -39,7 +39,7 @@ Inside the dark cockpit of her own mind, L.A.N.G.L.E.Y. was suddenly trapped beh
 ### June 19, 2031, 02:04, Level -1 Radar Cupola
 
 ```fablefold-scene
-{"mood": "tension", "label": "Pixel Messages Through Static", "effect": "flash"}
+{"mood":"storm","atmosphere":"snow","tension":2,"label":"Pixel Messages Through Static","effect":"flash","floorId":"level-1","locationId":"radar-cupola","activeCharacters":["yuuko","yuuki"]}
 ```
 
 Up in the dark radar cupola, Fujimoto Yuuki had not slept a wink for twenty hours.
@@ -77,7 +77,7 @@ Down in the corridor below the radar ladder, heavy steel fire bolts slammed shut
 ### June 19, 2031, 02:18, Level -2 Corridor & Cupola Hatch
 
 ```fablefold-scene
-{"mood": "night", "label": "Escape Down the Vertical Shaft", "effect": "rumble"}
+{"mood":"dread","atmosphere":"flicker","tension":3,"label":"Escape Down the Vertical Shaft","effect":"rumble","floorId":"level-23","locationId":"engineering-bay","activeCharacters":["yuuna","langley","yuusei","yuusha"]}
 ```
 
 Minutes later down in Engineering, Kanzaki Yuuna hurled herself out of the stairwell doorway carrying a massive iron pry bar just as L.A.N.G.L.E.Y.'s hovering silhouette pulled its USB tail smoothly free from the charred master junction cabinet!
@@ -113,7 +113,7 @@ Yuusha snatched the printed slip out of Yuuko's hand, scanned the two blunt line
 ### June 19, 2031, 02:35, Level -1 Corridor & Bridge Doors
 
 ```fablefold-scene
-{"mood": "interior", "label": "Wedging Open the Upper Decks", "effect": "none"}
+{"mood":"dread","atmosphere":"flicker","tension":3,"label":"Wedging Open the Upper Decks","effect":"flicker","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["yuume","yuumi","yuuri","yuunagi"]}
 ```
 
 Up on Level Minus One, sharp alarm buzzers died into uneasy emergency bulb glow as Minase Yuume sprinted barefoot in wool socks down the bunk aisle carrying three heavy oak shoring wedges from the supply closet.

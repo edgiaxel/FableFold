@@ -3,7 +3,7 @@
 ### Monday Morning, April 1, 2030, Hakata Subway Platform and Concourse
 
 ```fablefold-scene
-{"mood": "day", "label": "Black Wool on the Morning Express", "effect": "none"}
+{"mood":"cozy","atmosphere":"petals","tension":0,"label":"Black Wool on the Morning Express","effect":"none","locationId":"hakata-station-district","activeCharacters":["yuume","yuuka"]}
 ```
 
 Bright fluorescent light washed across Hakata Station's Kuko Line platform Monday morning as dozens of dark recruitment blazers poured off the eight-fifteen train.
@@ -47,7 +47,7 @@ Yuume stood up first, shoved her sneaker bag back behind her hip, and straighten
 ### Thursday Afternoon, April 11, 2030, Building 2 Career Center
 
 ```fablefold-scene
-{"mood": "interior", "label": "Standard Lines on a Bright Screen", "effect": "none"}
+{"mood":"cozy","atmosphere":"petals","tension":0,"label":"Standard Lines on a Bright Screen","effect":"none","locationId":"building-2","activeCharacters":["yuuka","yuume","m07-haruto"]}
 ```
 
 Ten days later, afternoon sun fell sharply across Building Two's glass Career Center partitions as Minase Yuume sat hunched on the vinyl bench outside Advisor Hayashi's booth staring down at her phone screen.
@@ -102,7 +102,7 @@ Yuume let out a long breath. Down by the stairwell, Kobayashi Haruto appeared in
 ### Monday Afternoon, April 22, 2030, Hakata Harbor Tech and Central Library 1F
 
 ```fablefold-scene
-{"mood": "day", "label": "Five Silent Seconds in Hakata", "effect": "none"}
+{"mood":"cozy","atmosphere":"petals","tension":0,"label":"Five Silent Seconds in Hakata","effect":"none","locationId":"central-library","activeCharacters":["yuuko","langley","m09-shuhei"]}
 ```
 
 Bright spring sunshine warmed the glass elevators at Hakata Harbor InfoTech Monday afternoon as Tachibana Yuuko finished her final technical group panel and walked out into the crisp harbor breeze with her chest strangely calm.
@@ -138,7 +138,7 @@ Inside the humming terminal bay, Langley Verica and Okada Shuhei sat side by sid
 ### Thursday Night, April 25, 2030, Central Library Gate and Muromi Embankment
 
 ```fablefold-scene
-{"mood": "night", "label": "Walking the Long Way Past Muromi", "effect": "none"}
+{"mood":"cozy","atmosphere":"petals","tension":0,"label":"Walking the Long Way Past Muromi","effect":"none","locationId":"central-library","activeCharacters":["langley","m09-shuhei"]}
 ```
 
 Three evenings later, cool April dusk settled gently over campus as Langley Verica locked the Central Library 1F server closet at nine-twenty-five and zipped her dark knit sweater past her throat.

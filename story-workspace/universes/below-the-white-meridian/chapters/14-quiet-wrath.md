@@ -3,7 +3,7 @@
 ### June 20, 2031, Afternoon, Level -1 Mess Galley
 
 ```fablefold-scene
-{"mood": "tension", "label": "Oxygen Thinning Around the Table", "effect": "none"}
+{"mood":"tension","atmosphere":"vignette","tension":3,"label":"Oxygen Thinning Around the Table","effect":"none","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["langley","yuuna","yuumi","yuurei","yuuka","yuura"]}
 ```
 
 Inside her leather valise sat the brass-bound binder she had held close since Tuesday, while across the bench Yuuka clutched her laminated contract folder as though armor could still hold off cold air.
@@ -45,7 +45,7 @@ Not loud. Just the soft, unhurried sound of Shiraishi Yuunagi setting her empty 
 ### June 20, 2031, Late Afternoon, The Silent Room
 
 ```fablefold-scene
-{"mood": "interior", "label": "Everything Laid on the Steel Table", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":1,"label":"Everything Laid on the Steel Table","effect":"none","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["yuunagi","yuuka","yuuna","yuumi","langley"]}
 ```
 
 Shiraishi Yuunagi stood slowly at the center of the bench, leaving the warm, green-tea gentle smile she had carried all week completely behind.
@@ -85,7 +85,7 @@ Silent shock rippled softly around the steel benches. Yuuna reached awkwardly ac
 ### June 20, 2031, Night, Command Bridge Blueprint Review
 
 ```fablefold-scene
-{"mood": "interior", "label": "One Plan Before Solstice", "effect": "none"}
+{"mood":"interior","atmosphere":"none","tension":1,"label":"One Plan Before Solstice","effect":"none","floorId":"level-1","locationId":"habitat-deck","activeCharacters":["yuuko","yuuna","yuusei","yuuki","langley","yuuri"]}
 ```
 
 Within thirty minutes, the galley table looked like an emergency engineering war room.
