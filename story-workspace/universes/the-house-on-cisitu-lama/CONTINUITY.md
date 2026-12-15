@@ -86,3 +86,53 @@
 - Ground-floor Room 4 (`Yuuki`'s spreading damp blotch) and Room 13 (`Yuusha`'s painted-over number plate / sub-floor resonance).
 - Heated taped-off MCB breaker (`Belakang / Bawah`) vs. minimal token meter draw.
 - Escalation into full November Northwest Monsoon rains and active mimicry/memory manipulation.
+
+---
+
+## Act III State Updates (Chapters 13 to 16)
+
+### Chapter 13 (`2026-11-01` to `2026-11-05`)
+- Nov 1: Yuurei shared the 1978 Kotamadya Bandung Agraria parcel extract listing `Wirya Kartika` as owner, a 1969 12-room boarding annex over a 1938 spring boundary, emergency August 1978 slope sealing of the lower rear retaining void, and strictly 12 approved rentable rooms (`01–12`).
+- Nov 3: Teh Nadia reviewed the extract at ITB Architecture reading room, questioning why a sealed retaining void retained a timber service door and hallway vent (`boven`); Bu Yani at *Warung Teh Yani* recalled Pak Dedi's father saying Pak Wirya never rented more than 12 rooms.
+- Nov 5 (`22:40` PM): Ibu Ratna's Antapani line reached her daughter **Dian**, who insisted nobody alter the *Gudang Belakang* locks before Nov 30 morning handover. Beneath peeled July cream paint on *Gudang Belakang*'s upper jamb, Yuuna and Yuusha uncovered chiseled marks flanking an older stenciled `12`, while one freezing water droplet fell from a bone-dry stair tread onto Yuuna's thumb and Room 13's untagged hook clinked alone.
+
+### Chapter 14 (`2026-11-07` to `2026-11-11`)
+- Nov 7: Seven went upstairs in daylight; peeling gray putty above Room 13's door revealed diamond brass-oxide stains of a removed utility marker (not an oval bedroom plate), and pulling back Room 13's ravine-side baseboard revealed continuous wet 1938 river-stone masonry marked `1978 / B. K.` climbing straight into Room 13's joists from *Gudang Belakang*.
+- Nov 10: Yuume and Yuusei sealed every upstairs bedroom latch and *boven* transom with two-inch blue paper tell-strips. At dusk rain, Pak Dedi stayed strictly outside the iron gate in the lane, warning gently never to leave a pair of shoes outside the rack or answer window taps in storm blackouts.
+- Nov 11 (`23:35` PM): Cold damp air poured down Step 11; the left paper strip above empty dark Room 13 hung snapped straight inward (`negative suction`), two wet knocks shook ceiling joists above the dining arch, and Room 13's untagged key appeared hung on an unfamiliar rusted nail three inches higher up the kitchen plaster.
+
+### Chapter 15 (`2026-11-13` to `2026-11-16`)
+- Nov 13 (`18:40` PM): Raka dropped two charged workshop flashlights at Indomaret Cisitu. Returning through monsoon storm, Yuumi saw a motionless wet-haired pale silhouette standing on Room 7's upper front balcony rail while all twelve other sisters stood visibly inside the dining room downstairs (`13 complete indoors`). Sweeping upstairs found Room 7's door still sealed behind unbroken paper tape, inner balcony glass bolted shut, and two **bone-dry pale footprints** beside the soaked railing amidst driving rain.
+- Nov 16 (`03:20` AM): *Sumur tua* runoff surged half an inch over the back concrete drain before retreating. Yuuki found slot `13. Yuusha` wiped off the dining buddy-roster whiteboard (`rows 1–12 intact`) with Room 13's untagged key resting cold atop Yuumi's clean sketchbook beside the front bench, and immediately rewrote Yuusha's name twice as thick in red marker while securing the key beside Yuuka.
+
+### Chapter 16 (`2026-11-17` to `2026-11-20`)
+- Nov 17: Cognitive tally interference began: Yuumi and Yuura stacked twelve rinsed mugs and calmly claimed Yuusha stayed on campus until Yuuri pointed directly at Yuusha sitting beside the living-room bookcase, uncovering Yuusha's stowed navy mug inside an upper cabinet.
+- Nov 19: Away from 19B at ITB East Hall, Langley, Yuuko, Yuuki, and Yuurei mapped how house stress selectively pushes memory toward `12` only inside 19B walls. Outside Pak Dedi's tool shed uphill, Pak Dedi confirmed a late-November 1978 carpenter walked out mid-work leaving his wood chisel embedded in the rear retaining wall, and gave Yuuna a burlap-wrapped 18-inch iron pry bar.
+- Nov 20 (`22:50` PM): Household adopted hourly laminated neck-clipped pocket cards (`1–13`). Yuume discovered her own evening grocery split had written `12 porsi` despite 13 dirty dinner bowls sitting five feet away, followed by twelve slow heavy drops splashing inside *Gudang Belakang* before silent pressure leaned outward beneath Step 11.
+
+---
+
+## Act IV State Updates (Chapters 17 to 20)
+
+### Chapter 17 (`2026-11-22` to `2026-11-25`)
+- Nov 22: Early move-out discussion halted by deposit loss risk, final exam timing, and discovering the outer iron wicket padlock key frozen solid inside rust/silt tumors while *cileuncang* runoff filled the gutter.
+- Nov 24 (`20:15` PM): Internal MCB panel tripped breakers 1–6 dark while neighboring Gang Cempaka houses stayed lit; taped-off 7th breaker (`Belakang / Bawah`) showed 40V reverse bleed on Yuuko's tester.
+- Nov 25 (`23:10` PM): Ground-floor interior latches (`Rooms 1–6`) locked themselves simultaneously inside blocked doorways while three gentle voices called from Room 4, *KM-1*, and the stair landing, and the front double-door iron barrel bolts slid downward alone until Yuuna and Yuusha braced dining chairs + pry bar through the handles and Yuunagi blocked the rear corridor completely until dawn.
+
+### Chapter 18 (`2026-11-26` to `2026-11-28`)
+- Nov 26: Raka delivered FTMD workshop bolt cutters and heavy floodlights (`saving Pak RT Dedi's number for Monday morning check-in`). Yuurei photographed and backed up dated electrical/flood proof to two off-site clouds.
+- Nov 28 (`16:10` PM): All thirteen present in broad afternoon daylight on rolling video sheared off *Gudang Belakang*'s two brass padlocks. Behind the door: three moss-slick basalt steps dropping `1.8m` below ground floor into a 1938 spring retaining sump lined below Room 13's bare dark teak floor planks, holding an oxidized 1978 contractor plaque (`KAMAR 13 / SUMUR TETAP, WIRYA 1978`), a rusted abandoned wood chisel wedged in wall mortar, and thirteen concentric rings (`12 dry chalk-white, 1 fresh dark-wet beneath Step 11`). Water surged cold upward as Yuusha's own voice whispered from below Step 11; Yuuna and Yuusha snapped back clear cleanly and locked the door shut with a heavy motorcycle steel cable.
+
+### Chapter 19 (`2026-11-29` to `2026-11-30` `00:05` AM) — Climax
+- Nov 29 (`22:15`–`23:42` PM): Final night power blackout and rising courtyard *sumur* seepage. Exhaustion momentarily clouded Yuura/Yuuri toward seeing 12 packs (`Yuusha`'s neck card ink washing pale) until Yuuna roared everyone back to sightlines right as the motorcycle cable snapped off *Gudang Belakang*.
+- Ground doors `1–6` hammered shut; Yuuri slipped on kitchen clay mud and Yuusha shoved her cleanly back into Yuuna's embrace before sliding backwards onto the slick first basalt step of the opening sunken pit while soothing overlapping voices urged the twelve to leave the thirteenth behind.
+- Yuuna jammed Pak Dedi's steel pry bar horizontally through the door hinge jamb; Yuunagi blocked the cellar lip unyielding; Langley, Yuusei, Yuuka, and the sisters locked arms in a human hauling chain to yank Yuusha safely back onto dry dining terrazzo before slamming the back timber vault shut cleanly.
+- `00:03` AM (`Nov 30`): Armed with Raka's bolt cutters, all thirteen sheared the jammed green iron wicket padlock cleanly open in pouring storm water, stood shoulder to shoulder outside on public Gang Cempaka pavement performing a crisp shouted `1–13` roll call (`none missing`), chained the iron gate shut from outside, and walked uphill to *Warung Teh Yani*'s overhang.
+
+### Chapter 20 (`2026-11-30` `05:15` AM to `10:15` AM) — Resolution
+- Dawn (`05:15` AM): Bu Yani warmed all thirteen with sweet ginger tea, *nasi uduk*, and fried bananas under her awning; Pak Dedi met them quietly, accepted back his oiled steel bar, confirmed all thirteen whole, and stood witness.
+- Morning (`08:45` AM): With Raka and Teh Nadia waiting uphill with two silver campus vans loaded cleanly, Dian arrived on scooter without Ibu Ratna. Standing strictly on public street stone, Yuurei and Yuuka presented all **13 counted keys** (`12 brass ovals + untagged 13`), dated video/photographic proof of the reverse breaker fault and sump hazard, and Pak Dedi's witness—securing Dian's signed lease release and emergency deposit return without argument.
+- `10:15` AM: Moving safely into sunny adjacent townhouse rooms in Tamansari/Tubagus Ismail, all thirteen walked downhill together along sunlit Cisitu Lama toward 11:00 AM ITB classes—leaving House No. 19B quietly behind its green iron gate as thirteen unbroken shadows stretched forward down the hill.
+
+## Story Closure Status
+- Complete 20-chapter novel archived (`Aug 3, 2026 – Nov 30, 2026`). Continuity closed cleanly with zero loose threads and zero spoilers leaked publicly.

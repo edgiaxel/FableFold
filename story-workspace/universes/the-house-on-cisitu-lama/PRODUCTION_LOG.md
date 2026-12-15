@@ -19,3 +19,9 @@
 - **Scope Completed:** Drafted and audited Chapters 7 through 12 (`10,655` words in batch; `22,075` cumulative words across Chapters 1 to 12).
 - **Updated Artifacts:** Extended `CHAPTER_SUMMARIES.json` (12 entries), Act II `COMPANION_DATA.json` (strictly `unlockChapter` 1..12), `CONTINUITY.md`, `TIMELINE.md`, `STORY_METADATA.md`, `tests/unit/the-house-on-cisitu-lama.test.ts`, and `tests/unit/chapter-summaries.test.ts` (`215` corpus total).
 - **Publication & Merge Boundary:** Chapters 1 to 6 remain live on Supabase (`published` / `ongoing`); Chapters 7 to 12 remain staged strictly on worktree branch `story/the-house-on-cisitu-lama` awaiting user review before Supabase publication or `main` merge.
+
+## 2026-12-15 — Session 3 (Completion & Full Publication: Chapters 13 to 20)
+
+- **Scope Completed:** Drafted and audited Chapters 13 through 20 (`15,518` words in final batch; `37,593` cumulative words across the complete 20-chapter novel).
+- **Updated Artifacts:** Completed `CHAPTER_SUMMARIES.json` (20 entries), full-story `COMPANION_DATA.json` (`unlockChapter` 1..20), `CONTINUITY.md`, `TIMELINE.md`, `STORY_METADATA.md` (`completion_status: "completed"`, `chapter_count: 20`, `word_count: 37593`), `tests/unit/the-house-on-cisitu-lama.test.ts`, and `tests/unit/chapter-summaries.test.ts` (`223` corpus total).
+- **Publication & Merge:** Published complete 20-chapter manuscript and Story Guide cleanly to Supabase (`vgsrlpbheqhlvblaclmh`), verified unauthenticated anon RLS (`0` exposed rows), committed to `story/the-house-on-cisitu-lama`, merged cleanly into `main`, verified full build/tests on `main`, and pushed `origin main`.
