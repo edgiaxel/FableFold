@@ -2,6 +2,21 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [0.4.0] - 2026-12-15
+
+### Added
+- **Dynamic Immersive Atmosphere Engine (`src/lib/reader/immersive.ts`, `src/components/reader/atmosphere-overlay.tsx`, `src/app/globals.css`)**:
+  - Expanded `fablefold-scene` moods (`sad`, `melancholy`, `fun`, `joyful`, `cozy`, `eerie`, `dread`, `mystery`, `triumph`, `rain`), edge-framed `atmosphere` overlays (`rain`, `thunderstorm`, `sunlight`, `fog`, `waterline`, `flicker`, `snow`, `vignette`, `petals`, `sparkles`, `overcast`, `embers`, `confetti`), `tension` scaling (`0..3`), and one-shot cues (`glow`, `flicker`, `thunder`, `shiver`, `bloom`, `rumble`, `flash`).
+  - Added `atmosphere_intensity` (`off` | `subtle` | `full`) user preference via migration `supabase/migrations/20261215000001_reader_atmosphere_intensity.sql` and Display Settings controls.
+- **Dynamic Story Guide, Pannable Multi-Floor Maps & Dedicated Atlas Page (`src/lib/reader/companion.ts`, `src/components/reader/interactive-map-viewport.tsx`, `src/app/(library)/stories/[slug]/guide/page.tsx`)**:
+  - Added story-defined `guideConfig` (custom tab labels & dynamic codex categories), multi-level `floorplan` support (`levels` + architectural `rooms` with doors/stairs), distinct vehicle/location glyphs, character map tokens with chapter-gated locations, and spoiler-free `timeline` tab.
+  - Added touch/mouse pannable & zoomable `InteractiveMapViewport` with an in-reader **Expand map** modal, a dedicated `/stories/[slug]/guide` Story Atlas route strictly clamped to the reader's unlocked chapter progress, and **Follow Scene** auto-focus synced to scrolled `fablefold-scene` blocks (`locationId`, `floorId`, `activeCharacters`).
+- **Pilot Upgrade on *The House on Cisitu Lama***:
+  - Upgraded `story-workspace/universes/the-house-on-cisitu-lama/COMPANION_DATA.json` to a 3-level interactive House No. 19B floorplan (`Ground Floor`, `Upper Floor`, `Cisitu & Sump`) with custom horror categories (`Evidence`, `Anomalies`, `Rules & Terms`, `Archives`), character map placements, and a 14-entry spoiler-gated timeline.
+  - Upgraded all 57 `fablefold-scene` directives across Chapters 1 to 20 with live atmosphere, tension, floor, location, and active-character cues.
+- **Updated Authoring Guidelines & Tests**:
+  - Updated `story-workspace/production-guidelines/IMMERSIVE_COMPONENTS.md`, `STORY_PRODUCTION_PROMPT_TEMPLATE.md`, `docs/ARCHITECTURE.md`, `docs/DATABASE.md`, and added `tests/unit/immersive-engine.test.ts`.
+
 ## [0.3.9] - 2026-12-14
 
 ### Added

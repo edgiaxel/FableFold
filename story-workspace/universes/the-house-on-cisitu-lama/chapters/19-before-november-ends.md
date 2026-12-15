@@ -3,7 +3,7 @@
 ### November 29, 2026, 10:15 PM, House No. 19B Front Living Room
 
 ```fablefold-scene
-{"mood": "storm", "label": "Last Night on the Lease", "effect": "none"}
+{"mood": "storm", "atmosphere": "thunderstorm", "tension": 3, "label": "Last Night on the Lease", "effect": "thunder", "floorId": "ground", "locationId": "room-kitchen", "activeCharacters": ["yuuka", "yuuna", "yuuri", "yuume"]}
 ```
 
 By ten-fifteen on Sunday night, the final night of Ibu Ratna's four-month contract felt heavy enough to press straight down through the soaked galvanized porch roof into everyone's shoulders.
@@ -27,7 +27,7 @@ Only twenty minutes later, cold murky courtyard water began creeping sluggishly 
 ### November 29, 2026, 11:42 PM, Hallway Threshold & Back Stair
 
 ```fablefold-scene
-{"mood": "night", "label": "The Missing Thirteenth", "effect": "none"}
+{"mood": "tension", "atmosphere": "waterline", "tension": 3, "label": "The Missing Thirteenth", "effect": "rumble", "floorId": "ground", "locationId": "room-gudang", "activeCharacters": ["yuusha", "yuuri", "yuuka", "yuuna", "yuunagi"]}
 ```
 
 At eleven-forty-two, eighteen minutes short of midnight, the temperature inside House 19B plunged cleanly down to mountain mist frost in under ten breaths.
@@ -101,7 +101,7 @@ Yuuna tore Pak Dedi's iron bar sharply clear only once Yuusha tumbled solidly on
 ### November 30, 2026, 12:03 AM, House No. 19B Front Gate
 
 ```fablefold-scene
-{"mood": "rain", "label": "All Thirteen Across the Iron Line", "effect": "none"}
+{"mood": "triumph", "atmosphere": "rain", "tension": 2, "label": "All Thirteen Across the Iron Line", "effect": "glow", "floorId": "ground", "locationId": "room-porch", "activeCharacters": ["yuuka", "yuuna", "yuusha", "langley", "yuume"]}
 ```
 
 Nobody paused inside the dark living room to check clocks twice or change into clean dry wool socks.

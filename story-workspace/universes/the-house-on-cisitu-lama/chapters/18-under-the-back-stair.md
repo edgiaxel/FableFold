@@ -3,7 +3,7 @@
 ### November 26, 2026, Afternoon, House No. 19B Front Gate
 
 ```fablefold-scene
-{"mood": "day", "label": "Before the Padlocks Break", "effect": "none"}
+{"mood": "tension", "atmosphere": "overcast", "tension": 2, "label": "Before the Padlocks Break", "effect": "none", "floorId": "ground", "locationId": "room-porch", "activeCharacters": ["raka", "yuurei", "yuuna", "yuusha"]}
 ```
 
 Gray November dawn finally quieted the bolts trembling inside the front double doors around five-thirty in the morning, leaving thirteen exhausted young women leaning shoulder against shoulder along the damp front hall rug watching pale mist drift across Gang Cempaka outside.
@@ -39,7 +39,7 @@ Inside at the dining table, Shiraishi Yuurei adjusted her tripod phone clamp car
 ### November 28, 2026, 04:10 PM, Under the Rear Stairwell
 
 ```fablefold-scene
-{"mood": "interior", "label": "What Sits Beneath Step Eleven", "effect": "none"}
+{"mood": "dread", "atmosphere": "waterline", "tension": 3, "label": "What Sits Beneath Step Eleven", "effect": "shiver", "floorId": "corridor", "locationId": "room-sump", "activeCharacters": ["yuuna", "yuusha", "yuurei", "yuuka"]}
 ```
 
 Saturday afternoon brought high thin silver cloud cover briefly brightening the wet courtyard concrete behind the kitchen screen door. Two days of cautious preparation had turned thirteen anxious students into one steady, practiced unit.

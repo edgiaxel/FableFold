@@ -4,8 +4,11 @@ import { Fragment, useEffect, useRef, type CSSProperties } from "react";
 import { DiagramBlock, DocumentCardBlock } from "@/components/reader/interactive-blocks";
 import type { InlineNode, ReaderBlock } from "@/lib/reader/blocks";
 import {
+  DEFAULT_ACTIVE_SCENE,
   getSpeakerAccentIndex,
+  inferAtmosphereFromMood,
   inferMoodFromHeading,
+  type ActiveSceneState,
   type SceneEffect,
   type SceneMood,
 } from "@/lib/reader/immersive";
@@ -96,6 +99,7 @@ interface ChapterContentProps {
   speakerAccentMap?: Record<string, number>;
   disableScrollReveal?: boolean;
   onActiveMoodChange?: (mood: SceneMood) => void;
+  onActiveSceneChange?: (scene: ActiveSceneState) => void;
   onTriggerEffect?: (effect: SceneEffect) => void;
 }
 
@@ -106,6 +110,7 @@ export function ChapterContent({
   speakerAccentMap,
   disableScrollReveal = false,
   onActiveMoodChange,
+  onActiveSceneChange,
   onTriggerEffect,
 }: ChapterContentProps) {
   const rootRef = useRef<HTMLDivElement>(null);
@@ -134,6 +139,7 @@ export function ChapterContent({
       }
       if (!isImmersive) {
         onActiveMoodChange?.("default");
+        onActiveSceneChange?.(DEFAULT_ACTIVE_SCENE);
       }
       return;
     }
@@ -171,27 +177,48 @@ export function ChapterContent({
       }
     }
 
-    // Track active scene mood & subtle one-shot effects without blocking rapid scrolling
-    const moodEls = blockEls.filter((el) => el.dataset.sceneMood);
-    let lastMood: SceneMood | null = null;
+    // Track active scene mood, atmosphere, live map focus & one-shot effects without blocking rapid scrolling
+    const moodEls = blockEls.filter((el) => el.dataset.sceneMood || el.dataset.sceneJson);
+    let lastSignature = "";
+
+    const parseElScene = (el: HTMLElement): ActiveSceneState | null => {
+      if (el.dataset.sceneJson) {
+        try {
+          return JSON.parse(el.dataset.sceneJson) as ActiveSceneState;
+        } catch {
+          // ignore malformed dataset JSON
+        }
+      }
+      const mood = (el.dataset.sceneMood as SceneMood | undefined) ?? "default";
+      return {
+        mood,
+        atmosphere: inferAtmosphereFromMood(mood),
+        tension: 0,
+      };
+    };
 
     const updateMoodFromScroll = () => {
       if (moodEls.length === 0) {
         return;
       }
       const triggerY = Math.min(260, Math.round((window.innerHeight || 800) * 0.35));
-      let active: SceneMood = (moodEls[0].dataset.sceneMood as SceneMood) || "default";
+      let active: ActiveSceneState = parseElScene(moodEls[0]) ?? DEFAULT_ACTIVE_SCENE;
       for (const el of moodEls) {
         const rect = el.getBoundingClientRect();
         if (rect.top <= triggerY) {
-          active = (el.dataset.sceneMood as SceneMood) || active;
+          const parsed = parseElScene(el);
+          if (parsed) {
+            active = parsed;
+          }
         } else {
           break;
         }
       }
-      if (active !== lastMood) {
-        lastMood = active;
-        onActiveMoodChange?.(active);
+      const signature = JSON.stringify(active);
+      if (signature !== lastSignature) {
+        lastSignature = signature;
+        onActiveMoodChange?.(active.mood);
+        onActiveSceneChange?.(active);
       }
     };
 
@@ -235,6 +262,7 @@ export function ChapterContent({
     blocks,
     highlightedBlockIndex,
     onActiveMoodChange,
+    onActiveSceneChange,
     onTriggerEffect,
   ]);
 
@@ -380,13 +408,25 @@ export function ChapterContent({
               </pre>
             );
 
-          case "scene":
+          case "scene": {
+            const scenePayload: ActiveSceneState = {
+              mood: block.mood,
+              atmosphere: block.atmosphere,
+              tension: block.tension,
+              label: block.label,
+              locationId: block.locationId,
+              floorId: block.floorId,
+              activeCharacters: block.activeCharacters,
+              characterPositions: block.characterPositions,
+            };
+            const serializedScene = JSON.stringify(scenePayload);
             return isImmersive && block.label ? (
               <div
                 key={block.index}
                 data-block-index={block.index}
                 data-scene-mood={block.mood}
                 data-scene-effect={block.effect}
+                data-scene-json={serializedScene}
                 className="my-5 flex items-center gap-3 font-sans text-xs font-medium uppercase tracking-wider text-[var(--accent-text)]"
               >
                 <span className="h-px flex-1 bg-[var(--border-subtle)]" aria-hidden="true" />
@@ -399,10 +439,12 @@ export function ChapterContent({
                 data-block-index={block.index}
                 data-scene-mood={block.mood}
                 data-scene-effect={block.effect}
+                data-scene-json={serializedScene}
                 aria-hidden="true"
                 className="block h-0 overflow-hidden"
               />
             );
+          }
 
           case "document":
             return (

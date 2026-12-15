@@ -13,8 +13,13 @@ import type {
   RootContent,
 } from "mdast";
 import {
+  inferAtmosphereFromMood,
+  normalizeSceneTension,
+  type SceneAtmosphere,
+  type SceneCharacterPosition,
   type SceneEffect,
   type SceneMood,
+  VALID_SCENE_ATMOSPHERES,
   VALID_SCENE_EFFECTS,
   VALID_SCENE_MOODS,
 } from "@/lib/reader/immersive";
@@ -93,8 +98,14 @@ export type ReaderBlock =
       index: number;
       type: "scene";
       mood: SceneMood;
+      atmosphere: SceneAtmosphere;
+      tension: number;
       label?: string;
       effect: SceneEffect;
+      locationId?: string;
+      floorId?: string;
+      activeCharacters?: string[];
+      characterPositions?: Record<string, SceneCharacterPosition>;
     }
   | {
       index: number;
@@ -409,16 +420,74 @@ function convertSceneDirective(rawValue: string, index: number): ReaderBlock | n
   if (!obj) {
     return null;
   }
-  const moodCandidate = typeof obj.mood === "string" ? (obj.mood.trim() as SceneMood) : "default";
+  const moodCandidate = typeof obj.mood === "string" ? (obj.mood.trim().toLowerCase() as SceneMood) : "default";
+  const mood: SceneMood = VALID_SCENE_MOODS.has(moodCandidate) ? moodCandidate : "default";
+
+  const atmosphereCandidate =
+    typeof obj.atmosphere === "string"
+      ? (obj.atmosphere.trim().toLowerCase() as SceneAtmosphere)
+      : undefined;
+  const atmosphere: SceneAtmosphere =
+    atmosphereCandidate && VALID_SCENE_ATMOSPHERES.has(atmosphereCandidate)
+      ? atmosphereCandidate
+      : inferAtmosphereFromMood(mood);
+
+  const tension = normalizeSceneTension(obj.tension);
   const effectCandidate =
-    typeof obj.effect === "string" ? (obj.effect.trim() as SceneEffect) : "none";
+    typeof obj.effect === "string" ? (obj.effect.trim().toLowerCase() as SceneEffect) : "none";
+
+  const locationId = asOptionalString(obj.locationId ?? obj.location);
+  const floorId = asOptionalString(obj.floorId ?? obj.floor);
+  const activeCharacters = Array.isArray(obj.activeCharacters)
+    ? obj.activeCharacters
+        .filter((item): item is string => typeof item === "string" && item.trim().length > 0)
+        .map((item) => item.trim())
+    : undefined;
+
+  let characterPositions: Record<string, SceneCharacterPosition> | undefined;
+  if (obj.characterPositions && typeof obj.characterPositions === "object" && !Array.isArray(obj.characterPositions)) {
+    const parsedPositions: Record<string, SceneCharacterPosition> = {};
+    for (const [charKey, rawPos] of Object.entries(obj.characterPositions as Record<string, unknown>)) {
+      if (!charKey.trim() || !rawPos || typeof rawPos !== "object" || Array.isArray(rawPos)) {
+        continue;
+      }
+      const posObj = rawPos as Record<string, unknown>;
+      const entry: SceneCharacterPosition = {};
+      if (typeof posObj.x === "number" && Number.isFinite(posObj.x)) {
+        entry.x = clampPercent(posObj.x);
+      }
+      if (typeof posObj.y === "number" && Number.isFinite(posObj.y)) {
+        entry.y = clampPercent(posObj.y);
+      }
+      const posFloor = asOptionalString(posObj.floorId ?? posObj.floor);
+      if (posFloor) {
+        entry.floorId = posFloor;
+      }
+      const posLoc = asOptionalString(posObj.locationId ?? posObj.location);
+      if (posLoc) {
+        entry.locationId = posLoc;
+      }
+      if (entry.x !== undefined || entry.y !== undefined || entry.floorId || entry.locationId) {
+        parsedPositions[charKey.trim()] = entry;
+      }
+    }
+    if (Object.keys(parsedPositions).length > 0) {
+      characterPositions = parsedPositions;
+    }
+  }
 
   return {
     index,
     type: "scene",
-    mood: VALID_SCENE_MOODS.has(moodCandidate) ? moodCandidate : "default",
+    mood,
+    atmosphere,
+    tension,
     label: asOptionalString(obj.label),
     effect: VALID_SCENE_EFFECTS.has(effectCandidate) ? effectCandidate : "none",
+    locationId,
+    floorId,
+    activeCharacters: activeCharacters && activeCharacters.length > 0 ? activeCharacters : undefined,
+    characterPositions,
   };
 }
 

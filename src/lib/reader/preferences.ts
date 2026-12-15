@@ -1,5 +1,6 @@
 import type { CSSProperties } from "react";
 import type {
+  AtmosphereIntensityChoice,
   FontFamilyChoice,
   FontWeightChoice,
   LineHeightChoice,
@@ -25,6 +26,7 @@ export interface ReaderPreferences {
   readingWidth: ReadingWidthChoice;
   readingMode: ReadingModeChoice;
   pageStyle: PageStyleChoice;
+  atmosphereIntensity: AtmosphereIntensityChoice;
   autoScrollWpm: number;
   autoScrollAdaptive: boolean;
   autoOpenSummary: boolean;
@@ -49,6 +51,7 @@ export const DEFAULT_READER_PREFERENCES: ReaderPreferences = {
   readingWidth: "normal",
   readingMode: "classic",
   pageStyle: "scroll",
+  atmosphereIntensity: "full",
   autoScrollWpm: AUTO_SCROLL_WPM_DEFAULT,
   autoScrollAdaptive: true,
   autoOpenSummary: true,
@@ -93,6 +96,7 @@ const VALID_LINE_HEIGHTS = new Set<LineHeightChoice>(["compact", "comfortable", 
 const VALID_ALIGN = new Set<TextAlignChoice>(["left", "justify"]);
 const VALID_MODES = new Set<ReadingModeChoice>(["classic", "immersive"]);
 const VALID_PAGE_STYLES = new Set<PageStyleChoice>(["scroll", "book"]);
+const VALID_ATMOSPHERE_INTENSITIES = new Set<AtmosphereIntensityChoice>(["off", "subtle", "full"]);
 const VALID_WIDTHS = new Set<ReadingWidthChoice>(READING_WIDTH_ORDER);
 
 function parseBoolean(value: unknown, fallback: boolean): boolean {
@@ -122,6 +126,9 @@ export function parseReaderPreferences(input: unknown): ReaderPreferences {
   const readingWidthCandidate = (raw.readingWidth ?? raw.reading_width) as ReadingWidthChoice;
   const readingModeCandidate = (raw.readingMode ?? raw.reading_mode) as ReadingModeChoice;
   const pageStyleCandidate = (raw.pageStyle ?? raw.page_style) as PageStyleChoice;
+  const atmosphereIntensityCandidate = (
+    raw.atmosphereIntensity ?? raw.atmosphere_intensity
+  ) as AtmosphereIntensityChoice;
   const autoScrollWpmCandidate = raw.autoScrollWpm ?? raw.auto_scroll_wpm;
   const autoScrollAdaptiveCandidate = raw.autoScrollAdaptive ?? raw.auto_scroll_adaptive;
   const autoOpenSummaryCandidate = raw.autoOpenSummary ?? raw.auto_open_summary;
@@ -170,6 +177,9 @@ export function parseReaderPreferences(input: unknown): ReaderPreferences {
     pageStyle: VALID_PAGE_STYLES.has(pageStyleCandidate)
       ? pageStyleCandidate
       : DEFAULT_READER_PREFERENCES.pageStyle,
+    atmosphereIntensity: VALID_ATMOSPHERE_INTENSITIES.has(atmosphereIntensityCandidate)
+      ? atmosphereIntensityCandidate
+      : DEFAULT_READER_PREFERENCES.atmosphereIntensity,
     autoScrollWpm: clampAutoScrollWpm(
       autoScrollWpmCandidate,
       DEFAULT_READER_PREFERENCES.autoScrollWpm,

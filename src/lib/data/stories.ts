@@ -44,6 +44,14 @@ export interface StoryDetailsData {
   chapters: ChapterSummary[];
   totalWordCount: number;
   progress: StoryProgressSummary | null;
+  hasCompanion: boolean;
+}
+
+export interface StoryGuidePageData {
+  story: StoryRow;
+  chapters: ChapterSummary[];
+  progress: StoryProgressSummary | null;
+  rawCompanionData: Json | null;
 }
 
 export interface ChapterReadingData {
@@ -198,7 +206,7 @@ export const getStoryBySlug = cache(async function getStoryBySlug(
     return null;
   }
 
-  const [chaptersRes, progressRes] = await Promise.all([
+  const [chaptersRes, progressRes, companionRes] = await Promise.all([
     supabase
       .from("chapters")
       .select("id, story_id, chapter_number, title, word_count, published_at")
@@ -209,6 +217,11 @@ export const getStoryBySlug = cache(async function getStoryBySlug(
       .from("reading_progress")
       .select("chapter_id, block_index, position_offset, chapter_progress, updated_at")
       .eq("user_id", userId)
+      .eq("story_id", story.id)
+      .maybeSingle(),
+    supabase
+      .from("story_companions")
+      .select("story_id")
       .eq("story_id", story.id)
       .maybeSingle(),
   ]);
@@ -244,6 +257,78 @@ export const getStoryBySlug = cache(async function getStoryBySlug(
     chapters,
     totalWordCount,
     progress,
+    hasCompanion: Boolean(!companionRes.error && companionRes.data),
+  };
+});
+
+export const getStoryGuideData = cache(async function getStoryGuideData(
+  supabase: SupabaseClient<Database>,
+  slug: string,
+  userId: string,
+): Promise<StoryGuidePageData | null> {
+  const { data: story, error: storyError } = await supabase
+    .from("stories")
+    .select("*")
+    .eq("slug", slug)
+    .eq("publication_status", "published")
+    .maybeSingle();
+
+  if (storyError) {
+    throw new Error(`Failed to load story: ${storyError.message}`);
+  }
+  if (!story) {
+    return null;
+  }
+
+  const [chaptersRes, progressRes, companionRes] = await Promise.all([
+    supabase
+      .from("chapters")
+      .select("id, story_id, chapter_number, title, word_count, published_at")
+      .eq("story_id", story.id)
+      .not("published_at", "is", null)
+      .order("chapter_number", { ascending: true }),
+    supabase
+      .from("reading_progress")
+      .select("chapter_id, block_index, position_offset, chapter_progress, updated_at")
+      .eq("user_id", userId)
+      .eq("story_id", story.id)
+      .maybeSingle(),
+    supabase
+      .from("story_companions")
+      .select("data")
+      .eq("story_id", story.id)
+      .maybeSingle(),
+  ]);
+
+  if (chaptersRes.error) {
+    throw new Error(`Failed to load chapters: ${chaptersRes.error.message}`);
+  }
+  if (progressRes.error) {
+    throw new Error(`Failed to load progress: ${progressRes.error.message}`);
+  }
+
+  const chapters = chaptersRes.data ?? [];
+  let progress: StoryProgressSummary | null = null;
+  if (progressRes.data) {
+    const matched = chapters.find((ch) => ch.id === progressRes.data?.chapter_id);
+    if (matched) {
+      progress = {
+        chapterId: matched.id,
+        chapterNumber: matched.chapter_number,
+        chapterTitle: matched.title,
+        blockIndex: progressRes.data.block_index,
+        positionOffset: Number(progressRes.data.position_offset),
+        chapterProgress: Number(progressRes.data.chapter_progress),
+        updatedAt: progressRes.data.updated_at,
+      };
+    }
+  }
+
+  return {
+    story,
+    chapters,
+    progress,
+    rawCompanionData: companionRes.error ? null : (companionRes.data?.data ?? null),
   };
 });
 

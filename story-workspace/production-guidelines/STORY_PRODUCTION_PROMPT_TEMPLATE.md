@@ -227,6 +227,8 @@ The prompt must include:
 - Continuity restrictions.
 - Chapter completion criteria.
 - Revision instructions.
+- Story-specific `COMPANION_DATA.json` design (custom `guideConfig` tab/category labels matching the genre, `map.mode` using `"floorplan"` with `levels`/`rooms` or `"world"`/`"sea"`/`"location"` with vehicle/landmark shapes, character map placements, and a chapter-gated `timeline`, following `IMMERSIVE_COMPONENTS.md`).
+- Per-scene `fablefold-scene` directives specifying `mood`, `atmosphere`, `tension`, `effect`, `floorId`, `locationId`, and `activeCharacters` strictly unlocked at or before that chapter so the reader's atmosphere and map stay synchronized while scrolling.
 - Fablefold formatting and publication requirements.
 
 Greg must follow the approved creative direction.

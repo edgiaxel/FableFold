@@ -38,6 +38,7 @@ src/
       layout.tsx
       page.tsx                         # Home / Personal Library
       stories/[slug]/page.tsx          # Story details & chapter listing
+      stories/[slug]/guide/page.tsx    # Dedicated spoiler-free Story Atlas & Guide page
       bookmarks/page.tsx               # Saved bookmarks & notes
       stats/page.tsx                   # Personal reading stats & habits
       settings/page.tsx                # Live typography preview, settings, sign out
@@ -83,10 +84,11 @@ Chapter Markdown is parsed with `unified`, `remark-parse`, and `remark-gfm` in `
   - Remaining paragraphs render as `narration`, alongside `blockquote`, `list`, `code`, and `thematicBreak` blocks.
   - Special fenced code directives (`fablefold-scene`, `fablefold-document`, `fablefold-diagram`) are parsed into structured data blocks (no raw HTML) that degrade cleanly to quiet text in Classic Mode and upgrade into subtle scene moods, tactile document cards, and interactive diagrams in Immersive Mode.
 
-## 5. Server-Gated Spoiler-Free Story Guide
-
-- Optional `public.story_companions` JSONB records store map regions, character nodes, relationship edges, and codex entries tagged with `unlockChapter` and progressive `updates`.
-- `src/lib/reader/companion.ts` filters companion payloads strictly on the server in `src/app/stories/[slug]/chapters/[chapterNumber]/page.tsx` so future chapters are excluded and locked map locations expose only anonymous coordinates (`{ id, x, y, locked: true, lockedLabel }`).
+- **Server-Gated Spoiler-Free Story Guide & Atlas**
+  - Optional `public.story_companions` JSONB records store `guideConfig` (story-specific tabs & codex categories), `map` (`world` / `sea` / `floorplan` / `location` with multi-level `levels`, architectural `rooms`, vehicle/landmark `locations`, and `routes`), `characters` (with chapter-gated map positions), `relationships`, `codex`, and `timeline` tagged with `unlockChapter` and progressive `updates`.
+  - `src/lib/reader/companion.ts` filters companion payloads strictly on the server in `src/app/stories/[slug]/chapters/[chapterNumber]/page.tsx` and `src/app/(library)/stories/[slug]/guide/page.tsx` (clamping `?chapter=N` to the reader's unlocked progress) so future chapters are excluded and locked locations/rooms expose only anonymous geometry and `lockedLabel`.
+  - `src/components/reader/interactive-map-viewport.tsx` renders a touch/mouse pannable & zoomable SVG map/floorplan with level tabs, distinct vehicle/landmark glyphs, fanned character tokens, and live **Follow Scene** auto-focus synced to the reader's active scrolled `fablefold-scene` (`locationId`, `floorId`, `activeCharacters`).
+  - `src/components/reader/atmosphere-overlay.tsx` renders edge-framed weather, lighting, vignette, waterline, sunlight, petals, sparkles, confetti, and one-shot scene effects controlled by `preferences.atmosphereIntensity` (`off` | `subtle` | `full`) and `prefers-reduced-motion`.
 - `src/components/reader/companion-drawer.tsx` renders shared `CompanionPanelContent` inside a docked side-by-side `CompanionDesktopSidebar` on desktop (`>= 1024px`, toggled without locking body scroll) and mounts `CompanionMobileSheet` only when `!isDesktop` (`matchMedia("(min-width: 1024px)")`).
 - `src/components/reader/reader-view.tsx` includes desktop Story Guide open/closed state in `layoutKey` so toggling the sidebar reflows the reading column without losing the reader's `(blockIndex, positionOffset)` scroll anchor.
 

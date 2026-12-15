@@ -3,7 +3,7 @@
 ### November 1, 2026, Afternoon, House No. 19B Dining Table
 
 ```fablefold-scene
-{"mood": "rain", "label": "Paperwork in the November Rain", "effect": "none"}
+{"mood": "sad", "atmosphere": "rain", "tension": 2, "label": "Paperwork in the November Rain", "effect": "none", "floorId": "ground", "locationId": "room-ground-hall", "activeCharacters": ["yuurei", "yuuka", "langley"]}
 ```
 
 November arrived in Bandung like a heavy gray curtain dropped straight over the northern hills, turning the concrete gutter along Gang Cempaka into a rushing brown ribbon from noon until dusk.
@@ -52,7 +52,7 @@ Beside the kitchen arch, Kurose Yuusha folded her arms calmly over her black fla
 ### November 3, 2026, Late Afternoon, ITB Architecture Reading Room & Cisitu Slope
 
 ```fablefold-scene
-{"mood": "interior", "label": "Maps Over Coffee", "effect": "none"}
+{"mood": "mystery", "atmosphere": "overcast", "tension": 2, "label": "Maps Over Coffee", "effect": "none", "floorId": "corridor", "locationId": "itb-ganesha-walk", "activeCharacters": ["teh-nadia", "yuumi", "bu-yani", "yuurei"]}
 ```
 
 By Tuesday afternoon, heavy gray cloud banks hung low enough over Mount Tangkuban Parahu that campus streetlights along Tamansari clicked on automatically before four o'clock.
@@ -90,7 +90,7 @@ Bu Yani slid a yellow ladle cleanly into the steaming soup pot, blinking softly 
 ### November 5, 2026, 10:40 PM, House No. 19B Dining Hall & Back Corridor
 
 ```fablefold-scene
-{"mood": "night", "label": "Layers Under the Paint", "effect": "none"}
+{"mood": "eerie", "atmosphere": "vignette", "tension": 3, "label": "Layers Under the Paint", "effect": "shiver", "floorId": "ground", "locationId": "room-gudang", "activeCharacters": ["yuuna", "yuusha", "yuuka"]}
 ```
 
 By Thursday night, four days of continuous mist and evening cloudbursts had left House 19B smelling permanently of damp concrete, fried garlic, and wet laundry hung along three folded drying racks in the middle of the front hall.

@@ -1,29 +1,474 @@
 {
+  "guideConfig": {
+    "tabs": {
+      "map": "House Plan",
+      "characters": "Cast",
+      "codex": "Evidence & Rules",
+      "timeline": "Timeline"
+    },
+    "codexCategories": [
+      { "id": "evidence", "label": "Evidence" },
+      { "id": "anomaly", "label": "Anomalies" },
+      { "id": "rule", "label": "Rules & Terms" },
+      { "id": "record", "label": "Archives" }
+    ]
+  },
   "map": {
-    "title": "Cisitu Lama & House No. 19B Layout",
-    "subtitle": "Walkable North Bandung student corridor and key interior spaces mapped across all twenty chapters.",
+    "title": "House No. 19B & Cisitu Lama Plan",
+    "subtitle": "Three-level architectural floorplan and Gang Cempaka corridor unlocked chapter by chapter.",
+    "mode": "floorplan",
+    "levels": [
+      { "id": "ground", "label": "Ground Floor", "order": 1, "unlockChapter": 1 },
+      { "id": "upper", "label": "Upper Floor", "order": 2, "unlockChapter": 1 },
+      { "id": "corridor", "label": "Cisitu & Sump", "order": 3, "unlockChapter": 1 }
+    ],
     "terrainPaths": [
+      { "d": "M 4 6 L 96 6 L 96 62 L 4 62 Z", "kind": "border", "levelId": "ground" },
+      { "d": "M 20 8 L 94 8 L 94 60 L 20 60 Z", "kind": "land", "levelId": "ground" },
+      { "d": "M 6 6 L 94 6 L 94 62 L 6 62 Z", "kind": "border", "levelId": "upper" },
+      { "d": "M 20 8 L 92 8 L 92 60 L 20 60 Z", "kind": "land", "levelId": "upper" },
+      { "d": "M 6 6 L 94 6 L 94 62 L 6 62 Z", "kind": "border", "levelId": "corridor" },
+      { "d": "M 10 52 Q 48 44 90 54", "kind": "current", "levelId": "corridor" }
+    ],
+    "rooms": [
       {
-        "d": "M 8 8 L 92 8 L 92 92 L 8 92 Z",
-        "kind": "border"
+        "id": "room-porch",
+        "name": "Gate & Porch",
+        "levelId": "ground",
+        "x": 6,
+        "y": 14,
+        "w": 14,
+        "h": 72,
+        "kind": "exterior",
+        "doors": [{ "side": "e", "offset": 50 }],
+        "unlockChapter": 1,
+        "faction": "Cisitu Lama",
+        "summary": "Dark green iron sliding gate, pedestrian wicket door, stone apron, rattan chairs, and three-tier wooden shoe rack."
       },
       {
-        "d": "M 10 10 L 90 10 L 90 90 L 10 90 Z",
-        "kind": "land"
+        "id": "room-1",
+        "name": "R1 Yuuka",
+        "levelId": "ground",
+        "x": 22,
+        "y": 14,
+        "w": 17,
+        "h": 22,
+        "kind": "room",
+        "doors": [{ "side": "s", "offset": 50 }],
+        "unlockChapter": 1,
+        "faction": "Yuu Household",
+        "summary": "Front east ground-floor bedroom with barred porch window occupied by Kanzaki Yuuka."
       },
       {
-        "d": "M 12 76 Q 48 64 88 80",
-        "kind": "current"
+        "id": "room-3",
+        "name": "R3 Yuuri",
+        "levelId": "ground",
+        "x": 40,
+        "y": 14,
+        "w": 14,
+        "h": 22,
+        "kind": "room",
+        "doors": [{ "side": "s", "offset": 50 }],
+        "unlockChapter": 1,
+        "faction": "Yuu Household",
+        "summary": "Mid east ground-floor bedroom across from the staircase occupied by Fujimoto Yuuri."
+      },
+      {
+        "id": "room-km1",
+        "name": "Bath 1",
+        "levelId": "ground",
+        "x": 55,
+        "y": 14,
+        "w": 10,
+        "h": 22,
+        "kind": "water",
+        "doors": [{ "side": "s", "offset": 50 }],
+        "unlockChapter": 1,
+        "faction": "House No. 19B",
+        "summary": "Shared ground-floor tiled wet bathroom with bak mandi water tub."
+      },
+      {
+        "id": "room-5",
+        "name": "R5 Yuura",
+        "levelId": "ground",
+        "x": 66,
+        "y": 14,
+        "w": 16,
+        "h": 22,
+        "kind": "room",
+        "doors": [{ "side": "s", "offset": 50 }],
+        "unlockChapter": 1,
+        "faction": "Yuu Household",
+        "summary": "Back east ground-floor bedroom beside the kitchen arch occupied by Minase Yuura."
+      },
+      {
+        "id": "room-ground-hall",
+        "name": "Ground Hall & Dining",
+        "levelId": "ground",
+        "x": 22,
+        "y": 38,
+        "w": 46,
+        "h": 24,
+        "kind": "hall",
+        "doors": [
+          { "side": "w", "offset": 50 },
+          { "side": "e", "offset": 50 }
+        ],
+        "unlockChapter": 1,
+        "faction": "House No. 19B",
+        "summary": "Long gray terrazzo central hall holding the MCB breaker box on the front-west wall and the shared dining table."
+      },
+      {
+        "id": "room-2",
+        "name": "R2 Yuume",
+        "levelId": "ground",
+        "x": 22,
+        "y": 64,
+        "w": 17,
+        "h": 22,
+        "kind": "room",
+        "doors": [{ "side": "n", "offset": 50 }],
+        "unlockChapter": 1,
+        "faction": "Yuu Household",
+        "summary": "Front west ground-floor bedroom beside the MCB breaker panel occupied by Minase Yuume."
+      },
+      {
+        "id": "room-4",
+        "name": "R4 Yuuki",
+        "levelId": "ground",
+        "x": 40,
+        "y": 64,
+        "w": 14,
+        "h": 22,
+        "kind": "room",
+        "doors": [{ "side": "n", "offset": 50 }],
+        "unlockChapter": 1,
+        "faction": "Yuu Household",
+        "summary": "Mid west ground-floor bedroom tucked beside the timber stair wall occupied by Fujimoto Yuuki.",
+        "updates": [
+          {
+            "chapter": 10,
+            "summary": "Cold damp plaster stain spread across Room 4's stairwell baseboard, forcing Yuuki to move her mattress out into the front hall."
+          },
+          {
+            "chapter": 11,
+            "summary": "Exterior wooden wedge placed under Room 4's door, yet burst photos caught it widening silently before midnight."
+          }
+        ]
+      },
+      {
+        "id": "room-stairs-ground",
+        "name": "13 Stairs",
+        "levelId": "ground",
+        "x": 55,
+        "y": 64,
+        "w": 11,
+        "h": 22,
+        "kind": "stair",
+        "doors": [{ "side": "n", "offset": 50 }],
+        "unlockChapter": 1,
+        "faction": "House No. 19B",
+        "summary": "Steep 13-step timber staircase hugging the west plaster wall; Step 7 clicks dry and Step 11 sounds hollow underneath."
+      },
+      {
+        "id": "room-gudang",
+        "name": "Gudang",
+        "levelId": "ground",
+        "x": 67,
+        "y": 64,
+        "w": 15,
+        "h": 22,
+        "kind": "restricted",
+        "doors": [{ "side": "n", "offset": 50 }],
+        "unlockChapter": 1,
+        "faction": "Restricted",
+        "summary": "Sealed under-stair rear storage door locked with two brass padlocks and faded yellow painter's tape.",
+        "updates": [
+          {
+            "chapter": 3,
+            "summary": "Pale lime-plaster dust gathered along its threshold beside a fresh split in the vertical sealing tape."
+          },
+          {
+            "chapter": 8,
+            "summary": "Acoustic test revealed a 1.8-meter hidden ground-floor discrepancy and hollow stone resonance behind the door."
+          },
+          {
+            "chapter": 18,
+            "name": "Gudang (Open)",
+            "kind": "stair",
+            "summary": "Sheared padlocks uncovered three slick basalt steps descending into a 1938 stone retaining cavity beneath Room 13."
+          }
+        ]
+      },
+      {
+        "id": "room-6",
+        "name": "R6 Yuunagi",
+        "levelId": "ground",
+        "x": 83,
+        "y": 64,
+        "w": 13,
+        "h": 22,
+        "kind": "room",
+        "doors": [{ "side": "n", "offset": 40 }],
+        "unlockChapter": 1,
+        "faction": "Yuu Household",
+        "summary": "Back west ground-floor bedroom facing the damp rear retaining wall occupied by Shiraishi Yuunagi."
+      },
+      {
+        "id": "room-kitchen",
+        "name": "Kitchen",
+        "levelId": "ground",
+        "x": 69,
+        "y": 38,
+        "w": 17,
+        "h": 24,
+        "kind": "hall",
+        "doors": [
+          { "side": "w", "offset": 50 },
+          { "side": "e", "offset": 50 }
+        ],
+        "unlockChapter": 1,
+        "faction": "House No. 19B",
+        "summary": "Open rear kitchen housing the portable gas stove, dish rack, and twelve-tag bedroom key pegboard."
+      },
+      {
+        "id": "room-well-yard",
+        "name": "Well Yard",
+        "levelId": "ground",
+        "x": 87,
+        "y": 14,
+        "w": 10,
+        "h": 48,
+        "kind": "exterior",
+        "doors": [{ "side": "w", "offset": 70 }],
+        "unlockChapter": 1,
+        "faction": "House No. 19B",
+        "summary": "Shaded rear concrete courtyard holding the capped octagonal stone well and Yuunagi's herb shelf."
+      },
+      {
+        "id": "room-balcony",
+        "name": "Balcony",
+        "levelId": "upper",
+        "x": 7,
+        "y": 14,
+        "w": 13,
+        "h": 72,
+        "kind": "exterior",
+        "doors": [{ "side": "e", "offset": 25 }],
+        "unlockChapter": 1,
+        "faction": "House No. 19B",
+        "summary": "Front wooden balcony overlooking the green iron gate and Gang Cempaka clay rooftops.",
+        "updates": [
+          {
+            "chapter": 15,
+            "summary": "Yuumi saw a motionless pale figure behind Room 7's balcony rail above two dry oval prints in pouring monsoon rain."
+          }
+        ]
+      },
+      {
+        "id": "room-7",
+        "name": "R7 Yuumi",
+        "levelId": "upper",
+        "x": 22,
+        "y": 14,
+        "w": 17,
+        "h": 22,
+        "kind": "room",
+        "doors": [
+          { "side": "s", "offset": 50 },
+          { "side": "w", "offset": 50 }
+        ],
+        "unlockChapter": 1,
+        "faction": "Yuu Household",
+        "summary": "Front east upper bedroom opening onto the wooden balcony occupied by Tachibana Yuumi."
+      },
+      {
+        "id": "room-9",
+        "name": "R9 Yuuko",
+        "levelId": "upper",
+        "x": 40,
+        "y": 14,
+        "w": 16,
+        "h": 22,
+        "kind": "room",
+        "doors": [{ "side": "s", "offset": 50 }],
+        "unlockChapter": 1,
+        "faction": "Yuu Household",
+        "summary": "Mid east upper bedroom with Ethernet line clipped to the landing router occupied by Tachibana Yuuko."
+      },
+      {
+        "id": "room-11",
+        "name": "R11 Yuuna",
+        "levelId": "upper",
+        "x": 57,
+        "y": 14,
+        "w": 16,
+        "h": 22,
+        "kind": "room",
+        "doors": [{ "side": "s", "offset": 50 }],
+        "unlockChapter": 1,
+        "faction": "Yuu Household",
+        "summary": "Back east upper bedroom adjacent to the roof tank ladder occupied by Kanzaki Yuuna."
+      },
+      {
+        "id": "room-upper-bath",
+        "name": "Upper Bath",
+        "levelId": "upper",
+        "x": 74,
+        "y": 14,
+        "w": 18,
+        "h": 22,
+        "kind": "water",
+        "doors": [{ "side": "s", "offset": 50 }],
+        "unlockChapter": 6,
+        "lockedLabel": "Upper Back Room",
+        "faction": "House No. 19B",
+        "summary": "Tiled upper wet bathroom where Yuuri's voice looped behind a locked door at 02:15 AM while the switch stayed off."
+      },
+      {
+        "id": "room-upper-hall",
+        "name": "Upper Landing",
+        "levelId": "upper",
+        "x": 22,
+        "y": 38,
+        "w": 51,
+        "h": 24,
+        "kind": "hall",
+        "doors": [
+          { "side": "w", "offset": 50 },
+          { "side": "e", "offset": 50 }
+        ],
+        "unlockChapter": 1,
+        "faction": "House No. 19B",
+        "summary": "Timber-joist upper corridor holding the main fiber Wi-Fi router shelf above the stairwell.",
+        "updates": [
+          {
+            "chapter": 9,
+            "summary": "5 GHz Wi-Fi drops consistently near the landing shelf; an overnight recorder captured fourteen footsteps and zero-reverb voices at 02:03 AM."
+          }
+        ]
+      },
+      {
+        "id": "room-12",
+        "name": "R12 Yuusei",
+        "levelId": "upper",
+        "x": 74,
+        "y": 38,
+        "w": 18,
+        "h": 24,
+        "kind": "room",
+        "doors": [{ "side": "w", "offset": 50 }],
+        "unlockChapter": 1,
+        "faction": "Yuu Household",
+        "summary": "Back mid upper bedroom beside the rear stair turn occupied by Kurose Yuusei."
+      },
+      {
+        "id": "room-8",
+        "name": "R8 Yuurei",
+        "levelId": "upper",
+        "x": 22,
+        "y": 64,
+        "w": 17,
+        "h": 22,
+        "kind": "room",
+        "doors": [{ "side": "n", "offset": 50 }],
+        "unlockChapter": 1,
+        "faction": "Yuu Household",
+        "summary": "Front west upper bedroom overlooking the Gang Cempaka incline occupied by Shiraishi Yuurei."
+      },
+      {
+        "id": "room-10",
+        "name": "R10 Langley",
+        "levelId": "upper",
+        "x": 40,
+        "y": 64,
+        "w": 16,
+        "h": 22,
+        "kind": "room",
+        "doors": [{ "side": "n", "offset": 50 }],
+        "unlockChapter": 1,
+        "faction": "Yuu Household",
+        "summary": "Mid west upper bedroom directly above Room 4 and the stair landing occupied by Langley Verica.",
+        "updates": [
+          {
+            "chapter": 5,
+            "summary": "Langley returned to locked Room 10 to find her spare key moved neatly onto her pillow."
+          }
+        ]
+      },
+      {
+        "id": "room-stairs-upper",
+        "name": "Stair Top",
+        "levelId": "upper",
+        "x": 57,
+        "y": 64,
+        "w": 11,
+        "h": 22,
+        "kind": "stair",
+        "doors": [{ "side": "n", "offset": 50 }],
+        "unlockChapter": 1,
+        "faction": "House No. 19B",
+        "summary": "Top of the 13-step wooden staircase where Step 11 drums hollowly over the sealed ground wall."
+      },
+      {
+        "id": "room-13",
+        "name": "R13 Yuusha",
+        "levelId": "upper",
+        "x": 69,
+        "y": 64,
+        "w": 23,
+        "h": 22,
+        "kind": "room",
+        "doors": [{ "side": "n", "offset": 35 }],
+        "unlockChapter": 1,
+        "faction": "Yuu Household",
+        "summary": "Untagged rear box-room with dark teak floorboards directly above Gudang Belakang occupied by Kurose Yuusha.",
+        "updates": [
+          {
+            "chapter": 4,
+            "summary": "Two deliberate upward knocks answered Yuusha's unplugged bass directly through the floorboards."
+          },
+          {
+            "chapter": 6,
+            "summary": "Teh Nadia spotted Room 13 overhanging two meters beyond the visible lower masonry without support columns."
+          },
+          {
+            "chapter": 14,
+            "summary": "Peeling Room 13's jamb uncovered puttied stains of a missing diamond utility plate and wet 1978 stone masonry below the joists."
+          }
+        ]
+      },
+      {
+        "id": "room-sump",
+        "name": "1938 Stone Sump",
+        "levelId": "corridor",
+        "x": 62,
+        "y": 54,
+        "w": 26,
+        "h": 26,
+        "kind": "water",
+        "doors": [{ "side": "n", "offset": 50 }],
+        "unlockChapter": 18,
+        "lockedLabel": "Restricted Back Slope",
+        "faction": "Restricted",
+        "summary": "Subterranean 1938 basalt retaining sump dropping 1.8 meters beneath Gudang Belakang holding a 1978 Wirya plate, rusted chisel, and thirteen water rings.",
+        "updates": [
+          {
+            "chapter": 19,
+            "summary": "Surging monsoon groundwater poured out of the sump until all twelve hauled Yuusha clear and wedged the timber door shut."
+          }
+        ]
       }
     ],
     "locations": [
       {
         "id": "gang-cempaka-gate",
-        "name": "House No. 19B Gate & Front Porch",
-        "x": 28,
-        "y": 42,
+        "name": "Gate & Porch",
+        "x": 13,
+        "y": 48,
+        "levelId": "ground",
         "unlockChapter": 1,
-        "kind": "landmark",
+        "kind": "house",
         "faction": "Cisitu Lama",
         "summary": "Tall green iron gate at the dead-end pocket of Gang Cempaka opening onto a shaded stone apron and three-tier wooden shoe rack.",
         "updates": [
@@ -51,11 +496,12 @@
       },
       {
         "id": "ground-hall-stairs",
-        "name": "Ground Hallway & Wooden Stairs",
-        "x": 45,
-        "y": 48,
+        "name": "Hall & Stairs",
+        "x": 58,
+        "y": 52,
+        "levelId": "ground",
         "unlockChapter": 1,
-        "kind": "capital",
+        "kind": "stair",
         "faction": "House No. 19B",
         "summary": "Terrazzo-tiled living hall holding the MCB breaker panel, dining table, Rooms 1 to 6, and a thirteen-step timber staircase.",
         "updates": [
@@ -83,9 +529,10 @@
       },
       {
         "id": "gudang-belakang",
-        "name": "Gudang Belakang (Sealed Under-Stair Room)",
-        "x": 62,
-        "y": 54,
+        "name": "Gudang Belakang",
+        "x": 74,
+        "y": 75,
+        "levelId": "ground",
         "unlockChapter": 1,
         "kind": "landmark",
         "faction": "Restricted",
@@ -123,11 +570,12 @@
       },
       {
         "id": "kitchen-well-yard",
-        "name": "Rear Kitchen & Capped Well Courtyard",
-        "x": 76,
-        "y": 40,
+        "name": "Kitchen & Well",
+        "x": 89,
+        "y": 46,
+        "levelId": "ground",
         "unlockChapter": 1,
-        "kind": "landmark",
+        "kind": "well",
         "faction": "House No. 19B",
         "summary": "Open rear kitchen holding the twelve-tag key pegboard, stove, and screen door opening onto a capped octagonal concrete well.",
         "updates": [
@@ -159,11 +607,12 @@
       },
       {
         "id": "upper-landing-r13",
-        "name": "Upper Landing & Room 13",
-        "x": 64,
-        "y": 24,
+        "name": "Landing & Room 13",
+        "x": 76,
+        "y": 55,
+        "levelId": "upper",
         "unlockChapter": 1,
-        "kind": "landmark",
+        "kind": "room",
         "faction": "House No. 19B",
         "summary": "Second-floor wooden corridor housing Rooms 7 to 12, the fiber Wi-Fi router, and untagged rear Room 13 overlooking the bamboo slope.",
         "updates": [
@@ -195,11 +644,12 @@
       },
       {
         "id": "itb-ganesha-walk",
-        "name": "Jalan Cisitu Lama & ITB Ganesha",
-        "x": 20,
-        "y": 78,
+        "name": "Jalan Cisitu & ITB",
+        "x": 22,
+        "y": 34,
+        "levelId": "corridor",
         "unlockChapter": 2,
-        "kind": "port",
+        "kind": "van",
         "faction": "Campus Corridor",
         "summary": "Fifteen-minute downhill walk via Warung Teh Yani, Indomaret Cisitu, and Tamansari trees to ITB Ganesha campus.",
         "lockedLabel": "Southern Campus Road",
@@ -214,17 +664,18 @@
           },
           {
             "chapter": 20,
-            "summary": "Sunlit morning walk uphill past Warung Teh Yani toward Tamansari vans and eleven o'clock ITB lectures."
+            "summary": "Sunlit morning walk uphill past Warung Teh Yani toward silver shuttle vans and eleven o'clock ITB lectures."
           }
         ]
       },
       {
         "id": "upper-bathroom",
         "name": "Upper Rear Shared Bathroom",
-        "x": 80,
-        "y": 22,
+        "x": 83,
+        "y": 25,
+        "levelId": "upper",
         "unlockChapter": 6,
-        "kind": "landmark",
+        "kind": "well",
         "faction": "House No. 19B",
         "summary": "Tiled wet bathroom off the upper landing where Yuuri's recorded-sounding voice spoke from behind a locked cold room at 02:15 AM.",
         "lockedLabel": "Upper Back Corridor"
@@ -232,10 +683,11 @@
       {
         "id": "sub-stair-stone-sump",
         "name": "Sunken 1938 Stone Retaining Sump",
-        "x": 68,
-        "y": 64,
+        "x": 75,
+        "y": 67,
+        "levelId": "corridor",
         "unlockChapter": 18,
-        "kind": "landmark",
+        "kind": "bunker",
         "faction": "Restricted",
         "summary": "Basalt-stepped subterranean slope chamber dropping 1.8 meters beneath Gudang Belakang holding a 1978 contractor plaque, rusted chisel, and thirteen lime water rings.",
         "lockedLabel": "Restricted Back Slope",
@@ -254,6 +706,7 @@
         "to": "ground-hall-stairs",
         "label": "Porch Threshold",
         "dashed": false,
+        "levelId": "ground",
         "unlockChapter": 1
       },
       {
@@ -262,6 +715,7 @@
         "to": "kitchen-well-yard",
         "label": "Kitchen Arch",
         "dashed": false,
+        "levelId": "ground",
         "unlockChapter": 1
       },
       {
@@ -270,23 +724,8 @@
         "to": "gudang-belakang",
         "label": "Under Rear Stair",
         "dashed": true,
+        "levelId": "ground",
         "unlockChapter": 1
-      },
-      {
-        "id": "route-stairs-upper",
-        "from": "ground-hall-stairs",
-        "to": "upper-landing-r13",
-        "label": "13 Wooden Treads",
-        "dashed": false,
-        "unlockChapter": 1
-      },
-      {
-        "id": "route-cisitu-itb",
-        "from": "gang-cempaka-gate",
-        "to": "itb-ganesha-walk",
-        "label": "15 Min Downhill",
-        "dashed": true,
-        "unlockChapter": 2
       },
       {
         "id": "route-upper-bath",
@@ -294,15 +733,8 @@
         "to": "upper-bathroom",
         "label": "Back Corridor",
         "dashed": true,
+        "levelId": "upper",
         "unlockChapter": 6
-      },
-      {
-        "id": "route-gudang-sump",
-        "from": "gudang-belakang",
-        "to": "sub-stair-stone-sump",
-        "label": "3 Basalt Steps",
-        "dashed": true,
-        "unlockChapter": 18
       }
     ]
   },
@@ -315,24 +747,34 @@
       "accentIndex": 0,
       "x": 22,
       "y": 30,
+      "locationId": "room-1",
+      "levelId": "ground",
       "unlockChapter": 1,
       "summary": "Signed the four-month Cisitu Lama lease after their earlier housing fell through; keeps calm financial control from ground-floor Room 1.",
       "updates": [
         {
           "chapter": 6,
-          "summary": "Ordered all thirteen sisters to gather downstairs with lights on after witnessing the 02:15 AM upstairs bathroom incident."
+          "summary": "Ordered all thirteen sisters to gather downstairs with lights on after witnessing the 02:15 AM upstairs bathroom incident.",
+          "locationId": "room-ground-hall",
+          "levelId": "ground"
         },
         {
           "chapter": 11,
-          "summary": "Enforced exterior wooden wedges on all ground-floor bedrooms while sleeping in the front hall during midterms."
+          "summary": "Enforced exterior wooden wedges on all ground-floor bedrooms while sleeping in the front hall during midterms.",
+          "locationId": "room-ground-hall",
+          "levelId": "ground"
         },
         {
           "chapter": 19,
-          "summary": "Led the coordinated haul pulling Yuusha clear back from the opened back-stair steps and ordered the midnight exit."
+          "summary": "Led the coordinated haul pulling Yuusha clear back from the opened back-stair steps and ordered the midnight exit.",
+          "locationId": "room-porch",
+          "levelId": "ground"
         },
         {
           "chapter": 20,
-          "summary": "Counted all thirteen returned house keys cleanly outside the iron gate for Dian's final handover signature."
+          "summary": "Counted all thirteen returned house keys cleanly outside the iron gate for Dian's final handover signature.",
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -344,36 +786,57 @@
       "accentIndex": 1,
       "x": 40,
       "y": 24,
+      "locationId": "room-11",
+      "levelId": "upper",
       "unlockChapter": 1,
       "summary": "Blunt mechanical engineering freshman handling wiring and repairs; skeptical of spooky explanations.",
       "updates": [
         {
           "chapter": 2,
-          "summary": "Measured unexplained low current leakage on a taped-off rear MCB breaker."
+          "summary": "Measured unexplained low current leakage on a taped-off rear MCB breaker.",
+          "locationId": "room-ground-hall",
+          "levelId": "ground"
         },
         {
           "chapter": 6,
-          "summary": "Discovered the upstairs bathroom wall switch was already off moments after fluorescent light vanished inside."
+          "summary": "Discovered the upstairs bathroom wall switch was already off moments after fluorescent light vanished inside.",
+          "locationId": "room-upper-bath",
+          "levelId": "upper"
         },
         {
           "chapter": 8,
-          "summary": "Mapped hollow stone resonance behind Gudang Belakang using an engineering mallet and Yuusha's bass."
+          "summary": "Mapped hollow stone resonance behind Gudang Belakang using an engineering mallet and Yuusha's bass.",
+          "locationId": "room-gudang",
+          "levelId": "ground"
         },
         {
           "chapter": 12,
-          "summary": "Helped force open the latched kitchen door during the October 28 storm blackout to pull Yuusei clear."
+          "summary": "Helped force open the latched kitchen door during the October 28 storm blackout to pull Yuusei clear.",
+          "locationId": "room-kitchen",
+          "levelId": "ground"
         },
         {
           "chapter": 13,
-          "summary": "Uncovered carved numeral 12 markings beneath peeled July primer while a cold drop fell from bone-dry stair timber."
+          "summary": "Uncovered carved numeral 12 markings beneath peeled July primer while a cold drop fell from bone-dry stair timber.",
+          "locationId": "room-gudang",
+          "levelId": "ground"
         },
         {
           "chapter": 18,
-          "summary": "Breached the dual padlocks on Gudang Belakang with workshop bolt cutters in broad November daylight."
+          "summary": "Breached the dual padlocks on Gudang Belakang with workshop bolt cutters in broad November daylight.",
+          "locationId": "room-gudang",
+          "levelId": "ground"
         },
         {
           "chapter": 19,
-          "summary": "Wedged Pak Dedi's steel pry bar through the closing timber frame and sheared open the jammed front wicket padlock."
+          "summary": "Wedged Pak Dedi's steel pry bar through the closing timber frame and sheared open the jammed front wicket padlock.",
+          "locationId": "room-porch",
+          "levelId": "ground"
+        },
+        {
+          "chapter": 20,
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -385,20 +848,33 @@
       "accentIndex": 2,
       "x": 36,
       "y": 54,
+      "locationId": "room-3",
+      "levelId": "ground",
       "unlockChapter": 1,
       "summary": "Gentle, quiet caretaker who notices tiny misplaced details first and hesitates to alarm her sisters.",
       "updates": [
         {
           "chapter": 2,
-          "summary": "Found an extra cold porcelain mug lined up on the drying tray after washing only four."
+          "summary": "Found an extra cold porcelain mug lined up on the drying tray after washing only four.",
+          "locationId": "room-kitchen",
+          "levelId": "ground"
         },
         {
           "chapter": 6,
-          "summary": "Stood frozen on Step 11 listening to her own voice repeat an apology from inside an empty locked bathroom."
+          "summary": "Stood frozen on Step 11 listening to her own voice repeat an apology from inside an empty locked bathroom.",
+          "locationId": "room-stairs-upper",
+          "levelId": "upper"
         },
         {
           "chapter": 16,
-          "summary": "First to catch Yuumi and Yuura overlooking Yuusha's cup and quietly broke the twelve-count delusion inside the kitchen."
+          "summary": "First to catch Yuumi and Yuura overlooking Yuusha's cup and quietly broke the twelve-count delusion inside the kitchen.",
+          "locationId": "room-kitchen",
+          "levelId": "ground"
+        },
+        {
+          "chapter": 20,
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -410,24 +886,39 @@
       "accentIndex": 3,
       "x": 24,
       "y": 64,
+      "locationId": "room-2",
+      "levelId": "ground",
       "unlockChapter": 1,
       "summary": "Fierce budget guardian tracking electricity tokens, coupons, and midnight door latches from front Room 2.",
       "updates": [
         {
           "chapter": 5,
-          "summary": "Counted thirteen inward-facing pairs of sandals on the porch rack before Yuuna and Yuuko came home."
+          "summary": "Counted thirteen inward-facing pairs of sandals on the porch rack before Yuuna and Yuuko came home.",
+          "locationId": "room-porch",
+          "levelId": "ground"
         },
         {
           "chapter": 14,
-          "summary": "Sealed all upstairs doorways and transoms with uniform two-inch blue paper tell-strips before storm rain hit."
+          "summary": "Sealed all upstairs doorways and transoms with uniform two-inch blue paper tell-strips before storm rain hit.",
+          "locationId": "room-upper-hall",
+          "levelId": "upper"
         },
         {
           "chapter": 16,
-          "summary": "Caught her own grocery ledger rewriting thirteen portions down to twelve without any erased stroke."
+          "summary": "Caught her own grocery ledger rewriting thirteen portions down to twelve without any erased stroke.",
+          "locationId": "room-ground-hall",
+          "levelId": "ground"
         },
         {
           "chapter": 19,
-          "summary": "Secured all signed leases, evidence drives, and backup house keys before stepping outside at midnight."
+          "summary": "Secured all signed leases, evidence drives, and backup house keys before stepping outside at midnight.",
+          "locationId": "room-porch",
+          "levelId": "ground"
+        },
+        {
+          "chapter": 20,
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -439,16 +930,27 @@
       "accentIndex": 4,
       "x": 58,
       "y": 22,
+      "locationId": "room-7",
+      "levelId": "upper",
       "unlockChapter": 1,
       "summary": "Detail-obsessed aesthetics lead living off the front upper balcony.",
       "updates": [
         {
           "chapter": 3,
-          "summary": "Found fine lime-plaster dust gathering along the sealed Gudang Belakang threshold."
+          "summary": "Found fine lime-plaster dust gathering along the sealed Gudang Belakang threshold.",
+          "locationId": "room-gudang",
+          "levelId": "ground"
         },
         {
           "chapter": 15,
-          "summary": "Saw a silent figure standing at Room 7's upper front balcony rail while all thirteen stood indoors downstairs."
+          "summary": "Saw a silent figure standing at Room 7's upper front balcony rail while all thirteen stood indoors downstairs.",
+          "locationId": "room-balcony",
+          "levelId": "upper"
+        },
+        {
+          "chapter": 20,
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -460,12 +962,26 @@
       "accentIndex": 5,
       "x": 54,
       "y": 72,
+      "locationId": "room-5",
+      "levelId": "ground",
       "unlockChapter": 1,
       "summary": "Warm, energetic sister cooking daily meals beside the back kitchen arch.",
       "updates": [
         {
           "chapter": 5,
-          "summary": "Noticed Pak Dedi looking uneasily past the porch toward the back stairs during dusk magrib talk."
+          "summary": "Noticed Pak Dedi looking uneasily past the porch toward the back stairs during dusk magrib talk.",
+          "locationId": "room-porch",
+          "levelId": "ground"
+        },
+        {
+          "chapter": 12,
+          "locationId": "room-kitchen",
+          "levelId": "ground"
+        },
+        {
+          "chapter": 20,
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -477,28 +993,45 @@
       "accentIndex": 6,
       "x": 78,
       "y": 76,
+      "locationId": "room-13",
+      "levelId": "upper",
       "unlockChapter": 1,
       "summary": "Carries her electric bass into untagged rear Room 13 directly above the sealed storage room.",
       "updates": [
         {
           "chapter": 4,
-          "summary": "Felt two deliberate upward knocks answer her unplugged bass strings from underneath Room 13's floor."
+          "summary": "Felt two deliberate upward knocks answer her unplugged bass strings from underneath Room 13's floor.",
+          "locationId": "room-13",
+          "levelId": "upper"
         },
         {
           "chapter": 8,
-          "summary": "Used her unplugged bass pressed flat on Room 13's planks to verify the hidden resonance behind Gudang Belakang."
+          "summary": "Used her unplugged bass pressed flat on Room 13's planks to verify the hidden resonance behind Gudang Belakang.",
+          "locationId": "room-13",
+          "levelId": "upper"
         },
         {
           "chapter": 12,
-          "summary": "Stood sober watch at the dining arch after breaking open the latched kitchen door during the blackout."
+          "summary": "Stood sober watch at the dining arch after breaking open the latched kitchen door during the blackout.",
+          "locationId": "room-ground-hall",
+          "levelId": "ground"
         },
         {
           "chapter": 18,
-          "summary": "Cut the brass shackles off Gudang Belakang and spotted the 1978 contractor placard hanging directly beneath Room 13's joists."
+          "summary": "Cut the brass shackles off Gudang Belakang and spotted the 1978 contractor placard hanging directly beneath Room 13's joists.",
+          "locationId": "room-sump",
+          "levelId": "corridor"
         },
         {
           "chapter": 19,
-          "summary": "Shielded Yuuri from sliding on flooded clay mud and held firm until all twelve hauled her safely clear of the basalt steps."
+          "summary": "Shielded Yuuri from sliding on flooded clay mud and held firm until all twelve hauled her safely clear of the basalt steps.",
+          "locationId": "room-gudang",
+          "levelId": "ground"
+        },
+        {
+          "chapter": 20,
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -510,6 +1043,8 @@
       "accentIndex": 7,
       "x": 68,
       "y": 38,
+      "locationId": "room-8",
+      "levelId": "upper",
       "unlockChapter": 1,
       "summary": "Poised, observant archivist keeping receipts, lease clauses, and neighbor discrepancies in private memos.",
       "updates": [
@@ -519,23 +1054,33 @@
         },
         {
           "chapter": 7,
-          "summary": "Shared contract receipts with the house and agreed to stop keeping private archive notes sealed away."
+          "summary": "Shared contract receipts with the house and agreed to stop keeping private archive notes sealed away.",
+          "locationId": "room-ground-hall",
+          "levelId": "ground"
         },
         {
           "chapter": 12,
-          "summary": "Laid out Bandung tax records and survey copies on October 30 to investigate the sealed back room actively."
+          "summary": "Laid out Bandung tax records and survey copies on October 30 to investigate the sealed back room actively.",
+          "locationId": "room-ground-hall",
+          "levelId": "ground"
         },
         {
           "chapter": 13,
-          "summary": "Presented the 1978 Kotamadya Bandung microfiche extract registering strictly twelve rentable rooms under Pak Wirya."
+          "summary": "Presented the 1978 Kotamadya Bandung microfiche extract registering strictly twelve rentable rooms under Pak Wirya.",
+          "locationId": "room-ground-hall",
+          "levelId": "ground"
         },
         {
           "chapter": 18,
-          "summary": "Built dual cloud-backed photographic timelines proving electrical and sump hazards before forcing the padlocks."
+          "summary": "Built dual cloud-backed photographic timelines proving electrical and sump hazards before forcing the padlocks.",
+          "locationId": "room-ground-hall",
+          "levelId": "ground"
         },
         {
           "chapter": 20,
-          "summary": "Used dated evidence and Pak Dedi's witness to obtain Dian's clean lease release and deposit settlement."
+          "summary": "Used dated evidence and Pak Dedi's witness to obtain Dian's clean lease release and deposit settlement.",
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -547,36 +1092,52 @@
       "accentIndex": 0,
       "x": 52,
       "y": 42,
+      "locationId": "room-10",
+      "levelId": "upper",
       "unlockChapter": 1,
       "summary": "Analytical, dry-tongued first-year student from Japan who treats early house complaints with crisp skepticism.",
       "updates": [
         {
           "chapter": 5,
-          "summary": "Recorded a chalk toe print in the foyer and found her own spare Room 10 key moved onto her pillow."
+          "summary": "Recorded a chalk toe print in the foyer and found her own spare Room 10 key moved onto her pillow.",
+          "locationId": "room-10",
+          "levelId": "upper"
         },
         {
           "chapter": 6,
-          "summary": "First witness at the upstairs bathroom door alongside Yuuri during the 02:15 AM voice loop."
+          "summary": "First witness at the upstairs bathroom door alongside Yuuri during the 02:15 AM voice loop.",
+          "locationId": "room-upper-hall",
+          "levelId": "upper"
         },
         {
           "chapter": 9,
-          "summary": "Analyzed the zero-reverb 02:03 AM audio waveform alongside Yuuko and dropped casual skepticism completely."
+          "summary": "Analyzed the zero-reverb 02:03 AM audio waveform alongside Yuuko and dropped casual skepticism completely.",
+          "locationId": "room-ground-hall",
+          "levelId": "ground"
         },
         {
           "chapter": 11,
-          "summary": "Preserved Yuura's raw October 22 burst photos showing a shadowless figure near the bottom stairs."
+          "summary": "Preserved Yuura's raw October 22 burst photos showing a shadowless figure near the bottom stairs.",
+          "locationId": "room-ground-hall",
+          "levelId": "ground"
         },
         {
           "chapter": 16,
-          "summary": "Mapped away-from-house cognitive drift at ITB East Hall and helped introduce hourly index-card tallies."
+          "summary": "Mapped away-from-house cognitive drift at ITB East Hall and helped introduce hourly index-card tallies.",
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         },
         {
           "chapter": 19,
-          "summary": "Anchored the rescue pull-line for Yuusha and guided the exit uphill once all thirteen names were called across the gate."
+          "summary": "Anchored the rescue pull-line for Yuusha and guided the exit uphill once all thirteen names were called across the gate.",
+          "locationId": "room-porch",
+          "levelId": "ground"
         },
         {
           "chapter": 20,
-          "summary": "Glanced back once along sunlit Jalan Cisitu Lama before all thirteen stepped downhill together to morning lectures."
+          "summary": "Glanced back once along sunlit Jalan Cisitu Lama before all thirteen stepped downhill together to morning lectures.",
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -588,6 +1149,8 @@
       "accentIndex": 4,
       "x": 16,
       "y": 50,
+      "locationId": "room-porch",
+      "levelId": "ground",
       "unlockChapter": 1,
       "summary": "Retired Sundanese clerk living in Antapani who insists on locking the gate by midnight, keeping shoes outward, and leaving Gudang Belakang shut.",
       "updates": [
@@ -605,24 +1168,39 @@
       "accentIndex": 2,
       "x": 46,
       "y": 30,
+      "locationId": "room-9",
+      "levelId": "upper",
       "unlockChapter": 2,
       "summary": "Technical diagnostician wiring House 19B's fiber router and testing odd electrical or architectural clues.",
       "updates": [
         {
           "chapter": 6,
-          "summary": "Measured the exterior rear footprint and confirmed the upstairs bathroom fluorescent bulb was dead cold."
+          "summary": "Measured the exterior rear footprint and confirmed the upstairs bathroom fluorescent bulb was dead cold.",
+          "locationId": "room-upper-bath",
+          "levelId": "upper"
         },
         {
           "chapter": 9,
-          "summary": "Captured zero-reverb voice playback on the stair landing phone recorder at 02:03 AM."
+          "summary": "Captured zero-reverb voice playback on the stair landing phone recorder at 02:03 AM.",
+          "locationId": "room-upper-hall",
+          "levelId": "upper"
         },
         {
           "chapter": 11,
-          "summary": "Verified 800-millisecond EXIF spacing and missing floor shadows in Yuura's burst photos."
+          "summary": "Verified 800-millisecond EXIF spacing and missing floor shadows in Yuura's burst photos.",
+          "locationId": "room-ground-hall",
+          "levelId": "ground"
         },
         {
           "chapter": 17,
-          "summary": "Confirmed forty volts bleeding backward out of the taped-off seventh MCB switch while breakers one through six stood dark."
+          "summary": "Confirmed forty volts bleeding backward out of the taped-off seventh MCB switch while breakers one through six stood dark.",
+          "locationId": "room-ground-hall",
+          "levelId": "ground"
+        },
+        {
+          "chapter": 20,
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -634,28 +1212,45 @@
       "accentIndex": 5,
       "x": 70,
       "y": 56,
+      "locationId": "room-6",
+      "levelId": "ground",
       "unlockChapter": 2,
       "summary": "Grounded gardener tending herbs along the shaded rear courtyard beside the capped well.",
       "updates": [
         {
           "chapter": 3,
-          "summary": "Noticed abnormal dry-season condensation and sour soil rot around the capped stone well."
+          "summary": "Noticed abnormal dry-season condensation and sour soil rot around the capped stone well.",
+          "locationId": "room-well-yard",
+          "levelId": "ground"
         },
         {
           "chapter": 7,
-          "summary": "Confronted Yuurei firmly in the courtyard to stop hiding useful records from the household."
+          "summary": "Confronted Yuurei firmly in the courtyard to stop hiding useful records from the household.",
+          "locationId": "room-well-yard",
+          "levelId": "ground"
         },
         {
           "chapter": 10,
-          "summary": "Discovered freezing white lime blisters creeping eighteen inches up the ground-floor corridor beside Gudang Belakang."
+          "summary": "Discovered freezing white lime blisters creeping eighteen inches up the ground-floor corridor beside Gudang Belakang.",
+          "locationId": "room-gudang",
+          "levelId": "ground"
         },
         {
           "chapter": 17,
-          "summary": "Held the dark rear kitchen corridor alone without flinching against mimicking voices until daylight returned."
+          "summary": "Held the dark rear kitchen corridor alone without flinching against mimicking voices until daylight returned.",
+          "locationId": "room-kitchen",
+          "levelId": "ground"
         },
         {
           "chapter": 19,
-          "summary": "Planted firmly atop the slick basalt step beside Yuuna's pry bar to block the closing cellar void during Yuusha's rescue."
+          "summary": "Planted firmly atop the slick basalt step beside Yuuna's pry bar to block the closing cellar void during Yuusha's rescue.",
+          "locationId": "room-gudang",
+          "levelId": "ground"
+        },
+        {
+          "chapter": 20,
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -667,6 +1262,8 @@
       "accentIndex": 3,
       "x": 14,
       "y": 76,
+      "locationId": "itb-ganesha-walk",
+      "levelId": "corridor",
       "unlockChapter": 2,
       "summary": "Warm corner food-stall owner at the top of Gang Cempaka who casually mentioned House 19B sat empty nearly a full year.",
       "updates": [
@@ -688,20 +1285,33 @@
       "accentIndex": 1,
       "x": 40,
       "y": 70,
+      "locationId": "room-4",
+      "levelId": "ground",
       "unlockChapter": 3,
       "summary": "Sleep-loving programmer tucked beside the ground-floor stairs who listens through one headphone after midnight.",
       "updates": [
         {
           "chapter": 3,
-          "summary": "Counted thirteen stair treads plus a fourteenth quiet step pausing outside Room 4's door."
+          "summary": "Counted thirteen stair treads plus a fourteenth quiet step pausing outside Room 4's door.",
+          "locationId": "room-4",
+          "levelId": "ground"
         },
         {
           "chapter": 10,
-          "summary": "Moved her mattress out of Room 4 after cold damp seeped beneath the stairwell baseboard."
+          "summary": "Moved her mattress out of Room 4 after cold damp seeped beneath the stairwell baseboard.",
+          "locationId": "room-ground-hall",
+          "levelId": "ground"
         },
         {
           "chapter": 15,
-          "summary": "Caught the erased thirteenth slot on the morning buddy whiteboard at 03:20 AM and rewrote Yuusha's name thickly in red ink."
+          "summary": "Caught the erased thirteenth slot on the morning buddy whiteboard at 03:20 AM and rewrote Yuusha's name thickly in red ink.",
+          "locationId": "room-ground-hall",
+          "levelId": "ground"
+        },
+        {
+          "chapter": 20,
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -713,16 +1323,27 @@
       "accentIndex": 6,
       "x": 62,
       "y": 72,
+      "locationId": "room-12",
+      "levelId": "upper",
       "unlockChapter": 4,
       "summary": "Pre-dawn workaholic commuting before Subuh who keeps everyone moving through orientation heat.",
       "updates": [
         {
           "chapter": 4,
-          "summary": "Saw a silent figure under the dark kitchen arch at 04:42 AM that vanished under fluorescent glare."
+          "summary": "Saw a silent figure under the dark kitchen arch at 04:42 AM that vanished under fluorescent glare.",
+          "locationId": "room-kitchen",
+          "levelId": "ground"
         },
         {
           "chapter": 12,
-          "summary": "Barely escaped a blackout trap in the rear kitchen when three mimic voices called while the door latched itself."
+          "summary": "Barely escaped a blackout trap in the rear kitchen when three mimic voices called while the door latched itself.",
+          "locationId": "room-kitchen",
+          "levelId": "ground"
+        },
+        {
+          "chapter": 20,
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -734,16 +1355,22 @@
       "accentIndex": 7,
       "x": 26,
       "y": 82,
+      "locationId": "itb-ganesha-walk",
+      "levelId": "corridor",
       "unlockChapter": 4,
       "summary": "Friendly Cimahi student mentoring Yuumi, Yuuko, and Yuunagi during orientation.",
       "updates": [
         {
           "chapter": 6,
-          "summary": "Spotted an impossible two-meter overhang between House 19B's upstairs rear annex and lower walls."
+          "summary": "Spotted an impossible two-meter overhang between House 19B's upstairs rear annex and lower walls.",
+          "locationId": "room-13",
+          "levelId": "upper"
         },
         {
           "chapter": 9,
-          "summary": "Shared 1970s Bandung hillside retaining-stone blueprints explaining buried cavities under rear stairs."
+          "summary": "Shared 1970s Bandung hillside retaining-stone blueprints explaining buried cavities under rear stairs.",
+          "locationId": "room-porch",
+          "levelId": "ground"
         },
         {
           "chapter": 13,
@@ -751,7 +1378,9 @@
         },
         {
           "chapter": 20,
-          "summary": "Helped book morning shuttle vans uphill and arranged clean bright temporary housing in Tamansari."
+          "summary": "Helped book morning shuttle vans uphill and arranged clean bright temporary housing in Tamansari.",
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -763,16 +1392,22 @@
       "accentIndex": 1,
       "x": 38,
       "y": 86,
+      "locationId": "itb-ganesha-walk",
+      "levelId": "corridor",
       "unlockChapter": 4,
       "summary": "Fast-talking Jakarta engineering classmate sharing TPB tutorials with Yuuna and Yuusei.",
       "updates": [
         {
           "chapter": 18,
-          "summary": "Lent heavy FTMD workshop bolt cutters and floodlights at the front porch after noting the sour subterranean air."
+          "summary": "Lent heavy FTMD workshop bolt cutters and floodlights at the front porch after noting the sour subterranean air.",
+          "locationId": "room-porch",
+          "levelId": "ground"
         },
         {
           "chapter": 20,
-          "summary": "Waited uphill on Jalan Cisitu Lama with rented campus shuttle vans to load everyone's luggage smoothly out of Gang Cempaka."
+          "summary": "Waited uphill on Jalan Cisitu Lama with rented campus shuttle vans to load everyone's luggage smoothly out of Gang Cempaka.",
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -784,20 +1419,28 @@
       "accentIndex": 2,
       "x": 18,
       "y": 38,
+      "locationId": "room-porch",
+      "levelId": "ground",
       "unlockChapter": 5,
       "summary": "Practical local neighborhood coordinator three doors uphill who warned the students not to sit across doorways at dusk.",
       "updates": [
         {
           "chapter": 10,
-          "summary": "Reluctantly revealed that four engineering students abandoned House 19B six weeks into October 2022."
+          "summary": "Reluctantly revealed that four engineering students abandoned House 19B six weeks into October 2022.",
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         },
         {
           "chapter": 16,
-          "summary": "Confirmed the November 1978 carpenter walked off leaving a chisel inside the wall and handed Yuuna an oiled iron pry bar."
+          "summary": "Confirmed the November 1978 carpenter walked off leaving a chisel inside the wall and handed Yuuna an oiled iron pry bar.",
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         },
         {
           "chapter": 20,
-          "summary": "Joined all thirteen at Subuh dawn and stood squarely beside them as RT witness during the final key handover."
+          "summary": "Joined all thirteen at Subuh dawn and stood squarely beside them as RT witness during the final key handover.",
+          "locationId": "itb-ganesha-walk",
+          "levelId": "corridor"
         }
       ]
     },
@@ -809,12 +1452,16 @@
       "accentIndex": 5,
       "x": 14,
       "y": 58,
+      "locationId": "room-porch",
+      "levelId": "ground",
       "unlockChapter": 13,
       "summary": "Lives in Antapani with Ibu Ratna and insisted over the phone that tenants wait until November 30 before touching Gudang Belakang.",
       "updates": [
         {
           "chapter": 20,
-          "summary": "Paled seeing dated 1978 sump and electrical photos outside the iron gate and signed the full lease release without inspecting inside."
+          "summary": "Paled seeing dated 1978 sump and electrical photos outside the iron gate and signed the full lease release without inspecting inside.",
+          "locationId": "room-porch",
+          "levelId": "ground"
         }
       ]
     }
@@ -921,21 +1568,21 @@
     {
       "id": "codex-lease-terms",
       "title": "House No. 19B Lease Agreement",
-      "category": "clue",
+      "category": "record",
       "unlockChapter": 1,
       "summary": "Rp 18,500,000 monthly rent covering August 3 to November 30, 2026 with early-termination refund clauses crossed out by hand."
     },
     {
       "id": "codex-key-pegboard",
       "title": "Twelve Brass Tags & Bent Nail",
-      "category": "clue",
+      "category": "evidence",
       "unlockChapter": 1,
       "summary": "The kitchen board holds numbered brass tags 1 through 12, while Room 13's unmarked key hangs separately off a bent nail."
     },
     {
       "id": "codex-mcb-breaker",
       "title": "Taped Rear Breaker Switch",
-      "category": "clue",
+      "category": "evidence",
       "unlockChapter": 2,
       "summary": "A seventh breaker taped OFF in the hallway panel carries faded ink reading Belakang / Bawah yet registers steady trickle draw.",
       "updates": [
@@ -948,35 +1595,35 @@
     {
       "id": "codex-five-mugs",
       "title": "Five Dry Ceramic Mugs",
-      "category": "clue",
+      "category": "anomaly",
       "unlockChapter": 2,
       "summary": "Yuuri washed four mugs before stepping outside for two minutes, returning to find five bone-dry mugs arranged evenly on the rack."
     },
     {
       "id": "codex-plaster-dust",
       "title": "Lime-Plaster Dust & Torn Tape",
-      "category": "clue",
+      "category": "evidence",
       "unlockChapter": 3,
       "summary": "Fine chalky plaster settles repeatedly along the sealed Gudang Belakang door seam, accompanied by a crisp split across its vertical yellow tape."
     },
     {
       "id": "codex-sumur-tua",
       "title": "Capped Stone Well (Sumur Tua)",
-      "category": "term",
+      "category": "anomaly",
       "unlockChapter": 3,
       "summary": "Old concrete-capped courtyard well weeping cool moisture during dry August heat while rotting nearby potted mint."
     },
     {
       "id": "codex-pamali-magrib",
       "title": "Pamali Magrib",
-      "category": "term",
+      "category": "rule",
       "unlockChapter": 5,
       "summary": "Sundanese household caution against lingering half-in and half-out of doorways or porches during sunset transition."
     },
     {
       "id": "codex-off-axis-annex",
       "title": "Two-Meter Upper Wall Overhang",
-      "category": "clue",
+      "category": "evidence",
       "unlockChapter": 6,
       "summary": "Teh Nadia noticed Room 13 extends two meters past the ground-floor exterior wall line without visible supporting columns.",
       "updates": [
@@ -989,49 +1636,49 @@
     {
       "id": "codex-cileuncang",
       "title": "Cileuncang & Slope Cisterns",
-      "category": "term",
+      "category": "rule",
       "unlockChapter": 8,
       "summary": "Sundanese term for fast rainwater runoff surging down steep Bandung streets; Teh Nadia linked 1970s slope houses to buried stone retaining chambers."
     },
     {
       "id": "codex-zero-reverb-recording",
       "title": "Zero-Reverb Staircase Recording",
-      "category": "clue",
+      "category": "evidence",
       "unlockChapter": 9,
       "summary": "The 02:03 AM upper-landing phone capture recorded verbatim older phrases by Yuura, Yuume, and Yuuri with zero hallway room echo."
     },
     {
       "id": "codex-2022-tenants",
       "title": "October 2022 Tenant Walkout",
-      "category": "clue",
+      "category": "record",
       "unlockChapter": 10,
       "summary": "Four engineering students abandoned House 19B after six weeks in October 2022 over locked doors and rear-stair knocking."
     },
     {
       "id": "codex-burst-photos",
       "title": "23:54 Burst Photos (No Shadow)",
-      "category": "clue",
+      "category": "evidence",
       "unlockChapter": 11,
       "summary": "Two photos captured 800 milliseconds apart show a pale-shirted figure near Room 4 moving without casting a floor shadow."
     },
     {
       "id": "codex-blackout-latch",
       "title": "Self-Latching Kitchen Corridor",
-      "category": "clue",
+      "category": "anomaly",
       "unlockChapter": 12,
       "summary": "During the October 28 power outage, the rear kitchen door clicked shut alone while three mimicked voices called from different halls."
     },
     {
       "id": "codex-1978-extract",
       "title": "1978 Bandung Parcel Extract",
-      "category": "clue",
+      "category": "record",
       "unlockChapter": 13,
       "summary": "Kotamadya Bandung Agraria record registering Pak Wirya Kartika's twelve-room annex and August 1978 emergency sealing of the lower rear retaining void."
     },
     {
       "id": "codex-chiseled-lintel",
       "title": "Gouged Lintel Marks & Utility Plate",
-      "category": "clue",
+      "category": "evidence",
       "unlockChapter": 13,
       "summary": "Beneath July paint on Gudang Belakang sat chiseled lines flanking numeral 12; above Room 13 hung puttied stains of a missing diamond utility plate.",
       "updates": [
@@ -1044,28 +1691,28 @@
     {
       "id": "codex-dry-balcony-prints",
       "title": "Bone-Dry Balcony Prints",
-      "category": "clue",
+      "category": "anomaly",
       "unlockChapter": 15,
       "summary": "Two narrow foot-length patches of weathered wood stayed bone-dry behind Room 7's locked glass while monsoon rain drenched the rest of the deck."
     },
     {
       "id": "codex-twelve-count-drift",
       "title": "Internal Twelve-Count Drift",
-      "category": "term",
+      "category": "rule",
       "unlockChapter": 16,
       "summary": "Recurring indoor lapse nudging memory, mugs, roster lines, and ledger notes quietly toward twelve unless verified on external index cards."
     },
     {
       "id": "codex-wirya-placard",
       "title": "1978 Wirya Plaque & Abandoned Chisel",
-      "category": "clue",
+      "category": "evidence",
       "unlockChapter": 18,
       "summary": "Sheet-metal plate (KAMAR 13 / SUMUR TETAP, WIRYA 1978) and rusted steel wood chisel embedded inside wet basalt mortar above thirteen water rings."
     },
     {
       "id": "codex-all-thirteen-exit",
       "title": "All-Thirteen Threshold Roll Call",
-      "category": "term",
+      "category": "rule",
       "unlockChapter": 19,
       "summary": "Shared refusal to split or settle for twelve names, cutting open the frozen outer gate to step past Gang Cempaka together at once.",
       "updates": [
@@ -1074,6 +1721,134 @@
           "summary": "Secured full signed lease release and morning return of all thirteen numbered and unmarked keys in sunlight."
         }
       ]
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl-ch1-move-in",
+      "dateLabel": "August 3, 2026",
+      "title": "Thirteen Keys Signed at House No. 19B",
+      "summary": "All thirteen sisters move down Gang Cempaka into Rooms 1 to 13, leaving double-padlocked Gudang Belakang sealed.",
+      "locationId": "room-porch",
+      "characterIds": ["yuuka", "yuuri", "yuusha", "ibu-ratna"],
+      "unlockChapter": 1
+    },
+    {
+      "id": "tl-ch2-breaker-mugs",
+      "dateLabel": "August 7, 2026",
+      "title": "Seventh Breaker & Fifth Mug",
+      "summary": "Yuuna and Yuuko find live trickle voltage on a taped-off rear breaker while Yuuri finds five bone-dry mugs after washing four.",
+      "locationId": "room-kitchen",
+      "characterIds": ["yuuna", "yuuko", "yuuri"],
+      "unlockChapter": 2
+    },
+    {
+      "id": "tl-ch4-oskm-knock",
+      "dateLabel": "August 18 to 22, 2026",
+      "title": "OSKM Week & Upward Floor Knocks",
+      "summary": "Yuusei sees a disappearing figure under the kitchen arch at 04:42 AM, and two knocks answer Yuusha's bass from below Room 13.",
+      "locationId": "room-13",
+      "characterIds": ["yuusei", "yuusha", "teh-nadia", "raka"],
+      "unlockChapter": 4
+    },
+    {
+      "id": "tl-ch5-sandals",
+      "dateLabel": "August 30, 2026",
+      "title": "Thirteen Porch Sandals & Moved Key",
+      "summary": "Yuume counts thirteen sandal pairs facing inward before Yuuna and Yuuko return, and Langley's spare Room 10 key shifts onto her pillow.",
+      "locationId": "room-porch",
+      "characterIds": ["yuume", "langley", "pak-dedi"],
+      "unlockChapter": 5
+    },
+    {
+      "id": "tl-ch6-bath-loop",
+      "dateLabel": "September 5, 2026 · 02:15 AM",
+      "title": "The Locked Upstairs Bathroom",
+      "summary": "Langley and Yuuri hear Yuuri's own voice speaking from inside the lit upper bathroom while Yuuri stands outside on Step 11.",
+      "locationId": "room-upper-bath",
+      "characterIds": ["langley", "yuuri", "yuuka", "yuuna"],
+      "unlockChapter": 6
+    },
+    {
+      "id": "tl-ch9-recording",
+      "dateLabel": "Late September, 2026 · 02:03 AM",
+      "title": "Fourteen Steps & Zero-Reverb Playback",
+      "summary": "Yuuko and Langley's stair-landing phone recorder captures fourteen footsteps and verbatim older phrases with zero hallway echo.",
+      "locationId": "room-upper-hall",
+      "characterIds": ["yuuko", "langley", "teh-nadia"],
+      "unlockChapter": 9
+    },
+    {
+      "id": "tl-ch10-squall-heat",
+      "dateLabel": "October 7, 2026",
+      "title": "Storm Heat & Wet Plaster in Room 4",
+      "summary": "Pak Dedi reveals four tenants fled in October 2022; the seventh breaker turns hot while damp cold spreads into Room 4.",
+      "locationId": "room-4",
+      "characterIds": ["yuuki", "yuume", "yuuko", "pak-dedi"],
+      "unlockChapter": 10
+    },
+    {
+      "id": "tl-ch12-blackout-trap",
+      "dateLabel": "October 28, 2026",
+      "title": "Kitchen Blackout & Mimic Voices",
+      "summary": "The rear kitchen corridor door latches itself during a power outage while three familiar voices call simultaneously across dark halls.",
+      "locationId": "room-kitchen",
+      "characterIds": ["yuusei", "yuuna", "yuusha", "yuurei"],
+      "unlockChapter": 12
+    },
+    {
+      "id": "tl-ch13-1978-record",
+      "dateLabel": "Early November, 2026",
+      "title": "August 1978 Agraria Parcel Extract",
+      "summary": "Yuurei shares 1978 survey records proving only twelve rentable doors existed while Yuuna peels July paint off Gudang Belakang.",
+      "locationId": "room-gudang",
+      "characterIds": ["yuurei", "yuuna", "bu-yani", "dian"],
+      "unlockChapter": 13
+    },
+    {
+      "id": "tl-ch15-balcony-roster",
+      "dateLabel": "November 15 to 16, 2026",
+      "title": "Dry Balcony Prints & Erased Whiteboard",
+      "summary": "Yuumi spots a pale figure behind locked Room 7's glass during rain, and Yuusha's name vanishes off the morning buddy roster.",
+      "locationId": "room-balcony",
+      "characterIds": ["yuumi", "yuuki", "yuusha", "langley"],
+      "unlockChapter": 15
+    },
+    {
+      "id": "tl-ch17-blackout-40v",
+      "dateLabel": "November 24 to 25, 2026",
+      "title": "Seized Gate & Forty-Volt Reverse Draw",
+      "summary": "Flood silt locks the wicket gate, House 19B blacks out on Gang Cempaka, and all six ground doors snap shut together in storm dark.",
+      "locationId": "room-ground-hall",
+      "characterIds": ["yuuko", "yuunagi", "yuume"],
+      "unlockChapter": 17
+    },
+    {
+      "id": "tl-ch18-breach",
+      "dateLabel": "November 28, 2026",
+      "title": "Opening Gudang Belakang in Daylight",
+      "summary": "Using Raka's bolt cutters, Yuuna and Yuusha cut both brass padlocks to uncover basalt steps dropping into the 1938 stone retaining sump.",
+      "locationId": "room-sump",
+      "characterIds": ["yuuna", "yuusha", "yuurei", "raka"],
+      "unlockChapter": 18
+    },
+    {
+      "id": "tl-ch19-rescue-exit",
+      "dateLabel": "November 29 to 30, 2026 · 12:03 AM",
+      "title": "All Thirteen Across the Iron Gate",
+      "summary": "All twelve haul Yuusha clear of surging subterranean water, shear open the jammed wicket padlock, and call all thirteen names outside.",
+      "locationId": "room-porch",
+      "characterIds": ["yuusha", "yuuka", "yuuna", "yuunagi", "langley"],
+      "unlockChapter": 19
+    },
+    {
+      "id": "tl-ch20-handover",
+      "dateLabel": "November 30, 2026 · Morning",
+      "title": "Thirteen Keys Returned in Sunlight",
+      "summary": "With Pak Dedi as RT witness and Raka and Teh Nadia waiting beside Tamansari shuttle vans, Dian signs a clean release before morning lectures.",
+      "locationId": "itb-ganesha-walk",
+      "characterIds": ["yuuka", "yuurei", "pak-dedi", "dian", "raka", "teh-nadia"],
+      "unlockChapter": 20
     }
   ]
 }

@@ -3,7 +3,7 @@
 ### November 17, 2026, 07:10 PM, Kitchen Counter & Dining Hall
 
 ```fablefold-scene
-{"mood": "interior", "label": "One Mug Short on the Tray", "effect": "none"}
+{"mood": "eerie", "atmosphere": "vignette", "tension": 2, "label": "One Mug Short on the Tray", "effect": "shiver", "floorId": "ground", "locationId": "room-kitchen", "activeCharacters": ["yuuri", "yuumi", "yuura", "yuusha"]}
 ```
 
 By Tuesday evening, continuous November rainfall kept all thirteen sisters cooped indoors before half past six, turning the illuminated front living room into a cramped shelter humming softly with dehumidifier fans and two whistling rice cookers on the extension strip.
@@ -49,7 +49,7 @@ Seeing Yuusha's broad plaid shoulders and dark ponytail clearly beside the bookc
 ### November 19, 2026, 04:30 PM, ITB East Hall & Gang Cempaka Slope
 
 ```fablefold-scene
-{"mood": "rain", "label": "Written Ink Away From the House", "effect": "none"}
+{"mood": "tension", "atmosphere": "rain", "tension": 2, "label": "Written Ink Away From the House", "effect": "none", "floorId": "corridor", "locationId": "itb-ganesha-walk", "activeCharacters": ["langley", "yuuko", "pak-dedi", "yuuna"]}
 ```
 
 Two days later, taking advantage of a crisp break between afternoon computer lab tutorials, Langley sat on dry covered stone steps under ITB's East Hall colonnade with Yuuko, Yuuki, and Yuurei, deliberately reading through every household notebook two full kilometers away from Cisitu Lama's damp walls.
@@ -91,7 +91,7 @@ Before stepping back under his own narrow terrace eaves, Pak Dedi reached silent
 ### November 20, 2026, 10:50 PM, House No. 19B Living Room
 
 ```fablefold-scene
-{"mood": "storm", "label": "Twelve Drops Behind the Wood", "effect": "none"}
+{"mood": "dread", "atmosphere": "thunderstorm", "tension": 3, "label": "Twelve Drops Behind the Wood", "effect": "rumble", "floorId": "ground", "locationId": "room-gudang", "activeCharacters": ["yuume", "yuuka", "yuusha"]}
 ```
 
 By Friday night, nobody inside House 19B left a single roster spot unwritten or uncounted.

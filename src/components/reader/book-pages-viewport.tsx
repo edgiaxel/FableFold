@@ -23,7 +23,13 @@ import {
   type BookPageLayout,
 } from "@/lib/reader/book-pagination";
 import { countBlockWords } from "@/lib/reader/auto-scroll";
-import type { SceneEffect, SceneMood } from "@/lib/reader/immersive";
+import {
+  DEFAULT_ACTIVE_SCENE,
+  inferAtmosphereFromMood,
+  type ActiveSceneState,
+  type SceneEffect,
+  type SceneMood,
+} from "@/lib/reader/immersive";
 import { clamp01, type ReadingPosition } from "@/lib/reader/position";
 import { preferencesToCssVars, type ReaderPreferences } from "@/lib/reader/preferences";
 import type { ParsedChapterSummary } from "@/lib/reader/summary";
@@ -65,6 +71,7 @@ interface BookPagesViewportProps {
   disableKeyboard?: boolean;
   onPositionChange: (pos: ReadingPosition) => void;
   onActiveMoodChange: (mood: SceneMood) => void;
+  onActiveSceneChange?: (scene: ActiveSceneState) => void;
   onTriggerEffect: (effect: SceneEffect) => void;
   onPreviousChapterClick: () => void;
   onNextChapterClick: () => void;
@@ -90,6 +97,7 @@ export function BookPagesViewport({
   disableKeyboard = false,
   onPositionChange,
   onActiveMoodChange,
+  onActiveSceneChange,
   onTriggerEffect,
   onPreviousChapterClick,
   onNextChapterClick,
@@ -229,7 +237,7 @@ export function BookPagesViewport({
       const blockEls = columnsEl.querySelectorAll<HTMLElement>("[data-block-index]");
       let firstVisibleBlock = 0;
       let foundVisible = false;
-      let latestMood: SceneMood = "default";
+      let latestScene: ActiveSceneState = DEFAULT_ACTIVE_SCENE;
 
       for (const el of blockEls) {
         const rect = el.getBoundingClientRect();
@@ -238,8 +246,26 @@ export function BookPagesViewport({
         const idx = Number(el.dataset.blockIndex ?? "0");
         const mood = el.dataset.sceneMood as SceneMood | undefined;
 
-        if (relLeft <= visibleEndPx && mood) {
-          latestMood = mood;
+        if (relLeft <= visibleEndPx && (el.dataset.sceneJson || mood)) {
+          if (el.dataset.sceneJson) {
+            try {
+              latestScene = JSON.parse(el.dataset.sceneJson) as ActiveSceneState;
+            } catch {
+              if (mood) {
+                latestScene = {
+                  mood,
+                  atmosphere: inferAtmosphereFromMood(mood),
+                  tension: 0,
+                };
+              }
+            }
+          } else if (mood) {
+            latestScene = {
+              mood,
+              atmosphere: inferAtmosphereFromMood(mood),
+              tension: 0,
+            };
+          }
         }
 
         if (!foundVisible && relRight >= visibleStartPx && relLeft <= visibleEndPx) {
@@ -249,9 +275,11 @@ export function BookPagesViewport({
       }
 
       if (preferences.readingMode === "immersive") {
-        onActiveMoodChange(latestMood);
+        onActiveMoodChange(latestScene.mood);
+        onActiveSceneChange?.(latestScene);
       } else {
         onActiveMoodChange("default");
+        onActiveSceneChange?.(DEFAULT_ACTIVE_SCENE);
       }
 
       const chapterProgress = computeBookChapterProgress(screen, screensCount);
@@ -266,6 +294,7 @@ export function BookPagesViewport({
       layout.columnGap,
       layout.screenStride,
       onActiveMoodChange,
+      onActiveSceneChange,
       preferences.readingMode,
     ],
   );
@@ -494,6 +523,7 @@ export function BookPagesViewport({
                   speakerAccentMap={speakerAccentMap}
                   disableScrollReveal
                   onActiveMoodChange={onActiveMoodChange}
+                  onActiveSceneChange={onActiveSceneChange}
                   onTriggerEffect={onTriggerEffect}
                 />
               )}

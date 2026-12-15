@@ -110,7 +110,7 @@ export function Drawer({
 
   const panelClasses =
     side === "center"
-      ? "w-full max-w-lg rounded-lg border border-[var(--border-subtle)] max-h-[85dvh]"
+      ? `w-full ${size === "wide" ? "max-w-5xl" : "max-w-lg"} rounded-lg border border-[var(--border-subtle)] max-h-[90dvh]`
       : side === "bottom"
         ? "w-full max-w-xl rounded-t-xl md:rounded-lg border border-[var(--border-subtle)] max-h-[75dvh]"
         : `w-full ${rightWidthClass} rounded-t-xl md:rounded-none md:rounded-l-xl border-t md:border-l border-[var(--border-subtle)] max-h-[85dvh] md:max-h-dvh md:h-dvh`;

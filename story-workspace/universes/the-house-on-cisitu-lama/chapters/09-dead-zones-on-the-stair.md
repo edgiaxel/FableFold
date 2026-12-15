@@ -3,7 +3,7 @@
 ### September 25, 2026, Evening, Upper Landing & Room 9
 
 ```fablefold-scene
-{"mood": "interior", "label": "Setting a Quiet Recorder", "effect": "none"}
+{"mood": "interior", "atmosphere": "vignette", "tension": 1, "label": "Setting a Quiet Recorder", "effect": "none", "floorId": "upper", "locationId": "room-upper-hall", "activeCharacters": ["yuuko", "langley", "yuumi"]}
 ```
 
 By the final week of September, nobody in House 19B bothered pretending normal student chatter could drown out the building anymore.
@@ -37,7 +37,7 @@ From the open doorway of Room 4 below, Yuuki shuffled out wearing two unmatched 
 ### September 27, 2026, Afternoon, House No. 19B Porch & Hall
 
 ```fablefold-scene
-{"mood": "day", "label": "Notes from the Seventies", "effect": "none"}
+{"mood": "cozy", "atmosphere": "sunlight", "tension": 1, "label": "Notes from the Seventies", "effect": "none", "floorId": "ground", "locationId": "room-porch", "activeCharacters": ["teh-nadia", "yuumi", "yuuko", "yuurei"]}
 ```
 
 Sunday afternoon sun shone bright and deceivingly ordinary across the front porch rattan chairs while wind rattled dried bougainvillea petals along the green iron gate.
@@ -69,7 +69,7 @@ Once Nadia waved cheerfully and climbed back up Gang Cempaka toward Jalan Cisitu
 ### September 29, 2026, Morning, Dining Table
 
 ```fablefold-scene
-{"mood": "interior", "label": "Flat Waveform at 02:03 AM", "effect": "none"}
+{"mood": "dread", "atmosphere": "fog", "tension": 3, "label": "Flat Waveform at 02:03 AM", "effect": "shiver", "floorId": "ground", "locationId": "room-ground-hall", "activeCharacters": ["yuuko", "langley", "yuura", "yuume", "yuuri"]}
 ```
 
 Three mornings later, rainy mist clung low along the valley trees behind House 19B while nine of the sisters crowded silently behind Yuuko's laptop chair at the long dining table before seven-thirty lectures.

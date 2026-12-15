@@ -3,7 +3,7 @@
 ### August 4, 2026, Morning, Jalan Cisitu Lama
 
 ```fablefold-scene
-{"mood": "day", "label": "First Walk Down Cisitu", "effect": "none"}
+{"mood": "fun", "atmosphere": "sunlight", "tension": 0, "label": "First Walk Down Cisitu", "effect": "bloom", "floorId": "corridor", "locationId": "itb-ganesha-walk", "activeCharacters": ["yuuka", "yuuna", "yuume", "bu-yani"]}
 ```
 
 Morning air in North Bandung felt cool enough to make bare forearms prickle until the first stretch of sun cleared the eucalyptus trees along Jalan Cisitu Lama.
@@ -51,7 +51,7 @@ At the top of Gang Cempaka, Bu Yani's warung smelled heavily of garlic fried ric
 ### August 5, 2026, Afternoon, House No. 19B Front Hall
 
 ```fablefold-scene
-{"mood": "interior", "label": "Tracing the Breaker Panel", "effect": "none"}
+{"mood": "interior", "atmosphere": "none", "tension": 1, "label": "Tracing the Breaker Panel", "effect": "none", "floorId": "ground", "locationId": "room-ground-hall", "activeCharacters": ["yuuna", "yuuko", "yuume"]}
 ```
 
 By Wednesday afternoon, half the unpacked cardboard boxes had vanished into wardrobes and the house finally smelled like laundry detergent and instant dashi rather than fresh wall paint.
@@ -103,7 +103,7 @@ Across the front room, Yuume poked her head out of Room 2 with a folded green gr
 ### August 7, 2026, Late Afternoon, Rear Kitchen & Service Courtyard
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Five Mugs on the Rack", "effect": "none"}
+{"mood": "eerie", "atmosphere": "vignette", "tension": 1, "label": "Five Mugs on the Rack", "effect": "shiver", "floorId": "ground", "locationId": "room-kitchen", "activeCharacters": ["yuuri", "yuura"]}
 ```
 
 Friday afternoon brought long amber stripes across the back kitchen tiles while nine of the sisters were still scattered across campus labs and Dago stationery shops getting supplies copied.

@@ -3,7 +3,7 @@
 ### September 4, 2026, Late Afternoon, Gang Cempaka No. 19B
 
 ```fablefold-scene
-{"mood": "day", "label": "The Missing Footprint", "effect": "none"}
+{"mood": "mystery", "atmosphere": "none", "tension": 1, "label": "The Missing Footprint", "effect": "none", "floorId": "upper", "locationId": "room-13", "activeCharacters": ["teh-nadia", "yuumi", "yuuko", "yuurei"]}
 ```
 
 The first week of formal lectures turned House 19B into a loud, caffeine-fueled study hive before six every morning and well past midnight.
@@ -43,7 +43,7 @@ Only Yuurei, leaning calmly against the pantry frame with a cool glass of water,
 ### September 5, 2026, 02:15 AM, House No. 19B Upper Hallway
 
 ```fablefold-scene
-{"mood": "night", "label": "Two Doors Apart", "effect": "none"}
+{"mood": "dread", "atmosphere": "flicker", "tension": 3, "label": "Two Doors Apart", "effect": "flicker", "floorId": "upper", "locationId": "room-upper-bath", "activeCharacters": ["langley", "yuuri", "yuuka", "yuuna"]}
 ```
 
 Half past two on Saturday morning fell completely quiet across Cisitu Lama. Even the distant scooters up on Jalan Dago had stopped climbing, leaving nothing outside Room 10's dark window except cool dry night air stirring the bamboo leaves down inside the valley gap.

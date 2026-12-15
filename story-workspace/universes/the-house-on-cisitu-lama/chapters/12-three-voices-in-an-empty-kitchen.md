@@ -3,7 +3,7 @@
 ### October 26, 2026, 05:50 PM, Rear Kitchen & Stair Corridor
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Dusk Before the Squall", "effect": "none"}
+{"mood": "sunset", "atmosphere": "fog", "tension": 2, "label": "Dusk Before the Squall", "effect": "none", "floorId": "ground", "locationId": "room-ground-hall", "activeCharacters": ["yuura", "yuusei"]}
 ```
 
 Late October storms turned Cisitu Lama dark nearly half an hour early, dropping thick slate shadow across the tiled roofs before *Magrib* prayer calls even started echoing along Jalan Dago.
@@ -43,7 +43,7 @@ When Yuuka hurried halfway down the wooden stairs holding a dry scale ruler in o
 ### October 28, 2026, 09:15 PM, House No. 19B Ground Floor
 
 ```fablefold-scene
-{"mood": "storm", "label": "Power Out on Gang Cempaka", "effect": "none"}
+{"mood": "dread", "atmosphere": "thunderstorm", "tension": 3, "label": "Power Out on Gang Cempaka", "effect": "thunder", "floorId": "ground", "locationId": "room-kitchen", "activeCharacters": ["yuusei", "yuuna", "yuusha", "yuunagi"]}
 ```
 
 Two nights later, Wednesday's monsoon squall slammed directly across North Bandung, hammering galvanized porch iron loud enough to drown out motorbike engines completely up on Jalan Cisitu Lama.
@@ -103,7 +103,7 @@ She lunged forward straight into the latched kitchen doorway, ignoring the sudde
 ### October 30, 2026, Afternoon, House No. 19B Dining Table
 
 ```fablefold-scene
-{"mood": "interior", "label": "Opening the Black Notebook", "effect": "none"}
+{"mood": "mystery", "atmosphere": "rain", "tension": 2, "label": "Opening the Black Notebook", "effect": "none", "floorId": "ground", "locationId": "room-ground-hall", "activeCharacters": ["yuurei", "yuuka", "yuuna", "yuusha"]}
 ```
 
 Within ten seconds that night, Yuuna and Yuusha had thrown their combined shoulders hard against the sticking kitchen door while Yuunagi stood directly behind them in the corridor, not yelling, not flinching, staring down into the dark stair shadow with eyes gone flat and completely devoid of warmth until the brass latch finally gave way with a sharp crack and Yuuna dragged Yuusei cleanly back into the illuminated front room.

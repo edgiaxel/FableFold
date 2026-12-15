@@ -3,7 +3,7 @@
 ### September 5, 2026, Morning, House No. 19B Living Room
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Daylight in the Front Hall", "effect": "none"}
+{"mood": "dawn", "atmosphere": "overcast", "tension": 1, "label": "Daylight in the Front Hall", "effect": "none", "floorId": "ground", "locationId": "room-ground-hall", "activeCharacters": ["langley", "yuusei", "yuusha", "yuurei"]}
 ```
 
 Gray six-o'clock morning light filtered unevenly through the porch curtains onto thirteen blankets spread across cold terrazzo tiles, smelling faintly of stale tea, instant garlic noodles, and sleepless wool socks.
@@ -51,7 +51,7 @@ Yuura looked around the table with wide, bright eyes gone unexpectedly small, hu
 ### September 8, 2026, Afternoon, Jalan Ganesha & House No. 19B
 
 ```fablefold-scene
-{"mood": "day", "label": "Smooth Answers Over the Phone", "effect": "none"}
+{"mood": "tension", "atmosphere": "none", "tension": 1, "label": "Smooth Answers Over the Phone", "effect": "none", "floorId": "ground", "locationId": "room-ground-hall", "activeCharacters": ["yuuka", "yuurei", "yuuko", "ibu-ratna"]}
 ```
 
 By Tuesday afternoon, North Bandung's dry sky had changed subtly over the northern volcano ridge: still bright and rainless at two o'clock, yet pale milky haze pressed down across the eucalyptus canopy, holding heavy heat along Jalan Ganesha.
@@ -97,7 +97,7 @@ Yuuka frowned, leaning closer over the neat blue ink numbers. "Sixteen minus fou
 ### September 12, 2026, Late Afternoon, Rear Service Courtyard
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Before the Rain Turns", "effect": "none"}
+{"mood": "sad", "atmosphere": "overcast", "tension": 2, "label": "Before the Rain Turns", "effect": "none", "floorId": "ground", "locationId": "room-well-yard", "activeCharacters": ["yuunagi", "yuurei", "yuuko"]}
 ```
 
 Saturday afternoon brought no breeze at all down into Gang Cempaka. Thick gray-white clouds stacked slowly behind the northern hills above Lembang without breaking, trapping stagnant afternoon warmth inside the narrow tiled alley until every shirt clung damply between the shoulder blades.

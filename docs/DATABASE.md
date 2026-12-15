@@ -12,8 +12,8 @@ Schema changes are managed strictly via SQL migrations under `supabase/migration
 2. `chapters`: Ordered chapter Markdown content belonging to a story.
 3. `reading_progress`: One persistent reading-location record per `(user_id, story_id)` storing `chapter_id`, `block_index`, proportional `position_offset`, and `chapter_progress`.
 4. `bookmarks`: Saved passage bookmarks per `(user_id, story_id, chapter_id)` with `block_index`, `position_offset`, `excerpt`, and optional personal `note`.
-5. `reader_preferences`: Persistent per-user typography, width, reading mode (`classic` / `immersive`), page style (`scroll` / `book`), and theme settings.
-6. `story_companions`: Optional per-story structured JSON (`map`, `characters`, `relationships`, `codex`) with chapter unlock gates for the spoiler-free Story Guide.
+5. `reader_preferences`: Persistent per-user typography, width, reading mode (`classic` / `immersive`), page style (`scroll` / `book`), atmosphere intensity (`off` / `subtle` / `full`), auto-scroll settings, and theme settings.
+6. `story_companions`: Optional per-story structured JSON (`guideConfig`, `map` with optional `levels`/`rooms`, `characters`, `relationships`, `codex`, `timeline`) with chapter unlock gates for the spoiler-free Story Guide and Story Atlas (`/stories/[slug]/guide`).
 7. `reading_activity_daily`: Aggregated per-user, per-story, per-day active reading seconds, session counts, and 24-hour distribution (`hourly_seconds[24]`).
 8. `chapter_reads`: Per-user, per-chapter active reading seconds, maximum progress reached, and completion timestamp (`completed_at`).
 
@@ -108,6 +108,11 @@ Additional constraint:
 | `reading_width` | `text` | `NOT NULL DEFAULT 'normal' CHECK (in ('narrow','normal','wide','full'))` | Reading column width |
 | `reading_mode` | `text` | `NOT NULL DEFAULT 'classic' CHECK (in ('classic','immersive'))` | Classic vs. Immersive scroll mode |
 | `page_style` | `text` | `NOT NULL DEFAULT 'scroll' CHECK (in ('scroll','book'))` | Scroll vs. Book Pages paginated layout |
+| `atmosphere_intensity` | `text` | `NOT NULL DEFAULT 'full' CHECK (in ('off','subtle','full'))` | Immersive atmosphere & effects intensity |
+| `auto_scroll_wpm` | `integer` | `NOT NULL DEFAULT 220 CHECK (between 100 and 420)` | Target hands-free auto-scroll WPM |
+| `auto_scroll_adaptive` | `boolean` | `NOT NULL DEFAULT true` | Adaptive WPM pacing & behavioral nudges |
+| `auto_open_summary` | `boolean` | `NOT NULL DEFAULT true` | Auto-open Chapter Summary at chapter end |
+| `auto_advance_chapter` | `boolean` | `NOT NULL DEFAULT true` | Auto-advance countdown to next chapter |
 | `updated_at` | `timestamptz` | `NOT NULL DEFAULT now()` | Maintained by `set_updated_at()` trigger |
 
 ### `public.story_companions`

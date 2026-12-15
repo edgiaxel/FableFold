@@ -3,7 +3,7 @@
 ### October 19, 2026, Evening, Jalan Cisitu Lama & House No. 19B
 
 ```fablefold-scene
-{"mood": "interior", "label": "Midterm Week Exhaustion", "effect": "none"}
+{"mood": "sad", "atmosphere": "overcast", "tension": 1, "label": "Midterm Week Exhaustion", "effect": "none", "floorId": "ground", "locationId": "room-ground-hall", "activeCharacters": ["yuuka", "yuuki", "langley", "yuura"]}
 ```
 
 By the third week of October, *Ujian Tengah Semester* midterms had flattened every ounce of normal caution under three straight days of calculus proofs, organic chemistry lab quizzes, and architecture juries.
@@ -31,7 +31,7 @@ Once both campus friends climbed back up Gang Cempaka toward Jalan Cisitu Lama u
 ### October 22, 2026, 11:55 PM, House No. 19B Front Living Room
 
 ```fablefold-scene
-{"mood": "night", "label": "Fourteen Silhouettes in Frame", "effect": "none"}
+{"mood": "dread", "atmosphere": "vignette", "tension": 3, "label": "Fourteen Silhouettes in Frame", "effect": "flash", "floorId": "ground", "locationId": "room-stairs-ground", "activeCharacters": ["yuura", "langley", "yuuko", "yuuki"]}
 ```
 
 Thursday night felt like walking underwater.
@@ -87,7 +87,7 @@ Yuuko plugged in her cable immediately, opening both shots side by side under ra
 ### October 24, 2026, Afternoon, Front Courtyard Gate
 
 ```fablefold-scene
-{"mood": "day", "label": "An Unlatched Wicket", "effect": "none"}
+{"mood": "eerie", "atmosphere": "overcast", "tension": 2, "label": "An Unlatched Wicket", "effect": "none", "floorId": "ground", "locationId": "room-porch", "activeCharacters": ["yuuna", "yuume", "yuusei"]}
 ```
 
 By Saturday afternoon, midterm exams were finally finished, though nobody felt like celebrating with fried snacks or noisy music at the dining table.

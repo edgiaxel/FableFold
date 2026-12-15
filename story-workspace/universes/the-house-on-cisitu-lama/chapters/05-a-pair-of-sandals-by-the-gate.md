@@ -3,7 +3,7 @@
 ### August 28, 2026, Dusk, Gang Cempaka Front Gate
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Magrib Hour on Gang Cempaka", "effect": "none"}
+{"mood": "sunset", "atmosphere": "fog", "tension": 1, "label": "Magrib Hour on Gang Cempaka", "effect": "none", "floorId": "ground", "locationId": "room-porch", "activeCharacters": ["yuume", "yuura", "pak-dedi"]}
 ```
 
 By late August, Bandung's afternoon wind turned crisp the instant the sun dropped behind the western ridge, pushing orange haze down across the clay roofs of Cisitu Lama until every alleyway smelled of fried street snacks and damp moss.
@@ -39,7 +39,7 @@ Yuura tilted her head, blinking quickly as the first long echo of evening prayer
 ### August 30, 2026, 11:45 PM, House No. 19B Front Porch and Foyer
 
 ```fablefold-scene
-{"mood": "night", "label": "Thirteen Pairs on the Rack", "effect": "none"}
+{"mood": "eerie", "atmosphere": "vignette", "tension": 2, "label": "Thirteen Pairs on the Rack", "effect": "shiver", "floorId": "ground", "locationId": "room-porch", "activeCharacters": ["yuume", "yuuna", "yuuko"]}
 ```
 
 Two nights later, House 19B lay wrapped in heavy quiet before Sunday midnight.
@@ -93,7 +93,7 @@ The middle shelf corner stood clean and bare beside Langley's black sneakers. Ju
 ### 12:15 AM, Upper Hallway Landing and Room 10
 
 ```fablefold-scene
-{"mood": "tension", "label": "Keys on the Pillow", "effect": "none"}
+{"mood": "tension", "atmosphere": "vignette", "tension": 2, "label": "Keys on the Pillow", "effect": "none", "floorId": "upper", "locationId": "room-10", "activeCharacters": ["langley", "yuuka"]}
 ```
 
 **Langley:** "Let me get this straight," Langley Verica said flatly, leaning one shoulder against the dark wooden stair rail while wearing an oversized charcoal sweatshirt and staring down at Yuume in the dim yellow foyer light. "It is twelve-fifteen on a school night, and you dragged me out of bed because you miscounted sneakers in the dark."

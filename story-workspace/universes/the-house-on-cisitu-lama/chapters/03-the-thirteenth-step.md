@@ -3,7 +3,7 @@
 ### August 10, 2026, Afternoon, House No. 19B Stairwell & Hallway
 
 ```fablefold-scene
-{"mood": "interior", "label": "Dust Below the Landing", "effect": "none"}
+{"mood": "interior", "atmosphere": "none", "tension": 1, "label": "Dust Below the Landing", "effect": "none", "floorId": "ground", "locationId": "room-gudang", "activeCharacters": ["yuumi", "yuuna"]}
 ```
 
 By the second Monday of August, House 19B had fallen into the ordinary rhythm of thirteen young women learning how to share four bathrooms, one two-burner stove, and a narrow concrete clothesline.
@@ -43,7 +43,7 @@ The weathered strip of yellow painter's tape still sealed the vertical gap betwe
 ### August 12, 2026, Late Afternoon, Rear Service Courtyard
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Beside the Capped Well", "effect": "none"}
+{"mood": "sunset", "atmosphere": "vignette", "tension": 1, "label": "Beside the Capped Well", "effect": "none", "floorId": "ground", "locationId": "room-well-yard", "activeCharacters": ["yuunagi", "yuuri"]}
 ```
 
 Two days later, late afternoon sun dropped behind the tall ridge west of Cisitu Lama, turning the narrow concrete service yard behind the kitchen cool and gray before five o'clock.
@@ -75,7 +75,7 @@ Yuuko sniffed once, wrinkling her nose slightly. "Damp limestone? Maybe dead lea
 ### August 14, 2026, 01:20 AM, Ground-Floor Room 4
 
 ```fablefold-scene
-{"mood": "night", "label": "Thirteen Treads After Midnight", "effect": "none"}
+{"mood": "dread", "atmosphere": "vignette", "tension": 2, "label": "Thirteen Treads After Midnight", "effect": "shiver", "floorId": "ground", "locationId": "room-4", "activeCharacters": ["yuuki", "yuuka"]}
 ```
 
 Night air inside ground-floor Room 4 stayed cool long after midnight, tucked directly beside the dark staircase flank where morning sun never reached.

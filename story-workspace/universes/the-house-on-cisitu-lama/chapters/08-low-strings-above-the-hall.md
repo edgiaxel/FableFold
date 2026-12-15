@@ -3,7 +3,7 @@
 ### September 16, 2026, Late Afternoon, Jalan Cisitu Lama
 
 ```fablefold-scene
-{"mood": "day", "label": "First Drops on Hot Asphalt", "effect": "none"}
+{"mood": "sunset", "atmosphere": "rain", "tension": 1, "label": "First Drops on Hot Asphalt", "effect": "none", "floorId": "corridor", "locationId": "itb-ganesha-walk", "activeCharacters": ["yuuna", "yuusei", "raka"]}
 ```
 
 Mid-September heat lingered stubbornly across North Bandung long after three o'clock labs let out, turning the uphill climb along Jalan Cisitu Indah into a slow sweat test with heavy steel T-squares and rolled drawing tubes strapped across tired shoulders.
@@ -29,7 +29,7 @@ As soon as Raka roared away uphill on his black scooter, fat warm raindrops bega
 ### September 18, 2026, 09:30 PM, House No. 19B Stairwell & Room 13
 
 ```fablefold-scene
-{"mood": "interior", "label": "Acoustic Mapping", "effect": "none"}
+{"mood": "mystery", "atmosphere": "vignette", "tension": 2, "label": "Acoustic Mapping", "effect": "rumble", "floorId": "ground", "locationId": "room-gudang", "activeCharacters": ["yuuna", "yuusha", "yuuko"]}
 ```
 
 By Friday night, House 19B had adopted strict, quiet ground rules enforced firmly by Yuuka and Yuuna: bedrooms were paired up for sleep (two or three sisters sharing quilts downstairs or in front Rooms 7 and 8), nobody walked into the back kitchen or bathroom alone after ten, and every flashlight stayed charged.
@@ -127,7 +127,7 @@ Upstairs on the dark landing, Yuusha picked up her dark-red bass carefully off t
 ### September 20, 2026, 01:40 AM, Ground Hallway & Kitchen Arch
 
 ```fablefold-scene
-{"mood": "night", "label": "Words Out of August", "effect": "none"}
+{"mood": "eerie", "atmosphere": "rain", "tension": 2, "label": "Words Out of August", "effect": "shiver", "floorId": "ground", "locationId": "room-kitchen", "activeCharacters": ["yuuka", "yuuri", "yuuna"]}
 ```
 
 Rain finally arrived early Sunday morning, pattering lightly at first against the corrugated porch roof before settling into a steady crisp drum down Gang Cempaka's gutters.

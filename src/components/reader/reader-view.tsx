@@ -24,6 +24,7 @@ import {
   SlidersIcon,
   SparklesIcon,
 } from "@/components/icons";
+import { AtmosphereOverlay } from "@/components/reader/atmosphere-overlay";
 import {
   AutoScrollBar,
   type AutoScrollStatus,
@@ -67,7 +68,12 @@ import {
   type ReaderBlock,
 } from "@/lib/reader/blocks";
 import type { FilteredCompanionData } from "@/lib/reader/companion";
-import type { SceneEffect, SceneMood } from "@/lib/reader/immersive";
+import {
+  DEFAULT_ACTIVE_SCENE,
+  type ActiveSceneState,
+  type SceneEffect,
+  type SceneMood,
+} from "@/lib/reader/immersive";
 import {
   computeBlockOffset,
   computeChapterProgress,
@@ -219,6 +225,7 @@ export function ReaderView({
   const [isDesktop, setIsDesktop] = useState(false);
   const [distractionFree, setDistractionFree] = useState(false);
   const [activeMood, setActiveMood] = useState<SceneMood>("default");
+  const [activeScene, setActiveScene] = useState<ActiveSceneState>(DEFAULT_ACTIVE_SCENE);
   const [activeEffect, setActiveEffect] = useState<SceneEffect>("none");
   const effectTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const [progressPct, setProgressPct] = useState(() =>
@@ -283,18 +290,21 @@ export function ReaderView({
     return map;
   }, [companion]);
 
-  const handleTriggerEffect = useCallback((effect: SceneEffect) => {
-    if (effect === "none") {
-      return;
-    }
-    setActiveEffect(effect);
-    if (effectTimerRef.current) {
-      clearTimeout(effectTimerRef.current);
-    }
-    effectTimerRef.current = setTimeout(() => {
-      setActiveEffect("none");
-    }, 520);
-  }, []);
+  const handleTriggerEffect = useCallback(
+    (effect: SceneEffect) => {
+      if (effect === "none" || preferences.atmosphereIntensity === "off") {
+        return;
+      }
+      setActiveEffect(effect);
+      if (effectTimerRef.current) {
+        clearTimeout(effectTimerRef.current);
+      }
+      effectTimerRef.current = setTimeout(() => {
+        setActiveEffect("none");
+      }, 760);
+    },
+    [preferences.atmosphereIntensity],
+  );
 
   useEffect(() => {
     return () => {
@@ -1735,6 +1745,7 @@ export function ReaderView({
   return (
     <div
       data-scene-mood={isImmersive ? activeMood : undefined}
+      data-atmosphere-intensity={isImmersive ? preferences.atmosphereIntensity : "off"}
       className={
         isBookLayout
           ? "relative flex h-dvh flex-col overflow-hidden bg-[var(--bg-page)] text-[var(--text-primary)]"
@@ -1742,6 +1753,11 @@ export function ReaderView({
       }
     >
       {isImmersive ? <div className="reader-ambient-wash" aria-hidden="true" /> : null}
+      <AtmosphereOverlay
+        enabled={isImmersive}
+        intensity={preferences.atmosphereIntensity}
+        scene={activeScene}
+      />
       <div aria-live="polite" className="sr-only">
         {announcement}
       </div>
@@ -2107,6 +2123,7 @@ export function ReaderView({
               disableKeyboard={activeSheet !== null}
               onPositionChange={handleBookPositionChange}
               onActiveMoodChange={setActiveMood}
+              onActiveSceneChange={setActiveScene}
               onTriggerEffect={handleTriggerEffect}
               onPreviousChapterClick={() =>
                 void persistProgress(currentAnchorRef.current, { skipDedupe: true })
@@ -2135,11 +2152,9 @@ export function ReaderView({
           >
           <article
             className={`mx-auto w-full transition-[max-width] duration-200 ${
-              isImmersive && activeEffect === "rumble"
-                ? "reader-effect-rumble"
-                : isImmersive && activeEffect === "flash"
-                  ? "reader-effect-flash"
-                  : ""
+              isImmersive && activeEffect !== "none"
+                ? `reader-effect-${activeEffect}`
+                : ""
             }`}
             style={{ maxWidth: columnWidth }}
           >
@@ -2171,6 +2186,7 @@ export function ReaderView({
                   readingMode={preferences.readingMode}
                   speakerAccentMap={speakerAccentMap}
                   onActiveMoodChange={setActiveMood}
+                  onActiveSceneChange={setActiveScene}
                   onTriggerEffect={handleTriggerEffect}
                 />
               )}
@@ -2281,7 +2297,9 @@ export function ReaderView({
           open={guideOpen}
           onClose={() => setGuideOpen(false)}
           storyTitle={story.title}
+          storySlug={story.slug}
           companion={companion}
+          activeScene={isImmersive ? activeScene : null}
           distractionFree={distractionFree}
         />
       ) : null}
@@ -2404,7 +2422,9 @@ export function ReaderView({
           open={guideOpen}
           onClose={() => setGuideOpen(false)}
           storyTitle={story.title}
+          storySlug={story.slug}
           companion={companion}
+          activeScene={isImmersive ? activeScene : null}
         />
       ) : null}
 

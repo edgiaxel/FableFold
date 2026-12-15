@@ -16,6 +16,7 @@ export type TextAlignChoice = "left" | "justify";
 export type ReadingWidthChoice = "narrow" | "normal" | "wide" | "full";
 export type ReadingModeChoice = "classic" | "immersive";
 export type PageStyleChoice = "scroll" | "book";
+export type AtmosphereIntensityChoice = "off" | "subtle" | "full";
 
 export type Database = {
   __InternalSupabase: {
@@ -174,6 +175,7 @@ export type Database = {
       };
       reader_preferences: {
         Row: {
+          atmosphere_intensity: string;
           auto_advance_chapter: boolean;
           auto_open_summary: boolean;
           auto_scroll_adaptive: boolean;
@@ -193,6 +195,7 @@ export type Database = {
         };
         ComputedFields: never;
         Insert: {
+          atmosphere_intensity?: string;
           auto_advance_chapter?: boolean;
           auto_open_summary?: boolean;
           auto_scroll_adaptive?: boolean;
@@ -211,6 +214,7 @@ export type Database = {
           user_id: string;
         };
         Update: {
+          atmosphere_intensity?: string;
           auto_advance_chapter?: boolean;
           auto_open_summary?: boolean;
           auto_scroll_adaptive?: boolean;

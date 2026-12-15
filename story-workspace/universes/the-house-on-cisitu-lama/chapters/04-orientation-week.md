@@ -3,7 +3,7 @@
 ### August 19, 2026, Afternoon, ITB Ganesha Campus
 
 ```fablefold-scene
-{"mood": "day", "label": "Orientation Heat at Ganesha", "effect": "none"}
+{"mood": "fun", "atmosphere": "sunlight", "tension": 0, "label": "Orientation Heat at Ganesha", "effect": "none", "floorId": "corridor", "locationId": "itb-ganesha-walk", "activeCharacters": ["yuuna", "yuumi", "teh-nadia", "raka"]}
 ```
 
 By day two of campus orientation, half of the fresh student cohort looked like wilted roadside ferns baking under Bandung's cloudless August glare.
@@ -55,7 +55,7 @@ Yuusei groaned audibly, dragging both feet along the stone pavement while mutter
 ### August 20, 2026, 04:45 AM, House No. 19B Kitchen Corridor
 
 ```fablefold-scene
-{"mood": "night", "label": "Before Subuh Call", "effect": "none"}
+{"mood": "eerie", "atmosphere": "vignette", "tension": 2, "label": "Before Subuh Call", "effect": "flicker", "floorId": "ground", "locationId": "room-kitchen", "activeCharacters": ["yuusei"]}
 ```
 
 Before five in the morning, Bandung felt crisp enough to make tiled floors sting bare soles like river stone.
@@ -105,7 +105,7 @@ Before heading back up for a quick cold shower at five-thirty, Yuusei paused onc
 ### August 22, 2026, 11:10 PM, Upper Room 13
 
 ```fablefold-scene
-{"mood": "night", "label": "Vibrations Under Room Thirteen", "effect": "none"}
+{"mood": "dread", "atmosphere": "vignette", "tension": 2, "label": "Vibrations Under Room Thirteen", "effect": "rumble", "floorId": "upper", "locationId": "room-13", "activeCharacters": ["yuusha"]}
 ```
 
 By Saturday night, orientation week had finally wrapped up, leaving half the house collapsed asleep by nine-thirty and the other half soaking sore feet in warm basin water.

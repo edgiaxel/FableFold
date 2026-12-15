@@ -16,6 +16,7 @@ import {
   LETTER_SPACING_MIN,
 } from "@/lib/reader/preferences";
 import type {
+  AtmosphereIntensityChoice,
   FontFamilyChoice,
   FontWeightChoice,
   LineHeightChoice,
@@ -70,6 +71,12 @@ const MODE_OPTIONS: { value: ReadingModeChoice; label: string; icon: React.React
 const PAGE_STYLE_OPTIONS: { value: PageStyleChoice; label: string; icon: React.ReactNode }[] = [
   { value: "scroll", label: "Scroll", icon: <PageIcon className="h-4 w-4" /> },
   { value: "book", label: "Book Pages", icon: <BookOpenIcon className="h-4 w-4" /> },
+];
+
+const ATMOSPHERE_OPTIONS: { value: AtmosphereIntensityChoice; label: string }[] = [
+  { value: "off", label: "Off" },
+  { value: "subtle", label: "Subtle" },
+  { value: "full", label: "Full" },
 ];
 
 export function PreferencesControls() {
@@ -393,6 +400,39 @@ export function PreferencesControls() {
         </div>
         <p className="mt-2 text-xs text-[var(--text-muted)]">
           Classic keeps a plain book page. Immersive adds scroll reveals, subtle scene moods, interactive diagrams, and a spoiler-safe Story Guide.
+        </p>
+      </section>
+
+      <section aria-label="Atmosphere intensity">
+        <div className="flex items-baseline justify-between gap-2">
+          <h3 className="text-xs font-semibold uppercase tracking-wider text-[var(--text-secondary)]">
+            Atmosphere &amp; effects
+          </h3>
+          <span className="text-xs text-[var(--text-muted)]">Immersive mode</span>
+        </div>
+        <div className="mt-2.5 grid grid-cols-3 gap-2">
+          {ATMOSPHERE_OPTIONS.map((option) => {
+            const active = preferences.atmosphereIntensity === option.value;
+            return (
+              <button
+                key={option.value}
+                type="button"
+                aria-pressed={active}
+                onClick={() => updatePreferences({ atmosphereIntensity: option.value })}
+                className={cn(
+                  "flex min-h-[44px] items-center justify-center rounded-md border px-3 py-2 text-sm font-medium transition-colors",
+                  active
+                    ? "border-[var(--accent-solid)] bg-[var(--accent-solid)] text-[var(--accent-on-solid)]"
+                    : "border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:bg-[var(--bg-page)]",
+                )}
+              >
+                {option.label}
+              </button>
+            );
+          })}
+        </div>
+        <p className="mt-2 text-xs text-[var(--text-muted)]">
+          Controls weather overlays, lighting vignettes, and one-shot scene cues while keeping reading text crisp.
         </p>
       </section>
 

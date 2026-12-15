@@ -192,8 +192,41 @@ describe("The House on Cisitu Lama (Complete 20 Chapters)", () => {
 
     const ch20 = filterCompanionForChapter(companionData, 20);
     expect(ch20?.stats.unlockedLocations).toBe(companionData.map?.locations.length);
+    expect(ch20?.stats.unlockedRooms).toBe(companionData.map?.rooms?.length);
     expect(ch20?.stats.unlockedCharacters).toBe(companionData.characters?.length);
     expect(ch20?.stats.unlockedCodex).toBe(companionData.codex?.length);
+    expect(ch20?.stats.unlockedTimeline).toBe(companionData.timeline?.length);
+
+    // Every chapter's fablefold-scene live map/character links must be unlocked at that chapter
+    const chaptersDir = path.join(STORY_DIR, "chapters");
+    const files = fs.readdirSync(chaptersDir).filter((f) => f.endsWith(".md")).sort();
+    files.forEach((file, idx) => {
+      const chNum = idx + 1;
+      const filtered = filterCompanionForChapter(companionData, chNum)!;
+      const unlockedRoomIds = new Set(
+        (filtered.map?.rooms ?? []).filter((r) => !r.locked).map((r) => r.id),
+      );
+      const unlockedLocIds = new Set(
+        (filtered.map?.locations ?? []).filter((l) => !l.locked).map((l) => l.id),
+      );
+      const unlockedLevelIds = new Set((filtered.map?.levels ?? []).map((lvl) => lvl.id));
+      const unlockedCharIds = new Set(filtered.characters.map((c) => c.id));
+
+      const body = fs.readFileSync(path.join(chaptersDir, file), "utf8").replace(/^# .*\n+/, "");
+      const blocks = parseChapterMarkdown(body);
+      for (const b of blocks) {
+        if (b.type !== "scene") continue;
+        if (b.floorId) {
+          expect(unlockedLevelIds.has(b.floorId)).toBe(true);
+        }
+        if (b.locationId) {
+          expect(unlockedRoomIds.has(b.locationId) || unlockedLocIds.has(b.locationId)).toBe(true);
+        }
+        for (const cid of b.activeCharacters ?? []) {
+          expect(unlockedCharIds.has(cid)).toBe(true);
+        }
+      }
+    });
   });
 
   it("declares completed published AU metadata with human-au Langley and 20 chapters", () => {

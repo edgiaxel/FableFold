@@ -3,7 +3,7 @@
 ### October 2, 2026, Late Afternoon, Rear Service Courtyard & Ground Hall
 
 ```fablefold-scene
-{"mood": "interior", "label": "Blistered Paint Below the Stair", "effect": "none"}
+{"mood": "eerie", "atmosphere": "fog", "tension": 2, "label": "Blistered Paint Below the Stair", "effect": "shiver", "floorId": "ground", "locationId": "room-gudang", "activeCharacters": ["yuunagi"]}
 ```
 
 October arrived over Bandung with heavy white afternoon haze pressing low into the Cikapundung valley, turning the concrete steps of Gang Cempaka clammy hours before any cloud broke into real rain.
@@ -37,7 +37,7 @@ Yuunagi stood up carefully and nudged Room 6's door wider behind her, checking t
 ### October 5, 2026, Late Afternoon, Warung Teh Yani
 
 ```fablefold-scene
-{"mood": "storm", "label": "Shelter Under the Orange Awning", "effect": "none"}
+{"mood": "storm", "atmosphere": "rain", "tension": 2, "label": "Shelter Under the Orange Awning", "effect": "none", "floorId": "corridor", "locationId": "itb-ganesha-walk", "activeCharacters": ["yuume", "yuura", "yuuri", "pak-dedi"]}
 ```
 
 Monday afternoon's first sharp squall broke right at four-thirty while Yuume, Yuura, and Yuuri were climbing the top incline of Cisitu Lama carrying bags of fresh ginger, green chilies, and dry detergent from Alfamart.
@@ -79,7 +79,7 @@ Pak Dedi sighed quietly through his nose, pulling his plastic hood back up over 
 ### October 7, 2026, 08:50 PM, House No. 19B Front Hallway
 
 ```fablefold-scene
-{"mood": "tension", "label": "Warm Metal Inside the Breaker Box", "effect": "none"}
+{"mood": "tension", "atmosphere": "thunderstorm", "tension": 2, "label": "Warm Metal Inside the Breaker Box", "effect": "flicker", "floorId": "ground", "locationId": "room-4", "activeCharacters": ["yuuna", "yuusei", "yuuki", "yuume", "yuuko"]}
 ```
 
 Two nights later, Wednesday's evening thunderstorm rolled straight across the northern ridge, drumming steadily on the front zinc roof while lightning flickered silently behind thick gray clouds toward Lembang without shaking the glass panes.

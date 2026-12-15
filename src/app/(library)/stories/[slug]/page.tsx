@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ChevronLeftIcon } from "@/components/icons";
+import { ChevronLeftIcon, CompassIcon } from "@/components/icons";
 import { StoryCover } from "@/components/library/story-cover";
 import { ChapterList } from "@/components/story/chapter-list";
 import { EmptyState } from "@/components/ui/empty-state";
@@ -38,7 +38,7 @@ export default async function StoryDetailsPage({ params }: StoryPageProps) {
     notFound();
   }
 
-  const { story, chapters, totalWordCount, progress } = details;
+  const { story, chapters, totalWordCount, progress, hasCompanion } = details;
   const totalMinutes = estimateReadingMinutes(totalWordCount);
   const firstChapter = chapters[0] ?? null;
 
@@ -161,13 +161,23 @@ export default async function StoryDetailsPage({ params }: StoryPageProps) {
           ) : null}
 
           {primaryActionHref && primaryActionLabel ? (
-            <div className="pt-1">
+            <div className="flex flex-wrap items-center gap-3 pt-1">
               <Link
                 href={primaryActionHref}
                 className="inline-flex min-h-[44px] items-center justify-center rounded-md bg-[var(--accent-solid)] px-6 py-2.5 text-sm font-medium text-[var(--accent-on-solid)] hover:bg-[var(--accent-solid-hover)]"
               >
                 {primaryActionLabel}
               </Link>
+
+              {hasCompanion ? (
+                <Link
+                  href={`/stories/${story.slug}/guide`}
+                  className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-md border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 py-2.5 text-sm font-medium text-[var(--text-primary)] hover:bg-[var(--bg-elevated)]"
+                >
+                  <CompassIcon className="h-4 w-4" />
+                  <span>Story Guide &amp; Map</span>
+                </Link>
+              ) : null}
             </div>
           ) : null}
         </div>

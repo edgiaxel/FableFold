@@ -3,7 +3,7 @@
 ### November 13, 2026, 06:40 PM, Jalan Cisitu Lama & Gang Cempaka Gate
 
 ```fablefold-scene
-{"mood": "storm", "label": "Silhouette Above the Awning", "effect": "none"}
+{"mood": "dread", "atmosphere": "thunderstorm", "tension": 3, "label": "Silhouette Above the Awning", "effect": "thunder", "floorId": "upper", "locationId": "room-balcony", "activeCharacters": ["yuumi", "yuuna", "yuusha", "langley"]}
 ```
 
 Friday's monsoon cloudburst broke straight across North Bandung just before dusk, flooding the concrete gutters down Jalan Cisitu Lama ankle-deep with fast muddy storm runoff swirling past yellow noodle carts and steaming fried-tofu braziers.
@@ -83,7 +83,7 @@ Yet right against the front railing where Yuumi had seen pale hands resting, two
 ### November 16, 2026, 03:20 AM, Ground-Floor Hallway & Fridge Board
 
 ```fablefold-scene
-{"mood": "night", "label": "Missing Name on the Roster", "effect": "none"}
+{"mood": "eerie", "atmosphere": "rain", "tension": 3, "label": "Missing Name on the Roster", "effect": "shiver", "floorId": "ground", "locationId": "room-ground-hall", "activeCharacters": ["yuuki", "yuumi", "yuusha"]}
 ```
 
 Sunday evening's storm finally thinned after eleven o'clock into a steady slow mountain drizzle, leaving the back courtyard drain gurgling heavily as murky dark groundwater crept half an inch above the flat stone well lid before draining sluggishly out toward the ravine fence.

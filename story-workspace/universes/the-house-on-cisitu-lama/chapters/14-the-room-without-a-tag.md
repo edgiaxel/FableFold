@@ -3,7 +3,7 @@
 ### November 7, 2026, 02:15 PM, Upper Hallway & Room 13
 
 ```fablefold-scene
-{"mood": "day", "label": "Daylight in the Corner Room", "effect": "none"}
+{"mood": "mystery", "atmosphere": "sunlight", "tension": 2, "label": "Daylight in the Corner Room", "effect": "none", "floorId": "upper", "locationId": "room-13", "activeCharacters": ["yuumi", "yuuna", "yuusha"]}
 ```
 
 Saturday afternoon brought ninety minutes of pale milky sunlight slicing slantwise across Gang Cempaka's wet clay roof tiles before the next bank of gray thunderheads rolled over Lembang Ridge.
@@ -45,7 +45,7 @@ Above the outer hallway frame, Yuumi lifted the folding stool and picked careful
 ### November 10, 2026, 05:45 PM, House No. 19B Upper Corridor & Gate
 
 ```fablefold-scene
-{"mood": "rain", "label": "Paper Seals on Every Transom", "effect": "none"}
+{"mood": "storm", "atmosphere": "rain", "tension": 2, "label": "Paper Seals on Every Transom", "effect": "none", "floorId": "upper", "locationId": "room-upper-hall", "activeCharacters": ["yuume", "yuusei", "pak-dedi"]}
 ```
 
 Tuesday brought unbroken torrential rain tearing leaves straight off the gardenia bush beside the porch and backing murky brown water half an inch short of the alley threshold before dusk settled early across Gang Cempaka.
@@ -87,7 +87,7 @@ Pak Dedi offered a small, tired half-smile beneath his dripping vinyl hood, fini
 ### November 11, 2026, 11:35 PM, House No. 19B Living Hall
 
 ```fablefold-scene
-{"mood": "night", "label": "Drawn Inward Above the Stair", "effect": "none"}
+{"mood": "dread", "atmosphere": "vignette", "tension": 3, "label": "Drawn Inward Above the Stair", "effect": "rumble", "floorId": "upper", "locationId": "room-13", "activeCharacters": ["yuusha", "yuume", "yuuka"]}
 ```
 
 Nobody turned off a single lamp downstairs on Wednesday night.

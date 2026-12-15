@@ -3,7 +3,7 @@
 ### November 22, 2026, 03:30 PM, Front Terrace & Living Hall
 
 ```fablefold-scene
-{"mood": "rain", "label": "Sticking Brass at the Gate", "effect": "none"}
+{"mood": "sad", "atmosphere": "rain", "tension": 2, "label": "Sticking Brass at the Gate", "effect": "none", "floorId": "ground", "locationId": "room-porch", "activeCharacters": ["yuume", "yuuna"]}
 ```
 
 Eight days remained on Ibu Ratna's four-month lease by Sunday afternoon, though nobody inside House 19B spoke of packing cleanly onto Cisitu Lama anymore without looking first at the rain streaming steadily past the front window iron bars.
@@ -33,7 +33,7 @@ Yuuna pulled the brass shackle sharply forward with one brutal wrench of her bar
 ### November 24, 2026, 08:15 PM, House No. 19B Breaker Wall
 
 ```fablefold-scene
-{"mood": "night", "label": "Warm Switch in Dead Dark", "effect": "none"}
+{"mood": "dread", "atmosphere": "flicker", "tension": 3, "label": "Warm Switch in Dead Dark", "effect": "flicker", "floorId": "ground", "locationId": "room-ground-hall", "activeCharacters": ["yuuko", "yuuna", "yuuka"]}
 ```
 
 Tuesday evening brought neither calm rain nor neighborhood electricity steadiness.
@@ -67,7 +67,7 @@ Yet touching her orange induction tester tip gently across the outer screw housi
 ### November 25, 2026, 11:10 PM, House No. 19B Ground Floor
 
 ```fablefold-scene
-{"mood": "storm", "label": "Bolts Sliding Down Alone", "effect": "none"}
+{"mood": "dread", "atmosphere": "thunderstorm", "tension": 3, "label": "Bolts Sliding Down Alone", "effect": "thunder", "floorId": "ground", "locationId": "room-kitchen", "activeCharacters": ["yuunagi", "yuuka", "yuusha"]}
 ```
 
 By Wednesday night at eleven-ten, House 19B felt less like an old brick student house in Cisitu Lama and more like a sealed wooden box buried deeply beneath cold moving hillside water.

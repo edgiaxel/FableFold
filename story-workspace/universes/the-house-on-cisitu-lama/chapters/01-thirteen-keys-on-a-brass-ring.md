@@ -3,7 +3,7 @@
 ### August 3, 2026, Late Afternoon, Gang Cempaka, Cisitu Lama
 
 ```fablefold-scene
-{"mood": "day", "label": "Arrival at House No. 19B", "effect": "none"}
+{"mood": "day", "atmosphere": "sunlight", "tension": 0, "label": "Arrival at House No. 19B", "effect": "none", "floorId": "ground", "locationId": "room-porch", "activeCharacters": ["yuuka", "yuuna", "yuume", "ibu-ratna"]}
 ```
 
 The concrete slope down Gang Cempaka made cheap suitcase wheels rattle loud enough to turn every motorbike rider's head.
@@ -83,7 +83,7 @@ Ten minutes later, the iron wicket door clanged shut behind Ibu Ratna, leaving t
 ### Early Evening, House No. 19B, Ground and Upper Floors
 
 ```fablefold-scene
-{"mood": "interior", "label": "Claiming Thirteen Rooms", "effect": "none"}
+{"mood": "cozy", "atmosphere": "none", "tension": 0, "label": "Claiming Thirteen Rooms", "effect": "none", "floorId": "ground", "locationId": "room-ground-hall", "activeCharacters": ["yuuka", "yuumi", "yuura", "yuusha", "langley"]}
 ```
 
 ```fablefold-document
@@ -138,7 +138,7 @@ Still, when Yuuri stepped out of Room 3 below holding two folded towels, she fro
 ### Midnight, House No. 19B
 
 ```fablefold-scene
-{"mood": "night", "label": "First Night in Cisitu", "effect": "none"}
+{"mood": "eerie", "atmosphere": "vignette", "tension": 1, "label": "First Night in Cisitu", "effect": "shiver", "floorId": "upper", "locationId": "room-13", "activeCharacters": ["yuusha", "yuuka", "yuuri"]}
 ```
 
 By half past eleven, Gang Cempaka outside had dropped into real night silence, broken only by the occasional muffled cough of a distant scooter climbing Jalan Dago and crickets chirping down inside the valley brush behind the house.

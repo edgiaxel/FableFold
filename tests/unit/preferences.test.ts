@@ -23,6 +23,7 @@ describe("reader preferences validation and CSS vars", () => {
       reading_width: "wide",
       reading_mode: "immersive",
       page_style: "book",
+      atmosphere_intensity: "subtle",
       auto_scroll_wpm: 260,
       auto_scroll_adaptive: false,
       auto_open_summary: true,
@@ -40,6 +41,7 @@ describe("reader preferences validation and CSS vars", () => {
       readingWidth: "wide",
       readingMode: "immersive",
       pageStyle: "book",
+      atmosphereIntensity: "subtle",
       autoScrollWpm: 260,
       autoScrollAdaptive: false,
       autoOpenSummary: true,
@@ -73,6 +75,7 @@ describe("reader preferences validation and CSS vars", () => {
       readingWidth: "narrow",
       readingMode: "classic",
       pageStyle: "scroll",
+      atmosphereIntensity: "full",
       autoScrollWpm: 220,
       autoScrollAdaptive: true,
       autoOpenSummary: true,
@@ -94,6 +97,10 @@ describe("reader preferences validation and CSS vars", () => {
     expect(parseReaderPreferences({}).pageStyle).toBe("scroll");
     expect(parseReaderPreferences({ page_style: "invalid" }).pageStyle).toBe("scroll");
     expect(parseReaderPreferences({ page_style: "book" }).pageStyle).toBe("book");
+    expect(parseReaderPreferences({}).atmosphereIntensity).toBe("full");
+    expect(parseReaderPreferences({ atmosphere_intensity: "unknown" }).atmosphereIntensity).toBe("full");
+    expect(parseReaderPreferences({ atmosphere_intensity: "off" }).atmosphereIntensity).toBe("off");
+    expect(parseReaderPreferences({ atmosphere_intensity: "subtle" }).atmosphereIntensity).toBe("subtle");
   });
 
   it("supports wide and full desktop reading widths", () => {

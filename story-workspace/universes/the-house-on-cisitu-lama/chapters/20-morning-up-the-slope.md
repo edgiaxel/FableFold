@@ -3,7 +3,7 @@
 ### November 30, 2026, 05:15 AM, Corner of Jalan Cisitu Lama
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Tea After the Rain Stops", "effect": "none"}
+{"mood": "cozy", "atmosphere": "fog", "tension": 0, "label": "Tea After the Rain Stops", "effect": "glow", "floorId": "corridor", "locationId": "itb-ganesha-walk", "activeCharacters": ["bu-yani", "pak-dedi", "yuuka", "yuusha"]}
 ```
 
 Around four-thirty in the morning, heavy November cloud cover finally broke pale pewter gray above northern Bandung, thinning into soft cold mountain mist curling slowly past soggy electricity wires and tiled roofs along Jalan Cisitu Lama.
@@ -35,7 +35,7 @@ Pak Dedi looked slowly down at the mud-flecked oily steel bar, across Yuusha's s
 ### November 30, 2026, 08:45 AM, Outside House No. 19B Gate
 
 ```fablefold-scene
-{"mood": "day", "label": "Counting Thirteen Keys Cleanly", "effect": "none"}
+{"mood": "triumph", "atmosphere": "sunlight", "tension": 0, "label": "Counting Thirteen Keys Cleanly", "effect": "bloom", "floorId": "ground", "locationId": "room-porch", "activeCharacters": ["yuurei", "yuuka", "dian", "pak-dedi", "raka", "teh-nadia"]}
 ```
 
 By eight-forty-five, clean dry Monday sunlight flooded straight across North Bandung like rain had never touched a single clay shingle all month. Pigeons strutted briskly across drying alley cobblestones while motorbikes sputtered noisily uphill past laundry kiosks toward Tamansari.
@@ -75,7 +75,7 @@ Six crisp strokes of dark ink dried cleanly across the November thirtieth handov
 ### November 30, 2026, 10:15 AM, Jalan Cisitu Lama Toward Tamansari
 
 ```fablefold-scene
-{"mood": "day", "label": "Downhill Into Morning Traffic", "effect": "none"}
+{"mood": "fun", "atmosphere": "sunlight", "tension": 0, "label": "Downhill Into Morning Traffic", "effect": "bloom", "floorId": "corridor", "locationId": "itb-ganesha-walk", "activeCharacters": ["langley", "yuuka", "yuuna", "yuusha", "yuuri"]}
 ```
 
 Everything folded cleanly back into loud cheerful morning Bandung reality the instant both packed silver vans rolled two blocks south away from Cisitu Lama toward the clean shaded sidewalks of Tamansari and Tubagus Ismail, where Teh Nadia's senior architecture acquaintance had opened two adjacent second-floor brick townhouse annexes filled with bright street-facing windows, normal square plaster corners, and zero basement stone drops.
