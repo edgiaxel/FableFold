@@ -3,7 +3,7 @@
 ### Tuesday Afternoon, Outdoor Greenhouse and Kitchen
 
 ```fablefold-scene
-{"mood": "day", "label": "Winter Solstice Preparations", "effect": "none"}
+{"mood":"day","atmosphere":"sparkles","tension":0,"label":"Winter Solstice Preparations","effect":"none","floorId":"mansion","locationId":"greenhouse-yard","activeCharacters":["yuuki","yuunagi","yuuka","yuura","yuuna"]}
 ```
 
 Tuesday, December twenty-second, brought the Winter Solstice and a brisk wind sweeping cleanly off the sea. By three in the afternoon, low winter light hung slanted across the garden lawn, turning the glass panels of Yuunagi's greenhouse pale gold.
@@ -65,7 +65,7 @@ Yuuna walked past the kitchen island carrying a roll of heavy-duty electrical ta
 ### Dusk, Front Garden and Walkway
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Sunset at Five-Fifteen", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Sunset at Five-Fifteen","effect":"bloom","floorId":"mansion","locationId":"greenhouse-yard","activeCharacters":["yuuki","langley"]}
 ```
 
 At five-thirteen in the afternoon, coastal dusk pressed deep violet over the rooftops of Nishi Ward. Yuuki stood on the front stone path wrapped in a heavy gray coat over her house hoodie, holding an old phone displaying a terminal readout. Beside her hovered Langley Verica, drifting effortlessly two feet above the garden gravel with her USB-like tail curled neatly behind her triangular frame.
@@ -101,7 +101,7 @@ Langley spun smoothly on her vertical axis and glided ahead toward the front doo
 ### Evening and After Midnight, Bath Hallway and Quiet Kitchen
 
 ```fablefold-scene
-{"mood": "night", "label": "Yuzu Steam and Midnight Watch", "effect": "none"}
+{"mood":"cozy","atmosphere":"embers","tension":0,"label":"Yuzu Steam and Midnight Watch","effect":"none","floorId":"mansion","locationId":"second-floor-hall","activeCharacters":["yuume","yuuna"]}
 ```
 
 The rest of the evening passed in unhurried winter comfort. After a warm dinner of simmered kabocha, grilled fish, and steaming bowls of rice, the household rotated naturally through the wide tiled bath where six whole yellow yuzu bobbed lazily in the hot water, filling the entire ground-floor hall with bright citrus steam.

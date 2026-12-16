@@ -3,7 +3,7 @@
 ### Dawn, Second-Floor Hallway and Ground-Floor Kitchen
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Crisp December Morning in Nishi Ward", "effect": "none"}
+{"mood":"dawn","atmosphere":"sunlight","tension":0,"label":"Crisp December Morning in Nishi Ward","effect":"none","floorId":"mansion","locationId":"second-floor-hall","activeCharacters":["yuusei","yuuki","yuura","yuuka","yuuri","yuunagi"]}
 ```
 
 Cold December light pressed pale gray against the second-floor windows of the Nishi Ward mansion. Outside, a sharp wind swept in from Hakata Bay, shaking bare branches across the garden fence. Inside, the house smelled faintly of toasted rice, roasted coffee, and cedar wood warmed by floor heating.
@@ -77,7 +77,7 @@ Yuuri hurried over with a damp cloth, kneeling beside the mat while Yve sat clea
 ### Mid-Morning, Main Living Room
 
 ```fablefold-scene
-{"mood": "day", "label": "Unpacking December", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Unpacking December","effect":"none","floorId":"mansion","locationId":"mansion-living","activeCharacters":["langley","yuura","yuuri","yuusei","yuumi","yuusha"]}
 ```
 
 By ten o'clock, the early breakfast rush had cleared. Yuurei sat in the sunny corner of the dining room with a porcelain cup of matcha and a tablet, checking holiday delivery windows for late December. Yuuna had already disappeared down the basement stairs with a wrench and a thermos of black coffee to inspect a rattling radiator pipe.
@@ -187,7 +187,7 @@ Yuusha groaned dramatically and slumped onto the arm of the sofa while Yuuri qui
 ### Early Afternoon, Living Room and Basement Access
 
 ```fablefold-scene
-{"mood": "interior", "label": "Crates from November", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Crates from November","effect":"none","floorId":"mansion","locationId":"garage-workshop","activeCharacters":["yuumi","yuuri","yuusha","langley","yuuna","yuume"]}
 ```
 
 By two in the afternoon, winter sunlight slanted warmly across the living room floor. Yve lay stretched in a bright patch near the terrace glass, chin on her paws, watching the sisters pull lids off the plastic crates with mild curiosity.

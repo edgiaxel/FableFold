@@ -3,7 +3,7 @@
 ### Friday Night, Ground-Floor Kitchen
 
 ```fablefold-scene
-{"mood": "night", "label": "Warm Water and Quiet Dishes", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Warm Water and Quiet Dishes","effect":"none","floorId":"mansion","locationId":"mansion-living","activeCharacters":["yuuri","yuuka"]}
 ```
 
 By eight-thirty on Christmas night, the warm house smelled faintly of leftover roasted rosemary, sweet vanilla cake cream, and steeped tea leaves. Most of the sisters had scattered naturally to their favorite corners after dinner: Yuusha and Yuura upstairs in the third-floor lounge arguing cheerfully over a racing game, Yuunagi repotting a small rosemary cutting by the utility counter, and Yuuna down in the basement listening to music while cleaning her ratchet set.
@@ -51,7 +51,7 @@ Yuuri flushed slightly, tucked her damp hands briefly into her cardigan sleeves,
 ### Nine-Thirty, Stone Terrace and Garden Edge
 
 ```fablefold-scene
-{"mood": "night", "label": "Cold Air on the Terrace", "effect": "none"}
+{"mood":"melancholy","atmosphere":"snow","tension":1,"label":"Cold Air on the Terrace","effect":"none","floorId":"mansion","locationId":"greenhouse-yard","activeCharacters":["yuusei","yuusha"]}
 ```
 
 Out on the stone terrace behind the dining room, winter air felt sharp and crisp, hovering near five degrees Celsius under a clear black sky scattered with faint stars above the dark Nishi Ward rooftops.
@@ -107,7 +107,7 @@ Yuusha laughed softly, finished the rest of her warm tea in two swallows, and fo
 ### Eleven-Forty, Dimmed Living Room
 
 ```fablefold-scene
-{"mood": "night", "label": "Diagnostic Entry Zero-Zero-One", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Diagnostic Entry Zero-Zero-One","effect":"glow","floorId":"mansion","locationId":"mansion-living"}
 ```
 
 Twenty minutes before midnight, the ground floor rested almost completely still.

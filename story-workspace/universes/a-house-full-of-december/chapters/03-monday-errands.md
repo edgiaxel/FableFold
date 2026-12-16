@@ -3,7 +3,7 @@
 ### Monday Morning, Front Foyer and Driveway
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Weekday Morning Departure", "effect": "none"}
+{"mood":"dawn","atmosphere":"sunlight","tension":0,"label":"Weekday Morning Departure","effect":"none","floorId":"mansion","locationId":"garage-workshop","activeCharacters":["yuuka","yuura","yuurei","yuusei","yuume","langley"]}
 ```
 
 Monday arrived crisp and bright under a pale winter sky. Unlike the lazy weekend rhythm, the front foyer hummed early with the low, brisk shuffle of coats, canvas book bags, and keys clinking on the entry tray.
@@ -41,7 +41,7 @@ Yuuna waved from the dining archway with toast in one hand, while Yve sat cleanl
 ### Afternoon, Local Supermarket Near Imajuku
 
 ```fablefold-scene
-{"mood": "day", "label": "Aisles and Discount Stickers", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Aisles and Discount Stickers","effect":"none","floorId":"fukuoka","locationId":"imajuku-market","activeCharacters":["yuusei","yuume","yuusha","yuuri"]}
 ```
 
 At three-fifteen in the afternoon, the Toyota Innova Zenix glided smoothly into a corner parking bay outside a large local supermarket toward the Imajuku side of Nishi Ward. Winter sunlight already hung low above the coastal rooftops, casting long blue shadows across the asphalt.
@@ -109,7 +109,7 @@ Twenty-two minutes after walking through the automatic doors, they loaded four p
 ### Dusk, Main Living Room and Dining Table
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Dusk Lights and the Ledger", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Dusk Lights and the Ledger","effect":"none","floorId":"mansion","locationId":"mansion-living","activeCharacters":["yuurei","yuusei","yuume","yuuri","yuusha","langley"]}
 ```
 
 By the time the Innova Zenix rolled back into the mansion driveway, sunset had already dropped below the western hills around five-fifteen. Pale orange lingered behind dark pine silhouettes, and the crisp night chill pushed everyone inside fast with grocery bags tucked against their coats.

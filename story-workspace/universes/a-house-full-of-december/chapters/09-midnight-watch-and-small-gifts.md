@@ -3,7 +3,7 @@
 ### Friday After Midnight, Ground-Floor Hallways and Living Room
 
 ```fablefold-scene
-{"mood": "night", "label": "Twelve-Thirty Night Watch", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Twelve-Thirty Night Watch","effect":"none","floorId":"mansion","locationId":"mansion-living","activeCharacters":["yuume"]}
 ```
 
 By twelve-thirty on Christmas morning, the Nishi Ward mansion rested in deep winter quiet. Outside, the automated garden lights had clicked down on schedule, leaving pale coastal moonlight across the grass and the faint silhouette of the greenhouse roof. Inside, the evergreen tree still glowed on its low dim setting, painting soft gold light across the polished living room floorboards.
@@ -27,7 +27,7 @@ She stood up, dusted lint off her knees, and padded back toward the kitchen benc
 ### Early Morning, Ground-Floor Kitchen
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Five-Thirty Espresso and Pixel Snow", "effect": "none"}
+{"mood":"cozy","atmosphere":"snow","tension":0,"label":"Five-Thirty Espresso and Pixel Snow","effect":"glow","floorId":"mansion","locationId":"mansion-living","activeCharacters":["yuusei","yuuki"]}
 ```
 
 At five-thirty in the morning, gray pre-dawn chill pressed softly against the east kitchen windows. Down the stairs came the familiar muffled shuffle of wool slippers, followed by the soft click of the espresso machine warming up.
@@ -81,7 +81,7 @@ Six-fifteen. For the first time since November, she did not set a seven-o'clock 
 ### Nine O'Clock, Living Room and Breakfast Table
 
 ```fablefold-scene
-{"mood": "day", "label": "Christmas Morning Sunshine", "effect": "none"}
+{"mood":"joyful","atmosphere":"sunlight","tension":0,"label":"Christmas Morning Sunshine","effect":"none","floorId":"mansion","locationId":"mansion-living","activeCharacters":["yuuka","yuuri","yuuna","yuumi","langley","yuura"]}
 ```
 
 Bright winter sun cleared the eastern rooftops shortly after eight-thirty, spilling crisp morning light straight across the hardwood floor and catching the red and gold ornaments along the evergreen.

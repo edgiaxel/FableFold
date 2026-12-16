@@ -1,19 +1,32 @@
 {
   "map": {
-    "title": "Nishi Ward & Fukuoka Holiday Map",
-    "subtitle": "Spaces inside the Yuu Household mansion and the Fukuoka errands unlocked across December 19 to 26, 2026.",
+    "title": "Yuu Mansion & December Fukuoka Plan",
+    "subtitle": "Two-level layout across the settled Nishi Ward mansion and December 19-26 Fukuoka errands.",
     "terrainPaths": [
       {
-        "d": "M 8 18 Q 38 10 88 20 L 92 48 Q 52 44 10 50 Z",
-        "kind": "water"
+        "d": "M 6 6 L 94 6 L 94 62 L 6 62 Z",
+        "kind": "border",
+        "levelId": "mansion"
       },
       {
-        "d": "M 8 46 Q 48 42 92 46 L 92 92 Q 46 94 8 90 Z",
-        "kind": "land"
+        "d": "M 10 10 L 90 10 L 90 58 L 10 58 Z",
+        "kind": "land",
+        "levelId": "mansion"
       },
       {
-        "d": "M 14 54 L 86 54 L 86 86 L 14 86 Z",
-        "kind": "border"
+        "d": "M 6 6 L 94 6 L 94 62 L 6 62 Z",
+        "kind": "border",
+        "levelId": "fukuoka"
+      },
+      {
+        "d": "M 8 10 L 92 10 L 92 26 Q 52 22 8 28 Z",
+        "kind": "water",
+        "levelId": "fukuoka"
+      },
+      {
+        "d": "M 8 28 Q 52 22 92 26 L 92 60 L 8 60 Z",
+        "kind": "land",
+        "levelId": "fukuoka"
       }
     ],
     "locations": [
@@ -39,7 +52,8 @@
             "chapter": 12,
             "summary": "Returns to relaxed winter-break routines with the tree lights staying up until Sunday before year-end cleaning."
           }
-        ]
+        ],
+        "levelId": "mansion"
       },
       {
         "id": "greenhouse-yard",
@@ -59,7 +73,8 @@
             "chapter": 6,
             "summary": "Serves as a quiet evening sanctuary where Yuunagi reassures Yuuri over chamomile tea."
           }
-        ]
+        ],
+        "levelId": "mansion"
       },
       {
         "id": "garage-workshop",
@@ -79,7 +94,8 @@
             "chapter": 6,
             "summary": "Yuuna and Yuuko calibrate Langley's cold-weather hover sensors ahead of Christmas Eve."
           }
-        ]
+        ],
+        "levelId": "mansion"
       },
       {
         "id": "imajuku-market",
@@ -96,7 +112,8 @@
             "chapter": 12,
             "summary": "Featured in Yuume's post-Christmas supermarket flyers ahead of Monday's year-end grocery run."
           }
-        ]
+        ],
+        "levelId": "fukuoka"
       },
       {
         "id": "hakata-tenjin",
@@ -107,7 +124,8 @@
         "kind": "capital",
         "faction": "Fukuoka City Center",
         "summary": "Glowing winter illuminations, Christmas market stalls, bakeries, and the pastry shop holding the household's Amaou strawberry Christmas cake.",
-        "lockedLabel": "Central Fukuoka Districts"
+        "lockedLabel": "Central Fukuoka Districts",
+        "levelId": "fukuoka"
       },
       {
         "id": "grandparents-home",
@@ -118,7 +136,8 @@
         "kind": "landmark",
         "faction": "Mizuno Extended Family",
         "summary": "Fukuoka home of Mizuno Shigeru and Fumiko, childhood birthplace of Yuu-kai and destination for the upcoming New Year's Day visit.",
-        "lockedLabel": "Extended Family Residence"
+        "lockedLabel": "Extended Family Residence",
+        "levelId": "fukuoka"
       }
     ],
     "routes": [
@@ -162,6 +181,166 @@
         "dashed": true,
         "unlockChapter": 10
       }
+    ],
+    "mode": "floorplan",
+    "levels": [
+      {
+        "id": "mansion",
+        "label": "Mansion & Yard",
+        "order": 1,
+        "unlockChapter": 1
+      },
+      {
+        "id": "fukuoka",
+        "label": "Nishi Ward & City",
+        "order": 2,
+        "unlockChapter": 3
+      }
+    ],
+    "rooms": [
+      {
+        "id": "mansion-living",
+        "name": "Living Room, Dining & Kitchen",
+        "levelId": "mansion",
+        "x": 12,
+        "y": 12,
+        "w": 50,
+        "h": 44,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "s",
+            "offset": 45
+          },
+          {
+            "side": "e",
+            "offset": 50
+          }
+        ],
+        "stairs": [
+          {
+            "x": 56,
+            "y": 18,
+            "direction": "up"
+          }
+        ],
+        "unlockChapter": 1,
+        "faction": "Nishi Ward Mansion",
+        "summary": "Bright ground-floor kitchen island, long dining table for thirteen, tree corner, and hearth rug."
+      },
+      {
+        "id": "second-floor-hall",
+        "name": "2F Hallway & Third-Floor Loft",
+        "levelId": "mansion",
+        "x": 66,
+        "y": 12,
+        "w": 22,
+        "h": 44,
+        "kind": "corridor",
+        "doors": [
+          {
+            "side": "w",
+            "offset": 50
+          }
+        ],
+        "stairs": [
+          {
+            "x": 74,
+            "y": 20,
+            "direction": "down"
+          }
+        ],
+        "unlockChapter": 1,
+        "faction": "Upper Wings",
+        "summary": "Upper bedrooms, cedar shelves, yuzu bath corridor, and third-floor soundproofed music room."
+      },
+      {
+        "id": "greenhouse-yard",
+        "name": "Greenhouse & Garden Lawn",
+        "levelId": "mansion",
+        "x": 12,
+        "y": 62,
+        "w": 36,
+        "h": 26,
+        "kind": "exterior",
+        "doors": [
+          {
+            "side": "n",
+            "offset": 50
+          }
+        ],
+        "unlockChapter": 1,
+        "faction": "Yuunagi & Yve",
+        "summary": "Warm glass conservatory of ferns, rosemary, and solstice yuzu beside Yve's frosty patio lawn."
+      },
+      {
+        "id": "garage-workshop",
+        "name": "Garage & Basement Bay",
+        "levelId": "mansion",
+        "x": 52,
+        "y": 62,
+        "w": 36,
+        "h": 26,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "n",
+            "offset": 50
+          }
+        ],
+        "stairs": [
+          {
+            "x": 82,
+            "y": 74,
+            "direction": "up"
+          }
+        ],
+        "unlockChapter": 1,
+        "faction": "Fleet & Maintenance",
+        "summary": "Covered bay for BMW M3 Touring, Toyota Innova Zenix, and Ford Raptor above Langley's hover bench."
+      },
+      {
+        "id": "imajuku-market",
+        "name": "Imajuku Supermarkets",
+        "levelId": "fukuoka",
+        "x": 12,
+        "y": 44,
+        "w": 26,
+        "h": 34,
+        "kind": "exterior",
+        "unlockChapter": 3,
+        "lockedLabel": "Local Supply Run",
+        "faction": "Nishi Ward",
+        "summary": "Coastal grocery aisles where Yuusei runs fast errands and Yuume hunts late-day markdown stickers."
+      },
+      {
+        "id": "hakata-tenjin",
+        "name": "Central Fukuoka Lights",
+        "levelId": "fukuoka",
+        "x": 42,
+        "y": 40,
+        "w": 24,
+        "h": 38,
+        "kind": "landmark",
+        "unlockChapter": 7,
+        "lockedLabel": "City Center Loop",
+        "faction": "Fukuoka City",
+        "summary": "Winter illumination avenues and the pastry shop holding the household's Amaou strawberry Christmas cake."
+      },
+      {
+        "id": "grandparents-home",
+        "name": "Elders' Fukuoka Home",
+        "levelId": "fukuoka",
+        "x": 70,
+        "y": 44,
+        "w": 20,
+        "h": 34,
+        "kind": "room",
+        "unlockChapter": 10,
+        "lockedLabel": "Family Residence",
+        "faction": "Extended Family",
+        "summary": "Longstanding family residence where Shigeru and Fumiko prepare warm New Year greetings."
+      }
     ]
   },
   "characters": [
@@ -178,13 +357,19 @@
       "updates": [
         {
           "chapter": 2,
-          "summary": "Draws up the December working budget capping extra decor at 8,000 yen."
+          "summary": "Draws up the December working budget capping extra decor at 8,000 yen.",
+          "locationId": "mansion-living",
+          "levelId": "mansion"
         },
         {
           "chapter": 11,
-          "summary": "Finally steps back from the sink when Yuuri brings her herbal tea and dark chocolate on Christmas night."
+          "summary": "Finally steps back from the sink when Yuuri brings her herbal tea and dark chocolate on Christmas night.",
+          "locationId": "mansion-living",
+          "levelId": "mansion"
         }
-      ]
+      ],
+      "locationId": "mansion-living",
+      "levelId": "mansion"
     },
     {
       "id": "yuuna",
@@ -199,13 +384,19 @@
       "updates": [
         {
           "chapter": 4,
-          "summary": "Shares quiet roasted barley tea with Yuume during a sleepless solstice night."
+          "summary": "Shares quiet roasted barley tea with Yuume during a sleepless solstice night.",
+          "locationId": "garage-workshop",
+          "levelId": "mansion"
         },
         {
           "chapter": 6,
-          "summary": "Calibrates Langley's hover stabilizers before Christmas Eve dinner service."
+          "summary": "Calibrates Langley's hover stabilizers before Christmas Eve dinner service.",
+          "locationId": "garage-workshop",
+          "levelId": "mansion"
         }
-      ]
+      ],
+      "locationId": "garage-workshop",
+      "levelId": "mansion"
     },
     {
       "id": "yuusei",
@@ -220,13 +411,19 @@
       "updates": [
         {
           "chapter": 9,
-          "summary": "Shares quiet five-thirty espresso with Yuuki on Christmas morning and lets her sleep past seven."
+          "summary": "Shares quiet five-thirty espresso with Yuuki on Christmas morning and lets her sleep past seven.",
+          "locationId": "second-floor-hall",
+          "levelId": "mansion"
         },
         {
           "chapter": 11,
-          "summary": "Admits to Yuusha on the terrace that October mornings felt strange too until the house became home."
+          "summary": "Admits to Yuusha on the terrace that October mornings felt strange too until the house became home.",
+          "locationId": "greenhouse-yard",
+          "levelId": "mansion"
         }
-      ]
+      ],
+      "locationId": "second-floor-hall",
+      "levelId": "mansion"
     },
     {
       "id": "yuusha",
@@ -241,13 +438,19 @@
       "updates": [
         {
           "chapter": 8,
-          "summary": "Plays a gentle acoustic bass melody beneath the tree lights on Christmas Eve."
+          "summary": "Plays a gentle acoustic bass melody beneath the tree lights on Christmas Eve.",
+          "locationId": "mansion-living",
+          "levelId": "mansion"
         },
         {
           "chapter": 11,
-          "summary": "Shares an honest, sober conversation with Yuusei on the cold terrace about settling into the big house."
+          "summary": "Shares an honest, sober conversation with Yuusei on the cold terrace about settling into the big house.",
+          "locationId": "greenhouse-yard",
+          "levelId": "mansion"
         }
-      ]
+      ],
+      "locationId": "mansion-living",
+      "levelId": "mansion"
     },
     {
       "id": "yuuri",
@@ -262,9 +465,13 @@
       "updates": [
         {
           "chapter": 6,
-          "summary": "Finds reassurance in Yuunagi's greenhouse and persuades Yuuko to turn off her speaker diagnostics."
+          "summary": "Finds reassurance in Yuunagi's greenhouse and persuades Yuuko to turn off her speaker diagnostics.",
+          "locationId": "greenhouse-yard",
+          "levelId": "mansion"
         }
-      ]
+      ],
+      "locationId": "mansion-living",
+      "levelId": "mansion"
     },
     {
       "id": "yuuki",
@@ -279,13 +486,19 @@
       "updates": [
         {
           "chapter": 4,
-          "summary": "Automates the exterior eave lights to switch on cleanly at 17:15 sunset."
+          "summary": "Automates the exterior eave lights to switch on cleanly at 17:15 sunset.",
+          "locationId": "greenhouse-yard",
+          "levelId": "mansion"
         },
         {
           "chapter": 9,
-          "summary": "Codes a forty-line pixel snow screensaver for Langley's idle face display before dawn."
+          "summary": "Codes a forty-line pixel snow screensaver for Langley's idle face display before dawn.",
+          "locationId": "second-floor-hall",
+          "levelId": "mansion"
         }
-      ]
+      ],
+      "locationId": "second-floor-hall",
+      "levelId": "mansion"
     },
     {
       "id": "yuura",
@@ -296,7 +509,9 @@
       "x": 38,
       "y": 44,
       "unlockChapter": 1,
-      "summary": "Energetic, warm-hearted cook who turns solstice kabocha, Christmas Eve chicken, and Boxing Day eggs into cheerful family gatherings."
+      "summary": "Energetic, warm-hearted cook who turns solstice kabocha, Christmas Eve chicken, and Boxing Day eggs into cheerful family gatherings.",
+      "locationId": "mansion-living",
+      "levelId": "mansion"
     },
     {
       "id": "yuume",
@@ -311,9 +526,13 @@
       "updates": [
         {
           "chapter": 9,
-          "summary": "Leaves hand-knitted mug sleeves, winter socks, a toy for Yve, and a lens cloth for Langley under the tree."
+          "summary": "Leaves hand-knitted mug sleeves, winter socks, a toy for Yve, and a lens cloth for Langley under the tree.",
+          "locationId": "mansion-living",
+          "levelId": "mansion"
         }
-      ]
+      ],
+      "locationId": "mansion-living",
+      "levelId": "mansion"
     },
     {
       "id": "yuumi",
@@ -324,7 +543,9 @@
       "x": 32,
       "y": 64,
       "unlockChapter": 1,
-      "summary": "Refined aesthetic perfectionist determined to turn the sleek modern living room into a warm, tasteful December home."
+      "summary": "Refined aesthetic perfectionist determined to turn the sleek modern living room into a warm, tasteful December home.",
+      "locationId": "mansion-living",
+      "levelId": "mansion"
     },
     {
       "id": "yuuko",
@@ -335,7 +556,9 @@
       "x": 46,
       "y": 64,
       "unlockChapter": 1,
-      "summary": "Enthusiastic systems engineer who compromises on a matte cream cord box for Yuumi and keeps Langley's winter sensors tuned."
+      "summary": "Enthusiastic systems engineer who compromises on a matte cream cord box for Yuumi and keeps Langley's winter sensors tuned.",
+      "locationId": "mansion-living",
+      "levelId": "mansion"
     },
     {
       "id": "yuurei",
@@ -350,9 +573,13 @@
       "updates": [
         {
           "chapter": 10,
-          "summary": "Reads warm 2026 move-in notebook entries aloud during Christmas afternoon tea."
+          "summary": "Reads warm 2026 move-in notebook entries aloud during Christmas afternoon tea.",
+          "locationId": "mansion-living",
+          "levelId": "mansion"
         }
-      ]
+      ],
+      "locationId": "mansion-living",
+      "levelId": "mansion"
     },
     {
       "id": "yuunagi",
@@ -363,7 +590,9 @@
       "x": 20,
       "y": 76,
       "unlockChapter": 1,
-      "summary": "Calm, grounded gardener who tends winter yuzu and greens while offering steady emotional refuge for her sisters."
+      "summary": "Calm, grounded gardener who tends winter yuzu and greens while offering steady emotional refuge for her sisters.",
+      "locationId": "greenhouse-yard",
+      "levelId": "mansion"
     },
     {
       "id": "langley",
@@ -378,13 +607,19 @@
       "updates": [
         {
           "chapter": 9,
-          "summary": "Keeps Yuuki's tiny drifting pixel snow running behind her screen eyes throughout Christmas Day."
+          "summary": "Keeps Yuuki's tiny drifting pixel snow running behind her screen eyes throughout Christmas Day.",
+          "locationId": "mansion-living",
+          "levelId": "mansion"
         },
         {
           "chapter": 11,
-          "summary": "Closes December 25 by logging the house's inefficient warmth as an acceptable margin of error."
+          "summary": "Closes December 25 by logging the house's inefficient warmth as an acceptable margin of error.",
+          "locationId": "mansion-living",
+          "levelId": "mansion"
         }
-      ]
+      ],
+      "locationId": "mansion-living",
+      "levelId": "mansion"
     },
     {
       "id": "yve",
@@ -395,7 +630,9 @@
       "x": 36,
       "y": 82,
       "unlockChapter": 1,
-      "summary": "Loyal family dog who joins morning garden runs, supervises garage work, and guards the hearth rug for holiday biscuits."
+      "summary": "Loyal family dog who joins morning garden runs, supervises garage work, and guards the hearth rug for holiday biscuits.",
+      "locationId": "greenhouse-yard",
+      "levelId": "mansion"
     },
     {
       "id": "grandparents",
@@ -406,7 +643,9 @@
       "x": 82,
       "y": 82,
       "unlockChapter": 10,
-      "summary": "Warm, steady Fukuoka elders whose home birthed Yuu-kai and who check in via video call ahead of New Year's Day."
+      "summary": "Warm, steady Fukuoka elders whose home birthed Yuu-kai and who check in via video call ahead of New Year's Day.",
+      "locationId": "grandparents-home",
+      "levelId": "fukuoka"
     }
   ],
   "relationships": [
@@ -523,6 +762,130 @@
       "category": "clue",
       "unlockChapter": 9,
       "summary": "A 40-line Python idle-screen gift coded by Yuuki at five-thirty on Christmas morning so tiny snowflakes drift behind Langley's eyes."
+    }
+  ],
+  "guideConfig": {
+    "tabs": {
+      "map": "Holiday Plan",
+      "characters": "Household (15)",
+      "codex": "Traditions & Fleet",
+      "timeline": "Dec 19-26 Log"
+    },
+    "codexCategories": [
+      {
+        "id": "faction",
+        "label": "Branches & Family"
+      },
+      {
+        "id": "ship",
+        "label": "Household Fleet"
+      },
+      {
+        "id": "term",
+        "label": "Winter & Traditions"
+      },
+      {
+        "id": "clue",
+        "label": "Ledgers & Surprises"
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "id": "hf-tl-1",
+      "dateLabel": "Sat, Dec 19 (06:30 to 14:30)",
+      "title": "Unpacking December Crates",
+      "description": "Seven-o'clock blanket sweeps, Yve's frosty garden run, and holiday crates pulled from basement storage kick off Christmas prep.",
+      "unlockChapter": 1,
+      "locationId": "mansion-living"
+    },
+    {
+      "id": "hf-tl-2",
+      "dateLabel": "Dec 19 Night to Dec 20",
+      "title": "Working Budget & Smart Relays",
+      "description": "Yuuka and Yuume cap decor spending at 8,000 yen while Yuumi and Yuuko compromise on a neat cream cord enclosure.",
+      "unlockChapter": 2,
+      "locationId": "mansion-living"
+    },
+    {
+      "id": "hf-tl-3",
+      "dateLabel": "Mon, Dec 21",
+      "title": "Imajuku Markdown Runs & Tab Reminder",
+      "description": "Yuusei runs bulk errands in the Innova Zenix, Yuume hunts afternoon discount stickers, and Yuurei checks off ledger totals at dusk.",
+      "unlockChapter": 3,
+      "locationId": "imajuku-market"
+    },
+    {
+      "id": "hf-tl-4",
+      "dateLabel": "Tue, Dec 22 (Toji)",
+      "title": "Solstice Kabocha, Yuzu Bath & Eave Script",
+      "description": "Yuunagi brings citrus for steaming Toji baths while Yuuki automates outdoor eave lights to trigger cleanly at 17:15.",
+      "unlockChapter": 4,
+      "locationId": "greenhouse-yard"
+    },
+    {
+      "id": "hf-tl-5",
+      "dateLabel": "Wed, Dec 23 Morning",
+      "title": "Three-Car Winter Check & Garland Rescue",
+      "description": "Yuuna and Yuuki finish winter washer fluid across the fleet before fixing a knocked cedar shelf bracket in the hall.",
+      "unlockChapter": 5,
+      "locationId": "garage-workshop"
+    },
+    {
+      "id": "hf-tl-6",
+      "dateLabel": "Wed, Dec 23 Night",
+      "title": "Greenhouse Chamomile & Hover Calibration",
+      "description": "Yuuri unwinds inside Yuunagi's fern sanctuary and switches off diagnostic noise before Langley's winter sensors get tuned below.",
+      "unlockChapter": 6,
+      "locationId": "greenhouse-yard"
+    },
+    {
+      "id": "hf-tl-7",
+      "dateLabel": "Thu, Dec 24 Afternoon",
+      "title": "City Illuminations & Cake Manifest",
+      "description": "Final errands weave past glowing winter avenues to secure the pre-ordered Amaou strawberry Christmas cake.",
+      "unlockChapter": 7,
+      "locationId": "hakata-tenjin"
+    },
+    {
+      "id": "hf-tl-8",
+      "dateLabel": "Thu, Dec 24 Night",
+      "title": "Thirteen Around the Long Table",
+      "description": "Roast chicken, greens, clear drink boundaries for underage sisters, and acoustic bass chords beneath tree lights fill Christmas Eve.",
+      "unlockChapter": 8,
+      "locationId": "mansion-living"
+    },
+    {
+      "id": "hf-tl-9",
+      "dateLabel": "Fri, Dec 25 (00:30 to 09:00)",
+      "title": "Knitted Gifts & Pixel Snow",
+      "description": "Yuume's quiet night watch leaves handmade gifts under the evergreen before five-thirty espresso and falling pixel snowflakes on Langley's screen.",
+      "unlockChapter": 9,
+      "locationId": "mansion-living"
+    },
+    {
+      "id": "hf-tl-10",
+      "dateLabel": "Fri, Dec 25 Afternoon",
+      "title": "Cold Sun, Strawberry Cake & Family Call",
+      "description": "Garden play, third-floor chords, warm move-in stories, and a speakerphone call with Shigeru and Fumiko brighten Christmas afternoon.",
+      "unlockChapter": 10,
+      "locationId": "grandparents-home"
+    },
+    {
+      "id": "hf-tl-11",
+      "dateLabel": "Fri, Dec 25 Night",
+      "title": "Warm Dishes & Terrace Honesty",
+      "description": "Yuuri guards Yuuka a quiet tea break at the sink while Yuusha and Yuusei talk openly under December stars outside.",
+      "unlockChapter": 11,
+      "locationId": "greenhouse-yard"
+    },
+    {
+      "id": "hf-tl-12",
+      "dateLabel": "Sat, Dec 26",
+      "title": "Boxing Day Flyers & Quiet Settling",
+      "description": "Winter break stretches calmly ahead toward New Year cleaning, greenhouse tending, and another warm morning around the oak island.",
+      "unlockChapter": 12,
+      "locationId": "mansion-living"
     }
   ]
 }

@@ -3,7 +3,7 @@
 ### Saturday Morning, Kitchen and Living Room
 
 ```fablefold-scene
-{"mood": "dawn", "label": "First Morning of Winter Break", "effect": "none"}
+{"mood":"dawn","atmosphere":"sunlight","tension":0,"label":"First Morning of Winter Break","effect":"none","floorId":"mansion","locationId":"mansion-living","activeCharacters":["yuura","yuuki","yuuka","yuuri","yuumi","yuurei"]}
 ```
 
 Saturday, December twenty-sixth, arrived with pale blue winter sky and zero morning alarms.
@@ -53,7 +53,7 @@ Yuusha appeared at the kitchen doorway scratching the back of her neck, still we
 ### Midday, Dining Table and Garage Driveway
 
 ```fablefold-scene
-{"mood": "day", "label": "Flyers, Latches, and Year-End Plans", "effect": "none"}
+{"mood":"cozy","atmosphere":"sunlight","tension":0,"label":"Flyers, Latches, and Year-End Plans","effect":"none","floorId":"mansion","locationId":"garage-workshop","activeCharacters":["yuume","yuuka","yuuko","yuumi","yuuna"]}
 ```
 
 By eleven-thirty, the mansion shifted effortlessly back into its comfortable everyday rhythm, as if Christmas had simply woven itself into the fabric of the house rather than turning everything upside down.
@@ -91,7 +91,7 @@ She pushed open the side garden path and walked along the hedge toward the warm 
 ### Afternoon, Greenhouse and Garden Path
 
 ```fablefold-scene
-{"mood": "day", "label": "December Continues", "effect": "none"}
+{"mood":"cozy","atmosphere":"sunlight","tension":0,"label":"December Continues","effect":"bloom","floorId":"mansion","locationId":"greenhouse-yard","activeCharacters":["yuunagi","yuuna"]}
 ```
 
 Inside the greenhouse, winter sun pooled warmly across wooden benches crowded with rosemary, mint, potted citrus, and shallow stone dishes holding small moss bonsai. Yuunagi knelt quietly by the middle shelf wearing gardening gloves, trimming two yellowing leaves off a fern with small brass shears while humming under her breath.

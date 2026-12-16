@@ -3,7 +3,7 @@
 ### Wednesday Evening, Outdoor Greenhouse
 
 ```fablefold-scene
-{"mood": "night", "label": "Chamomile Among the Ferns", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Chamomile Among the Ferns","effect":"none","floorId":"mansion","locationId":"greenhouse-yard","activeCharacters":["yuunagi","yuuri"]}
 ```
 
 By six-thirty on Wednesday evening, the frantic midday clatter had faded into soft winter stillness. A warm yellow lamp hung beneath the greenhouse roof ridge, turning the glasshouse into a bright pocket of summer humidity against the dark garden lawn.
@@ -57,7 +57,7 @@ When Yuuri finally carried both empty mugs back inside, she paused briefly by th
 ### Later Evening, Main Living Room and Basement Bay
 
 ```fablefold-scene
-{"mood": "interior", "label": "Turning Off the Diagnostic App", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Turning Off the Diagnostic App","effect":"none","floorId":"mansion","locationId":"garage-workshop","activeCharacters":["yuuri","yuuko"]}
 ```
 
 Inside the main living room, soft warm tree lights cast gentle pools across the rug. Yuura and Yuusha had gone upstairs to argue cheerfully over holiday playlists in the third-floor music room, leaving only muffled bass notes drifting faintly down through the floorboards. Down the hallway, Yuurei sat quietly in the study corner replying to a message thread from her parents about New Year travel dates.
@@ -101,7 +101,7 @@ They drank their tea quietly beneath the warm glow of the tree, listening to fai
 ### Late Night, Basement Diagnostic Bay
 
 ```fablefold-scene
-{"mood": "night", "label": "Cold-Weather Hover Calibration", "effect": "glow"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Cold-Weather Hover Calibration","effect":"glow","floorId":"mansion","locationId":"garage-workshop","activeCharacters":["langley","yuuna","yuuko"]}
 ```
 
 Down in the basement maintenance room at ten-thirty, white overhead work lights shone cleanly across steel benches, neatly racked wrenches, and the quiet server cabinet humming behind perforated metal doors.

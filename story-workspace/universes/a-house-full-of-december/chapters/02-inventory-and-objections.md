@@ -3,7 +3,7 @@
 ### Saturday Evening, Ground-Floor Dining Room
 
 ```fablefold-scene
-{"mood": "night", "label": "The December Spreadsheet", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"The December Spreadsheet","effect":"none","floorId":"mansion","locationId":"mansion-living","activeCharacters":["yuuka","yuume","yuumi","yuunagi","yuusha","yuurei"]}
 ```
 
 By seven o'clock on Saturday night, winter darkness had long since claimed the garden outside. The big glass doors reflected the warm dining-room pendant lamps back into the room, turning the backyard into a black mirror except where a strip of soft path lighting touched the greenhouse roof.
@@ -82,7 +82,7 @@ Yuuna walked past the table carrying a mug of black coffee, pausing just long en
 ### Later That Night, Living Room Window
 
 ```fablefold-scene
-{"mood": "interior", "label": "Form vs. Function by the Tree", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Form vs. Function by the Tree","effect":"none","floorId":"mansion","locationId":"mansion-living","activeCharacters":["yuuko","yuumi"]}
 ```
 
 By nine-thirty, most of the house had drifted toward bedrooms or study desks. Only Yuumi, Yuuko, and Yuuka remained near the tall windows where the artificial tree stood assembled in its heavy iron base, bare green branches waiting for lights.
@@ -134,7 +134,7 @@ Yuuka watched Yuuko hurry toward the basement stairs while Yuumi knelt to straig
 ### Sunday Afternoon, Patio Door and Pantry
 
 ```fablefold-scene
-{"mood": "day", "label": "Small Sunday Fixes", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Small Sunday Fixes","effect":"none","floorId":"mansion","locationId":"greenhouse-yard","activeCharacters":["yuuko","yuuna","yuunagi","yuura","yuuri"]}
 ```
 
 Sunday afternoon arrived pale and breezy, with high clouds drifting across Nishi Ward. After lunch, the mansion settled into the quiet hum of people catching up on weekend chores before Monday classes started again.

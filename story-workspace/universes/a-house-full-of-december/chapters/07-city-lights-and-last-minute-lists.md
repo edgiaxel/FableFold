@@ -3,7 +3,7 @@
 ### Thursday Morning, Nishi Ward and Central Fukuoka
 
 ```fablefold-scene
-{"mood": "day", "label": "Christmas Eve Errands in Hakata", "effect": "none"}
+{"mood":"joyful","atmosphere":"sparkles","tension":0,"label":"Christmas Eve Errands in Hakata","effect":"none","floorId":"fukuoka","locationId":"hakata-tenjin","activeCharacters":["yuusei","yuura","yuumi","yuurei"]}
 ```
 
 Thursday, December twenty-fourth, broke clear and bright, with pale winter sun sparkling off wet pavement from an early coastal shower. Around ten in the morning, the last couple of sisters finished wrapping up final university submissions online and off campus, officially turning the house toward Christmas Eve.
@@ -73,7 +73,7 @@ Yuura sat carefully in the middle seat of the Innova Zenix with both hands cradl
 ### Late Afternoon, Kitchen Island and Dining Room
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Freight Manifest at the Kitchen Island", "effect": "none"}
+{"mood":"sunset","atmosphere":"sunlight","tension":0,"label":"Freight Manifest at the Kitchen Island","effect":"none","floorId":"mansion","locationId":"mansion-living","activeCharacters":["yuuka","yuume","yuura","langley","yuumi","yuurei"]}
 ```
 
 Back at the mansion, the afternoon rush had already turned the ground-floor kitchen into a tidy staging ground.

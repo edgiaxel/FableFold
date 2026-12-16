@@ -3,7 +3,7 @@
 ### Thursday Evening, Main Kitchen and Dining Room
 
 ```fablefold-scene
-{"mood": "interior", "label": "Christmas Eve Kitchen Choreography", "effect": "none"}
+{"mood":"cozy","atmosphere":"embers","tension":0,"label":"Christmas Eve Kitchen Choreography","effect":"none","floorId":"mansion","locationId":"mansion-living","activeCharacters":["yuura","yuuki","yuuka","yuumi","yuusha","yuume"]}
 ```
 
 By six-thirty on Christmas Eve, the Nishi Ward kitchen smelled wonderful enough to pull Yuuki out from beneath her second-floor blankets without a single reminder.
@@ -45,7 +45,7 @@ Yuume grumbled indignantly while lifting the chilled cider pitcher with both han
 ### Night, The Long Table
 
 ```fablefold-scene
-{"mood": "night", "label": "Thirteen Around the Table", "effect": "glow"}
+{"mood":"joyful","atmosphere":"sparkles","tension":0,"label":"Thirteen Around the Table","effect":"bloom","floorId":"mansion","locationId":"mansion-living","activeCharacters":["yuuka","langley","yuura","yuusei","yuuna","yuuko"]}
 ```
 
 At seven-fifteen, all thirteen household members gathered around the long dining table beneath warm pendant lamps, while the tall tree glowed steadily across the adjoining living room. Yve lay happily on a folded wool mat beside the hearth rug with a special baked sweet-potato and oat biscuit tucked safely between her front paws.
@@ -111,7 +111,7 @@ Gradually the chatter slowed from lively bursts into easy, contented conversatio
 ### Later That Night, Living Room Rug
 
 ```fablefold-scene
-{"mood": "interior", "label": "Soft Bass Under Tree Lights", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Soft Bass Under Tree Lights","effect":"none","floorId":"mansion","locationId":"mansion-living","activeCharacters":["yuuki","yuuna","yuume","yuura","langley","yuusha"]}
 ```
 
 After plates were stacked lightly in the kitchen sink for morning or later washing, the room settled into a low, comfortable hum. Most of the bright overhead fixtures were switched off, leaving the living room lit mainly by the warm evergreen tree and the soft garden glow outside.

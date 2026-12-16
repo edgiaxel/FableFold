@@ -3,7 +3,7 @@
 ### Wednesday Morning, Covered Garage and Driveway
 
 ```fablefold-scene
-{"mood": "dawn", "label": "Cold Morning in the Garage", "effect": "none"}
+{"mood":"dawn","atmosphere":"snow","tension":0,"label":"Cold Morning in the Garage","effect":"none","floorId":"mansion","locationId":"garage-workshop","activeCharacters":["yuuki","yuuna"]}
 ```
 
 Wednesday morning smelled of damp concrete, motor oil, and crisp pine needles blown off the coastal hills. Inside the wide covered garage, all three household vehicles sat nose-out in neat bays: the BMW M3 Touring on the left, the Toyota Innova Zenix in the center, and the heavy Ford Raptor occupying the right side with barely half a meter to spare along the tool wall.
@@ -45,7 +45,7 @@ Yuuki tapped one final command onto her tablet, logged the tire numbers into the
 ### Midday, Basement Stairs and Ground-Floor Hallway
 
 ```fablefold-scene
-{"mood": "interior", "label": "The Hallway Shelf Crash", "effect": "rumble"}
+{"mood":"tension","atmosphere":"vignette","tension":1,"label":"The Hallway Shelf Crash","effect":"rumble","floorId":"mansion","locationId":"garage-workshop","activeCharacters":["yuumi","yuusha","yuuri","yuuna"]}
 ```
 
 Inside the warm mansion, Wednesday carried a lighter midday pace. Most remaining university lectures had wrapped up on Tuesday, though Yuuko and Yuurei were both out handling final semester errands until late afternoon.
@@ -115,7 +115,7 @@ Yuusha set the storage crate carefully down inside the living room and immediate
 ### Afternoon, Hallway and Living Room
 
 ```fablefold-scene
-{"mood": "day", "label": "Quiet Repairs and Cedar Garlands", "effect": "none"}
+{"mood":"day","atmosphere":"sunlight","tension":0,"label":"Quiet Repairs and Cedar Garlands","effect":"none","floorId":"mansion","locationId":"mansion-living","activeCharacters":["yuumi","yuuna","langley","yuuri"]}
 ```
 
 Fifteen minutes later, the crooked shelf sat level again, secured into proper wooden wall studs with long screws that would outlast the house itself. Yuuna wiped fine white dust off the baseboard with a damp cloth, checked the level twice by eye, and set the spare key dish cleanly back in the center.

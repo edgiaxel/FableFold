@@ -2,6 +2,13 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [0.4.6] - 2026-12-16
+
+### Added
+- **Immersive Upgrade on *A House Full of December* (Completing All 15 Published Stories)**:
+  - Upgraded `story-workspace/universes/a-house-full-of-december/COMPANION_DATA.json` (`Holiday Plan` 2-level `floorplan`, 7 rooms, 6 locations, `Household (15)`, `Traditions & Fleet`, `Dec 19-26 Log`, 12 timeline entries) and all `35` `fablefold-scene` directives across Chapters 1 to 12.
+  - Extended `tests/unit/a-house-full-of-december.test.ts` to assert `floorplan` structure, timeline unlocks, and zero-spoiler scene `locationId` and `activeCharacters` references across all 12 chapters.
+
 ## [0.4.5] - 2026-12-16
 
 ### Added

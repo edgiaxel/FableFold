@@ -3,7 +3,7 @@
 ### Friday Midday, Backyard Lawn and Living Room
 
 ```fablefold-scene
-{"mood": "day", "label": "Winter Sun on the Lawn", "effect": "none"}
+{"mood":"fun","atmosphere":"sunlight","tension":0,"label":"Winter Sun on the Lawn","effect":"none","floorId":"mansion","locationId":"greenhouse-yard","activeCharacters":["yuusha","yuunagi","yuura","yuume","yuuka","yuuna"]}
 ```
 
 By noon on Christmas Day, the cold morning frost had melted off the grass under bright Kyushu sun. Even though the air stayed brisk around twelve degrees, the wide backyard felt warm enough in thick coats and scarves for everyone to linger outside after breakfast.
@@ -49,7 +49,7 @@ Meanwhile, Yve trotted cheerfully past the sofa with her new braided yarn tug to
 ### Early Afternoon, Dining Table and Cake Service
 
 ```fablefold-scene
-{"mood": "interior", "label": "Amaou Strawberries and Family Memories", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Amaou Strawberries and Family Memories","effect":"bloom","floorId":"mansion","locationId":"mansion-living","activeCharacters":["yuumi","yuura","yuusha","yuurei","yuuki","yuuna"]}
 ```
 
 At two-thirty, Yuura disappeared into the kitchen with Yuuri and emerged five minutes later carrying the tall white cake box from Hakata like a royal crown.
@@ -103,7 +103,7 @@ For ten quiet minutes, stories from the spring and autumn move-in passed lightly
 ### Late Afternoon, Living Room Speakerphone
 
 ```fablefold-scene
-{"mood": "sunset", "label": "Call from Fukuoka", "effect": "none"}
+{"mood":"cozy","atmosphere":"sparkles","tension":0,"label":"Call from Fukuoka","effect":"bloom","floorId":"fukuoka","locationId":"grandparents-home","activeCharacters":["grandparents","langley","yuuna","yuura","yuume","yuuka"]}
 ```
 
 Around four-fifteen, as afternoon sunlight turned warm amber across the garden fence, Yuuka's phone chimed twice from the dining table with an incoming video call from **Mizuno Fumiko**.
