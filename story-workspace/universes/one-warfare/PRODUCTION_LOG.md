@@ -1,0 +1,6 @@
+# ONE WARFARE — Production Log (Private)
+
+- **Pass 1 (`Planning`):** Repository audited; initial 15-chapter plan created (`STORY-PRODUCTION-PLAN.md`, `GEOGRAPHY_AND_ORGS.md`, `TIMELINE.md`, `CLUE_LEDGER.md`).
+- **Pass 2 (`Outcome C Revision`):** Expanded to 3-theatre, ~95,000-personnel, 18-chapter combined-arms campaign with 4 recurring operational anchors (`Renata Vos`, `Tomas Reid`, `Nadia Ekstrom`, `Mateo Salgado`). Verified NATO `AJP-3`, San Remo Manual, ICD 203, UN OCHA, and platform-specific SHOL sources.
+- **Pass 3 (`Outcome B Approved with Notes`):** Corrected San Remo `Rule 46(c)` (methods/means precautions, NOT advance warning), separated maritime San Remo from land AP I Arts. 48/51/52/57, scoped `Rule 37` beyond national jurisdiction, scoped `UN MCDA Guidelines` strictly to military/civil-defence assets supporting UN humanitarian activities.
+- **Batch 1 Execution (`Chapters 01–06`):** Created `STORY_METADATA.md`, `STORY_BIBLE.md`, `CHARACTERS.md`, `WORLDBUILDING.md`, `STORY_OUTLINE.md`, `CONTINUITY.md`, `CHAPTER_SUMMARIES.json`, `COMPANION_DATA.json`, `chapters/01-quiet-strait.md` through `chapters/06-iron-tide.md`, and `tests/unit/one-warfare.test.ts`. Remaining chapters `07–18` queued for subsequent pass.

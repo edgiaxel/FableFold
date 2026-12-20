@@ -1,0 +1,532 @@
+{
+  "guideConfig": {
+    "tabs": {
+      "map": "Theatre Map",
+      "characters": "Personnel",
+      "codex": "Dossier",
+      "timeline": "Chronology"
+    },
+    "codexCategories": [
+      { "id": "doctrine", "label": "Law & Terms" },
+      { "id": "force", "label": "Forces & Units" },
+      { "id": "site", "label": "Sites & Assets" },
+      { "id": "record", "label": "Records" }
+    ]
+  },
+  "map": {
+    "title": "Talan Sea, Sera Strait & Eastern Isthmus",
+    "subtitle": "Active operational map unlocked through Chapter 6. Off-map rear hubs noted cleanly along margins.",
+    "mode": "world",
+    "terrainPaths": [
+      { "d": "M 4 4 L 96 4 L 96 28 L 72 28 L 62 24 L 46 25 L 4 25 Z", "kind": "land" },
+      { "d": "M 4 62 L 66 62 L 70 46 L 80 32 L 96 30 L 96 96 L 4 96 Z", "kind": "land" },
+      { "d": "M 4 25 L 80 25 L 80 62 L 4 62 Z", "kind": "water" },
+      { "d": "M 8 36 Q 40 33 76 35", "kind": "current" },
+      { "d": "M 74 26 L 85 43 L 76 56 L 56 64", "kind": "border" }
+    ],
+    "locations": [
+      {
+        "id": "loc-calen",
+        "name": "Port Calen",
+        "x": 56,
+        "y": 64,
+        "unlockChapter": 1,
+        "kind": "capital",
+        "faction": "Republic of Veyra",
+        "summary": "Capital city and primary deepwater port holding commercial Piers 1 to 4, naval berth annex, and Cabinet Security Secretariat.",
+        "updates": [
+          { "chapter": 4, "summary": "Pier Three handles incoming roll-on sealift cargo while aging Crane Two sits padlocked pending safety inspection." }
+        ]
+      },
+      {
+        "id": "loc-oster",
+        "name": "Oster Bay",
+        "x": 40,
+        "y": 66,
+        "unlockChapter": 1,
+        "kind": "port",
+        "faction": "Republic of Veyra",
+        "summary": "Coastal desalination station, port clinic, and civil-military coordination hub serving south-shore communities.",
+        "updates": [
+          { "chapter": 2, "summary": "Receives eleven injured RIG-A platform workers for urgent thermal and inhalation triage." },
+          { "chapter": 6, "summary": "Freshwater main beneath the northern culvert preserved intact during delaying defenses at Boren Pass." }
+        ]
+      },
+      {
+        "id": "loc-kaldor",
+        "name": "Kaldor Isle",
+        "x": 50,
+        "y": 41,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "Disputed Fishing Waters",
+        "summary": "Inhabited central-east strait island holding Kaldor Haven harbor, a stone lighthouse, and Old Beacon Hill radar shack.",
+        "updates": [
+          { "chapter": 6, "faction": "Karsovan Forces", "summary": "Seized before dawn on October 24 by roughly 180 Karsovan naval infantry; civilian ferry docks closed." }
+        ]
+      },
+      {
+        "id": "loc-boren",
+        "name": "Boren Pass",
+        "x": 82,
+        "y": 25,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "Eastern Isthmus Border",
+        "summary": "Narrow highland valley carrying the M-4 highway and single-track freight rail south from Karsova's Zarek Province.",
+        "updates": [
+          { "chapter": 6, "faction": "Contested", "summary": "Site of fierce delaying battle as two Karsovan combined-arms brigade groups push south toward the Drelin River." }
+        ]
+      },
+      {
+        "id": "loc-halen",
+        "name": "Halen Railhead",
+        "x": 85,
+        "y": 43,
+        "unlockChapter": 1,
+        "kind": "train",
+        "faction": "Republic of Veyra",
+        "summary": "Eastern railhead town linking overland Corvo rail traffic toward Port Calen and the Drelin River defense line.",
+        "updates": [
+          { "chapter": 4, "summary": "Receives first coalition wheeled armored carriers rolling off flatcars from Corvo Transit Hub." }
+        ]
+      },
+      {
+        "id": "loc-tarnis",
+        "name": "Tarnis Airfield",
+        "x": 76,
+        "y": 56,
+        "unlockChapter": 1,
+        "kind": "camp",
+        "faction": "Veyra / Coalition Air",
+        "summary": "2,600-meter paved runway supporting eastern airspace patrols and coalition fighter detachment.",
+        "updates": [
+          { "chapter": 4, "summary": "Six active hardened shelters house half the assigned Falcon wing; remaining jets park under camouflage tarps." }
+        ]
+      },
+      {
+        "id": "loc-vesper",
+        "name": "MNS Vesper",
+        "x": 45,
+        "y": 38,
+        "unlockChapter": 1,
+        "kind": "ship",
+        "faction": "CJTF Sera (Nordmark)",
+        "summary": "Nordmark frigate patrolling the Sera Strait commercial lane, fitted with a harpoon deck-lock grid.",
+        "updates": [
+          { "chapter": 5, "x": 32, "y": 41, "summary": "Leads a three-ship escort protecting CS Meriwether off Serrat Island during GNSS blackout and skiff standoff." }
+        ]
+      },
+      {
+        "id": "loc-vardis",
+        "name": "Vardis City (Off-Map W)",
+        "x": 9,
+        "y": 82,
+        "unlockChapter": 1,
+        "kind": "capital",
+        "faction": "Meridian Compact HQ",
+        "summary": "Capital of Halveria (UTC+1, two hours behind Port Calen), housing the nine-state Meridian Compact Council and JIC-Meridian."
+      },
+      {
+        "id": "loc-rig-a",
+        "name": "Kestrel Shoal (RIG-A)",
+        "x": 41,
+        "y": 51,
+        "unlockChapter": 2,
+        "kind": "reef",
+        "faction": "Republic of Veyra",
+        "summary": "Offshore gas collector platform near the Sera-North subsea fiber trunk. Northern compressor deck ruptured on October 14.",
+        "lockedLabel": "Offshore Station"
+      },
+      {
+        "id": "loc-marrow",
+        "name": "Marrow Point",
+        "x": 26,
+        "y": 64,
+        "unlockChapter": 2,
+        "kind": "bunker",
+        "faction": "Republic of Veyra",
+        "summary": "Subsea cable landing station and telemetry vault. Remote pressure monitoring froze at 07:18 on October 14.",
+        "lockedLabel": "Coastal Station"
+      },
+      {
+        "id": "loc-nera",
+        "name": "FSB Nera",
+        "x": 70,
+        "y": 74,
+        "unlockChapter": 4,
+        "kind": "port",
+        "faction": "CJTF Sera",
+        "summary": "Forward staging base on Nera Island supporting tactical airlift, rotary maintenance, and fuel storage.",
+        "lockedLabel": "Staging Island"
+      },
+      {
+        "id": "loc-corvo",
+        "name": "Corvo Hub (Off-Map S)",
+        "x": 88,
+        "y": 88,
+        "unlockChapter": 4,
+        "kind": "train",
+        "faction": "Delmar / Coalition Rail",
+        "summary": "Overland border rail transfer yard feeding coalition armor spares and heavy vehicles into Halen.",
+        "lockedLabel": "Rear Rail Hub"
+      },
+      {
+        "id": "loc-harrow",
+        "name": "NV Harrow",
+        "x": 58,
+        "y": 79,
+        "unlockChapter": 4,
+        "kind": "fleet",
+        "faction": "CJTF Sera Flagship",
+        "summary": "Multipurpose amphibious command and Role 2E medical ship. Aft Spot 2 operates unassisted under aircraft-ship motion limits.",
+        "lockedLabel": "Command Vessel"
+      },
+      {
+        "id": "loc-serrat",
+        "name": "Serrat Island",
+        "x": 19,
+        "y": 43,
+        "unlockChapter": 5,
+        "kind": "port",
+        "faction": "Republic of Veyra",
+        "summary": "Western strait island holding Harbor Wren and Wren Strip, dependent on cross-strait fuel barges.",
+        "lockedLabel": "Western Island"
+      },
+      {
+        "id": "loc-basin",
+        "name": "Northern Talan Basin",
+        "x": 24,
+        "y": 17,
+        "unlockChapter": 5,
+        "kind": "sea",
+        "faction": "Contested Subsurface Zone",
+        "summary": "Deep coastal basin marked by strong autumn thermal layers complicating sonar detection.",
+        "lockedLabel": "Northern Sea"
+      },
+      {
+        "id": "loc-thalassa",
+        "name": "ONS Thalassa",
+        "x": 34,
+        "y": 18,
+        "unlockChapter": 5,
+        "kind": "ship",
+        "faction": "CJTF Sera (Orense)",
+        "summary": "Diesel-electric attack submarine conducting quiet acoustic patrol beneath thermal layers in the Northern Basin.",
+        "lockedLabel": "Subsurface Contact"
+      },
+      {
+        "id": "loc-cape-valka",
+        "name": "Cape Valka",
+        "x": 64,
+        "y": 23,
+        "unlockChapter": 6,
+        "kind": "bunker",
+        "faction": "Karsovan Federation",
+        "summary": "Dual-use coastal radar, vessel-traffic relay, and civilian telecommunications hub north of the strait.",
+        "lockedLabel": "Northern Cape"
+      }
+    ],
+    "routes": [
+      { "id": "rt-m4", "from": "loc-boren", "to": "loc-halen", "label": "M-4 Corridor", "unlockChapter": 1 },
+      { "id": "rt-tarnis-calen", "from": "loc-tarnis", "to": "loc-calen", "label": "80 km Highway", "unlockChapter": 1 },
+      { "id": "rt-corvo-halen", "from": "loc-corvo", "to": "loc-halen", "label": "Rail Line", "dashed": true, "unlockChapter": 4 },
+      { "id": "rt-calen-nera", "from": "loc-calen", "to": "loc-nera", "label": "26 nm", "dashed": true, "unlockChapter": 4 },
+      { "id": "rt-marrow-rig", "from": "loc-marrow", "to": "loc-rig-a", "label": "Telemetry Link", "dashed": true, "unlockChapter": 2 },
+      { "id": "rt-strait-lane", "from": "loc-serrat", "to": "loc-kaldor", "label": "7 nm Deep Lane", "unlockChapter": 5 }
+    ]
+  },
+  "characters": [
+    {
+      "id": "yuuka",
+      "name": "Yuuka Kanzaki",
+      "role": "Senior National Security Adviser (Veyra)",
+      "faction": "Republic of Veyra",
+      "x": 56,
+      "y": 64,
+      "locationId": "loc-calen",
+      "unlockChapter": 1,
+      "summary": "Composed crisis adviser navigating Prime Minister Solis's thin three-seat parliamentary majority and Veyra's Associate Partner limits.",
+      "updates": [
+        { "chapter": 3, "locationId": "loc-vardis", "summary": "Flies to Vardis City to secure Operation CLEAR CHANNEL from a divided nine-state Council." },
+        { "chapter": 6, "locationId": "loc-calen", "summary": "Turns thirty-nine minutes before Kaldor Isle falls; signs wartime civil-protection shift." }
+      ]
+    },
+    {
+      "id": "yuusha",
+      "name": "Yuusha Kurose",
+      "role": "Frigate Commander (MNS Vesper)",
+      "faction": "CJTF Sera (Nordmark)",
+      "x": 45,
+      "y": 38,
+      "locationId": "loc-vesper",
+      "unlockChapter": 1,
+      "summary": "Relaxed, observant naval officer who keeps her travel bass stowed dry below and snaps ice-cold when the strait turns hostile.",
+      "updates": [
+        { "chapter": 5, "locationId": "loc-serrat", "summary": "Leads a three-ship escort past Serrat shoals, logging a rusted orange hoist bumper on a fleeing skiff." }
+      ]
+    },
+    {
+      "id": "yuuki",
+      "name": "Yuuki Fujimoto",
+      "role": "Signals Intelligence Analyst (Halveria)",
+      "faction": "Forward J2 Calen",
+      "x": 58,
+      "y": 63,
+      "locationId": "loc-calen",
+      "unlockChapter": 1,
+      "summary": "Deadpan, sleep-averse analyst using automated scripts to separate real signals from noise.",
+      "updates": [
+        { "chapter": 2, "summary": "Refuses to erase a four-minute gap and commercial-syntax mismatch between Karsovan jamming and a coastal burst." }
+      ]
+    },
+    {
+      "id": "yuurei",
+      "name": "Yuurei Shiraishi",
+      "role": "Senior Diplomatic & Intelligence Liaison",
+      "faction": "Meridian External Action",
+      "x": 11,
+      "y": 81,
+      "locationId": "loc-vardis",
+      "unlockChapter": 1,
+      "summary": "Poised strategist maintaining a meticulously indexed archive of past diplomatic meetings and warnings."
+    },
+    {
+      "id": "yuuko",
+      "name": "Yuuko Tachibana",
+      "role": "Strategic Intelligence Analyst",
+      "faction": "JIC-Meridian (Vardis)",
+      "x": 10,
+      "y": 83,
+      "locationId": "loc-vardis",
+      "unlockChapter": 1,
+      "summary": "Enthusiastic, model-driven analyst focused on strait chokepoints and regional force movements.",
+      "updates": [
+        { "chapter": 6, "summary": "Tracks Karsova's two-front escalation across Kaldor Isle and Boren Pass." }
+      ]
+    },
+    {
+      "id": "yuunagi",
+      "name": "Yuunagi Shiraishi",
+      "role": "Civil-Military Humanitarian Coordinator (J9)",
+      "faction": "CivicPort / Orense",
+      "x": 40,
+      "y": 66,
+      "locationId": "loc-oster",
+      "unlockChapter": 1,
+      "summary": "Calm, warm coordinator keeping a potted rosemary sprig on her clinic office sill while safeguarding civilian lifelines.",
+      "updates": [
+        { "chapter": 6, "summary": "Verifies Oster Bay dialysis main protection and shifts from peacetime coordination to active-conflict IHL framing." }
+      ]
+    },
+    {
+      "id": "yuuri",
+      "name": "Yuuri Fujimoto",
+      "role": "Military Medical Officer (Role 2E)",
+      "faction": "Solvic Medical Corps",
+      "x": 41,
+      "y": 67,
+      "locationId": "loc-oster",
+      "unlockChapter": 1,
+      "summary": "Soft-spoken, acutely observant surgeon-officer transferring from Oster Bay clinic to NV Harrow.",
+      "updates": [
+        { "chapter": 2, "summary": "Documents sour-gas flash burns and rust flakes with no shrapnel pitting on RIG-A survivors." },
+        { "chapter": 4, "locationId": "loc-harrow", "summary": "Outfits NV Harrow's surgical bay and blood storage." },
+        { "chapter": 5, "summary": "Stabilizes arterial bleeding on the wounded Veyran coast guard sailor." }
+      ]
+    },
+    {
+      "id": "renata-vos",
+      "name": "Renata Vos",
+      "role": "Battalion Commander (Task Force Iron)",
+      "faction": "Republic of Veyra",
+      "x": 82,
+      "y": 27,
+      "locationId": "loc-boren",
+      "unlockChapter": 1,
+      "summary": "Practical mechanized infantry commander guarding Boren Pass and the Drelin River corridor.",
+      "updates": [
+        { "chapter": 4, "locationId": "loc-halen", "summary": "Receives incoming coalition armored carriers rolling off the Corvo rail line." },
+        { "chapter": 6, "locationId": "loc-boren", "summary": "Directs reverse-slope delaying actions against advancing Karsovan brigades." }
+      ]
+    },
+    {
+      "id": "tomas-reid",
+      "name": "Tomas Reid",
+      "role": "Fighter Squadron Lead (Falcon Wing)",
+      "faction": "Astria Air Force",
+      "x": 76,
+      "y": 56,
+      "locationId": "loc-tarnis",
+      "unlockChapter": 1,
+      "summary": "Measured fighter lead managing strained shelter capacity and tanker orbits out of Tarnis Airfield.",
+      "updates": [
+        { "chapter": 5, "summary": "Intercepts an unscheduled northern reconnaissance jet above open sea without breaking strict ROE." }
+      ]
+    },
+    {
+      "id": "yuura",
+      "name": "Yuura Minase",
+      "role": "Helicopter Pilot (Pelican-Two)",
+      "faction": "Orense Maritime Aviation",
+      "x": 41,
+      "y": 51,
+      "locationId": "loc-rig-a",
+      "unlockChapter": 2,
+      "summary": "Energetic utility and rescue pilot whose hands turn steady when smoke and wind cut flying margins thin.",
+      "updates": [
+        { "chapter": 5, "locationId": "loc-serrat", "summary": "Hoists an injured Veyran sailor off a rolling cutter deck straight to NV Harrow." },
+        { "chapter": 6, "locationId": "loc-nera", "summary": "Aborts an unassisted gale landing on Harrow Aft Spot Two when motion exceeds the pairing's SHOL envelope." }
+      ]
+    },
+    {
+      "id": "langley",
+      "name": "Langley Verica",
+      "role": "Civilian Technical Intelligence Specialist",
+      "faction": "J6/J2 Cyber & EW Team",
+      "x": 9,
+      "y": 80,
+      "locationId": "loc-vardis",
+      "unlockChapter": 2,
+      "summary": "Dry, cynical human technical specialist attached to coalition cyber and telemetry forensics, wearing a tiny silver cat pin on her lanyard.",
+      "updates": [
+        { "chapter": 4, "locationId": "loc-calen", "summary": "Blocked by coalition network firewalls and civilian ministry sign-off delays from pulling offline substation logs." }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "name": "Yuumi Tachibana",
+      "role": "Senior Legal Counsel (LEGAD)",
+      "faction": "CJTF Sera HQ (Astria)",
+      "x": 12,
+      "y": 82,
+      "locationId": "loc-vardis",
+      "unlockChapter": 3,
+      "summary": "Exacting legal adviser drafting Rules of Engagement under coalition limits. Advises commanders without holding command veto authority.",
+      "updates": [
+        { "chapter": 4, "locationId": "loc-harrow", "summary": "Issues ROE pocket cards aboard NV Harrow." }
+      ]
+    },
+    {
+      "id": "yuume",
+      "name": "Yuume Minase",
+      "role": "Defense Logistics & Procurement Officer (J8)",
+      "faction": "Meridian Compact Support",
+      "x": 10,
+      "y": 80,
+      "locationId": "loc-vardis",
+      "unlockChapter": 3,
+      "summary": "Fierce budget auditor policing spare-part markups and coalition contracting under intense clock pressure.",
+      "updates": [
+        { "chapter": 4, "locationId": "loc-nera", "summary": "Forces broker Viktor Hanz down from a 300 percent expedite surcharge and secures fuel-coupling adapters." }
+      ]
+    },
+    {
+      "id": "yuusei",
+      "name": "Yuusei Kurose",
+      "role": "Joint Operations Logistics Coordinator (J4)",
+      "faction": "CJTF Sera (Taran)",
+      "x": 11,
+      "y": 83,
+      "locationId": "loc-vardis",
+      "unlockChapter": 3,
+      "summary": "Coffee-fueled movements coordinator juggling sealift ramps, airlift slots, and armored rail schedules across borders.",
+      "updates": [
+        { "chapter": 4, "locationId": "loc-calen", "summary": "Clashes with Port Master Emil Kowalski over Crane Two's safety padlock on Pier Three." }
+      ]
+    },
+    {
+      "id": "yuuna",
+      "name": "Yuuna Kanzaki",
+      "role": "Combat Engineer Officer",
+      "faction": "CJTF Sera (Nordmark)",
+      "x": 70,
+      "y": 74,
+      "locationId": "loc-nera",
+      "unlockChapter": 4,
+      "summary": "Blunt, hands-on combat engineer paired with Sergeant Bram Halvorsen for bridging, repairs, and obstacle lanes.",
+      "updates": [
+        { "chapter": 6, "locationId": "loc-boren", "summary": "Blocks armored road edges above Oster Bay while refusing to blast the culvert carrying civilian freshwater." }
+      ]
+    },
+    {
+      "id": "mateo-salgado",
+      "name": "Mateo Salgado",
+      "role": "Submarine Commander (ONS Thalassa)",
+      "faction": "CJTF Sera (Orense)",
+      "x": 34,
+      "y": 18,
+      "locationId": "loc-thalassa",
+      "unlockChapter": 5,
+      "summary": "Quiet, patient attack submarine skipper navigating thermal layers across the Northern Talan Basin."
+    }
+  ],
+  "relationships": [
+    { "id": "rel-yuuka-yuurei", "from": "yuuka", "to": "yuurei", "label": "Policy & Coalition Diplomacy", "unlockChapter": 3 },
+    { "id": "rel-yuusei-yuume", "from": "yuusei", "to": "yuume", "label": "Movements vs. Procurement", "unlockChapter": 3 },
+    { "id": "rel-yuuna-yuume", "from": "yuuna", "to": "yuume", "label": "Improvised Field Adapters", "unlockChapter": 4 },
+    { "id": "rel-yuusha-yuumi", "from": "yuusha", "to": "yuumi", "label": "VHF ROE Verification", "unlockChapter": 5 },
+    { "id": "rel-yuura-yuuri", "from": "yuura", "to": "yuuri", "label": "MEDEVAC Handoff", "unlockChapter": 5 },
+    { "id": "rel-vos-yuuna", "from": "renata-vos", "to": "yuuna", "label": "Boren Pass Defense Line", "unlockChapter": 6 },
+    { "id": "rel-yuuna-yuunagi", "from": "yuuna", "to": "yuunagi", "label": "Civil Water Protection", "unlockChapter": 6 }
+  ],
+  "codex": [
+    {
+      "id": "cdx-transit",
+      "title": "Transit Passage (Sera Strait)",
+      "category": "doctrine",
+      "unlockChapter": 1,
+      "summary": "Under the Law of the Sea, ships and aircraft hold non-suspendable continuous transit rights through international straits overlapped by territorial seas."
+    },
+    {
+      "id": "cdx-oslo",
+      "title": "Oslo Guidelines (Peacetime Only)",
+      "category": "doctrine",
+      "unlockChapter": 1,
+      "summary": "UN framework governing foreign military and civil-defence assets in peacetime natural, technological, or environmental disasters only. Replaced as operational focus once armed conflict starts.",
+      "updates": [
+        { "chapter": 6, "summary": "No longer governs active hostilities. Civilian protection shifts to Geneva Convention IV, Additional Protocol I, and humanitarian principles; UN MCDA Guidelines scope military-asset relief support." }
+      ]
+    },
+    {
+      "id": "cdx-korvin",
+      "title": "MV Korvin",
+      "category": "site",
+      "unlockChapter": 1,
+      "summary": "Third-country-flagged feeder vessel observed tracing slow irregular tracks near the Sera-North fiber corridor.",
+      "updates": [
+        { "chapter": 2, "summary": "Vanished from transponder tracking at 05:32 on October 14 shortly before the cable dropped offline." },
+        { "chapter": 5, "summary": "Angled toward CS Meriwether alongside unflagged skiffs off Serrat Island before turning away." }
+      ]
+    },
+    {
+      "id": "cdx-clear-channel",
+      "title": "Operation CLEAR CHANNEL",
+      "category": "force",
+      "unlockChapter": 3,
+      "summary": "Nine-state Meridian Compact defensive mandate establishing CJTF Sera under OPCON with national Red Card safeguards. Expires December 1, 2032 unless renewed."
+    },
+    {
+      "id": "cdx-iron-tide",
+      "title": "Operation IRON TIDE (Eastern Advance)",
+      "category": "force",
+      "unlockChapter": 6,
+      "summary": "Karsovan combined-arms ground push through Boren Pass paired with amphibious seizure of Kaldor Isle on October 24."
+    },
+    {
+      "id": "cdx-shol",
+      "title": "SHOL (Ship-Helicopter Operating Limits)",
+      "category": "doctrine",
+      "unlockChapter": 6,
+      "summary": "Tested wind, weight, and deck-motion envelopes unique to each specific aircraft and ship pairing, distinguishing unassisted spots from deck-lock systems."
+    }
+  ],
+  "timeline": [
+    { "id": "tl-1", "dateLabel": "Oct 12 to 13, 2032", "title": "Quiet Friction & Radio Silence", "summary": "Insurance spikes, unusual Zarek rail loads, and silent Karsovan maritime voice bands precede Thursday dawn.", "locationId": "loc-calen", "characterIds": ["yuuka", "yuusha", "yuuki"], "unlockChapter": 1 },
+    { "id": "tl-2", "dateLabel": "Oct 14, 2032", "title": "Marrow Point & RIG-A Rupture", "summary": "Fiber outage, unnotified jamming, telemetry freeze, and compressor fire leave two dead and eleven injured.", "locationId": "loc-rig-a", "characterIds": ["yuusha", "yuura", "yuuri", "yuuki"], "unlockChapter": 2 },
+    { "id": "tl-3", "dateLabel": "Oct 17, 2032", "title": "CLEAR CHANNEL Authorized", "summary": "Meridian Compact narrowly votes a 45-day defensive mandate ending December 1, 2032.", "locationId": "loc-vardis", "characterIds": ["yuuka", "yuurei", "yuumi"], "unlockChapter": 3 },
+    { "id": "tl-4", "dateLabel": "Oct 18 to 19, 2032", "title": "Pier Three & Halen Mobilization", "summary": "Coalition sealift, airlift, and Corvo rail convoys collide with nozzle mismatches and locked Crane Two.", "locationId": "loc-nera", "characterIds": ["yuusei", "yuume", "yuuna", "langley"], "unlockChapter": 4 },
+    { "id": "tl-5", "dateLabel": "Oct 21 to 22, 2032", "title": "First Contact Across Domains", "summary": "Skiff standoff wounds a Veyran sailor; Falcons intercept northern recon; Thalassa logs two submarines.", "locationId": "loc-serrat", "characterIds": ["yuusha", "yuura", "tomas-reid", "mateo-salgado"], "unlockChapter": 5 },
+    { "id": "tl-6", "dateLabel": "Oct 24 to 25, 2032", "title": "Kaldor Seizure & Boren Pass", "summary": "Karsovan infantry take Kaldor Isle while armored brigades push south into Boren Pass; gale forces Harrow deck abort.", "locationId": "loc-boren", "characterIds": ["renata-vos", "yuuna", "yuura", "yuuka"], "unlockChapter": 6 }
+  ]
+}
