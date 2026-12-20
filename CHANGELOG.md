@@ -2,6 +2,17 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [0.5.0] - 2026-12-21
+
+### Changed
+- **Three-Layer, Genre-Aware Storytelling & Production Framework (`story-workspace/production-guidelines/`)**:
+  - Added [`production-guidelines/README.md`](./story-workspace/production-guidelines/README.md) with a single-source-of-truth map across Layers 1, 2, and 3.
+  - Added [`UNIVERSAL_STORYTELLING_STANDARDS.md`](./story-workspace/production-guidelines/UNIVERSAL_STORYTELLING_STANDARDS.md) (Layer 1): clear narrative direction, default `Ease In -> Develop -> Ease Out` three-stage flow, chronology/5W1H discipline, flexible story structures, and removal of all universal chapter word-count (retired ~2,000 / 1,500–2,500 rule), chapter-count, scene-count, and arc-count restrictions.
+  - Added [`genres/`](./story-workspace/production-guidelines/genres/README.md) (Layer 2) with 10 modular genre guides (`SLICE_OF_LIFE.md` with `Daily Chronicle` and `Narrative Slice of Life` modes, `HORROR.md` with the Independent Threat Principle, `MYSTERY_THRILLER.md`, `ACTION_ADVENTURE.md`, `FANTASY.md`, `SCIFI_CYBERPUNK.md`, `MILITARY_WAR.md`, `HISTORICAL_FICTION.md`, `ROMANCE_DRAMA.md`, `COMEDY.md`) and a shared readability rule across Action, Fantasy, Sci-Fi, and Military.
+  - Added [`CREATIVE_DIRECTOR_PROMPT_TEMPLATE.md`](./story-workspace/production-guidelines/CREATIVE_DIRECTOR_PROMPT_TEMPLATE.md) (User -> ChatGPT intake with 11 partial-input fields, explicit Creative Director role, spoiler-blind protection) and [`CLUE_AND_CONTINUITY_LEDGER_TEMPLATE.md`](./story-workspace/production-guidelines/CLUE_AND_CONTINUITY_LEDGER_TEMPLATE.md) (private clue/attention details ledger, timeline ledger, and optional future expansion seeds).
+  - Revised `STORY_CREATION_WORKFLOW.md`, `STORY_PRODUCTION_PROMPT_TEMPLATE.md` (clean Pass 1 planning / `STORY-PRODUCTION-PLAN.md` schema / Pass 2 Outcomes A–C, removing 1,000+ duplicated lines and stray `yuu house` prefix), `WRITING_STANDARDS.md` (genre-appropriate prose, contextual vocabulary, no rigid 50/50 dialogue or word-count caps, Reader Attention Details, preserved parser/security rules), `CHARACTER_DESIGN_GUIDELINES.md` (configurable AU relationships, retained/modified/discarded declaration, no forced 12/13 plot mechanics), `CONTINUITY_RULES.md` (4 story classifications inside 2 top-level categories, optional future expansion policy), `IMMERSIVE_COMPONENTS.md`, `PUBLISHING_GUIDELINES.md`, `story-workspace/README.md`, and `story-workspace/universes/README.md`.
+  - Preserved all existing published manuscripts, canon packs, application code, database schemas, and Supabase publishing workflows unmodified.
+
 ## [0.4.6] - 2026-12-16
 
 ### Added

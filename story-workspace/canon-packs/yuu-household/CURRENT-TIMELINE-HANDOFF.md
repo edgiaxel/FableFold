@@ -8,19 +8,19 @@
 ## A. Timeline Identity
 
 - **Continuity:** `SACRED-TIMELINE` (Main Canon — single authoritative Earth timeline; zero Axel self-insert)
-- **Snapshot Version:** `v1.3.0`
-- **Last Updated Date:** `2026-12-13`
-- **Current Chronological Date:** `26 December 2026` (`2026-12-26`)
-- **Latest Confirmed Canon Event ID:** `HOME-0007` *(plus `PROVISIONAL` 2026 move-in prequel events `HOME-0003A`–`HOME-0003G`, `HOME-0004A`, `DROID-0002`, and `CONFIRMED` Halloween event `HOME-0008` on `2026-10-31`)*
-- **Latest Story Incorporated:** *A Little Fright at Home* (`a-little-fright-at-home`, `3` active Sacred Timeline stories published)
+- **Snapshot Version:** `v1.0.0` *(reset to clean default baseline)*
+- **Last Updated Date:** `2026-12-21`
+- **Current Chronological Date:** `13 December 2026` (`2026-12-13`)
+- **Latest Confirmed Canon Event ID:** `HOME-0006`
+- **Latest Story Incorporated:** `None` (`0` active Sacred Timeline stories published)
 
 ---
 
-## B. Current Household State (`2026-12-26`)
+## B. Current Household State (`2026-12-13`)
 
 - **Location:** **Fukuoka City, Nishi Ward** (residential area toward **Imajuku / Itoshima** side), **Fukuoka Prefecture, Japan** *(exact street address unassigned)*.
 - **Household Members (`13`):** `12` human first-cousin sisters across `6` Mizuno maternal branches (retaining individual legal surnames) + `1` female floating cat-droid **Langley Verica** (`L.A.N.G.L.E.Y.`, non-Mizuno 13th member; `she/her` for all 13).
-- **Living Arrangements:** All `12` sisters and **Langley Verica** are settled together in the shared Nishi Ward mansion (`HOME-0005`, `HOME-0006`) and have completed their first Christmas celebration together (`HOME-0007`, entering university winter break on `2026-12-26` while preparing for *ōsōji* and *Shōgatsu* at the grandparents' home). Architectural layout (`MANSION_LAYOUT.md`) remains `PROPOSED`.
+- **Living Arrangements:** All `12` sisters and **Langley Verica** are settled together in the shared Nishi Ward mansion (`HOME-0005`, `HOME-0006`). Architectural layout (`MANSION_LAYOUT.md`) remains `PROPOSED`.
 - **Household Assets & Family Ties:** Confirmed pet **Yve** (German Shepherd) and vehicles (`BMW M3 Touring`, `Toyota Innova Zenix`, `Ford Raptor`). All **12 parents** and maternal grandparents (**Mizuno Shigeru** & **Mizuno Fumiko**) are alive and supportive across Fukuoka (`PROPOSED` family enterprise: *Mizuno Development & Engineering Co., Ltd.*). Financial standing: comfortably upper-middle-class to wealthy (not billionaires).
 
 ---
@@ -56,20 +56,11 @@
 - **`DROID-0001`** (`~2025–2026`, `PROVISIONAL`): **Langley Verica** developed/activated in Fukuoka robotics project (`PROPOSED` link via Yuuko & Yuuna).
 - **`HOME-0002`** (`Late 2025 – Early 2026`, `PROVISIONAL`): Nishi Ward mansion acquired and prepared.
 - **`EDU-0014`** (`2026-03 / 2026-04`, `PROVISIONAL`): Cohort 4 (`Yuunagi, Yuuki, Yuume`) graduates HS and enters university.
-- **`HOME-0003`** (`~2026`, `PROVISIONAL`): Phased move-in of the 12 sisters into the Nishi Ward mansion (`the-first-boxes`, Ch. 1–12):
-  - **`HOME-0003A`** (`2026-04-18 – 2026-04-19`, `PROVISIONAL`): Key handover from Mizuno Shigeru; Yuuko & Yuuna overnight tech setup.
-  - **`HOME-0003B`** (`2026-05-02 – 2026-05-04`, `PROVISIONAL`): Golden Week floor-futon sleepover & Yuuna's 12-wardrobe assembly.
-  - **`HOME-0003C`** (`2026-05-09 – 2026-05-12`, `PROVISIONAL`): Wave 1 (`Yuuna, Yuuko, Yuuka, Yuuri, Yuuki`); `May 12` Zone Three sprinkler incident.
-  - **`HOME-0003D`** (`2026-06-20 – 2026-06-21`, `PROVISIONAL`): Wave 2A (`Yuumi, Yuunagi`) during *tsuyu*.
-  - **`HOME-0003E`** (`2026-07-25 – 2026-07-26`, `PROVISIONAL`): Wave 2B (`Yuura, Yuume`) at summer break start.
-- **`HOME-0004A`** (`2026-08-02`, `PROVISIONAL`): Yve settles into fenced dog garden; `Aug 19` Celsius/Fahrenheit honey biscuit mishap (`the-first-boxes`, Ch. 6).
-- **`DROID-0002`** (`2026-09-05`, `PROVISIONAL`): **Langley Verica** joins the household as the 13th member (`the-first-boxes`, Ch. 7).
-- **`HOME-0003F`** (`2026-09-19 – 2026-10-04`, `PROVISIONAL`): Wave 3 (`Yuurei` Sep 19–20; `Yuusei & Yuusha` Oct 3–4 via Ford Raptor; all 12 sisters + Langley under one roof).
-- **`HOME-0003G`** (`2026-10-24 – 2026-11-14`, `PROVISIONAL`): Routine charter on Yuuka's 20th birthday (`Oct 24`), 3rd-floor music room soundproofed (`Nov 7`), November crates & Langley's page-42 tinsel ban (`Nov 14`).
-- **`HOME-0008`** (`2026-10-31`, `CONFIRMED`): First Halloween together in Nishi Ward (*A Little Fright at Home*, `a-little-fright-at-home`, Ch. 1–8), featuring a 5,000-Yen budget dinner, homemade costumes, Yve's plaid bandana, Yuurei & Yuuki's stairwell bedsheet prank, and a brief 3rd-floor sub-breaker trip.
-- **`HOME-0005`** (`By Late Nov – Early Dec 2026`, `CONFIRMED`): Full 12-sister settlement completed.
+- **`HOME-0003`** (`~2026`, `PROVISIONAL`): Phased move-in of the 12 sisters into the Nishi Ward mansion (exact individual move-in dates `UNRESOLVED`).
+- **`HOME-0004`** (`UNKNOWN`, `CONFIRMED` existence): Household owns **BMW M3 Touring**, **Toyota Innova Zenix**, **Ford Raptor**, and German Shepherd **Yve** (acquisition dates `UNRESOLVED`).
+- **`DROID-0002`** (`Mid–Late 2026`, `PROVISIONAL`): **Langley Verica** joins the household as the 13th member (exact arrival date `UNRESOLVED`).
+- **`HOME-0005`** (`By Late 2026`, `CONFIRMED`): Full 12-sister settlement completed.
 - **`HOME-0006`** (`2026-12-13`, `CONFIRMED`): Initial Sacred Timeline snapshot baseline established.
-- **`HOME-0007`** (`2026-12-19 – 2026-12-26`, `CONFIRMED`): First December and Christmas celebration together in the Nishi Ward mansion (*A House Full of December*, `a-house-full-of-december`, Ch. 1–12), entering winter break ahead of *ōsōji* and *Shōgatsu*.
 
 ---
 
@@ -118,6 +109,4 @@ See [`TIMELINE_DECISIONS_REQUIRED.md`](./TIMELINE_DECISIONS_REQUIRED.md) for ful
 | Version | Date | Previous Version | Story Incorporated | New Event IDs | Documents Changed | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `v1.0.0` | `2026-12-13` | `—` *(Initial)* | `None` *(Foundation)* | `FAM-0001`–`0007`, `BIRTH-0001`–`0012`, `CHILD-0001`, `EDU-0001`–`0014`, `HOME-0001`–`0006`, `DROID-0001`–`0002` | Initial Sacred Timeline chronology suite | Baseline anchored to `2026-12-13`. |
-| `v1.1.0` | `2026-12-13` | `v1.0.0` | *A House Full of December* (`a-house-full-of-december`) | `HOME-0007` | `MASTER_EVENT_LEDGER.md`, `MAIN_CANON_TIMELINE.md`, `CURRENT-TIMELINE-HANDOFF.md` | Incorporated first Sacred Timeline story (`2026-12-19`–`2026-12-26`); `MANSION_LAYOUT.md` remains `PROPOSED` and `Ch. 10` move-in anecdotes (`May 12` / `Aug 19`) kept story-local. |
-| `v1.2.0` | `2026-12-13` | `v1.1.0` | *The First Boxes* (`the-first-boxes`) | `HOME-0003A`–`HOME-0003G`, `HOME-0004A` *(plus `DROID-0002` date proposal)* | `MASTER_EVENT_LEDGER.md`, `MAIN_CANON_TIMELINE.md`, `CHARACTER_LIFECOURSE_REGISTER.md`, `CURRENT-TIMELINE-HANDOFF.md` | Incorporated 2026 phased move-in prequel (`2026-04-18`–`2026-12-01`) keeping newly proposed exact move-in and arrival dates classified as `PROVISIONAL`; chronological frontier remains `2026-12-26`. |
-| `v1.3.0` | `2026-12-13` | `v1.2.0` | *A Little Fright at Home* (`a-little-fright-at-home`) | `HOME-0008` | `MASTER_EVENT_LEDGER.md`, `MAIN_CANON_TIMELINE.md`, `CURRENT-TIMELINE-HANDOFF.md` | Incorporated confirmed `2026-10-31` Halloween celebration chronologically before `HOME-0005` without changing `HOME-0007` or `2026-12-26` chronological frontier. |
+| `v1.0.0` *(reset)* | `2026-12-21` | `v1.3.0` | `None` *(Reset to Default)* | Removed `HOME-0003A`–`0003G`, `HOME-0004A`, `HOME-0007`, `HOME-0008` | `MASTER_EVENT_LEDGER.md`, `MAIN_CANON_TIMELINE.md`, `CHARACTER_LIFECOURSE_REGISTER.md`, `CURRENT-TIMELINE-HANDOFF.md` | Reset Sacred Timeline to default `2026-12-13` baseline after deleting `a-house-full-of-december`, `the-first-boxes`, and `a-little-fright-at-home` for remake. |

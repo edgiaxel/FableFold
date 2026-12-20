@@ -11,21 +11,6 @@ interface SummaryEntry {
 
 const PUBLISHED_SUMMARIES = [
   {
-    slug: "a-house-full-of-december",
-    dir: "story-workspace/universes/a-house-full-of-december",
-    expectedCount: 12,
-  },
-  {
-    slug: "the-first-boxes",
-    dir: "story-workspace/universes/the-first-boxes",
-    expectedCount: 12,
-  },
-  {
-    slug: "a-little-fright-at-home",
-    dir: "story-workspace/universes/a-little-fright-at-home",
-    expectedCount: 8,
-  },
-  {
     slug: "the-hunger-game",
     dir: "story-workspace/universes/the-hunger-game",
     expectedCount: 22,
@@ -65,11 +50,6 @@ const PUBLISHED_SUMMARIES = [
     dir: "story-workspace/universes/hogwarts-other-side-great-hall/book-03-shadows-of-azkaban",
     expectedCount: 18,
   },
-  {
-    slug: "the-house-on-cisitu-lama",
-    dir: "story-workspace/universes/the-house-on-cisitu-lama",
-    expectedCount: 20,
-  },
 ] as const;
 
 describe("chapter summary parsing and formatting", () => {
@@ -104,7 +84,7 @@ describe("chapter summary parsing and formatting", () => {
 });
 
 describe("published chapter summaries corpus integrity", () => {
-  it("covers all 223 published chapters matching markdown manuscripts on disk", () => {
+  it("covers all 171 published chapters matching markdown manuscripts on disk", () => {
     let totalChapters = 0;
 
     for (const story of PUBLISHED_SUMMARIES) {
@@ -158,6 +138,6 @@ describe("published chapter summaries corpus integrity", () => {
       });
     }
 
-    expect(totalChapters).toBe(223);
+    expect(totalChapters).toBe(171);
   });
 });

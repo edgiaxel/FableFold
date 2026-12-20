@@ -52,7 +52,7 @@ age = Y_story - Y_birth - (1 if (M_story, D_story) < (M_birth, D_birth) else 0)
   - University Entry: Apr 2023 (`EDU-0011`)
 - **Academic Stage (`2026-12-13`):** **4th-Year / 8th-Semester** university student (`PROVISIONAL` baseline).
 - **Graduation Status (`2026-12-13`):** Studying; projected 4-year graduation **March 2027** (`UNDECIDED` if any alternative track).
-- **Living Arrangement (`2026-12-13`):** Settled in the **Fukuoka City, Nishi Ward** shared mansion (`HOME-0005`, `HOME-0006`; `PROVISIONAL` setup lead from `2026-04-18` / Wave 1 May 2026, `HOME-0003A`–`C`).
+- **Living Arrangement (`2026-12-13`):** Settled in the **Fukuoka City, Nishi Ward** shared mansion (`HOME-0005`, `HOME-0006`).
 - **Known Career Plans & Future Milestones:** `UNRESOLVED` *(leads household network/smart-home admin; `PROPOSED` Langley maintenance link alongside Yuuna)*.
 - **Unresolved Information:** Specific K-12 schools, university/major, job-hunting (*shūkatsu*) status in late 2026, final ratified move-in confirmation.
 
@@ -68,7 +68,7 @@ age = Y_story - Y_birth - (1 if (M_story, D_story) < (M_birth, D_birth) else 0)
   - University Entry: Apr 2023 (`EDU-0011`)
 - **Academic Stage (`2026-12-13`):** **4th-Year / 8th-Semester** university student (`PROVISIONAL` baseline).
 - **Graduation Status (`2026-12-13`):** Studying; projected 4-year graduation **March 2027**.
-- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`; `PROVISIONAL` setup lead from `2026-04-18` / Wave 1 May 2026, `HOME-0003A`–`C`).
+- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`).
 - **Known Career Plans & Future Milestones:** `UNRESOLVED` *(handles hardware/appliances/IT/heavy vehicle repairs; `PROPOSED` basement workshop & Langley repair role)*.
 - **Unresolved Information:** Specific K-12 schools, university/major, job-hunting status in late 2026, final ratified move-in confirmation.
 
@@ -84,7 +84,7 @@ age = Y_story - Y_birth - (1 if (M_story, D_story) < (M_birth, D_birth) else 0)
   - University Entry: Apr 2023 (`EDU-0011`)
 - **Academic Stage (`2026-12-13`):** **4th-Year / 8th-Semester** university student (`PROVISIONAL` baseline).
 - **Graduation Status (`2026-12-13`):** Studying; projected 4-year graduation **March 2027**.
-- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`; `PROVISIONAL` Wave 3B move-in `2026-10-03–04`, `HOME-0003F`).
+- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`).
 - **Known Career Plans & Future Milestones:** `UNRESOLVED` *(runs external errands, courier logistics, and `07:00` wake-ups)*.
 - **Unresolved Information:** Specific K-12 schools, university/major, job-hunting/internship status in late 2026, final ratified move-in confirmation.
 
@@ -100,7 +100,7 @@ age = Y_story - Y_birth - (1 if (M_story, D_story) < (M_birth, D_birth) else 0)
   - University Entry: Apr 2024 (`EDU-0012`)
 - **Academic Stage (`2026-12-13`):** **3rd-Year / 6th-Semester** university student (`PROVISIONAL` baseline).
 - **Graduation Status (`2026-12-13`):** Studying; projected 4-year graduation **March 2028**.
-- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`; `PROVISIONAL` Wave 3A move-in `2026-09-19–20`, `HOME-0003F`).
+- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`).
 - **Known Career Plans & Future Milestones:** `UNRESOLVED` *(manages 5-year household planning, archives/"Black Book", PR)*.
 - **Unresolved Information:** Specific K-12 schools, university/major, external social circles, final ratified move-in confirmation.
 
@@ -116,7 +116,7 @@ age = Y_story - Y_birth - (1 if (M_story, D_story) < (M_birth, D_birth) else 0)
   - University Entry: Apr 2025 (`EDU-0013`)
 - **Academic Stage (`2026-12-13`):** **2nd-Year / 4th-Semester** university student (`PROVISIONAL` baseline).
 - **Graduation Status (`2026-12-13`):** Studying; projected 4-year graduation **March 2029**.
-- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`; `PROVISIONAL` Wave 1 move-in `2026-05-09–10`, `HOME-0003C`).
+- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`).
 - **Known Career Plans & Future Milestones:** `UNRESOLVED` *(handles detailed cleaning, dishware care, grocery inventory)*.
 - **Unresolved Information:** Specific K-12 schools, university/major, part-time work, final ratified move-in confirmation.
 
@@ -132,7 +132,7 @@ age = Y_story - Y_birth - (1 if (M_story, D_story) < (M_birth, D_birth) else 0)
   - University Entry: Apr 2025 (`EDU-0013`)
 - **Academic Stage (`2026-12-13`):** **2nd-Year / 4th-Semester** university student (`PROVISIONAL` baseline; not a high-school student).
 - **Graduation Status (`2026-12-13`):** Studying; projected 4-year graduation **March 2029**.
-- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`; `PROVISIONAL` Wave 2B move-in `2026-07-25–26`, `HOME-0003E`).
+- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`).
 - **Known Career Plans & Future Milestones:** `UNRESOLVED` *(handles daily cooking and household laundry)*.
 - **Unresolved Information:** Specific K-12 schools, university/major, external interests/jobs, final ratified move-in confirmation.
 
@@ -148,7 +148,7 @@ age = Y_story - Y_birth - (1 if (M_story, D_story) < (M_birth, D_birth) else 0)
   - University Entry: Apr 2025 (`EDU-0013`)
 - **Academic Stage (`2026-12-13`):** **2nd-Year / 4th-Semester** university student (`PROVISIONAL` baseline).
 - **Graduation Status (`2026-12-13`):** Studying; projected 4-year graduation **March 2029**.
-- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`; `PROVISIONAL` Wave 3B move-in `2026-10-03–04`, `HOME-0003F`).
+- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`).
 - **Known Career Plans & Future Milestones:** `UNRESOLVED` *(bassist with `Onikoro`, street busking, heavy lifting/events)*.
 - **Unresolved Information:** Specific K-12 schools, university/music program or band status, final ratified move-in confirmation.
 
@@ -164,7 +164,7 @@ age = Y_story - Y_birth - (1 if (M_story, D_story) < (M_birth, D_birth) else 0)
   - University Entry: Apr 2025 (`EDU-0013`)
 - **Academic Stage (`2026-12-13`):** **2nd-Year / 4th-Semester** university student (`PROVISIONAL` baseline).
 - **Graduation Status (`2026-12-13`):** Studying; projected 4-year graduation **March 2029**.
-- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`; `PROVISIONAL` Wave 2A move-in `2026-06-20–21`, `HOME-0003D`).
+- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`).
 - **Known Career Plans & Future Milestones:** `UNRESOLVED` *(interior design, aesthetic QA, wardrobe styling)*.
 - **Unresolved Information:** Specific K-12 schools, university/design major, final ratified move-in confirmation.
 
@@ -180,7 +180,7 @@ age = Y_story - Y_birth - (1 if (M_story, D_story) < (M_birth, D_birth) else 0)
   - University Entry: Apr 2025 (`EDU-0013`)
 - **Academic Stage (`2026-12-13`):** **2nd-Year / 4th-Semester** university student (`PROVISIONAL` baseline).
 - **Graduation Status (`2026-12-13`):** Studying; projected 4-year graduation **March 2029**.
-- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`; `PROVISIONAL` setup lead from `2026-04-18` / Wave 1 May 2026, `HOME-0003A`–`C`).
+- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`).
 - **Known Career Plans & Future Milestones:** `UNRESOLVED` *(household macro-finance, bills, coordination)*.
 - **Unresolved Information:** Specific K-12 schools, university/major, final ratified move-in confirmation.
 
@@ -196,7 +196,7 @@ age = Y_story - Y_birth - (1 if (M_story, D_story) < (M_birth, D_birth) else 0)
   - University Entry: Apr 2026 (`EDU-0014`)
 - **Academic Stage (`2026-12-13`):** **1st-Year / 2nd-Semester** university student (`PROVISIONAL` baseline).
 - **Graduation Status (`2026-12-13`):** Studying; projected 4-year graduation **March 2030**.
-- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`; `PROVISIONAL` Wave 2A move-in `2026-06-20–21`, `HOME-0003D`).
+- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`).
 - **Known Career Plans & Future Milestones:** `UNRESOLVED` *(greenhouse, garden, air quality, peacekeeper)*.
 - **Unresolved Information:** Specific K-12 schools, university/major, final ratified move-in confirmation.
 
@@ -212,7 +212,7 @@ age = Y_story - Y_birth - (1 if (M_story, D_story) < (M_birth, D_birth) else 0)
   - University Entry: Apr 2026 (`EDU-0014`)
 - **Academic Stage (`2026-12-13`):** **1st-Year / 2nd-Semester** university student (`PROVISIONAL` baseline).
 - **Graduation Status (`2026-12-13`):** Studying; projected 4-year graduation **March 2030**.
-- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`; `PROVISIONAL` Wave 1 move-in `2026-05-09–10`, `HOME-0003C`).
+- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`).
 - **Known Career Plans & Future Milestones:** `UNRESOLVED` *(Python scripting, sprinkler automation, light vehicle upkeep)*.
 - **Unresolved Information:** Specific K-12 schools, university/major, final ratified move-in confirmation.
 
@@ -228,7 +228,7 @@ age = Y_story - Y_birth - (1 if (M_story, D_story) < (M_birth, D_birth) else 0)
   - University Entry: Apr 2026 (`EDU-0014`)
 - **Academic Stage (`2026-12-13`):** **1st-Year / 2nd-Semester** university student (`PROVISIONAL` baseline).
 - **Graduation Status (`2026-12-13`):** Studying; projected 4-year graduation **March 2030**.
-- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`; `PROVISIONAL` Wave 2B move-in `2026-07-25–26`, `HOME-0003E`).
+- **Living Arrangement (`2026-12-13`):** Settled in the **Nishi Ward** mansion (`HOME-0005`, `HOME-0006`).
 - **Known Career Plans & Future Milestones:** `UNRESOLVED` *(night security patrol 12:00 AM–6:00 AM, household cost-cutting)*.
 - **Unresolved Information:** Specific K-12 schools, university/major, final ratified move-in confirmation.
 
@@ -240,5 +240,5 @@ age = Y_story - Y_birth - (1 if (M_story, D_story) < (M_birth, D_birth) else 0)
 - **Designation / Name:** **Langley Verica** / **L.A.N.G.L.E.Y.** (*Logic Analysis & Neural Guidance Link for Experimental Yields*)
 - **Identity & Status:** Female floating cat-droid (`she/her`), permanent **13th household member** (unofficially the 13th sister; **not** a biological Mizuno cousin and excluded from biological/K-12 school chronologies).
 - **Development / Activation Window:** Approximately `2025–2026` (`PROVISIONAL`, `DROID-0001`). Exact activation/birthday date, creators, Fukuoka robotics research lab details, and legal status remain `UNRESOLVED`.
-- **Household Arrival Window:** Mid-to-late `2026` (`PROVISIONAL`, `DROID-0002`, proposed `2026-09-05` arrival in `the-first-boxes`), integrated into the household prior to `2026-12-13` with **Tachibana Yuuko** and **Kanzaki Yuuna** involved in her maintenance (`PROPOSED`).
+- **Household Arrival Window:** Mid-to-late `2026` (`PROVISIONAL`, `DROID-0002`, exact arrival date `UNRESOLVED`), integrated into the household prior to `2026-12-13` with **Tachibana Yuuko** and **Kanzaki Yuuna** involved in her maintenance (`PROPOSED`).
 - **Living Arrangement (`2026-12-13`):** Active resident in the **Nishi Ward** mansion (`HOME-0006`), monitoring household systems, telemetry, and daily "system incidents" (`PROPOSED` 2nd-floor droid-adapted bedroom and basement diagnostic/docking bay).

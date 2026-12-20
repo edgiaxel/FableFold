@@ -16,6 +16,7 @@ Every map level, room, location, route, character, relationship, codex entry, an
 - Future map locations and rooms (`unlockChapter > currentChapter`) are stripped down to anonymous coordinates/bounds and `lockedLabel` (or omitted completely when `hiddenUntilUnlock: true` on rooms) so their real name, faction, and description never reach the browser.
 - Future characters, relationships, codex entries, and timeline events are excluded completely.
 - Any entry can include an `updates` array (`[{ "chapter": 4, "summary": "...", "role": "...", "locationId": "..." }]`) so descriptions and map positions evolve chapter by chapter without leaking future developments early.
+- **Private Clue Ledger Separation:** Never copy future payoffs, hidden truth columns, red-herring flags, or expansion seeds from the production-only `CLUE_LEDGER.md` ([`CLUE_AND_CONTINUITY_LEDGER_TEMPLATE.md`](./CLUE_AND_CONTINUITY_LEDGER_TEMPLATE.md)) into `COMPANION_DATA.json`. Codex entries show **only** what the reader already knows at or before `unlockChapter`.
 
 ### Dynamic Guide Configuration (`guideConfig`)
 

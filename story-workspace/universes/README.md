@@ -14,17 +14,19 @@ If an original cast created inside a universe folder is later reused across othe
 
 ```text
 story-workspace/universes/<story-slug>/
-├── STORY_METADATA.md      # Required: title, slug, statuses, continuity category, canon packs, genres, synopsis
-├── STORY_BIBLE.md         # Premise, themes, tone, POV/tense, continuity rules or AU adaptations
-├── WORLDBUILDING.md       # Setting geography, rules, institutions, daily details
-├── TIMELINE.md            # Chronological tracker across chapters
-├── STORY_OUTLINE.md       # Arc and chapter-by-chapter beats
-├── CONTINUITY.md          # Running chapter-by-chapter ledger of state, secrets, and shifts
-├── characters/            # Local character profiles (or CHARACTERS.md)
-└── chapters/              # Finished chapter Markdown files (01-slug.md, 02-slug.md, ...)
+├── STORY_METADATA.md          # Required: title, slug, statuses, continuity category, genres, synopsis
+├── STORY-PRODUCTION-PLAN.md   # Private: Pass 1/2 production plan & Creative Director review record
+├── STORY_BIBLE.md             # Private: premise, themes, tone, POV/tense, continuity/AU adaptations
+├── WORLDBUILDING.md           # Private: setting geography, rules, institutions, daily details
+├── TIMELINE.md                # Private: chronological ledger across chapters
+├── STORY_OUTLINE.md           # Private: arc and chapter-by-chapter outline
+├── CONTINUITY.md              # Private: running ledger of state, relationships, and world shifts
+├── CLUE_LEDGER.md             # Private: Reader Attention Details, clues, red herrings & expansion seeds
+├── characters/                # Private: local character profiles (or CHARACTERS.md)
+└── chapters/                  # Reader-facing finished Markdown chapters (01-slug.md, 02-slug.md, ...)
 ```
 
-Only reader-facing metadata from `STORY_METADATA.md` (`title`, `slug`, `synopsis`, `genres`, `tags`, statuses) and approved chapter Markdown + summaries are ever eligible for publication into Supabase.
+Only reader-facing metadata from `STORY_METADATA.md` (`title`, `slug`, `synopsis`, `genres`, `tags`, statuses), approved chapter Markdown + `CHAPTER_SUMMARIES.json`, and strictly chapter-gated `COMPANION_DATA.json` are ever eligible for publication into Supabase. Never publish `STORY-PRODUCTION-PLAN.md`, `CLUE_LEDGER.md`, or other private production documents.
 
 ---
 
@@ -43,14 +45,18 @@ Every story universe must contain a `STORY_METADATA.md` file using YAML frontmat
 | `canon_packs` | Yes | Array of canon-pack folder names, or `[]` | Optional canon packs referenced (e.g. `[]`, `["yuu-household"]`, or multiple packs) |
 | `original_cast` | Yes | `true` \| `false` | `true` if the story creates original characters (either standalone or alongside a canon pack); `false` if using imported canon pack(s) only |
 | `cast_mode` | Yes | `standalone-original` \| `canon-pack` \| `hybrid` \| `multi-pack` | Declares how the story assembles its cast |
-| `genres` | Yes | Non-empty string array | Primary genres displayed in Fablefold |
+| `genres` | Yes | Non-empty string array | Primary/display genres shown in Fablefold |
+| `primary_genre` | Recommended | String | Authoritative Layer 2 primary genre module for production |
+| `secondary_genres` | Recommended | String array or `[]` | Supporting Layer 2 genre modules blended into the story |
+| `slice_of_life_mode` | Conditional | `daily-chronicle` \| `narrative` \| `combined` \| `n/a` | Required when Slice of Life is primary or secondary |
 | `tags` | No | String array | Descriptive reader-facing tags (avoid plot spoilers) |
 | `cover_url` | No | HTTPS URL or `null` | Optional cover artwork URL |
 | `pov_and_tense` | Yes | String | Production guide (e.g. `Third-person limited, past tense`) |
 | `dialogue_style` | Yes | `literary-prose` \| `speaker-labeled` \| `mixed` | Matches formatting rules in `WRITING_STANDARDS.md` |
-| `planned_chapters` | No | Integer or `unspecified` | Estimated chapter count for pacing |
+| `planned_chapters` | No | Integer or `unspecified` | Planning estimate only (**never** a hard cap) |
 | `continuity_category` | Yes | `SACRED-TIMELINE` \| `AU` | Explicitly places the story on the Sacred Timeline or in an independent Alternate Universe |
 | `continuity_track` | Yes | `main-canon` \| `standalone-au` \| `standalone-original` | Distinguishes Sacred Timeline stories (`main-canon`) from independent AUs |
+| `continuation_intent` | Recommended | `sacred-timeline` \| `existing-au` \| `new-au` \| `standalone` | Clarifies whether the story continues an AU, launches a reusable AU, or is standalone with no intended sequel |
 | `langley_form` | Recommended | `droid` \| `human-au` \| `omitted` \| `not-applicable` | Physical interpretation for Langley Verica (`L.A.N.G.L.E.Y.`); must be `droid` on `SACRED-TIMELINE` |
 | `timeline_placement` | No | String (e.g. `childhood`, `late-2026-december`, `post-2026`) | Explicit chronological placement for `SACRED-TIMELINE` or AU era anchor |
 | `shared_continuity_with` | No | Array of story slugs or `[]` | Only populated for intentional sequels or multi-book series |
@@ -67,17 +73,22 @@ canon_packs: []
 original_cast: true
 cast_mode: "standalone-original"
 genres:
-  - "Literary Fiction"
   - "Mystery"
+  - "Horror"
+primary_genre: "Horror"
+secondary_genres:
+  - "Mystery"
+slice_of_life_mode: "n/a"
 tags:
   - "slow-burn"
   - "coastal"
 cover_url: null
 pov_and_tense: "Third-person limited, past tense"
-dialogue_style: "literary-prose"
-planned_chapters: 12
+dialogue_style: "speaker-labeled"
+planned_chapters: unspecified
 continuity_category: "AU"
 continuity_track: "standalone-original"
+continuation_intent: "standalone"
 langley_form: "not-applicable"
 shared_continuity_with: []
 ---

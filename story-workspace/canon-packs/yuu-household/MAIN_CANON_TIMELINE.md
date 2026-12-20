@@ -11,7 +11,7 @@
 
 ## 1. Reference Baseline
 
-- **Current Chronological Frontier:** **26 December 2026** (`2026-12-26`, `CONFIRMED` via `a-house-full-of-december`; initial foundation anchor `2026-12-13`; `2026` move-in prequel *The First Boxes* incorporated as `PROVISIONAL` wave chronology `2026-04-18`–`2026-12-01`; `2026-10-31` Halloween celebration *A Little Fright at Home* confirmed as `HOME-0008`)
+- **Current Chronological Frontier:** **13 December 2026** (`2026-12-13`, `HOME-0006` — reset to clean `v1.0.0` Sacred Timeline foundation baseline; `0` active Sacred Timeline stories incorporated)
 - **Geographic Setting:** **Fukuoka Prefecture, Japan** (Shared Mansion: **Fukuoka City, Nishi Ward** toward the Imajuku / Itoshima side)
 - **Household Members:** **13** (`12` human first-cousin sisters across 6 Mizuno branches + `1` female floating cat-droid **Langley Verica**)
 
@@ -56,9 +56,9 @@ Each sister has **one fixed birth year** (`2005–2008`) preserving all `CONFIRM
 6. **College & Early Adulthood (`2023–2026+`, `PROVISIONAL` Baseline):**
    - Older cohorts enter university in **Apr 2023** (`EDU-0011`) and **Apr 2024** (`EDU-0012`), middle cohort in **Apr 2025** (`EDU-0013`), and youngest cohort in **Apr 2026** (`EDU-0014`). Individual universities, majors, and exceptions remain `UNDECIDED`.
 7. **Formation of the Shared Household & Langley's Arrival (`2024–2026`, `PROVISIONAL` -> `CONFIRMED` Settlement):**
-   - Serious discussions of shared living begin **`2024–2025`** (`HOME-0001`); the **Fukuoka City, Nishi Ward** mansion is acquired/prepared **`late 2025–early 2026`** (`HOME-0002`); sisters move in across **`April–October 2026`** in phased `PROVISIONAL` waves (*The First Boxes*, `the-first-boxes`, `HOME-0003A`–`HOME-0003G`: setup in Apr, Golden Week campout & Wave 1 in May, Wave 2A in Jun, Wave 2B in Jul, Yve settling in Aug `HOME-0004A`, **Langley Verica** arriving in Sep `DROID-0002`, Wave 3 in Sep–Oct, routine charter & music room in Oct–Nov). On **31 October 2026**, the household celebrates its first Halloween together in Nishi Ward (`HOME-0008`, *A Little Fright at Home*). By **late November / early December 2026**, all twelve sisters and Langley are settled together (`HOME-0005`).
-8. **December 2026 Baseline & First Shared Christmas (`2026-12-13` – `2026-12-26`, `CONFIRMED`):**
-   - Foundation snapshot (`2026-12-13`, `HOME-0006`) followed by the household's first December and Christmas celebration together in the Nishi Ward mansion (`2026-12-19` to `2026-12-26`, `HOME-0007`, *A House Full of December*): all 13 members (sisters ages **18–21** across University Years 1–4, plus **Langley Verica**), German Shepherd **Yve**, and the confirmed fleet (`BMW M3 Touring`, `Toyota Innova Zenix`, `Ford Raptor`) celebrate *Tōji* and Christmas before beginning winter break and preparing for *Shōgatsu* with Mizuno Shigeru and Fumiko.
+   - Serious discussions of shared living begin **`2024–2025`** (`HOME-0001`); the **Fukuoka City, Nishi Ward** mansion is acquired/prepared **`late 2025–early 2026`** (`HOME-0002`); sisters gradually move in across **`2026`** (`HOME-0003`, exact individual dates `UNRESOLVED`); **Langley Verica** arrives mid-to-late 2026 (`DROID-0002`, exact date `UNRESOLVED`). By **late 2026**, all twelve sisters and Langley are settled together (`HOME-0005`).
+8. **December 2026 Baseline (`2026-12-13`, `CONFIRMED`):**
+   - Foundation snapshot (`2026-12-13`, `HOME-0006`): all 13 members (sisters ages **18–21** across University Years 1–4, plus **Langley Verica**), German Shepherd **Yve**, and the confirmed fleet (`BMW M3 Touring`, `Toyota Innova Zenix`, `Ford Raptor`) live together in the Nishi Ward mansion.
 9. **Future Adult Household Life (`2027–2035+`, Open Living Chronology):**
    - Supports future stories across graduations (`2027–2030`), early careers, overseas work, relationships, or family milestones without ending the shared household. Future milestones are never assumed in advance—they enter canon only through approved Sacred Timeline stories or explicit owner decisions.
 
