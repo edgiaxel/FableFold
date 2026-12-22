@@ -7,4 +7,5 @@
   - Generated spoiler-gated `COMPANION_DATA.json` and neutral `CHAPTER_SUMMARIES.json`.
   - Drafted all 18 chapters sequentially (`chapters/01-quiet-before-deployment.md` through `chapters/18-one-warfare.md`).
   - Created `tests/unit/one-warfare.test.ts`.
-  - **Next:** Run full QA verification (`npm test`, `npm run typecheck`, `npm run lint`, `npm run build`) and check word counts / prose cleanliness.
+  - **Initial Pass 2 Published (`2026-12-22`):** 18 chapters (17,784 words) published to Supabase (`defe6844-b540-46d4-9cb1-0957717b169a`) and pushed (`12e958f`).
+  - **Novel-Length Expansion Pass (`2026-12-22`):** Expanded all 18 chapters to match the Pass 1 planned scope (~55,000–75,000 words), reaching **64,986 words** (~14–19 min/chapter, ~4.9 hrs total @ 220 wpm) while preserving 100% of plot beats, chronology, unique AU surnames, personnel clarifications, `fablefold-*` directives, casualties/consequences, and ending. Verified 0 em/en dashes, 742 parser-safe speaker labels, 38 valid JSON directives, and zero companion/summary leaks. Republished to Supabase and pushed.

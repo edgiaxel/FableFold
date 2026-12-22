@@ -86,7 +86,7 @@ describe("One Warfare: Modern Military Operations (Full 18-Chapter Package)", ()
       totalWords += words;
     }
 
-    expect(totalWords).toBeGreaterThan(8000);
+    expect(totalWords).toBeGreaterThan(50000);
   });
 
   it("enforces chapter-gating and zero private clue-ledger leaks in COMPANION_DATA.json", () => {
