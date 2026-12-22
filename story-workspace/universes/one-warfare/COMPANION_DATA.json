@@ -1,0 +1,584 @@
+{
+  "guideConfig": {
+    "tabs": {
+      "map": "Theater Map",
+      "characters": "Personnel",
+      "codex": "Briefing & Intel",
+      "timeline": "Campaign Log"
+    },
+    "codexCategories": [
+      { "id": "faction", "label": "Actors & Units" },
+      { "id": "equipment", "label": "Vehicles & Systems" },
+      { "id": "location", "label": "Key Sites" },
+      { "id": "term", "label": "Terms & Law" },
+      { "id": "record", "label": "Public Records" }
+    ]
+  },
+  "map": {
+    "title": "Halcyon Narrows Theater",
+    "subtitle": "Schematic maritime and land operational overview (unlocks progressively as chapters advance).",
+    "mode": "world",
+    "terrainPaths": [
+      { "kind": "water", "d": "M0,0 L100,0 L100,100 L0,100 Z" },
+      { "kind": "land", "d": "M0,0 L100,0 L100,26 Q72,30 48,25 Q22,22 0,29 Z" },
+      { "kind": "land", "d": "M18,46 Q32,37 46,35 L100,33 L100,100 L22,100 L26,78 Q20,62 18,46 Z" },
+      { "kind": "border", "d": "M23,81 Q58,79 100,82" },
+      { "kind": "current", "d": "M2,36 Q28,33 52,31 Q76,29 98,30" }
+    ],
+    "locations": [
+      {
+        "id": "loc-aldermark",
+        "name": "Fort Aldermark (JOC-N)",
+        "x": 28,
+        "y": 17,
+        "kind": "capital",
+        "faction": "Federation of Norvale",
+        "unlockChapter": 1,
+        "lockedLabel": "Northern Coast",
+        "summary": "Norvale capital military complex housing Joint Operations Command North (JOC-N) and the Norvale Combined Intelligence Center (NCIC). Time zone: NST (UTC+2)."
+      },
+      {
+        "id": "loc-port-halcyon",
+        "name": "Port Halcyon",
+        "x": 30,
+        "y": 54,
+        "kind": "port",
+        "faction": "Republic of Ardessa",
+        "unlockChapter": 1,
+        "lockedLabel": "Coastal Hub",
+        "summary": "Ardessa's primary commercial container and fuel port on the Halcyon Narrows. Time zone: AST (UTC+3).",
+        "updates": [
+          {
+            "chapter": 2,
+            "summary": "Coordinated blasts cripple Pier 3 fuel berth, harbor radar, and customs power. Automated Pier 4 remains intact behind separate security fencing."
+          },
+          {
+            "chapter": 17,
+            "summary": "Rebuilding begins along Pier 3 while Pier 4 operations stay frozen pending multinational inquiry. First container vessel clears the strait on December 15."
+          }
+        ]
+      },
+      {
+        "id": "loc-caelum",
+        "name": "Caelum City",
+        "x": 58,
+        "y": 41,
+        "kind": "capital",
+        "faction": "Republic of Ardessa",
+        "unlockChapter": 1,
+        "lockedLabel": "Inland Capital",
+        "summary": "National capital of the Republic of Ardessa and seat of Parliament, the Ministry of Defense, and the General Staff."
+      },
+      {
+        "id": "loc-veyran",
+        "name": "Veyran Rail Yard",
+        "x": 45,
+        "y": 39,
+        "kind": "bunker",
+        "faction": "Veyran Security Directorate",
+        "unlockChapter": 3,
+        "lockedLabel": "Northern Sector",
+        "summary": "Coastal-industrial garrison belt north of Port Halcyon. Site of observed night truck transshipments."
+      },
+      {
+        "id": "loc-sallow-pass",
+        "name": "Bracken Ridge & Sallow Pass",
+        "x": 54,
+        "y": 55,
+        "kind": "landmark",
+        "faction": "Contested",
+        "unlockChapter": 3,
+        "lockedLabel": "Inland Ridge",
+        "summary": "Mountain corridor separating the coastal plain from inland valleys. Primary reconnaissance and defensive bottleneck.",
+        "updates": [
+          {
+            "chapter": 9,
+            "summary": "Coalition armored elements yield the forward ridge west of the pass after heavy ATGM resistance and damaged logistics."
+          },
+          {
+            "chapter": 16,
+            "summary": "Cleared during the December 5-6 combined-arms push toward Maren Dam."
+          }
+        ]
+      },
+      {
+        "id": "loc-verena",
+        "name": "Verena",
+        "x": 50,
+        "y": 90,
+        "kind": "capital",
+        "faction": "Commonwealth of Estara",
+        "unlockChapter": 4,
+        "lockedLabel": "Southern Border",
+        "summary": "Capital of the Commonwealth of Estara and home to the parliamentary defense committee overseeing stabilization deployments."
+      },
+      {
+        "id": "loc-gate-m4",
+        "name": "Border Crossing M-4",
+        "x": 38,
+        "y": 80,
+        "kind": "landmark",
+        "faction": "Estara / Ardessa",
+        "unlockChapter": 5,
+        "lockedLabel": "Southern Crossing",
+        "summary": "Primary ground crossing carrying Estaran armored and logistics columns north into Ardessa."
+      },
+      {
+        "id": "loc-redbank",
+        "name": "Redbank Depot & Dalen Airfield",
+        "x": 37,
+        "y": 67,
+        "kind": "camp",
+        "faction": "CMISF",
+        "unlockChapter": 5,
+        "lockedLabel": "Coastal Plain",
+        "summary": "Forward logistics park, fuel bladder farm, Role 2+ field hospital, and 2,400 m tactical airstrip."
+      },
+      {
+        "id": "loc-barrow",
+        "name": "Barrow Crossroads",
+        "x": 45,
+        "y": 56,
+        "kind": "landmark",
+        "faction": "CMISF / Contested",
+        "unlockChapter": 5,
+        "lockedLabel": "Highway Junction",
+        "summary": "Strategic junction linking Port Halcyon, Redbank Depot, and the approaches to Sallow Pass.",
+        "updates": [
+          {
+            "chapter": 9,
+            "summary": "Forward line yields under coordinated fog-cover attacks before stabilizing west toward Redbank."
+          }
+        ]
+      },
+      {
+        "id": "loc-marlow",
+        "name": "Marlow Point",
+        "x": 19,
+        "y": 48,
+        "kind": "landmark",
+        "faction": "Republic of Ardessa",
+        "unlockChapter": 6,
+        "lockedLabel": "Western Headland",
+        "summary": "Subsea pipeline and fiber-optic landing headland hosting a forward coalition electronic-warfare detachment."
+      },
+      {
+        "id": "loc-halley",
+        "name": "Halley Camp (Tamarind Valley)",
+        "x": 65,
+        "y": 69,
+        "kind": "camp",
+        "faction": "RCI / Ardessan CIMIC",
+        "unlockChapter": 7,
+        "lockedLabel": "Inland Valley",
+        "summary": "Primary humanitarian reception camp for displaced residents from Port Halcyon and Kestler, managed with Relief Corridor International."
+      },
+      {
+        "id": "loc-kestler",
+        "name": "Kestler Industrial District",
+        "x": 36,
+        "y": 53,
+        "kind": "bunker",
+        "faction": "Contested",
+        "unlockChapter": 8,
+        "lockedLabel": "Eastern Docks",
+        "summary": "Dense zone of steelworks, rail sidings, and freight warehouses east of Port Halcyon.",
+        "updates": [
+          {
+            "chapter": 12,
+            "summary": "Site of the costly North Yards joint recovery operation."
+          }
+        ]
+      },
+      {
+        "id": "loc-maren-dam",
+        "name": "Maren Dam & Grid Intertie",
+        "x": 76,
+        "y": 47,
+        "kind": "bunker",
+        "faction": "Veyran Security Directorate",
+        "unlockChapter": 10,
+        "lockedLabel": "Upper Valley",
+        "summary": "Hydroelectric dam and 400 kV switching station supplying regional electricity across coastal and northern Ardessa.",
+        "updates": [
+          {
+            "chapter": 16,
+            "summary": "Secured on December 6 after an internal split halts demolition threats; switchyard transformers require weeks of repair."
+          }
+        ]
+      },
+      {
+        "id": "loc-corvalis",
+        "name": "Corvalis (Maritime Hub)",
+        "x": 8,
+        "y": 31,
+        "kind": "port",
+        "faction": "Neutral Port State",
+        "unlockChapter": 11,
+        "lockedLabel": "Western Basin",
+        "summary": "Off-map neutral port state hosting corporate registries, satellite leasing headquarters, and international maritime arbitration."
+      }
+    ],
+    "routes": [
+      { "id": "rt-sea", "from": "loc-aldermark", "to": "loc-port-halcyon", "label": "Sea Lift (8-10 hrs)", "dashed": true, "unlockChapter": 1 },
+      { "id": "rt-gloc", "from": "loc-gate-m4", "to": "loc-redbank", "label": "Highway M-4", "unlockChapter": 5 },
+      { "id": "rt-r7", "from": "loc-redbank", "to": "loc-barrow", "label": "Route R-7", "unlockChapter": 5 },
+      { "id": "rt-r11", "from": "loc-port-halcyon", "to": "loc-halley", "label": "Corridor R-11", "dashed": true, "unlockChapter": 7 },
+      { "id": "rt-r19", "from": "loc-sallow-pass", "to": "loc-maren-dam", "label": "Mountain Road R-19", "unlockChapter": 16 }
+    ]
+  },
+  "characters": [
+    {
+      "id": "yuuka",
+      "name": "Yuuka Lindqvist",
+      "role": "Major, Deputy J3 Current Ops (Norvale)",
+      "faction": "CMISF / JOC-N",
+      "x": 28,
+      "y": 17,
+      "locationId": "loc-aldermark",
+      "unlockChapter": 1,
+      "summary": "Composed operations officer coordinating readiness and coalition tasking out of Fort Aldermark."
+    },
+    {
+      "id": "yuusei",
+      "name": "Yuusei Dalgaard",
+      "role": "Captain, Joint Logistics J4 (Norvale)",
+      "faction": "CMISF / J4",
+      "x": 28,
+      "y": 17,
+      "locationId": "loc-aldermark",
+      "unlockChapter": 1,
+      "summary": "Tireless movements and supply control officer tracking rail capacity, sealift, fuel, and spare parts.",
+      "updates": [
+        { "chapter": 13, "locationId": "loc-redbank", "summary": "Forward at Redbank Depot balancing fuel, ammunition, and medical supply priorities across damaged crossings." }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "name": "Yuumi Moreau",
+      "role": "Captain, Legal Adviser / JAG (Estara)",
+      "faction": "CMISF Legal Cell",
+      "x": 28,
+      "y": 17,
+      "locationId": "loc-aldermark",
+      "unlockChapter": 1,
+      "summary": "Precision-minded military lawyer auditing rules of engagement, civilian protection, and coalition MOU clauses."
+    },
+    {
+      "id": "yuuki",
+      "name": "Yuuki Sorensen",
+      "role": "Defense Intel. Specialist, Grade III (Norvale)",
+      "faction": "NCIC SIGINT Det. 3",
+      "x": 28,
+      "y": 17,
+      "locationId": "loc-aldermark",
+      "unlockChapter": 1,
+      "summary": "Civilian defense signals analyst (inactive reserve record only; no command authority) tracking anomalous radio and satellite patterns."
+    },
+    {
+      "id": "yuume",
+      "name": "Yuume Ferreira",
+      "role": "Staff Sergeant, Infantry Squad Leader (Estara)",
+      "faction": "1st Estaran Mech. Bn.",
+      "x": 30,
+      "y": 54,
+      "locationId": "loc-port-halcyon",
+      "unlockChapter": 2,
+      "summary": "Blunt, resourceful leader of 2nd Squad, Bravo Company, fiercely protective of her soldiers and tight on wasted gear.",
+      "updates": [
+        { "chapter": 8, "locationId": "loc-kestler", "summary": "Leads 2nd Squad through heavy urban fighting in Kestler Industrial District." },
+        { "chapter": 16, "locationId": "loc-maren-dam", "summary": "Commands her reshaped squad during the decisive approach to Maren Dam." }
+      ]
+    },
+    {
+      "id": "yuuri",
+      "name": "Yuuri Castell",
+      "role": "Corporal, Combat Medic (Estara)",
+      "faction": "Med. Plt. (att. Bravo Co.)",
+      "x": 30,
+      "y": 54,
+      "locationId": "loc-port-halcyon",
+      "unlockChapter": 2,
+      "summary": "Quiet, attentive combat medic cross-attached from Battalion Medical Platoon to provide forward trauma care.",
+      "updates": [
+        { "chapter": 7, "locationId": "loc-halley", "summary": "Temporarily detached for 48 hours to stabilize evacuees at Halley Camp." },
+        { "chapter": 8, "locationId": "loc-kestler", "summary": "Back with Bravo Company 2nd Squad in Kestler Industrial District." },
+        { "chapter": 17, "locationId": "loc-redbank", "summary": "Assists recovery checks at Role 2+ Dalen Field Hospital." }
+      ]
+    },
+    {
+      "id": "yuura",
+      "name": "Yuura Bennett",
+      "role": "Corporal, Recon Specialist (Estara)",
+      "faction": "4th Recon Battalion",
+      "x": 54,
+      "y": 55,
+      "locationId": "loc-sallow-pass",
+      "unlockChapter": 3,
+      "summary": "Energetic, sharp-eyed scout who builds easy rapport with locals while learning hard limits of hide discipline.",
+      "updates": [
+        { "chapter": 12, "locationId": "loc-kestler", "summary": "Wounded in the shoulder and ribs during the Kestler North Yards extraction; evacuated out of field duty." },
+        { "chapter": 17, "locationId": "loc-redbank", "summary": "Recovering at Dalen Role 2+ Hospital, transitioning away from frontline reconnaissance." }
+      ]
+    },
+    {
+      "id": "yuurei",
+      "name": "Yuurei Brandt",
+      "role": "Principal Strategic Intel. Liaison (Norvale)",
+      "faction": "Foreign Intel. / J2 Interface",
+      "x": 28,
+      "y": 17,
+      "locationId": "loc-aldermark",
+      "unlockChapter": 4,
+      "summary": "Senior civil service liaison (former reserve officer, discharged 2024; zero line-command authority) tracking political precedent and discrepancy logs."
+    },
+    {
+      "id": "yuusha",
+      "name": "Yuusha Aldridge",
+      "role": "Sergeant First Class, Tank Commander (Estara)",
+      "faction": "3rd Armored Regiment",
+      "x": 45,
+      "y": 56,
+      "locationId": "loc-barrow",
+      "unlockChapter": 5,
+      "summary": "Relaxed off-duty commander of Lancer-4 tank Anvil-2 who turns laser-focused and sober once turret hatches seal.",
+      "updates": [
+        { "chapter": 9, "locationId": "loc-barrow", "summary": "Survives the Barrow Ridge setback after Anvil-2 is disabled and abandoned." },
+        { "chapter": 16, "locationId": "loc-maren-dam", "summary": "Commands a replacement vehicle during the Maren Dam push." }
+      ]
+    },
+    {
+      "id": "yuuna",
+      "name": "Yuuna Halberg",
+      "role": "Sergeant First Class, Combat Engineer (Norvale)",
+      "faction": "2nd Combat Engineer Co.",
+      "x": 37,
+      "y": 67,
+      "locationId": "loc-redbank",
+      "unlockChapter": 5,
+      "summary": "Blunt, mechanically gifted armored recovery specialist keeping bridges, culverts, and damaged vehicles moving.",
+      "updates": [
+        { "chapter": 13, "locationId": "loc-redbank", "summary": "Leads emergency steel decking reinforcement over damaged Bridge Crossing K-7." },
+        { "chapter": 16, "locationId": "loc-maren-dam", "summary": "Drops a tactical span along mountain road R-19 under mortar pressure." }
+      ]
+    },
+    {
+      "id": "langley",
+      "name": "Langley Verica",
+      "role": "Warrant Officer 1, EW & Cyber Lead (Norvale)",
+      "faction": "Norvale EW Group",
+      "x": 19,
+      "y": 48,
+      "locationId": "loc-marlow",
+      "unlockChapter": 6,
+      "summary": "Dry, exacting electronic-warfare and defensive-cyber specialist working spectrum drift, spoofing detection, and network forensics.",
+      "updates": [
+        { "chapter": 15, "locationId": "loc-marlow", "summary": "Lightly lacerated when drone debris hits her forward van during the Marlow jamming push." }
+      ]
+    },
+    {
+      "id": "yuuko",
+      "name": "Yuuko Nystrom",
+      "role": "Captain, All-Source Fusion (Norvale)",
+      "faction": "NCIC Fusion Cell",
+      "x": 28,
+      "y": 17,
+      "locationId": "loc-aldermark",
+      "unlockChapter": 6,
+      "summary": "Fast-talking, data-driven intelligence officer balancing structured models against messy ground truth."
+    },
+    {
+      "id": "yuunagi",
+      "name": "Yuunagi Savic",
+      "role": "Captain, Ardessan CIMIC (Ardessa)",
+      "faction": "Ardessan Armed Forces",
+      "x": 65,
+      "y": 69,
+      "locationId": "loc-halley",
+      "unlockChapter": 7,
+      "summary": "Sovereign Ardessan civil-military liaison reporting strictly to Caelum City; coordinates laterally with CMISF and NGOs to shield displaced families."
+    }
+  ],
+  "codex": [
+    {
+      "id": "fac-ardessa",
+      "title": "Republic of Ardessa",
+      "category": "faction",
+      "unlockChapter": 1,
+      "summary": "Coastal republic (~14.2M people) straddling the Halcyon Narrows. Strained by port modernization debt and internal security splits."
+    },
+    {
+      "id": "fac-norvale",
+      "title": "Federation of Norvale",
+      "category": "faction",
+      "unlockChapter": 1,
+      "summary": "Northern regional maritime power (~68M people) operating on NST (UTC+2), with national elections approaching in May 2030."
+    },
+    {
+      "id": "fac-cmg",
+      "title": "Crown Meridian Group (CMG)",
+      "category": "faction",
+      "unlockChapter": 1,
+      "summary": "Multinational port, subsea fiber, and energy-infrastructure firm based in Corvalis, holding a 40% lease stake in Port Halcyon Pier 4.",
+      "updates": [
+        {
+          "chapter": 11,
+          "summary": "Technical attribution links CMG's maritime risk subsidiary (MMRS) and leased MeridianLink satellite terminals to covert interference and targeted shipments."
+        },
+        {
+          "chapter": 18,
+          "summary": "Pier 4 concession frozen pending multinational arbitration; international warrants active against key intermediaries."
+        }
+      ]
+    },
+    {
+      "id": "fac-vsd",
+      "title": "Veyran Security Directorate (VSD)",
+      "category": "faction",
+      "unlockChapter": 2,
+      "summary": "Armed political-military faction originating in Ardessa's northern Veyran Province following the 2027 dissolution of coastal garrison commands.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "Field encounters reveal uneven discipline across VSD checkpoints, hinting at competing priorities inside the movement."
+        },
+        {
+          "chapter": 16,
+          "summary": "An internal breach between Col. Marek Kovac's sovereigntists and Gen. Antonin Brzek's hardliners decisively ends the Maren Dam standoff."
+        }
+      ]
+    },
+    {
+      "id": "fac-estara",
+      "title": "Commonwealth of Estara",
+      "category": "faction",
+      "unlockChapter": 4,
+      "summary": "Democratic southern neighbor (~22M people) supplying conventional ground units under strict parliamentary legality rules."
+    },
+    {
+      "id": "fac-sable",
+      "title": "Task Group Sable",
+      "category": "faction",
+      "unlockChapter": 12,
+      "summary": "Independent Estara-Norvale joint special operations detachment (Squadron 4) tasked with small-footprint reconnaissance and high-risk recovery."
+    },
+    {
+      "id": "eq-lancer4",
+      "title": "Lancer-4 Main Battle Tank",
+      "category": "equipment",
+      "unlockChapter": 5,
+      "summary": "Four-crew composite main battle tank carrying a 120mm gun. High protection, heavy fuel and bridge-weight demand."
+    },
+    {
+      "id": "eq-badger8",
+      "title": "Badger-8 Infantry Fighting Vehicle",
+      "category": "equipment",
+      "unlockChapter": 2,
+      "summary": "Tracked armored transport fitted with a 30mm autocannon used by Estaran mechanized infantry."
+    },
+    {
+      "id": "term-tz",
+      "title": "AST vs. NST Time Zones",
+      "category": "term",
+      "unlockChapter": 1,
+      "summary": "Ardessa and Estara operate on AST (UTC+3). Norvale operates on NST (UTC+2), one hour behind the coastal theater."
+    },
+    {
+      "id": "term-loac",
+      "title": "Proportionality & Dual-Use Targets",
+      "category": "term",
+      "unlockChapter": 4,
+      "summary": "Under international law of armed conflict, civilian infrastructure such as power stations and bridges carries strict precautions before military force is authorized."
+    },
+    {
+      "id": "rec-accord",
+      "title": "Maritime Corridor Accord",
+      "category": "record",
+      "unlockChapter": 4,
+      "summary": "Provisional multilateral framework authorizing CMISF to protect public corridor infrastructure and humanitarian lanes under national caveats."
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl-01",
+      "dateLabel": "Oct 8-9, 2029 (NST)",
+      "title": "Peacetime Friction & Coastal Flicker",
+      "summary": "Coalition staff audit readiness and legal language at Fort Aldermark before Port Halcyon monitoring flags sudden telemetry anomalies.",
+      "locationId": "loc-aldermark",
+      "characterIds": ["yuuka", "yuusei", "yuumi", "yuuki"],
+      "unlockChapter": 1
+    },
+    {
+      "id": "tl-02",
+      "dateLabel": "Oct 9-10, 2029 (AST)",
+      "title": "Port Halcyon Attack",
+      "summary": "Explosions strike Pier 3, harbor radar, and customs power, forcing Estaran security units and dockworkers into a chaotic night withdrawal.",
+      "locationId": "loc-port-halcyon",
+      "characterIds": ["yuume", "yuuri"],
+      "unlockChapter": 2
+    },
+    {
+      "id": "tl-03",
+      "dateLabel": "Oct 11-13, 2029 (AST)",
+      "title": "Sallow Pass Observation",
+      "summary": "A recon element logs unexpected commercial-grade night transshipments entering Veyran Rail Yard.",
+      "locationId": "loc-sallow-pass",
+      "characterIds": ["yuura"],
+      "unlockChapter": 3
+    },
+    {
+      "id": "tl-04",
+      "dateLabel": "Oct 14-15, 2029 (NST)",
+      "title": "Provisional CMISF Mandate",
+      "summary": "Norvale, Estara, and Ardessa compromise on a restricted stabilization authorization despite unresolved legal caveats.",
+      "locationId": "loc-aldermark",
+      "characterIds": ["yuuka", "yuumi", "yuurei"],
+      "unlockChapter": 4
+    },
+    {
+      "id": "tl-08",
+      "dateLabel": "Oct 29-30, 2029 (AST)",
+      "title": "Kestler Rail Line 3 Engagement",
+      "summary": "Bravo Company secures a contested industrial depot at the cost of its first combat fatality and uncovers sophisticated relay hardware.",
+      "locationId": "loc-kestler",
+      "characterIds": ["yuume", "yuuri"],
+      "unlockChapter": 8
+    },
+    {
+      "id": "tl-11",
+      "dateLabel": "Nov 9-11, 2029 (NST)",
+      "title": "Attribution Breakthrough",
+      "summary": "Technical correlation ties maritime AIS spoofing and encrypted relays back to commercial maritime leases rather than a rival state fleet.",
+      "locationId": "loc-marlow",
+      "characterIds": ["langley", "yuuki", "yuuko"],
+      "unlockChapter": 11
+    },
+    {
+      "id": "tl-12",
+      "dateLabel": "Nov 14-15, 2029 (AST)",
+      "title": "North Yards Extraction",
+      "summary": "Joint recovery pulls hard-copy manifests out of Kestler under heavy counterattack, causing severe wounds and a Task Group Sable fatality.",
+      "locationId": "loc-kestler",
+      "characterIds": ["yuura", "yuume", "yuuri"],
+      "unlockChapter": 12
+    },
+    {
+      "id": "tl-16",
+      "dateLabel": "Dec 5-6, 2029 (AST)",
+      "title": "Maren Dam Ceasefire",
+      "summary": "A decisive push up R-19 converges with an internal VSD refusal to blow the dam, ending major combat operations.",
+      "locationId": "loc-maren-dam",
+      "characterIds": ["yuume", "yuusha", "yuuna", "yuuri"],
+      "unlockChapter": 16
+    },
+    {
+      "id": "tl-18",
+      "dateLabel": "Jan 24-26, 2030 (AST)",
+      "title": "Settlement & Oversight",
+      "summary": "Port oversight rules take effect, Pier 4 remains frozen pending arbitration, and surviving personnel turn toward recovery and accountability.",
+      "locationId": "loc-port-halcyon",
+      "characterIds": ["yuuka", "yuumi", "yuurei", "yuunagi"],
+      "unlockChapter": 18
+    }
+  ]
+}
