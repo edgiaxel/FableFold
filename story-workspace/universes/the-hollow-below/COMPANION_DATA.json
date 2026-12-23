@@ -1,0 +1,356 @@
+{
+  "guideConfig": {
+    "tabs": {
+      "map": "Global Atlas",
+      "characters": "Personnel",
+      "codex": "Field Guide",
+      "timeline": "Chronology"
+    },
+    "codexCategories": [
+      { "id": "frame", "label": "Frames" },
+      { "id": "veyr", "label": "Veyr Logs" },
+      { "id": "compact", "label": "EDC & Sites" },
+      { "id": "system", "label": "Systems" }
+    ]
+  },
+  "map": {
+    "title": "Earth Defense Compact Monitoring Atlas",
+    "subtitle": "Unlocks regions and field nodes strictly as chapters reveal them.",
+    "mode": "world",
+    "locations": [
+      {
+        "id": "meridian-academy",
+        "name": "Meridian Defense Academy",
+        "x": 16,
+        "y": 32,
+        "unlockChapter": 1,
+        "kind": "camp",
+        "faction": "EDC Training Directorate",
+        "summary": "International pilot and technical academy on Port Townsend Basin, Cascadia, opened in 2037.",
+        "lockedLabel": "Uncharted Facility"
+      },
+      {
+        "id": "meridian-grounds",
+        "name": "Coastal Assessment Grounds",
+        "x": 13,
+        "y": 37,
+        "unlockChapter": 5,
+        "kind": "landmark",
+        "faction": "Meridian Defense Academy",
+        "summary": "Flooded quarry and seawall obstacle course used for live ballast qualification runs.",
+        "lockedLabel": "Restricted Sector"
+      },
+      {
+        "id": "new-valencia",
+        "name": "New Valencia (Levante Metro)",
+        "x": 49,
+        "y": 35,
+        "unlockChapter": 4,
+        "kind": "capital",
+        "faction": "European Bloc (Civil)",
+        "summary": "Ordinary coastal metropolis in eastern Iberia protected behind acoustic seawalls and warning sirens.",
+        "lockedLabel": "Uncharted Coast"
+      },
+      {
+        "id": "kamaishi-sector",
+        "name": "Kamaishi-Sendai Forward Sector",
+        "x": 85,
+        "y": 35,
+        "unlockChapter": 7,
+        "kind": "port",
+        "faction": "East Asian Industrial Pact",
+        "summary": "Battered Tōhoku steel and geothermal coastline guarding northern Pacific industrial infrastructure.",
+        "lockedLabel": "Uncharted Pacific Zone",
+        "updates": [
+          { "chapter": 20, "summary": "Lower Kamaishi evacuated and abandoned after pressurized H2S and alkaline brine sinkhole rupture." },
+          { "chapter": 31, "summary": "Sulfur vents tapering steeply under quiet 0.09 Hz dormant monitoring watch." }
+        ]
+      },
+      {
+        "id": "halifax-hq",
+        "name": "Halifax Maritime Command",
+        "x": 31,
+        "y": 29,
+        "unlockChapter": 16,
+        "kind": "capital",
+        "faction": "Earth Defense Compact",
+        "summary": "Headquarters of the eleven-bloc Earth Defense Compact established under the 2033 Treaty of Lisbon.",
+        "lockedLabel": "Restricted Command"
+      },
+      {
+        "id": "reykjanes-strip",
+        "name": "Reykjanes Geothermal Strip",
+        "x": 44,
+        "y": 17,
+        "unlockChapter": 19,
+        "kind": "landmark",
+        "faction": "European Defense Directorate",
+        "summary": "High-latitude Icelandic geothermal ridge defended against soaring Kites and Hounds.",
+        "lockedLabel": "Uncharted Northern Node"
+      },
+      {
+        "id": "salar-9",
+        "name": "Salar-9 Deep Complex",
+        "x": 28,
+        "y": 73,
+        "unlockChapter": 17,
+        "kind": "bunker",
+        "faction": "EDC / Andean Oversight",
+        "summary": "High-altitude Atacama deep rotary shaft reaching interconnected subterranean mineral conduits.",
+        "lockedLabel": "Restricted Borehole",
+        "updates": [
+          { "chapter": 23, "summary": "Widened access shaft leading 4.1 km down to vast glowing conduit caverns." },
+          { "chapter": 30, "summary": "Deep conduit system at 5.8 km quenched into calm 0.08 Hz dormancy." }
+        ]
+      },
+      {
+        "id": "antofagasta",
+        "name": "Antofagasta Staging Port",
+        "x": 25,
+        "y": 69,
+        "unlockChapter": 26,
+        "kind": "port",
+        "faction": "Operation Quiet Vein",
+        "summary": "Heavy coastal rail hub assembling X-04 Sond cryo-brine rigs and surface defense wings.",
+        "lockedLabel": "Uncharted Port",
+        "updates": [
+          { "chapter": 31, "summary": "Site of final perimeter stand, field triage wards, and confirmed six-basin stabilization." }
+        ]
+      }
+    ],
+    "routes": [
+      { "id": "r-pac", "from": "meridian-academy", "to": "kamaishi-sector", "label": "Pacific Transit", "dashed": true, "unlockChapter": 10 },
+      { "id": "r-hal", "from": "meridian-academy", "to": "halifax-hq", "label": "Command Wire", "dashed": true, "unlockChapter": 16 },
+      { "id": "r-sal", "from": "halifax-hq", "to": "salar-9", "label": "South Corridor", "dashed": true, "unlockChapter": 17 },
+      { "id": "r-ant", "from": "antofagasta", "to": "salar-9", "label": "Mountain Rail Spur", "dashed": false, "unlockChapter": 26 }
+    ]
+  },
+  "characters": [
+    {
+      "id": "yuuka", "name": "Yuuka Osei", "role": "Section Lead / Drive (Kestrel-1)", "faction": "Cohort 06", "x": 16, "y": 32, "locationId": "meridian-academy", "unlockChapter": 1,
+      "summary": "Composed Ghanaian squad lead who keeps Meridian's graduating section organized while carrying private exhaustion.",
+      "updates": [
+        { "chapter": 10, "locationId": "kamaishi-sector", "summary": "Deployed to Forward Sector East commanding Cohort 06 provisional section." },
+        { "chapter": 26, "locationId": "antofagasta", "role": "Tactical Floor Coordinator", "summary": "Shifts to theater coordination, sharing command burdens openly." },
+        { "chapter": 32, "locationId": "meridian-academy", "summary": "Returns to Meridian's memorial courtyard, guiding the next cohort alongside peers." }
+      ]
+    },
+    {
+      "id": "yuuna", "name": "Yuuna Alverez", "role": "Drive Pilot (Kestrel-3)", "faction": "Cohort 06", "x": 16, "y": 32, "locationId": "meridian-academy", "unlockChapter": 1,
+      "summary": "Fiery, mechanically gifted Chilean welder's daughter whose speed outpaces cautious braking.",
+      "updates": [
+        { "chapter": 11, "locationId": "kamaishi-sector", "summary": "Crosses lanes during first live breach, losing Kestrel-3's left forearm actuator." },
+        { "chapter": 18, "locationId": "meridian-academy", "summary": "Re-paired with Yuuri Lindholm in Kestrel-3R rehab simulator trials." },
+        { "chapter": 30, "locationId": "salar-9", "role": "Drive Pilot (Kestrel-3R)", "summary": "Follows Yuuri's blind seismic timing to clear the west collar and extract Sond-01's crew." },
+        { "chapter": 32, "locationId": "meridian-academy", "summary": "Recovers from temple burn scar, steady and laughing beside Yuuri." }
+      ]
+    },
+    {
+      "id": "yuuri", "name": "Yuuri Lindholm", "role": "Vector Pilot (Kestrel-5)", "faction": "Cohort 06", "x": 16, "y": 32, "locationId": "meridian-academy", "unlockChapter": 1,
+      "summary": "Soft-spoken, sharply observant Finnish pilot with acute low-signal hearing.",
+      "updates": [
+        { "chapter": 5, "summary": "Notices a strange low ring before dummy sleds veer toward a generator pump." },
+        { "chapter": 18, "summary": "Re-paired with Yuuna Alverez on Kestrel-3R after Nadia's grounding." },
+        { "chapter": 30, "locationId": "salar-9", "role": "Vector Pilot (Kestrel-3R)", "summary": "Silences panic at 5.8 km and directs the decisive blind pile-bunker shot." },
+        { "chapter": 32, "locationId": "meridian-academy", "summary": "Healing from acoustic trauma with quiet newfound confidence." }
+      ]
+    },
+    {
+      "id": "yuuki", "name": "Yuuki Petrov", "role": "Vector Pilot (V-Pair)", "faction": "Cohort 06", "x": 16, "y": 32, "locationId": "meridian-academy", "unlockChapter": 1,
+      "summary": "Deadpan Estonian shortcut coder who masks sharp tactical focus behind low-energy humor.",
+      "updates": [
+        { "chapter": 15, "locationId": "kamaishi-sector", "summary": "Unannounced clutter filter glitches on muddy ridge, straining partnership with Yuumi." },
+        { "chapter": 28, "locationId": "salar-9", "role": "Vector Pilot (X-04 Sond-01)", "summary": "Asks Yuumi's permission aloud before running an improvised slide macro down slick rock." },
+        { "chapter": 32, "locationId": "meridian-academy", "summary": "Recovers from cracked ribs alongside Yuumi on Meridian's sunlit pier." }
+      ]
+    },
+    {
+      "id": "yuumi", "name": "Yuumi Laurent", "role": "Drive Pilot (V-Pair)", "faction": "Cohort 06", "x": 16, "y": 32, "locationId": "meridian-academy", "unlockChapter": 1,
+      "summary": "Refined French perfectionist prioritizing exact form and protocol above improvisation.",
+      "updates": [
+        { "chapter": 28, "locationId": "salar-9", "role": "Drive Pilot (X-04 Sond-01)", "summary": "Releases textbook rigidity to survive a deep shaft ambush with Yuuki." },
+        { "chapter": 31, "locationId": "antofagasta", "summary": "Extracted injured from entombed Sond-01; wears a collarbone sling." }
+      ]
+    },
+    {
+      "id": "yuura", "name": "Yuura Takahashi", "role": "Drive Pilot (Swallow-03)", "faction": "Cohort 06", "x": 16, "y": 32, "locationId": "meridian-academy", "unlockChapter": 1,
+      "summary": "Energetic Japanese ferry captain's daughter piloting high-mobility interceptors with Priya.",
+      "updates": [
+        { "chapter": 10, "locationId": "kamaishi-sector", "summary": "Confronts real coastal displacement along the Sendai-Kamaishi rail line." },
+        { "chapter": 29, "locationId": "antofagasta", "summary": "Draws Hounds off civilian evacuation trucks across dusty outer gullies." }
+      ]
+    },
+    {
+      "id": "yuusha", "name": "Yuusha Callahan", "role": "Drive Pilot (Anvil-02)", "faction": "Cohort 06", "x": 16, "y": 32, "locationId": "meridian-academy", "unlockChapter": 1,
+      "summary": "Free-spirited Irish bassist who turns hauntingly focused when crisis strips away distractions.",
+      "updates": [
+        { "chapter": 15, "locationId": "kamaishi-sector", "summary": "Locks sober on the ridge rim, intercepting a Ram to save Kestrel-Five." },
+        { "chapter": 29, "locationId": "antofagasta", "summary": "Wrestles a charging Ram clear of the final evacuation viaduct." }
+      ]
+    },
+    {
+      "id": "yuusei", "name": "Yuusei Kowalski", "role": "Logistics & Reserve Pilot (Utility-1)", "faction": "Cohort 06", "x": 16, "y": 32, "locationId": "meridian-academy", "unlockChapter": 1,
+      "summary": "Relentless Polish supply coordinator whose dry dad jokes hide chronic overwork.",
+      "updates": [
+        { "chapter": 12, "locationId": "kamaishi-sector", "summary": "Ordered onto mandatory medical rest by Dr. Rahman after near-collapse." },
+        { "chapter": 26, "locationId": "antofagasta", "summary": "Delegates staging tasks cleanly while preparing Operation Quiet Vein." }
+      ]
+    },
+    {
+      "id": "yuuko", "name": "Yuuko Nair", "role": "Telemetry & Systems Track", "faction": "Cohort 06", "x": 16, "y": 32, "locationId": "meridian-academy", "unlockChapter": 1,
+      "summary": "Data-driven Indian systems specialist determined to verify instrument truth.",
+      "updates": [
+        { "chapter": 18, "summary": "Confronts her own clinical bluntness after upsetting Nadia and Yuuri, making honest amends." },
+        { "chapter": 21, "summary": "Demonstrates low-energy brine quenching on live relay tissue with Dr. Goldstein." }
+      ]
+    },
+    {
+      "id": "yuume", "name": "Yuume Delgado", "role": "Vector Pilot (Kestrel-7) / Quartermaster", "faction": "Cohort 06", "x": 16, "y": 32, "locationId": "meridian-academy", "unlockChapter": 1,
+      "summary": "Resourceful, guarded Filipino cadet fiercely protective of rations and spare parts.",
+      "updates": [
+        { "chapter": 15, "locationId": "kamaishi-sector", "summary": "Drops crate hesitation to rescue Kestrel-Five with Mateo." },
+        { "chapter": 26, "locationId": "antofagasta", "summary": "Celebrates her leap-day twentieth birthday before surface shuttle runs." }
+      ]
+    },
+    {
+      "id": "yuurei", "name": "Yuurei Chen", "role": "Command-Staff Liaison & Analyst", "faction": "Cohort 06", "x": 16, "y": 32, "locationId": "meridian-academy", "unlockChapter": 1,
+      "summary": "Poised Singaporean historian and treaty analyst skilled with archival precedent.",
+      "updates": [
+        { "chapter": 22, "locationId": "halifax-hq", "summary": "Miscalculates with 2036 archive leverage, then earns a 72-hour recon hold via candor." },
+        { "chapter": 32, "locationId": "meridian-academy", "summary": "Archives unredacted public monitoring records transparently." }
+      ]
+    },
+    {
+      "id": "yuunagi", "name": "Yuunagi Benali", "role": "Vector Pilot (Badger-04)", "faction": "Cohort 06", "x": 16, "y": 32, "locationId": "meridian-academy", "unlockChapter": 1,
+      "summary": "Calm Moroccan survey pilot bringing ecological literacy to deep geology.",
+      "updates": [
+        { "chapter": 21, "locationId": "salar-9", "summary": "Links Veyr breach behavior to calcifying reef repair responses." },
+        { "chapter": 30, "locationId": "salar-9", "role": "Vector Pilot (X-04 Sond-02)", "summary": "Reads phase trough cues to quench the east feeder collar." }
+      ]
+    },
+    {
+      "id": "langley", "name": "Langley Verica", "role": "Telemetry & Audit Specialist", "faction": "Cohort 06", "x": 16, "y": 32, "locationId": "meridian-academy", "unlockChapter": 1,
+      "summary": "Dry, analytical Austrian human auditor scrutinizing EDC telemetry anomalies.",
+      "updates": [
+        { "chapter": 24, "locationId": "salar-9", "summary": "Synthesizes twelve years of data and corrects her father's 2038 fracture assumption." },
+        { "chapter": 32, "locationId": "meridian-academy", "summary": "Joins the open six-basin monitoring charter publicly." }
+      ]
+    },
+    {
+      "id": "marisol", "name": "Marisol Navarro", "role": "Civic Beat Reporter", "faction": "Levante Chronicle", "x": 49, "y": 35, "locationId": "new-valencia", "unlockChapter": 4,
+      "summary": "Persistent Iberian journalist documenting war costs, press friction, and coastal recovery."
+    },
+    {
+      "id": "bergstrom", "name": "Capt. Emilie Bergstrom", "role": "Drive Pilot (Kestrel-2)", "faction": "Active Wing", "x": 85, "y": 35, "locationId": "kamaishi-sector", "unlockChapter": 7,
+      "summary": "Seasoned Swedish veteran first to witness Veyr pipe-sealing behavior in Sector C.",
+      "updates": [
+        { "chapter": 29, "locationId": "antofagasta", "summary": "Saves the winch line during final perimeter defense while losing partner Lt. Haddad." }
+      ]
+    },
+    {
+      "id": "diallo", "name": "Capt. Amina Diallo", "role": "Flight Leader (Iron-4)", "faction": "Active Wing", "x": 85, "y": 35, "locationId": "kamaishi-sector", "unlockChapter": 9,
+      "summary": "Nine-year Senegalese veteran commanding forward lines with unsentimental clarity."
+    },
+    {
+      "id": "goldstein", "name": "Dr. Miriam Goldstein", "role": "Chief Xenogeobiologist", "faction": "EDC Bio-Geo Lab", "x": 16, "y": 32, "locationId": "meridian-academy", "unlockChapter": 14,
+      "summary": "Methodical scientist separating verified mineral assays from wartime assumptions."
+    },
+    {
+      "id": "moreau", "name": "Amb. Claire Moreau", "role": "Chair, EDC Strategic Council", "faction": "European Bloc", "x": 31, "y": 29, "locationId": "halifax-hq", "unlockChapter": 16,
+      "summary": "French diplomat balancing eleven sovereign blocs through wartime crises and public reform."
+    },
+    {
+      "id": "pendelton", "name": "Gen. Arthur Pendelton", "role": "Theater Commander", "faction": "Halifax HQ", "x": 31, "y": 29, "locationId": "halifax-hq", "unlockChapter": 6,
+      "summary": "Overworked British pragmatist steering global operations under acute scarcity."
+    },
+    {
+      "id": "mendoza", "name": "Dr. Rafael Mendoza", "role": "Chief Deep-Crust Seismologist", "faction": "Salar-9", "x": 28, "y": 73, "locationId": "salar-9", "unlockChapter": 17,
+      "summary": "Chilean seismologist tracking interconnected deep conduit pressure below Atacama."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-yuumi-yuuki", "from": "yuumi", "to": "yuuki", "label": "Unexpected sim pairing", "unlockChapter": 2,
+      "updates": [
+        { "chapter": 15, "label": "Fractured after hidden script glitch" },
+        { "chapter": 28, "label": "Deep mutual trust inside Sond-01" }
+      ]
+    },
+    {
+      "id": "rel-yuuna-yuuri", "from": "yuuna", "to": "yuuri", "label": "Section peers", "unlockChapter": 5,
+      "updates": [
+        { "chapter": 18, "label": "Experimental Kestrel-3R trial pair" },
+        { "chapter": 30, "label": "Synchronized trust under blind fire" }
+      ]
+    },
+    {
+      "id": "rel-yuuko-langley", "from": "yuuko", "to": "langley", "label": "Telemetry partners", "unlockChapter": 3,
+      "updates": [
+        { "chapter": 24, "label": "Shared truth synthesis & steady warmth" }
+      ]
+    }
+  ],
+  "codex": [
+    {
+      "id": "cdx-slnl", "title": "Split-Load Neural Link (SLNL)", "category": "system", "unlockChapter": 2,
+      "summary": "Non-invasive dual-pilot architecture dividing Drive (locomotion) and Vector (sensor/systems) tasks to prevent single-brain cognitive overload."
+    },
+    {
+      "id": "cdx-kestrel", "title": "MK-III Kestrel", "category": "frame", "unlockChapter": 3,
+      "summary": "31 m, 510 t general-purpose CAIRN Frame using distributed limb EHAs and replaceable ceramic armor plates (~115 min peak endurance)."
+    },
+    {
+      "id": "cdx-anvil", "title": "MK-III Anvil", "category": "frame", "unlockChapter": 5,
+      "summary": "34 m, 760 t heavy assault Frame built for high torque grappling and thick armor protection; heavy ground footprint limits mud mobility."
+    },
+    {
+      "id": "cdx-swallow", "title": "MK-IV Swallow", "category": "frame", "unlockChapter": 5,
+      "summary": "28 m, 415 t high-mobility interceptor using short-burn directional thruster hops; lighter armor requires flank speed."
+    },
+    {
+      "id": "cdx-badger", "title": "MK-III Badger (S-Type)", "category": "frame", "unlockChapter": 5,
+      "summary": "27 m, 430 t low-profile subterranean survey Frame equipped with ceramic thermal shielding and deep ground sonar."
+    },
+    {
+      "id": "cdx-sond", "title": "X-04 Sond (Prototypes 01 & 02)", "category": "frame", "unlockChapter": 26,
+      "summary": "Two stripped reconnaissance chassis fitted with external cryo-brine tanks and injection lances for deep-crust quenching. Fragile tanks require armed escort."
+    },
+    {
+      "id": "cdx-veyr-early", "title": "Veyr Morphotypes (Field Observations)", "category": "veyr", "unlockChapter": 7,
+      "summary": "Human classification covering scuttling Mites, fast Hounds, armored Rams, burrowing Augers, soaring Kites, and towering siege Monoliths.",
+      "updates": [
+        { "chapter": 14, "summary": "Assays reveal hyperalkaline serpentinization fluid chemistry and a mineral-repair chelating enzyme lacking digestive protein breakdown." },
+        { "chapter": 24, "summary": "Confirmed non-sentient homeostatic deep-biosphere seed organisms reacting automatically to crust fractures and pressure loss." }
+      ]
+    },
+    {
+      "id": "cdx-edc", "title": "Earth Defense Compact (EDC)", "category": "compact", "unlockChapter": 1,
+      "summary": "Coalition of eleven regional sovereign signatory blocs formed under the 2033 Treaty of Lisbon to coordinate defense, research, and coastal protection.",
+      "updates": [
+        { "chapter": 32, "summary": "Restructuring under the Lisbon-Charter Inquiry into an open six-basin monitoring and rapid-response charter." }
+      ]
+    },
+    {
+      "id": "cdx-quench", "title": "Chelated Cryo-Brine Quench", "category": "system", "unlockChapter": 21,
+      "summary": "Chilled magnesium-calcium brine solution capable of shifting active Veyr conduit relays out of runaway heat into quiet 0.08 Hz dormancy without fracturing rock."
+    },
+    {
+      "id": "cdx-lures", "title": "Acoustic-Seismic Lure Pylons", "category": "system", "unlockChapter": 27,
+      "summary": "Non-explosive surface beacons mimicking shallow drilling vibrations to pull defensive Veyr morphotypes away from civilian corridors."
+    }
+  ],
+  "timeline": [
+    { "id": "tl-2031", "dateLabel": "October 14, 2031", "title": "The Six Falls", "summary": "Six bolide-like impacts strike tectonic coastal margins around Earth.", "unlockChapter": 1 },
+    { "id": "tl-2033", "dateLabel": "November 8, 2033", "title": "Treaty of Lisbon", "summary": "Eleven sovereign regional blocs establish the Earth Defense Compact at Halifax.", "unlockChapter": 1 },
+    { "id": "tl-2037", "dateLabel": "April 6, 2037", "title": "Meridian Defense Academy Opens", "summary": "First international pilot academy cohort enters training in Cascadia.", "unlockChapter": 1 },
+    { "id": "tl-ch1", "dateLabel": "October 12, 2043", "title": "Qualification Moved Forward", "summary": "Halifax accelerates Cohort 06 final assessment by fourteen days.", "locationId": "meridian-academy", "characterIds": ["yuuka"], "unlockChapter": 1 },
+    { "id": "tl-ch7", "dateLabel": "November 3, 2043", "title": "Sector C Breach", "summary": "Kestrel-2 witnesses a Ram and Hounds seal a ruptured steam pipe instead of finishing crippled Frames.", "locationId": "kamaishi-sector", "characterIds": ["bergstrom"], "unlockChapter": 7 },
+    { "id": "tl-ch11", "dateLabel": "November 22, 2043", "title": "Slag Quay Deployment", "summary": "Cohort 06 holds Kamaishi rail viaduct open as two smelter tanks suffer damage.", "locationId": "kamaishi-sector", "characterIds": ["yuuna", "diallo"], "unlockChapter": 11 },
+    { "id": "tl-ch15", "dateLabel": "December 13, 2043", "title": "Northern Ridge Setback", "summary": "Command seal-charges open uphill fissures; Nadia grounded and multiple pairings dissolve.", "locationId": "kamaishi-sector", "characterIds": ["yuume", "yuusha"], "unlockChapter": 15 },
+    { "id": "tl-ch20", "dateLabel": "January 20, 2044", "title": "Lower Kamaishi Evacuated", "summary": "Station Three workers rescued moments before a brine sinkhole closes the eastern harbor.", "locationId": "kamaishi-sector", "unlockChapter": 20 },
+    { "id": "tl-ch24", "dateLabel": "February 15, 2044", "title": "Salar-9 Synthesis", "summary": "Twelve years of anomalies converge into proof of non-malicious crust-repair seed biology.", "locationId": "salar-9", "characterIds": ["langley", "yuuko", "yuunagi"], "unlockChapter": 24 },
+    { "id": "tl-ch27", "dateLabel": "March 6, 2044", "title": "Operation Quiet Vein Begins", "summary": "Honest disclosure broadcasts globally as acoustic lures protect three coasts.", "locationId": "antofagasta", "characterIds": ["pendelton", "yuuka"], "unlockChapter": 27 },
+    { "id": "tl-ch30", "dateLabel": "March 8, 2044", "title": "Root Nexus Quenched", "summary": "Simultaneous cryo-brine injection eases Earth's connected conduit grid down to 0.08 Hz.", "locationId": "salar-9", "characterIds": ["yuuri", "yuuna", "yuumi", "yuuki", "yuunagi"], "unlockChapter": 30 },
+    { "id": "tl-ch32", "dateLabel": "April 18, 2044", "title": "Monitoring Charter Transition", "summary": "Public Lisbon-Charter Inquiry convenes as Cohort Seven arrives at Meridian.", "locationId": "meridian-academy", "characterIds": ["yuuka"], "unlockChapter": 32 }
+  ]
+}
