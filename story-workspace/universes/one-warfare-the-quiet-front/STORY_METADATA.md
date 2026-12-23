@@ -2,7 +2,7 @@
 title: "ONE WARFARE: The Quiet Front"
 slug: "one-warfare-the-quiet-front"
 publication_status: "published"
-completion_status: "ongoing"
+completion_status: "completed"
 canon_packs:
   - "yuu-household"
 original_cast: true

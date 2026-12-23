@@ -2,7 +2,7 @@
 
 > [!CAUTION]
 > **PRIVATE PRODUCTION DOCUMENTATION — NEVER PUBLISH.**
-> Updated after each Pass 2 drafting batch. Currently reflects **Pass 2 Part 1 Drafted (Chapters 01–13 published ongoing; Chapters 14–25 pending Part 2)** — Campaign I events do NOT become confirmed franchise canon until the full 25-chapter manuscript completes and passes Creative Director review.
+> Updated after Pass 2 Part 2 completion (**all 25 chapters drafted and published as `completed`**). Per Creative Director rules, Campaign I events remain `COMPLETED — PENDING FINAL SIGN-OFF` before locking permanently as `CONFIRMED CANON` for Campaign II retrieval.
 
 ---
 
@@ -59,7 +59,7 @@
 
 ---
 
-## 4. Planned Campaign I End-State Snapshot (For Future Campaign II Retrieval — *Do NOT Treat as Published Canon Until Pass 2 Approval!*)
+## 4. Campaign I End-State Snapshot (Pending Final Sign-Off Before Hard Canon Lock for Campaign II Retrieval)
 
 - **Treaty State:** **Calder Interim Accord** (`2027-11-19`) active; 4-km demilitarized Veycross strip monitored by neutral Meren & Avenne observers; full replacement for expiring 2014 Treaty of Bramwell **not yet negotiated** (`2028–2029` deadline!).
 - **Selnor:** PM Halden survived no-confidence narrowly by pledging a **2028 parliamentary inquiry**; Defense Minister Sorel weakened but still in seat (`UNRESOLVED` if dismissed later); October 28 schoolhouse-clearing breach referred to independent military board; Alderstone Viaduct out of service.

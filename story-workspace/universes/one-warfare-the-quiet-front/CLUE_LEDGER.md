@@ -10,7 +10,7 @@
 - **Story Title / Slug:** *ONE WARFARE: The Quiet Front* / `one-warfare-the-quiet-front`
 - **Primary / Secondary Genres:** Military / War · Action / Adventure · Mystery / Thriller (Geopolitical / Intelligence)
 - **Continuity / Expansion:** `AU` (`new-au`) · Level 6 `multi-season-campaign` · Universe ID `one-warfare`
-- **Ledger Stage:** Pass 2 Part 1 Drafted (Ch. 01–13 live ongoing; Ch. 14–25 planned for Part 2). Clues `CLU-001`–`CLU-010`, `CLU-012` (partial: Brel Dalen sister), and `CLU-014` seed introduced on-page; full payoffs execute in Ch. 14–25.
+- **Ledger Stage:** **Complete Campaign I (Ch. 01–25 drafted & published; awaiting final Creative Director sign-off).** All genuine clues (`CLU-001`–`008`, `013`–`015`, `018`), fair-play red herrings (`CLU-009`–`011`), and deliberate ambiguities (`CLU-016` Low Confidence ROIC executive intent; `CLU-017` pending Ch. 22 unrouted caller trace) are executed verbatim in the finished manuscript.
 
 ---
 

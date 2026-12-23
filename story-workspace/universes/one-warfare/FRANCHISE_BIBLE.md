@@ -151,7 +151,7 @@ Manuscript prose introduces terms **one beat at a time in action**. Avoid acrony
 ## 9. Campaign & Expansion Overview (Internal)
 
 ### Campaign I — *ONE WARFARE: The Quiet Front* (`one-warfare-the-quiet-front`)
-- **Status:** Pass 1 Approved with Notes; Pass 2 Part 1 (Chapters 01–13) authorized for drafting and publication. Dedicated folder: `story-workspace/universes/one-warfare-the-quiet-front/`.
+- **Status:** Complete (all 25 chapters drafted, validated, published `completed` at `41,664` words). Pending final Creative Director post-read approval before locking hard `CONFIRMED CANON` for Campaign II retrieval. Dedicated folder: `story-workspace/universes/one-warfare-the-quiet-front/`.
 - **Internal Premise & Resolution Summary:** Grey-zone border pressure (*Operation Pale Gate*) initiated by Draeven hardliner Deputy Secretary Ivar Doren collides with a corner-cutting unpatched ROIC/BRTS maintenance relay, triggering a spoofed crossover-switch throw and rail-aspect flip that derails a slow freight train at Redwater Rail Gate on Oct 4, 2027. Misread intelligence, domestic political fear, and contractor negligence escalate the Ravelin Basin into limited multinational stabilization (*Operation Stillwater*) and severe Nov 1–2 highland/viaduct combat (*The Long Night*). Forensic telemetry, SIGINT drift correlation, and diplomatic back-channels converge to isolate the militant splinter without triggering full interstate war, culminating in *Operation Quiet Anchor* (Nov 9–10) and the imperfect **Calder Interim Accord** (Nov 16–19, 2027).
 
 ### Campaign II — *ONE WARFARE: The Broken Shield* *(Direction Established; Blueprint Deferred)*

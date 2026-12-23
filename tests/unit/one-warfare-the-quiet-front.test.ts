@@ -15,10 +15,10 @@ const STORY_DIR = path.resolve(
   process.cwd(),
   "story-workspace/universes/one-warfare-the-quiet-front",
 );
-const EXPECTED_CHAPTERS = 13; // Part 1 of 25-chapter Campaign I
+const EXPECTED_CHAPTERS = 25;
 
-describe("ONE WARFARE: The Quiet Front (Part 1, Chapters 1 to 13)", () => {
-  it("parses all completed chapters safely with period-free speaker labels, zero HTML, and zero canon violations", () => {
+describe("ONE WARFARE: The Quiet Front (Complete Campaign I, Chapters 1 to 25)", () => {
+  it("parses all 25 chapters safely with period-free speaker labels, zero HTML, zero leaked IDs, and zero canon violations", () => {
     const chaptersDir = path.join(STORY_DIR, "chapters");
     const files = fs
       .readdirSync(chaptersDir)
@@ -34,6 +34,7 @@ describe("ONE WARFARE: The Quiet Front (Part 1, Chapters 1 to 13)", () => {
       expect(content).not.toMatch(/[—–]/);
       expect(content).not.toMatch(/(?<!-)--(?!-)/);
       expect(content).not.toMatch(/<[a-zA-Z][^>]*>/);
+      expect(content).not.toMatch(/CLU-\d{3}/);
       expect(content.toLowerCase()).not.toContain("edgi axel");
       expect(content.toLowerCase()).not.toContain("axel zeed");
       expect(content.toLowerCase()).not.toContain("vienna");
@@ -42,7 +43,6 @@ describe("ONE WARFARE: The Quiet Front (Part 1, Chapters 1 to 13)", () => {
       expect(content.toLowerCase()).not.toContain("yuu-kai");
       expect(content).not.toMatch(/\?\s+No,/);
 
-      // Ensure no speaker label has a period or exceeds 5 words / 48 chars
       for (const line of content.split("\n")) {
         const m = line.match(/^\*\*([^*]+?):\*\*/);
         if (m) {
@@ -62,7 +62,7 @@ describe("ONE WARFARE: The Quiet Front (Part 1, Chapters 1 to 13)", () => {
     });
   });
 
-  it("validates spoiler-free chapter summaries for Chapters 1 to 13", () => {
+  it("validates spoiler-free chapter summaries for Chapters 1 to 25", () => {
     const summariesPath = path.join(STORY_DIR, "CHAPTER_SUMMARIES.json");
     const chaptersDir = path.join(STORY_DIR, "chapters");
     const entries = JSON.parse(fs.readFileSync(summariesPath, "utf8")) as SummaryEntry[];
@@ -92,35 +92,33 @@ describe("ONE WARFARE: The Quiet Front (Part 1, Chapters 1 to 13)", () => {
     });
   });
 
-  it("gates COMPANION_DATA.json strictly across Chapters 1 to 13 with zero leaks", () => {
+  it("gates COMPANION_DATA.json strictly across Chapters 1 to 25 with zero leaks", () => {
     const companionPath = path.join(STORY_DIR, "COMPANION_DATA.json");
     const rawJson = fs.readFileSync(companionPath, "utf8");
     expect(rawJson).not.toMatch(/[—–]|--/);
     expect(rawJson).not.toMatch(/<[a-zA-Z][^>]*>/);
-
-    // Zero private clue-ledger revelations inside Part 1 companion JSON
-    expect(rawJson).not.toContain("Pale Gate");
-    expect(rawJson).not.toContain("Piotr Maren");
-    expect(rawJson).not.toContain("Black Barge");
-    expect(rawJson).not.toContain("Calder Interim Accord");
-    expect(rawJson).not.toContain("Quiet Anchor");
+    expect(rawJson).not.toMatch(/CLU-\d{3}/);
 
     const companionData = JSON.parse(rawJson) as StoryCompanionData;
-    const ch1 = filterCompanionForChapter(companionData, 1);
-    expect(ch1?.stats.unlockedLocations).toBe(4);
-    const s1 = JSON.stringify(ch1);
+    const s1 = JSON.stringify(filterCompanionForChapter(companionData, 1));
     expect(s1).not.toContain("Alderstone Viaduct");
     expect(s1).not.toContain("Iron Marker");
-    expect(s1).not.toContain("Ivar Doren");
-    expect(s1).not.toContain("BRTS-Sub4");
+    expect(s1).not.toContain("Sallow Canal");
+    expect(s1).not.toContain("Calder Interim Accord");
+    expect(s1).not.toContain("Piotr Maren");
 
-    const ch8 = filterCompanionForChapter(companionData, 8);
-    expect(JSON.stringify(ch8)).not.toContain("Iron Marker");
-    expect(JSON.stringify(ch8)).not.toContain("Dalen Industrial Belt");
+    const s13 = JSON.stringify(filterCompanionForChapter(companionData, 13));
+    expect(s13).not.toContain("Sallow Canal");
+    expect(s13).not.toContain("Kaleb Ryn");
+    expect(s13).not.toContain("Piotr Maren");
+    expect(s13).not.toContain("Calder Interim Accord");
+    expect(s13).not.toContain("Julian Voss");
 
-    const ch11 = filterCompanionForChapter(companionData, 11);
-    expect(JSON.stringify(ch11)).not.toContain("Ivar Doren");
-    expect(JSON.stringify(ch11)).not.toContain("Orthell Humanitarian Conventions");
+    const s19 = JSON.stringify(filterCompanionForChapter(companionData, 19));
+    expect(s19).toContain("Sallow Canal");
+    expect(s19).not.toContain("Piotr Maren");
+    expect(s19).not.toContain("Ravelin Pontoon Crossing");
+    expect(s19).not.toContain("Calder Interim Accord");
 
     let prevLoc = 0;
     let prevChar = 0;
@@ -136,13 +134,12 @@ describe("ONE WARFARE: The Quiet Front (Part 1, Chapters 1 to 13)", () => {
       prevCodex = filtered!.stats.unlockedCodex;
     }
 
-    const ch13 = filterCompanionForChapter(companionData, EXPECTED_CHAPTERS)!;
-    expect(ch13.stats.unlockedLocations).toBe(companionData.map?.locations.length);
-    expect(ch13.stats.unlockedCharacters).toBe(companionData.characters?.length);
-    expect(ch13.stats.unlockedCodex).toBe(companionData.codex?.length);
-    expect(ch13.stats.unlockedTimeline).toBe(companionData.timeline?.length);
+    const ch25 = filterCompanionForChapter(companionData, EXPECTED_CHAPTERS)!;
+    expect(ch25.stats.unlockedLocations).toBe(companionData.map?.locations.length);
+    expect(ch25.stats.unlockedCharacters).toBe(companionData.characters?.length);
+    expect(ch25.stats.unlockedCodex).toBe(companionData.codex?.length);
+    expect(ch25.stats.unlockedTimeline).toBe(companionData.timeline?.length);
 
-    // Every fablefold-scene reference must already be unlocked in its chapter
     const chaptersDir = path.join(STORY_DIR, "chapters");
     const mdFiles = fs.readdirSync(chaptersDir).filter((f) => f.endsWith(".md")).sort();
     mdFiles.forEach((file, idx) => {

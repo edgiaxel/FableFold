@@ -21,7 +21,7 @@ This roadmap tracks **confirmed franchise direction** strictly separated from **
 - **Dependencies on Earlier Campaigns:** None (entry point of franchise).
 - **What It Must Preserve:** All baseline character rules (human AU, `she/her`, independent people, Langley human, Yuusei female) and core Orthell world foundation.
 - **What It Must Not Assume:** Any pre-existing prior ONE WARFARE drafts; Sacred Timeline kinship/household ties.
-- **Current Production Status:** **Pass 1 Approved with Notes — Pass 2 Part 1 (Ch. 01–13) Active** (`story-workspace/universes/one-warfare-the-quiet-front/STORY-PRODUCTION-PLAN.md`).
+- **Current Production Status:** **All 25 Chapters Complete & Published (`41,664` words) — Pending Final Sign-Off** (`story-workspace/universes/one-warfare-the-quiet-front/`).
 
 ### Campaign II — *ONE WARFARE: The Broken Shield*
 - **Project Type:** Main Campaign (Second of Three)

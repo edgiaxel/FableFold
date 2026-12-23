@@ -15,7 +15,7 @@
   },
   "map": {
     "title": "Ravelin Basin & Approaches",
-    "subtitle": "Orthell Theatre Map, Chapters 1 to 13",
+    "subtitle": "Orthell Theatre Map, Complete Campaign I",
     "mode": "world",
     "terrainPaths": [
       { "d": "M 0 0 L 24 0 L 22 22 L 26 42 L 28 54 L 24 66 L 34 78 L 28 96 L 0 96 Z", "kind": "water" },
@@ -242,6 +242,29 @@
         "kind": "capital",
         "faction": "Draeven Union",
         "summary": "Federal capital of the Draeven Union (~780 km northeast off-sheet, Draeven Western Time UTC+3)."
+      },
+      {
+        "id": "sallow-canal",
+        "name": "Sallow Canal",
+        "x": 60,
+        "y": 31,
+        "unlockChapter": 16,
+        "kind": "water",
+        "faction": "Shared Border Waterway",
+        "summary": "Narrow marshy border tributary where unlit Black Barge vessels moved cargo on Sunday nights prior to October 4.",
+        "updates": [
+          { "chapter": 20, "summary": "Matched to three Nerris RF burst-drift dates (Sep 19, Sep 26, Oct 3), proving smuggler logistics support to Iron Marker." }
+        ]
+      },
+      {
+        "id": "rav-pontoon",
+        "name": "Ravelin Pontoon Crossing",
+        "x": 56,
+        "y": 42,
+        "unlockChapter": 22,
+        "kind": "landmark",
+        "faction": "Selnor / Brey Engineers",
+        "summary": "Tactical steel crossing laid north of Bramwell under smoke on November 9, bypassing shattered Alderstone Viaduct for evacuation buses and tankers."
       }
     ],
     "routes": [
@@ -254,7 +277,8 @@
       { "id": "r-verne-dalen", "from": "verne", "to": "dalen", "label": "36 km", "unlockChapter": 11 },
       { "id": "r-varenka-gulf", "from": "port-varenka", "to": "gulf-of-oris", "label": "86 nm Patrol", "dashed": true, "unlockChapter": 6 },
       { "id": "r-nerris-calder", "from": "nerris-station", "to": "calder-station", "label": "SIGINT Link", "dashed": true, "unlockChapter": 2 },
-      { "id": "r-bramwell-pellford", "from": "bramwell", "to": "pellford", "label": "Rotary Courier", "dashed": true, "unlockChapter": 11 }
+      { "id": "r-bramwell-pellford", "from": "bramwell", "to": "pellford", "label": "Rotary Courier", "dashed": true, "unlockChapter": 11 },
+      { "id": "r-pontoon-oakhaven", "from": "rav-pontoon", "to": "oakhaven", "label": "Evac Corridor", "unlockChapter": 22 }
     ]
   },
   "characters": [
@@ -270,7 +294,10 @@
       "summary": "Blunt, protective engineer officer commanding 1st Combat Engineer Company at Camp Orla.",
       "updates": [
         { "chapter": 5, "locationId": "alderstone-viaduct", "summary": "Secures commercial quarry-cap tampering under Alderstone Viaduct and assumes defensive watch over the bridge." },
-        { "chapter": 9, "locationId": "highgate-pass", "summary": "Extracts wounded contractor guards and pulls a threatened fuel tanker clear during the Highgate turnoff ambush." }
+        { "chapter": 9, "locationId": "highgate-pass", "summary": "Extracts wounded contractor guards and pulls a threatened fuel tanker clear during the Highgate turnoff ambush." },
+        { "chapter": 18, "locationId": "alderstone-viaduct", "summary": "Executes controlled demolition of Alderstone's southern rail-approach span to halt armored crossing; loses Cpl Lukas Brel and evacuates wounded Sgt Dana Moric." },
+        { "chapter": 22, "locationId": "rav-pontoon", "summary": "Improvises timber lashings to complete the Ravelin pontoon crossing under smoke and harassing mortar fire." },
+        { "chapter": 25, "locationId": "alderstone-viaduct", "summary": "Visits recovering Moric in Halveth and watches temporary steel trusses rise beside Alderstone's pier." }
       ]
     },
     {
@@ -285,7 +312,10 @@
       "summary": "Measured crisis adviser in Halveth steering Parliament away from premature escalation. Unrelated to Yuuna Kanzaki.",
       "updates": [
         { "chapter": 3, "summary": "Guides PM Halden to a restrained Stage Two alert and initiates Halveth Protocol consultations with the Accord." },
-        { "chapter": 8, "locationId": "calder-station", "summary": "Helps secure the narrowly bounded Operation Stillwater stabilization mandate at Calder Station." }
+        { "chapter": 8, "locationId": "calder-station", "summary": "Helps secure the narrowly bounded Operation Stillwater stabilization mandate at Calder Station." },
+        { "chapter": 17, "locationId": "halveth", "summary": "Acknowledges her October 6 corridor oversight openly and drafts Halden's transparency statement." },
+        { "chapter": 21, "locationId": "calder-station", "summary": "Secures authorization for Operation Quiet Anchor rather than a costly frontal assault." },
+        { "chapter": 24, "locationId": "calder-station", "summary": "Signs off on the Calder Interim Accord while facing a 2028 parliamentary inquiry." }
       ]
     },
     {
@@ -299,7 +329,9 @@
       "unlockChapter": 2,
       "summary": "Deadpan, sleep-deprived signals specialist detached from Nerris who spots irregular commercial-band bursts near Veycross.",
       "updates": [
-        { "chapter": 12, "summary": "Challenges high-readiness invasion assumptions by pointing out flat Draeven military radio traffic." }
+        { "chapter": 12, "summary": "Challenges high-readiness invasion assumptions by pointing out flat Draeven military radio traffic." },
+        { "chapter": 20, "summary": "Matches Nerris burst-drift hits directly to Marta Lind's Sallow Canal barge dates." },
+        { "chapter": 25, "summary": "Leaves her automated filter running and finally takes fourteen hours of overdue sleep." }
       ]
     },
     {
@@ -313,7 +345,8 @@
       "unlockChapter": 2,
       "summary": "Analytical all-source fusion lead balancing satellite rail staging indicators against strict confidence standards.",
       "updates": [
-        { "chapter": 12, "summary": "Revises staging forecasts downward in line with flat military radio baselines pending independent verification." }
+        { "chapter": 12, "summary": "Revises staging forecasts downward in line with flat military radio baselines pending independent verification." },
+        { "chapter": 20, "summary": "Publishes confidence-rated Joint Assessment keeping top ROIC executive intent explicitly Low Confidence." }
       ]
     },
     {
@@ -327,7 +360,9 @@
       "unlockChapter": 2,
       "summary": "Independent neutral Meren auditor holding signed read-only access at Port Talis Cable Landing Station; flags a 3.4-second skew routing inland.",
       "updates": [
-        { "chapter": 12, "summary": "Prepares an inland drive to Dalen after consortium counsel stalls physical inspection of Node Four." }
+        { "chapter": 12, "summary": "Prepares an inland drive to Dalen after consortium counsel stalls physical inspection of Node Four." },
+        { "chapter": 20, "locationId": "dalen", "summary": "Extracts physical BRTS-Sub4 relay serial inside scorched Node Four, matching October 5 Port Talis logs." },
+        { "chapter": 25, "locationId": "port-talis", "summary": "Boards the 15:40 OST ferry west to Meren carrying her sealed forensic drive." }
       ]
     },
     {
@@ -374,7 +409,9 @@
       "unlockChapter": 4,
       "summary": "Tough, sharp-eyed logistics auditor spotting Selnor's 61 percent diesel reserve and opaque contractor riders at Pellford.",
       "updates": [
-        { "chapter": 11, "summary": "Uncovers duplicate 32,000-credit billing under code BRTS-Sub4 and quietly preserves photographic copies." }
+        { "chapter": 11, "summary": "Uncovers duplicate 32,000-credit billing under code BRTS-Sub4 and quietly preserves photographic copies." },
+        { "chapter": 19, "summary": "Finds another 48,000 credits of duplicate heating-oil billing and transmits records straight to Calder legal review." },
+        { "chapter": 22, "locationId": "rav-pontoon", "summary": "Delivers 24,000 liters of audited diesel via requisitioned ROIC rail tankers." }
       ]
     },
     {
@@ -399,7 +436,10 @@
       "unlockChapter": 4,
       "summary": "Exhausted Sector North radar officer managing delayed spares and the Sable Gap blind valley shadow.",
       "updates": [
-        { "chapter": 10, "summary": "Halts a ridge MANPADS picket from locking friendly helicopter Kite-7 during an IFF drop." }
+        { "chapter": 10, "summary": "Halts a ridge MANPADS picket from locking friendly helicopter Kite-7 during an IFF drop." },
+        { "chapter": 18, "summary": "Runs radar control on backup diesel through the storm blackout, guiding Kite-4 below low cloud." },
+        { "chapter": 22, "summary": "Stops a panicked MANPADS seeker lock on Kite-7 amid heavy EW spoofing." },
+        { "chapter": 25, "summary": "Hands off her headset to a rested relief captain and finally goes to sleep." }
       ]
     },
     {
@@ -411,7 +451,11 @@
       "y": 35,
       "locationId": "alderstone-viaduct",
       "unlockChapter": 5,
-      "summary": "Grounded platoon sergeant and Yuuna's sharp mechanical counterweight."
+      "summary": "Grounded platoon sergeant and Yuuna's sharp mechanical counterweight.",
+      "updates": [
+        { "chapter": 18, "summary": "Severely injured (left leg) during Alderstone demolition blast; evacuated to Halveth Role 3." },
+        { "chapter": 25, "locationId": "halveth", "summary": "Surgeons saved her leg; recovering on forearm crutches and aluminum brace in Halveth Rehab." }
+      ]
     },
     {
       "id": "brel",
@@ -422,7 +466,10 @@
       "y": 35,
       "locationId": "alderstone-viaduct",
       "unlockChapter": 5,
-      "summary": "Steady young sapper whose sister lives near the eastern turbine yards in Dalen; treated for a minor culvert cut."
+      "summary": "Steady young sapper whose sister lives near the eastern turbine yards in Dalen; treated for a minor culvert cut.",
+      "updates": [
+        { "chapter": 18, "summary": "Killed in action at 01:14 OST November 2 holding Alderstone's recessed firing box so armor could not cross." }
+      ]
     },
     {
       "id": "darek",
@@ -457,7 +504,11 @@
       "unlockChapter": 6,
       "summary": "Easygoing off-duty naval officer aboard DVS Aldren who locks razor-sharp once standing watch. Unrelated to Yuusei Kurose.",
       "updates": [
-        { "chapter": 6, "locationId": "gulf-of-oris", "summary": "Deploys aboard DVS Aldren to monitor outer Gulf transit lanes north of Port Talis." }
+        { "chapter": 6, "locationId": "gulf-of-oris", "summary": "Deploys aboard DVS Aldren to monitor outer Gulf transit lanes north of Port Talis." },
+        { "chapter": 14, "summary": "Prevents misidentification of a commercial survey tug during an overnight EEZ close-pass." },
+        { "chapter": 18, "summary": "Identifies a storm-blinded neutral oil tanker, halting premature lane-closure fire." },
+        { "chapter": 22, "summary": "Broadcasts Krelin's written stand-down to turn back a rogue patrol boat." },
+        { "chapter": 25, "locationId": "port-varenka", "summary": "Stands sober on Port Varenka's deck sealing an honest letter to a sailor's family." }
       ]
     },
     {
@@ -491,7 +542,12 @@
       "y": 39,
       "locationId": "mercy-north",
       "unlockChapter": 7,
-      "summary": "Quiet, anxious, remarkably steady surgeon serving at forward field hospital Mercy-North. Unrelated to Yuuki Fujimoto."
+      "summary": "Quiet, anxious, remarkably steady surgeon serving at forward field hospital Mercy-North. Unrelated to Yuuki Fujimoto.",
+      "updates": [
+        { "chapter": 15, "summary": "Fights over three hours trying to save Sgt Maj Ryn after night MEDEVAC arrival." },
+        { "chapter": 18, "summary": "Endures first MASCAL T4 expectant triage night beside Dr Kest as 32 surge cots fill." },
+        { "chapter": 25, "summary": "Steps off quiet final shift into winter sunlight with steady hands." }
+      ]
     },
     {
       "id": "kest",
@@ -513,7 +569,12 @@
       "y": 44,
       "locationId": "oakhaven",
       "unlockChapter": 7,
-      "summary": "Warm, grounded humanitarian coordinator managing early displaced families at Oakhaven."
+      "summary": "Warm, grounded humanitarian coordinator managing early displaced families at Oakhaven.",
+      "updates": [
+        { "chapter": 16, "summary": "Ends a 3,200-evacuee water-yard scuffle through calm authority and records Marta Lind's Sallow Canal barge dates." },
+        { "chapter": 22, "locationId": "rav-pontoon", "summary": "Escorts northern evacuation buses safely across the Ravelin pontoon crossing." },
+        { "chapter": 25, "locationId": "oakhaven", "summary": "Sees Marta Lind off homeward outside Oakhaven's reopened municipal clinic." }
+      ]
     },
     {
       "id": "holt",
@@ -537,7 +598,9 @@
       "unlockChapter": 8,
       "summary": "Exacting legal adviser drafting Operation Stillwater's defensive guardrails and evaluating humanitarian-law rules. Unrelated to Yuuko Tachibana.",
       "updates": [
-        { "chapter": 13, "summary": "Blocks blind artillery fire onto an unverified parish storage annex near Sable Gap." }
+        { "chapter": 13, "summary": "Blocks blind artillery fire onto an unverified parish storage annex near Sable Gap." },
+        { "chapter": 21, "summary": "Drafts Operation Quiet Anchor legal guardrails, BRTS suspension, and ROIC tanker requisition." },
+        { "chapter": 23, "summary": "Presents the preliminary Calder Tribunal Docket covering both BRTS and Selnor's schoolhouse breach." }
       ]
     },
     {
@@ -573,7 +636,10 @@
       "unlockChapter": 10,
       "summary": "Fast-talking, conscientious helicopter pilot flying rescue and courier lifts out of Bramwell. Unrelated to Yuume Minase.",
       "updates": [
-        { "chapter": 11, "locationId": "pellford", "summary": "Flies a courier hop to Pellford pressing Yuume for tail-rotor bearings and filtered fuel." }
+        { "chapter": 11, "locationId": "pellford", "summary": "Flies a courier hop to Pellford pressing Yuume for tail-rotor bearings and filtered fuel." },
+        { "chapter": 15, "locationId": "sable-gap", "summary": "Executes night MEDEVAC into sleet and gunfire, aborting a second hover to save crew after WO Taro is hit." },
+        { "chapter": 18, "locationId": "bramwell", "summary": "Flies emergency O-negative blood crates to Mercy-North aboard alternate airframe Kite-4." },
+        { "chapter": 22, "locationId": "sable-gap", "summary": "Evacuates injured bus driver in cleared Kite-7 through EW spoofing." }
       ]
     },
     {
@@ -585,7 +651,11 @@
       "y": 47,
       "locationId": "bramwell",
       "unlockChapter": 10,
-      "summary": "Meticulous hoist operator and dry counterweight aboard Kite-7."
+      "summary": "Meticulous hoist operator and dry counterweight aboard Kite-7.",
+      "updates": [
+        { "chapter": 15, "summary": "Struck by door-frame shrapnel in right forearm during Sable Gap lift; grounded for healing." },
+        { "chapter": 25, "summary": "Sling removed; returned to light apron duty beside Kite-7." }
+      ]
     },
     {
       "id": "yuurei",
@@ -596,7 +666,12 @@
       "y": 10,
       "locationId": "kaldor",
       "unlockChapter": 12,
-      "summary": "Poised, date-minded liaison noticing unrouted time-stamp discrepancies inside Council Annex 4. Unrelated to Yuunagi Shiraishi."
+      "summary": "Poised, date-minded liaison noticing unrouted time-stamp discrepancies inside Council Annex 4. Unrelated to Yuunagi Shiraishi.",
+      "updates": [
+        { "chapter": 17, "summary": "Spots 22:14 OST timestamp copied onto an unrouted Draeven Council flash memo." },
+        { "chapter": 24, "locationId": "calder-station", "summary": "Helps finalize the Calder Interim Accord and confirms Doren's quiet reassignment." },
+        { "chapter": 25, "locationId": "kaldor", "summary": "Files the unverified November 10 patrol-boat broadcast trace under Pending Review." }
+      ]
     },
     {
       "id": "krelin",
@@ -618,7 +693,68 @@
       "y": 10,
       "locationId": "kaldor",
       "unlockChapter": 12,
-      "summary": "Hardline Council official urging firm border pressure and citing unrouted intelligence memos."
+      "summary": "Hardline Council official urging firm border pressure and citing unrouted intelligence memos.",
+      "updates": [
+        { "chapter": 24, "summary": "Quietly relieved of border security authority and reassigned inland without public arrest." }
+      ]
+    },
+    {
+      "id": "ryn",
+      "name": "Kaleb Ryn",
+      "role": "Sergeant Major, Infantry Liaison",
+      "faction": "Republic of Orrin (ASA)",
+      "x": 74,
+      "y": 41,
+      "locationId": "sable-gap",
+      "unlockChapter": 15,
+      "summary": "Veteran Orrin liaison wounded near Sable Gap; died on Mercy-North OR table at 02:48 OST October 27."
+    },
+    {
+      "id": "teren",
+      "name": "Lina Teren",
+      "role": "Investigative Reporter",
+      "faction": "Free Corridor Dispatch",
+      "x": 53,
+      "y": 44,
+      "locationId": "oakhaven",
+      "unlockChapter": 16,
+      "summary": "Independent journalist breaking the October 28 schoolhouse footage and leaked October 6 contractor waiver."
+    },
+    {
+      "id": "lind",
+      "name": "Marta Lind",
+      "role": "Retired Stationmaster",
+      "faction": "Mirek Village",
+      "x": 53,
+      "y": 44,
+      "locationId": "oakhaven",
+      "unlockChapter": 16,
+      "summary": "Displaced border elder whose memory of unlit Sunday barges on Sallow Canal unlocks the smuggler timeline.",
+      "updates": [
+        { "chapter": 25, "locationId": "mirek-village", "summary": "Boards the northbound bus back toward Mirek Village." }
+      ]
+    },
+    {
+      "id": "maren",
+      "name": "Piotr Maren",
+      "role": "Iron Marker Leader",
+      "faction": "Iron Marker",
+      "x": 74,
+      "y": 41,
+      "locationId": "sable-gap",
+      "unlockChapter": 22,
+      "summary": "Former rail mechanic leading the armed militant cell; arrested alive by gendarmes at Sable Gap on November 9."
+    },
+    {
+      "id": "voss",
+      "name": "Julian Voss",
+      "role": "Regional Operations Director",
+      "faction": "Bastian Risk & Transit Services",
+      "x": 48,
+      "y": 68,
+      "locationId": "calder-station",
+      "unlockChapter": 23,
+      "summary": "Contractor director named in the preliminary Calder Tribunal Docket over BRTS-Sub4 billing and relay links."
     }
   ],
   "relationships": [
@@ -681,6 +817,27 @@
       "category": "term",
       "unlockChapter": 13,
       "summary": "Distinguishes military objectives (Art. 52(2)), the narrow presumption for normally civilian objects in doubt (Art. 52(3)), persons in doubt (Art. 50(1)), proportionality (Art. 51(5)(b)), and precautions (Art. 57)."
+    },
+    {
+      "id": "term-maritime-zones",
+      "title": "Orthell Maritime Charter Zones",
+      "category": "term",
+      "unlockChapter": 14,
+      "summary": "Separates 12 nm territorial sovereignty from 24 nm contiguous customs enforcement and 200 nm EEZ freedom of navigation and overflight."
+    },
+    {
+      "id": "record-node-4",
+      "title": "BRTS-Sub4 Maintenance Relay",
+      "category": "record",
+      "unlockChapter": 20,
+      "summary": "Legacy unpatched box found inside scorched Dalen Node Four matching October 5 Port Talis loopback traces and Pellford duplicate invoices."
+    },
+    {
+      "id": "treaty-calder",
+      "title": "Calder Interim Accord (2027)",
+      "category": "treaty",
+      "unlockChapter": 24,
+      "summary": "Interim truce signed November 19 establishing a 4-km demilitarized Veycross strip under Meren and Avenne observers, joint inspections, and a regional BRTS ban."
     }
   ],
   "timeline": [
@@ -746,6 +903,69 @@
       "locationId": "sable-gap",
       "characterIds": ["yuumi", "montal"],
       "unlockChapter": 13
+    },
+    {
+      "id": "tl-ch14",
+      "dateLabel": "Oct 24-25, 2027",
+      "title": "EEZ Close-Pass Off Port Talis",
+      "summary": "DVS Aldren hails an unlit cable survey tug inside the outer EEZ; zero collision after disputed warning burst.",
+      "locationId": "gulf-of-oris",
+      "characterIds": ["yuusha", "olin", "korr"],
+      "unlockChapter": 14
+    },
+    {
+      "id": "tl-ch15",
+      "dateLabel": "Oct 26-27, 2027",
+      "title": "Sable Gap Night MEDEVAC",
+      "summary": "WO Taro wounded in forearm; two riflemen saved while Sgt Maj Kaleb Ryn dies at Mercy-North (02:48 OST).",
+      "locationId": "mercy-north",
+      "characterIds": ["yuura", "taro", "yuuri", "ryn"],
+      "unlockChapter": 15
+    },
+    {
+      "id": "tl-ch18",
+      "dateLabel": "Nov 1-2, 2027",
+      "title": "The Long Night",
+      "summary": "Dalen blackout, lost Highgate crest, Alderstone span demolition (Brel KIA, Moric hurt), MASCAL surge, and tanker saved offshore.",
+      "locationId": "alderstone-viaduct",
+      "characterIds": ["yuuna", "moric", "brel", "yuusei", "yuuri", "yuusha"],
+      "unlockChapter": 18
+    },
+    {
+      "id": "tl-ch20",
+      "dateLabel": "Fri, Nov 5, 2027",
+      "title": "Evidence Converges",
+      "summary": "Langley pulls BRTS-Sub4 serial at Node Four; Yuuki matches barge dates; Calder issues ICD-203 Joint Assessment.",
+      "locationId": "dalen",
+      "characterIds": ["langley", "yuuki", "yuuko", "yuumi", "yuurei"],
+      "unlockChapter": 20
+    },
+    {
+      "id": "tl-ch22",
+      "dateLabel": "Nov 9-10, 2027",
+      "title": "Operation Quiet Anchor",
+      "summary": "Pontoon bridge opens Ravelin crossing; Maren arrested; DVS Aldren turns back rogue patrol boat; vanguard withdraws north.",
+      "locationId": "rav-pontoon",
+      "characterIds": ["yuuna", "yuume", "yuunagi", "yuura", "yuusei", "yuusha", "maren"],
+      "unlockChapter": 22
+    },
+    {
+      "id": "tl-ch24",
+      "dateLabel": "Fri, Nov 19, 2027",
+      "title": "Calder Interim Accord Signed",
+      "summary": "Four-kilometer demilitarized strip, joint inspections, and regional BRTS ban signed at 17:10 OST.",
+      "locationId": "calder-station",
+      "characterIds": ["yuuka", "yuurei", "krelin", "yuumi"],
+      "unlockChapter": 24
+    },
+    {
+      "id": "tl-ch25",
+      "dateLabel": "Sun, Dec 12, 2027",
+      "title": "Winter Coda Across Orthell",
+      "summary": "Alderstone trusses rise, evacuees return north, and Langley boards the 15:40 OST ferry west to Meren.",
+      "locationId": "port-talis",
+      "characterIds": ["yuuna", "yuunagi", "yuuri", "yuura", "yuusha", "yuurei", "langley"],
+      "unlockChapter": 25
     }
   ]
 }
