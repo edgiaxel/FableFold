@@ -1,7 +1,7 @@
 ---
 title: "THE HOLLOW BELOW"
 slug: "the-hollow-below"
-publication_status: "draft"
+publication_status: "published"
 completion_status: "completed"
 canon_packs:
   - "yuu-household"
@@ -51,7 +51,7 @@ Twelve years after six catastrophic impacts reshaped the global defense order, h
 
 ## Production Notes (Never Publish)
 
-- **Pass 2 Status:** Complete local-only draft (`32/32` chapters finished, Dual QA passed, `tests/unit/the-hollow-below.test.ts` validating parser & zero-spoiler companion gating). **`publication_status` remains strictly `draft`:** zero Supabase publication, zero public deployment, zero Sacred Timeline edits. Awaiting Creative Director review before any publishing step.
+- **Publication Status:** Approved and published to Supabase (`vgsrlpbheqhlvblaclmh`, story ID `e96ba07d-355d-4fc6-8121-0929e24c3a5b`) on `2026-12-23`. `32/32` chapters (`85,075` body words), `32/32` summaries, and `story_companions` row verified live with RLS enabled. Zero Sacred Timeline edits.
 - **Universe Isolation:** New Independent AU (`continuity_category: "AU"`, `shared_continuity_with: []`). Zero connection to the `SACRED-TIMELINE`, `yuu-household` family lineage, `one-warfare`, or any other Fablefold universe.
 - **Character Adaptation:** Uses all 13 `yuu-household` personality foundations as unrelated human women (`she/her`, including Yuusei and `human-au` Langley Verica) with unique AU surnames and independent international backgrounds, alongside **30 named supporting characters** (**26 core recurring supporting characters** + **4 cohort, wing, and civic regulars**, plus 3 minor background cockpit partners listed in `CHARACTER_ROSTER.md` §4). Zero Axel self-insert characters. Zero forced 12/13 plot mechanics.
 - **House Punctuation & Parser Note:** Speaker labels strictly free of periods (`**Yuuna:**`, `**Langley:**`). Prefer periods, commas, and colons over em dashes or en dashes during Pass 2 drafting. Zero raw HTML.

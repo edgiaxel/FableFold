@@ -14,9 +14,12 @@
   - Reconciled `CONTINUITY.md`, `CLUE_LEDGER.md` (`CLU-001` through `CLU-012` resolved; `CLU-013`/`CLU-015` intentionally open; `CLU-014` speculative seed only), `TIMELINE.md`, and `STORY_METADATA.md` (`completion_status: "completed"`, `publication_status: "draft"`).
   - Added automated suite `tests/unit/the-hollow-below.test.ts` validating `parseChapterMarkdown`, word counts, zero leaks, summaries, and `filterCompanionForChapter`.
 
-## Publication Restriction Lock
-- `publication_status`: **`draft`** (local-only)
-- Supabase upload: **NOT PERFORMED** (restricted by Pass 2 authorization)
-- Public deployment: **NOT PERFORMED**
-- Sacred Timeline edits: **NONE**
-- Unrelated workspace edits: **NONE** (committed changes strictly scoped to `story-workspace/universes/the-hollow-below/` and `tests/unit/the-hollow-below.test.ts`)
+## Publication Record
+- **2026-12-23:** User explicitly approved and authorized publication (`"approved, publish"`).
+- `publication_status`: **`published`** · `completion_status`: **`completed`**
+- Supabase project: `vgsrlpbheqhlvblaclmh` (`FableFold`, production)
+- Story UUID: `e96ba07d-355d-4fc6-8121-0929e24c3a5b` (`slug: "the-hollow-below"`)
+- Published rows verified via read-only SQL: `1` `stories` row, `32/32` sequential `chapters` (`published_at` non-null, `32/32` summaries, `85,075` total body words), `1` `story_companions` row (`20` characters, `12` timeline entries).
+- Row Level Security: confirmed `rowsecurity = true` on `stories`, `chapters`, and `story_companions`.
+- Sacred Timeline edits: **NONE** (isolated New Independent AU).
+- Private docs excluded from Supabase: `STORY-PRODUCTION-PLAN.md`, `STORY_BIBLE.md`, `CHARACTERS.md`, `CHARACTER_ROSTER.md`, `WORLD_BUILDING.md`, `TIMELINE.md`, `STORY_OUTLINE.md`, `CONTINUITY.md`, `CLUE_LEDGER.md`, `PRODUCTION_LOG.md`, `CHATGPT-PASS1-HANDOFF.md`.
