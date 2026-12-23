@@ -1,0 +1,2335 @@
+{
+  "guideConfig": {
+    "tabs": {
+      "map": "House",
+      "characters": "Family",
+      "codex": "Notes",
+      "timeline": "Days"
+    },
+    "codexCategories": [
+      {
+        "id": "house",
+        "label": "In the House"
+      },
+      {
+        "id": "paper",
+        "label": "Papers"
+      },
+      {
+        "id": "term",
+        "label": "Words"
+      }
+    ]
+  },
+  "map": {
+    "title": "Hafuri Funeral Hall",
+    "subtitle": "The house, and the places the family goes",
+    "mode": "floorplan",
+    "levels": [
+      {
+        "id": "ground",
+        "label": "Ground floor",
+        "order": 1,
+        "unlockChapter": 1
+      },
+      {
+        "id": "basement",
+        "label": "Basement",
+        "order": 2,
+        "unlockChapter": 1
+      },
+      {
+        "id": "upper",
+        "label": "Upstairs",
+        "order": 3,
+        "unlockChapter": 1
+      },
+      {
+        "id": "roof",
+        "label": "Roof",
+        "order": 4,
+        "unlockChapter": 2
+      },
+      {
+        "id": "city",
+        "label": "The city",
+        "order": 5,
+        "unlockChapter": 3
+      }
+    ],
+    "rooms": [
+      {
+        "id": "room-g5",
+        "name": "Back lane",
+        "levelId": "ground",
+        "x": 4,
+        "y": 4,
+        "w": 92,
+        "h": 14,
+        "kind": "exterior",
+        "doors": [
+          {
+            "side": "s"
+          }
+        ],
+        "unlockChapter": 2,
+        "lockedLabel": "A room not seen yet",
+        "summary": "A hundred and ten paces, from the vending machine to the bicycle shop. One lamp works and one buzzes.",
+        "updates": [
+          {
+            "chapter": 11,
+            "summary": "Full from end to end with people who have walked up from the 11th."
+          },
+          {
+            "chapter": 23,
+            "summary": "Quiet again. Members come on Saturdays only."
+          },
+          {
+            "chapter": 26,
+            "summary": "Blue sheeting and scaffolding. The vending machine still works."
+          }
+        ]
+      },
+      {
+        "id": "room-g4",
+        "name": "Loading bay",
+        "levelId": "ground",
+        "x": 4,
+        "y": 20,
+        "w": 42,
+        "h": 30,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "n"
+          },
+          {
+            "side": "e"
+          }
+        ],
+        "unlockChapter": 2,
+        "lockedLabel": "A room not seen yet",
+        "summary": "Bare concrete, a hearse, a steel roller door with a small door in it, and an old coal hatch in the corner. A stair goes down to the basement.",
+        "updates": [
+          {
+            "chapter": 25,
+            "summary": "Broken into from the lane at 20:51."
+          },
+          {
+            "chapter": 26,
+            "summary": "Burned out on 20 July 2013."
+          }
+        ]
+      },
+      {
+        "id": "room-g3",
+        "name": "Office",
+        "levelId": "ground",
+        "x": 48,
+        "y": 20,
+        "w": 48,
+        "h": 30,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "s"
+          }
+        ],
+        "unlockChapter": 4,
+        "lockedLabel": "A room not seen yet",
+        "summary": "The night desk, the telephone and the account books.",
+        "updates": [
+          {
+            "chapter": 26,
+            "summary": "Burned out on 20 July 2013."
+          }
+        ]
+      },
+      {
+        "id": "room-g2",
+        "name": "Ceremony rooms",
+        "levelId": "ground",
+        "x": 4,
+        "y": 52,
+        "w": 60,
+        "h": 26,
+        "kind": "hall",
+        "doors": [
+          {
+            "side": "e"
+          },
+          {
+            "side": "s"
+          }
+        ],
+        "unlockChapter": 1,
+        "lockedLabel": "A room not seen yet",
+        "summary": "A small room and a large one, with sliding doors and one good lamp.",
+        "updates": [
+          {
+            "chapter": 18,
+            "summary": "The Minegishi wake was held in the large room."
+          },
+          {
+            "chapter": 26,
+            "summary": "Burned out on 20 July 2013."
+          }
+        ]
+      },
+      {
+        "id": "room-g1",
+        "name": "Reception",
+        "levelId": "ground",
+        "x": 4,
+        "y": 80,
+        "w": 92,
+        "h": 16,
+        "kind": "hall",
+        "doors": [
+          {
+            "side": "n"
+          },
+          {
+            "side": "s"
+          }
+        ],
+        "unlockChapter": 4,
+        "lockedLabel": "A room not seen yet",
+        "summary": "The front hall, where families are met. The street door is under the carved sign.",
+        "updates": [
+          {
+            "chapter": 25,
+            "summary": "The ceiling came down at 21:25."
+          },
+          {
+            "chapter": 26,
+            "summary": "Open to the sky."
+          }
+        ]
+      },
+      {
+        "id": "room-b1",
+        "name": "Preparation room",
+        "levelId": "basement",
+        "x": 4,
+        "y": 14,
+        "w": 28,
+        "h": 30,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "s"
+          }
+        ],
+        "unlockChapter": 1,
+        "lockedLabel": "A room not seen yet",
+        "summary": "Green tiles, a steel table, warm water and an old white scale that never goes quite back to zero.",
+        "updates": [
+          {
+            "chapter": 26,
+            "summary": "Burned out on 20 July 2013."
+          }
+        ]
+      },
+      {
+        "id": "room-b2",
+        "name": "Cold room",
+        "levelId": "basement",
+        "x": 34,
+        "y": 14,
+        "w": 28,
+        "h": 30,
+        "kind": "restricted",
+        "doors": [
+          {
+            "side": "s"
+          }
+        ],
+        "unlockChapter": 1,
+        "lockedLabel": "A room not seen yet",
+        "summary": "A door as thick as a mattress and a steel wall of drawers.",
+        "updates": [
+          {
+            "chapter": 26,
+            "summary": "Only the steel door is still standing."
+          }
+        ]
+      },
+      {
+        "id": "room-b3",
+        "name": "Boiler room",
+        "levelId": "basement",
+        "x": 64,
+        "y": 14,
+        "w": 32,
+        "h": 30,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "s"
+          }
+        ],
+        "unlockChapter": 12,
+        "lockedLabel": "A room not seen yet",
+        "summary": "Yuuna's retort, built from the hall's old coal boiler. The hall's own ghoul members are burned here.",
+        "updates": [
+          {
+            "chapter": 21,
+            "summary": "Mr. Hoshi was burned here, and the family learned what had been taken from him."
+          },
+          {
+            "chapter": 25,
+            "summary": "Seijirou lit the retort and stayed with it."
+          },
+          {
+            "chapter": 26,
+            "summary": "The firebrick came through without a mark. His bones were gathered here."
+          }
+        ],
+        "hiddenUntilUnlock": true
+      },
+      {
+        "id": "room-b4",
+        "name": "Passage",
+        "levelId": "basement",
+        "x": 4,
+        "y": 48,
+        "w": 74,
+        "h": 16,
+        "kind": "hall",
+        "doors": [
+          {
+            "side": "n"
+          },
+          {
+            "side": "s"
+          }
+        ],
+        "unlockChapter": 2,
+        "lockedLabel": "A room not seen yet",
+        "summary": "It runs the length of the basement, past the cold room door.",
+        "updates": [
+          {
+            "chapter": 11,
+            "summary": "At the far end there is an iron grille."
+          },
+          {
+            "chapter": 25,
+            "summary": "The only way through to the culvert. Yuume held it."
+          }
+        ]
+      },
+      {
+        "id": "room-b5",
+        "name": "Culvert",
+        "levelId": "basement",
+        "x": 80,
+        "y": 48,
+        "w": 16,
+        "h": 16,
+        "kind": "hall",
+        "doors": [
+          {
+            "side": "w"
+          }
+        ],
+        "unlockChapter": 11,
+        "lockedLabel": "A room not seen yet",
+        "summary": "A narrow pipe behind the grille that slopes down to the old tunnels. A grown person has to go sideways.",
+        "updates": [
+          {
+            "chapter": 25,
+            "summary": "Forty people left this way."
+          }
+        ],
+        "hiddenUntilUnlock": true
+      },
+      {
+        "id": "room-u1",
+        "name": "Kitchen",
+        "levelId": "upper",
+        "x": 4,
+        "y": 6,
+        "w": 92,
+        "h": 30,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "s"
+          }
+        ],
+        "unlockChapter": 1,
+        "lockedLabel": "A room not seen yet",
+        "summary": "One stove, one sink, a window over the lane, and two tables. Four rules on a painted board by the door.",
+        "updates": [
+          {
+            "chapter": 20,
+            "summary": "The window over the sink is broken."
+          },
+          {
+            "chapter": 21,
+            "summary": "There is plywood over the window."
+          },
+          {
+            "chapter": 22,
+            "summary": "The window has new glass."
+          },
+          {
+            "chapter": 23,
+            "summary": "For one night the two tables were pushed together."
+          },
+          {
+            "chapter": 26,
+            "summary": "Burned out on 20 July 2013."
+          }
+        ]
+      },
+      {
+        "id": "room-u2",
+        "name": "Family rooms and altar",
+        "levelId": "upper",
+        "x": 4,
+        "y": 40,
+        "w": 44,
+        "h": 26,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "n"
+          },
+          {
+            "side": "e"
+          }
+        ],
+        "unlockChapter": 9,
+        "lockedLabel": "A room not seen yet",
+        "summary": "Bedrooms, a landing that needs scrubbing, and a small room with two photographs.",
+        "updates": [
+          {
+            "chapter": 26,
+            "summary": "Burned out on 20 July 2013."
+          }
+        ]
+      },
+      {
+        "id": "room-u3",
+        "name": "Seijirou's room",
+        "levelId": "upper",
+        "x": 52,
+        "y": 40,
+        "w": 44,
+        "h": 26,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "n"
+          },
+          {
+            "side": "w"
+          }
+        ],
+        "unlockChapter": 22,
+        "lockedLabel": "A room not seen yet",
+        "summary": "Straw matting, a low table and a door that is left open on the landing.",
+        "updates": [
+          {
+            "chapter": 26,
+            "summary": "Burned out on 20 July 2013."
+          }
+        ]
+      },
+      {
+        "id": "room-u4",
+        "name": "Archive",
+        "levelId": "upper",
+        "x": 4,
+        "y": 70,
+        "w": 92,
+        "h": 20,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "n"
+          }
+        ],
+        "unlockChapter": 19,
+        "lockedLabel": "A room not seen yet",
+        "summary": "Four generations of records in boxes, in a long room with no window to speak of.",
+        "updates": [
+          {
+            "chapter": 26,
+            "summary": "Burned out on 20 July 2013."
+          }
+        ]
+      },
+      {
+        "id": "room-r1",
+        "name": "Roof",
+        "levelId": "roof",
+        "x": 4,
+        "y": 40,
+        "w": 92,
+        "h": 52,
+        "kind": "exterior",
+        "doors": [
+          {
+            "side": "n"
+          }
+        ],
+        "unlockChapter": 2,
+        "lockedLabel": "A room not seen yet",
+        "summary": "Ninety-four seconds to walk round. The west corner looks down on the lane, and the east side on the freight yard.",
+        "updates": [
+          {
+            "chapter": 26,
+            "summary": "Gone."
+          }
+        ]
+      },
+      {
+        "id": "room-r2",
+        "name": "Greenhouse",
+        "levelId": "roof",
+        "x": 50,
+        "y": 6,
+        "w": 46,
+        "h": 30,
+        "kind": "room",
+        "doors": [
+          {
+            "side": "s"
+          }
+        ],
+        "unlockChapter": 2,
+        "lockedLabel": "A room not seen yet",
+        "summary": "Yuunagi's glasshouse, with a stove and rows of labelled pots.",
+        "updates": [
+          {
+            "chapter": 12,
+            "summary": "Winter roses for the members who died that year. The glass has been cleaned and some panes are new."
+          },
+          {
+            "chapter": 26,
+            "summary": "It went in one go."
+          }
+        ]
+      }
+    ],
+    "locations": [
+      {
+        "id": "place-01",
+        "name": "Streets of Minami-Senju",
+        "levelId": "city",
+        "x": 66,
+        "y": 28,
+        "kind": "landmark",
+        "unlockChapter": 3,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "Tofu shop, dentist, tram line and freight yard. The streets around the hall."
+      },
+      {
+        "id": "place-02",
+        "name": "CCG 18th Ward office",
+        "levelId": "city",
+        "x": 74,
+        "y": 40,
+        "kind": "landmark",
+        "unlockChapter": 3,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "Three floors, a white gate in the lobby, and eleven desks."
+      },
+      {
+        "id": "place-03",
+        "name": "The members' restaurant",
+        "levelId": "city",
+        "x": 50,
+        "y": 70,
+        "kind": "landmark",
+        "unlockChapter": 5,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "A brass bell and no sign. Evening dress and masks."
+      },
+      {
+        "id": "place-04",
+        "name": "Shirasagi-en",
+        "levelId": "city",
+        "x": 78,
+        "y": 20,
+        "kind": "house",
+        "unlockChapter": 6,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "A care home past the park, with a sunroom and a garden.",
+        "updates": [
+          {
+            "chapter": 20,
+            "summary": "Fifty-three of its residents were killed between 2009 and 2013."
+          },
+          {
+            "chapter": 24,
+            "summary": "Nobody has died here since 2 June."
+          }
+        ]
+      },
+      {
+        "id": "place-05",
+        "name": "CCG Headquarters",
+        "levelId": "city",
+        "x": 42,
+        "y": 62,
+        "kind": "capital",
+        "unlockChapter": 9,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "The Commission's main building. The archive is three floors down.",
+        "updates": [
+          {
+            "chapter": 24,
+            "summary": "Emptying for an operation in the 20th Ward."
+          }
+        ]
+      },
+      {
+        "id": "place-06",
+        "name": "Trains",
+        "levelId": "city",
+        "x": 60,
+        "y": 50,
+        "kind": "train",
+        "unlockChapter": 5,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "The Hibiya Line, the Joban Line and the last train home."
+      },
+      {
+        "id": "place-07",
+        "name": "Uta's mask studio",
+        "levelId": "city",
+        "x": 24,
+        "y": 60,
+        "kind": "landmark",
+        "unlockChapter": 7,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "A studio in the 4th Ward."
+      },
+      {
+        "id": "place-08",
+        "name": "Coffee shop in the 20th Ward",
+        "levelId": "city",
+        "x": 20,
+        "y": 38,
+        "kind": "landmark",
+        "unlockChapter": 7,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "Yoshimura's shop. Humans and ghouls both drink there."
+      },
+      {
+        "id": "place-09",
+        "name": "CCG cemetery",
+        "levelId": "city",
+        "x": 8,
+        "y": 54,
+        "kind": "landmark",
+        "unlockChapter": 9,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "The Commission's section, behind a hedge in the west of the city."
+      },
+      {
+        "id": "place-10",
+        "name": "11th Ward perimeter",
+        "levelId": "city",
+        "x": 30,
+        "y": 84,
+        "kind": "landmark",
+        "unlockChapter": 10,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "Sector nine, a concrete channel with a culvert under the bank."
+      },
+      {
+        "id": "place-11",
+        "name": "Neighbourhood shrine",
+        "levelId": "city",
+        "x": 58,
+        "y": 18,
+        "kind": "landmark",
+        "unlockChapter": 13,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "Up a flight of stone steps, over the level crossing."
+      },
+      {
+        "id": "place-12",
+        "name": "The girls' school",
+        "levelId": "city",
+        "x": 70,
+        "y": 56,
+        "kind": "landmark",
+        "unlockChapter": 14,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "Middle school and senior school on one site. There are 210 metres between the doors."
+      },
+      {
+        "id": "place-13",
+        "name": "A metropolitan hospital",
+        "levelId": "city",
+        "x": 48,
+        "y": 40,
+        "kind": "landmark",
+        "unlockChapter": 15,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "It has a new Rc gate in the entrance."
+      },
+      {
+        "id": "place-14",
+        "name": "Bench by the Sumida",
+        "levelId": "city",
+        "x": 84,
+        "y": 60,
+        "kind": "landmark",
+        "unlockChapter": 15,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "A plum tree, a bench and a railway bridge."
+      },
+      {
+        "id": "place-15",
+        "name": "Kurata's dormitory",
+        "levelId": "city",
+        "x": 88,
+        "y": 44,
+        "kind": "house",
+        "unlockChapter": 18,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "One room and an ironing board."
+      },
+      {
+        "id": "place-16",
+        "name": "Crematorium",
+        "levelId": "city",
+        "x": 36,
+        "y": 28,
+        "kind": "landmark",
+        "unlockChapter": 18,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "Where the hall's families gather the bones."
+      },
+      {
+        "id": "place-17",
+        "name": "A coffee shop near the office",
+        "levelId": "city",
+        "x": 80,
+        "y": 74,
+        "kind": "landmark",
+        "unlockChapter": 24,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "Plastic flowers and melon soda."
+      },
+      {
+        "id": "place-18",
+        "name": "The laundromat",
+        "levelId": "city",
+        "x": 64,
+        "y": 80,
+        "kind": "landmark",
+        "unlockChapter": 24,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "Four washers, two dryers and a row of orange chairs. Nine minutes from the hall on foot."
+      },
+      {
+        "id": "place-19",
+        "name": "The pavement outside the hall",
+        "levelId": "city",
+        "x": 52,
+        "y": 8,
+        "kind": "landmark",
+        "unlockChapter": 26,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "A kerb, a dish and a small fire."
+      },
+      {
+        "id": "place-20",
+        "name": "A flat in Kita-Senju",
+        "levelId": "city",
+        "x": 72,
+        "y": 8,
+        "kind": "house",
+        "unlockChapter": 26,
+        "lockedLabel": "Somewhere in the city",
+        "summary": "Six mats and a sink."
+      }
+    ],
+    "routes": []
+  },
+  "characters": [
+    {
+      "id": "yuuri",
+      "name": "Hafuri Yuuri",
+      "role": "Encoffiner",
+      "faction": "The window table",
+      "x": 20,
+      "y": 30,
+      "locationId": "room-b1",
+      "levelId": "basement",
+      "unlockChapter": 1,
+      "summary": "She washes and dresses the dead, talks to them, and sews each name inside the hem. With living people she manages about four sentences.",
+      "accentIndex": 0,
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "She has made a friend at Shirasagi-en, and visits on Thursdays."
+        },
+        {
+          "chapter": 17,
+          "summary": "She dressed Fusa herself, and would only take the ordinary portion."
+        },
+        {
+          "chapter": 20,
+          "summary": "She has heard how Fusa died."
+        },
+        {
+          "chapter": 26,
+          "summary": "She gave herself up to the CCG in August. She is writing out the names."
+        }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "name": "Hafuri Yuumi",
+      "role": "Restorer and art student",
+      "faction": "The stove table",
+      "x": 80,
+      "y": 34,
+      "locationId": "room-b1",
+      "levelId": "basement",
+      "unlockChapter": 1,
+      "summary": "She gives the dead their own faces back. Proud, exact and rude about eyebrows.",
+      "accentIndex": 1,
+      "updates": [
+        {
+          "chapter": 5,
+          "summary": "She paints plates that wealthy ghouls admire. She has seen what else they enjoy."
+        },
+        {
+          "chapter": 21,
+          "summary": "She packed a bag to leave. Yuume unpacked it."
+        },
+        {
+          "chapter": 25,
+          "summary": "She came back through the culvert, and saw only the shot."
+        },
+        {
+          "chapter": 26,
+          "summary": "She has gone to Kagiya."
+        }
+      ]
+    },
+    {
+      "id": "yuuna",
+      "name": "Hafuri Yuuna",
+      "role": "Boilers, ice and hearse",
+      "faction": "The window table",
+      "x": 14,
+      "y": 46,
+      "locationId": "room-u1",
+      "levelId": "upper",
+      "unlockChapter": 1,
+      "summary": "The second eldest. Loud, blunt and always feeding somebody.",
+      "accentIndex": 2,
+      "updates": [
+        {
+          "chapter": 12,
+          "summary": "She burns the hall's ghoul members alone, and says goodbye to each of them."
+        },
+        {
+          "chapter": 25,
+          "summary": "She lost her left forearm closing the coal hatch."
+        },
+        {
+          "chapter": 26,
+          "summary": "Out of hospital. She helped to gather Seijirou's bones."
+        }
+      ]
+    },
+    {
+      "id": "yuuka",
+      "name": "Hafuri Yuuka",
+      "role": "Runs the hall",
+      "faction": "The window table",
+      "x": 30,
+      "y": 18,
+      "locationId": "room-g2",
+      "levelId": "ground",
+      "unlockChapter": 1,
+      "summary": "The eldest. She meets the families at the door, and people sit down when they hear her voice.",
+      "accentIndex": 3,
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "She visits Shirasagi-en every week and knows all the residents."
+        },
+        {
+          "chapter": 11,
+          "summary": "She has told the family that she will manage the shortage."
+        },
+        {
+          "chapter": 19,
+          "summary": "The handwriting on the portion cards is hers."
+        },
+        {
+          "chapter": 20,
+          "summary": "She killed fifty-three residents of the care home to feed the house and the Society. She has stopped."
+        },
+        {
+          "chapter": 25,
+          "summary": "She gave Kurata every name. She went back into the house after him."
+        },
+        {
+          "chapter": 26,
+          "summary": "Missing, with Yuurei."
+        }
+      ]
+    },
+    {
+      "id": "seijirou",
+      "name": "Hafuri Seijirou",
+      "role": "The father",
+      "faction": "The window table",
+      "x": 42,
+      "y": 30,
+      "locationId": "room-u1",
+      "levelId": "upper",
+      "unlockChapter": 1,
+      "summary": "Fourth-generation undertaker. He is losing his memory and keeping his manners.",
+      "accentIndex": 4,
+      "updates": [
+        {
+          "chapter": 22,
+          "summary": "He remembers the winter of 1994."
+        },
+        {
+          "chapter": 25,
+          "summary": "He lit the retort, said everybody's name, and did not come out."
+        },
+        {
+          "chapter": 26,
+          "summary": "His daughters gathered his bones on the first night of Obon."
+        }
+      ]
+    },
+    {
+      "id": "yuume",
+      "name": "Hafuri Yuume",
+      "role": "Night watch",
+      "faction": "The stove table",
+      "x": 68,
+      "y": 46,
+      "locationId": "room-u1",
+      "levelId": "upper",
+      "unlockChapter": 1,
+      "summary": "She shouts about discounts and gives everything away. She walks the roof every night so that the others can sleep.",
+      "accentIndex": 5,
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "She was bitten to the bone at school. Her left arm will always be a bit weak."
+        },
+        {
+          "chapter": 21,
+          "summary": "She knows about Yuuka, and cannot eat."
+        },
+        {
+          "chapter": 23,
+          "summary": "Eighteen. She has new boots."
+        },
+        {
+          "chapter": 25,
+          "summary": "She held the passage until everyone was through. She died on 20 July 2013, three days after her birthday."
+        }
+      ]
+    },
+    {
+      "id": "yuura",
+      "name": "Hafuri Yuura",
+      "role": "The youngest, a middle school student",
+      "faction": "The stove table",
+      "x": 86,
+      "y": 48,
+      "locationId": "room-u1",
+      "levelId": "upper",
+      "unlockChapter": 1,
+      "summary": "Fast, curious, full of questions and always hungry.",
+      "accentIndex": 6,
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "She has a mask of her own, with a door in it."
+        },
+        {
+          "chapter": 14,
+          "summary": "She lost control at school. Her friend Mizuki knows what she is."
+        },
+        {
+          "chapter": 25,
+          "summary": "She has stopped speaking."
+        },
+        {
+          "chapter": 26,
+          "summary": "She lives with Yuuki and does not speak."
+        }
+      ]
+    },
+    {
+      "id": "yuuki",
+      "name": "Hafuri Yuuki",
+      "role": "High school student",
+      "faction": "The window table",
+      "x": 48,
+      "y": 46,
+      "locationId": "room-u1",
+      "levelId": "upper",
+      "unlockChapter": 1,
+      "summary": "Asleep at the table, usually with somebody's cardigan over her.",
+      "accentIndex": 7,
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "She outran Yuume up four flights of stairs, and could not get up afterwards."
+        },
+        {
+          "chapter": 15,
+          "summary": "She is half human and half ghoul, and is ageing much too fast. She has four or five years."
+        },
+        {
+          "chapter": 22,
+          "summary": "She knows now what happened in the winter before she was born."
+        },
+        {
+          "chapter": 26,
+          "summary": "She has rented a room, and is looking after Yuura."
+        }
+      ]
+    },
+    {
+      "id": "yuurei",
+      "name": "Hafuri Yuurei",
+      "role": "Clients and archive",
+      "faction": "The stove table",
+      "x": 74,
+      "y": 18,
+      "locationId": "room-u1",
+      "levelId": "upper",
+      "unlockChapter": 1,
+      "summary": "Courteous, silent on her feet, and buttoned to the chin.",
+      "accentIndex": 0,
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "She keeps a black book with a lock on it."
+        },
+        {
+          "chapter": 19,
+          "summary": "She sold something to a man called A, so that the hall would be left alone."
+        },
+        {
+          "chapter": 21,
+          "summary": "She sold organs from the hall's own ghoul dead to Asahina."
+        },
+        {
+          "chapter": 26,
+          "summary": "Missing, with Yuuka and the Society's money."
+        }
+      ]
+    },
+    {
+      "id": "yuunagi",
+      "name": "Hafuri Yuunagi",
+      "role": "Flowers and greenhouse",
+      "faction": "The stove table",
+      "x": 88,
+      "y": 20,
+      "locationId": "room-u1",
+      "levelId": "upper",
+      "unlockChapter": 1,
+      "summary": "Gentle and still. She hands out parcels as if each one were a present.",
+      "accentIndex": 1,
+      "updates": [
+        {
+          "chapter": 12,
+          "summary": "She killed two men in the greenhouse to protect Yuuri and the house."
+        },
+        {
+          "chapter": 21,
+          "summary": "She stopped an inch from Asahina's eye."
+        },
+        {
+          "chapter": 26,
+          "summary": "She has taken the families underground. Riku is with her."
+        }
+      ]
+    },
+    {
+      "id": "yuusha",
+      "name": "Hafuri Yuusha",
+      "role": "Bearer and bass player",
+      "faction": "The stove table",
+      "x": 82,
+      "y": 62,
+      "locationId": "room-u1",
+      "levelId": "upper",
+      "unlockChapter": 1,
+      "summary": "Easygoing, affectionate, and usually holding a glass.",
+      "accentIndex": 2,
+      "updates": [
+        {
+          "chapter": 25,
+          "summary": "She held the main stair, and her shield cracked."
+        },
+        {
+          "chapter": 26,
+          "summary": "She has gone with Yuumi, so that somebody would."
+        }
+      ]
+    },
+    {
+      "id": "langley",
+      "name": "Verica Langley",
+      "role": "Night desk and hearse driver",
+      "faction": "The window table",
+      "x": 38,
+      "y": 60,
+      "locationId": "room-g4",
+      "levelId": "ground",
+      "unlockChapter": 2,
+      "summary": "Tall, dry and hard to surprise. She answers the telephone at night and reports that there is nothing to report.",
+      "accentIndex": 3,
+      "updates": [
+        {
+          "chapter": 4,
+          "summary": "She came to the hall in November 2009."
+        },
+        {
+          "chapter": 19,
+          "summary": "She once crossed a line out of the log, and has said why."
+        },
+        {
+          "chapter": 25,
+          "summary": "She drove the hearse to the river outfall, twice."
+        },
+        {
+          "chapter": 26,
+          "summary": "She drives a taxi at night, and still keeps the log."
+        }
+      ]
+    },
+    {
+      "id": "genda",
+      "name": "Genda",
+      "role": "Steward of the old members",
+      "faction": "The Society",
+      "x": 92,
+      "y": 76,
+      "locationId": "room-g5",
+      "levelId": "ground",
+      "unlockChapter": 2,
+      "summary": "A retired knife sharpener with a rolled umbrella. He believes in the rules.",
+      "accentIndex": 4,
+      "updates": [
+        {
+          "chapter": 21,
+          "summary": "His oldest friend's body had been robbed. He hung the rules back up."
+        },
+        {
+          "chapter": 25,
+          "summary": "He died in the loading bay, asking them to wait because there were children."
+        }
+      ]
+    },
+    {
+      "id": "hotaru",
+      "name": "Nakahara Hotaru",
+      "role": "Member of the Society",
+      "faction": "The Society",
+      "x": 74,
+      "y": 82,
+      "locationId": "room-g5",
+      "levelId": "ground",
+      "unlockChapter": 2,
+      "summary": "Riku's mother. She works in a laundry and laughs behind her hand.",
+      "accentIndex": 5,
+      "updates": [
+        {
+          "chapter": 11,
+          "summary": "She sits up with the refugees."
+        },
+        {
+          "chapter": 25,
+          "summary": "She died covering Riku."
+        }
+      ]
+    },
+    {
+      "id": "riku",
+      "name": "Riku",
+      "role": "Assistant night watch",
+      "faction": "The Society",
+      "x": 60,
+      "y": 82,
+      "locationId": "room-g5",
+      "levelId": "ground",
+      "unlockChapter": 2,
+      "summary": "Eight years old, in a dinosaur hood. Nothing to report.",
+      "accentIndex": 6,
+      "updates": [
+        {
+          "chapter": 25,
+          "summary": "Mr. Morita carried him out."
+        },
+        {
+          "chapter": 26,
+          "summary": "He is with Yuunagi. He still does his rounds."
+        }
+      ]
+    },
+    {
+      "id": "yuusei",
+      "name": "Hafuri Yuusei",
+      "role": "CCG investigator, Rank 2",
+      "faction": "The window table",
+      "x": 24,
+      "y": 64,
+      "locationId": "place-02",
+      "levelId": "city",
+      "unlockChapter": 3,
+      "summary": "She works for the people who hunt ghouls, and reports home every night. She runs on coffee and lifts the kettle off early.",
+      "accentIndex": 7,
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "She lost her first parents to a ghoul in 1994, and wants to find it."
+        },
+        {
+          "chapter": 10,
+          "summary": "She let a boy go in the culvert."
+        },
+        {
+          "chapter": 21,
+          "summary": "She knows how Kurata's mother died, and has not told him."
+        },
+        {
+          "chapter": 24,
+          "summary": "She knows who killed her parents. She waited forty minutes before she rang home."
+        },
+        {
+          "chapter": 25,
+          "summary": "Yuume asked her to do it, and she did."
+        },
+        {
+          "chapter": 26,
+          "summary": "She has been given a new quinque."
+        }
+      ]
+    },
+    {
+      "id": "yuuko",
+      "name": "Hafuri Yuuko",
+      "role": "Statistics student",
+      "faction": "The window table",
+      "x": 36,
+      "y": 76,
+      "locationId": "room-u1",
+      "levelId": "upper",
+      "unlockChapter": 3,
+      "summary": "She cannot leave a number alone, and thinks that a true one is a kindness.",
+      "accentIndex": 0,
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "She has found five cards with the wrong dates."
+        },
+        {
+          "chapter": 15,
+          "summary": "She has a number she does not want."
+        },
+        {
+          "chapter": 19,
+          "summary": "She has her answer."
+        },
+        {
+          "chapter": 22,
+          "summary": "She knows what happened to her first parents."
+        },
+        {
+          "chapter": 24,
+          "summary": "She has told Yuusei."
+        },
+        {
+          "chapter": 26,
+          "summary": "She has applied to the CCG Academy."
+        }
+      ]
+    },
+    {
+      "id": "kurata",
+      "name": "Kurata Gen",
+      "role": "First Class Investigator",
+      "faction": "18th Ward office",
+      "x": 10,
+      "y": 84,
+      "locationId": "place-02",
+      "levelId": "city",
+      "unlockChapter": 3,
+      "summary": "Yuusei's partner. Patient and tired, with menthol plasters and a losing baseball team. His mother thinks that he sells insurance.",
+      "accentIndex": 1,
+      "updates": [
+        {
+          "chapter": 18,
+          "summary": "Minegishi Fusa was his mother. He has seen what the hall does."
+        },
+        {
+          "chapter": 24,
+          "summary": "He is going in alone, without a signed order."
+        },
+        {
+          "chapter": 25,
+          "summary": "He lost his left eye in the passage."
+        },
+        {
+          "chapter": 26,
+          "summary": "His report protects the sisters. He is looking for Yuuka by himself."
+        }
+      ]
+    },
+    {
+      "id": "tsukiyama",
+      "name": "Tsukiyama",
+      "role": "A guest at the restaurant",
+      "faction": "The city",
+      "x": 54,
+      "y": 92,
+      "locationId": "place-03",
+      "levelId": "city",
+      "unlockChapter": 5,
+      "summary": "Wine-red suit, moon mask and beautiful manners.",
+      "accentIndex": 2
+    },
+    {
+      "id": "fusa",
+      "name": "Minegishi Fusa",
+      "role": "Resident",
+      "faction": "Shirasagi-en",
+      "x": 8,
+      "y": 18,
+      "locationId": "place-04",
+      "levelId": "city",
+      "unlockChapter": 6,
+      "summary": "Eighty-four. She cheats at cards, and it is eleven years since she saw the sea.",
+      "accentIndex": 3,
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "She plans to go to the sea in August."
+        },
+        {
+          "chapter": 17,
+          "summary": "She died in the night of Monday 20 May 2013."
+        },
+        {
+          "chapter": 18,
+          "summary": "She was Kurata's mother, and had always known what he did."
+        },
+        {
+          "chapter": 20,
+          "summary": "Yuuka killed her."
+        }
+      ]
+    },
+    {
+      "id": "onizuka",
+      "name": "Dr. Onizuka",
+      "role": "Doctor",
+      "faction": "Shirasagi-en",
+      "x": 6,
+      "y": 32,
+      "locationId": "place-04",
+      "levelId": "city",
+      "unlockChapter": 6,
+      "summary": "Stooped, kind and worried. He looks after Shirasagi-en.",
+      "accentIndex": 4,
+      "updates": [
+        {
+          "chapter": 15,
+          "summary": "He has been Yuuki's doctor all her life."
+        },
+        {
+          "chapter": 20,
+          "summary": "He knew, and went to see somebody about a chair."
+        },
+        {
+          "chapter": 26,
+          "summary": "Retired."
+        }
+      ]
+    },
+    {
+      "id": "sugaya",
+      "name": "Nurse Sugaya",
+      "role": "Night nurse",
+      "faction": "Shirasagi-en",
+      "x": 6,
+      "y": 60,
+      "locationId": "place-04",
+      "levelId": "city",
+      "unlockChapter": 6,
+      "summary": "She works nights and is always just going off duty.",
+      "accentIndex": 5,
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "She has been counting the residents who die."
+        },
+        {
+          "chapter": 24,
+          "summary": "She gave Kurata her list."
+        }
+      ]
+    },
+    {
+      "id": "uta",
+      "name": "Uta",
+      "role": "Mask maker",
+      "faction": "The city",
+      "x": 66,
+      "y": 94,
+      "locationId": "place-07",
+      "levelId": "city",
+      "unlockChapter": 7,
+      "summary": "He asks gentle questions while he measures.",
+      "accentIndex": 6
+    },
+    {
+      "id": "yoshimura",
+      "name": "Yoshimura",
+      "role": "Owner of a coffee shop",
+      "faction": "The city",
+      "x": 78,
+      "y": 94,
+      "locationId": "place-08",
+      "levelId": "city",
+      "unlockChapter": 7,
+      "summary": "He gathers only people who had already chosen to die, and he worries about his friends.",
+      "accentIndex": 7
+    },
+    {
+      "id": "touka",
+      "name": "Touka",
+      "role": "Waitress",
+      "faction": "The city",
+      "x": 90,
+      "y": 92,
+      "locationId": "place-08",
+      "levelId": "city",
+      "unlockChapter": 7,
+      "summary": "Dark hair over one eye. She works at Yoshimura's shop.",
+      "accentIndex": 0
+    },
+    {
+      "id": "amon",
+      "name": "Amon",
+      "role": "Investigator",
+      "faction": "18th Ward office",
+      "x": 26,
+      "y": 92,
+      "locationId": "place-09",
+      "levelId": "city",
+      "unlockChapter": 9,
+      "summary": "He is grieving for the man who taught him.",
+      "accentIndex": 1
+    },
+    {
+      "id": "senzaki",
+      "name": "Senzaki",
+      "role": "Investigator",
+      "faction": "18th Ward office",
+      "x": 38,
+      "y": 94,
+      "locationId": "place-10",
+      "levelId": "city",
+      "unlockChapter": 10,
+      "summary": "He wears glasses, does not like jokes, and lends money.",
+      "accentIndex": 2,
+      "updates": [
+        {
+          "chapter": 25,
+          "summary": "He broke into the lane before the time he was given."
+        }
+      ]
+    },
+    {
+      "id": "kagiya",
+      "name": "Kagiya Ren",
+      "role": "Recruiter with a red tree on his sleeve",
+      "faction": "The city",
+      "x": 94,
+      "y": 34,
+      "locationId": "room-g5",
+      "levelId": "ground",
+      "unlockChapter": 11,
+      "summary": "He ate from the hall when he was eight. He has coats, a limp, and a floor with heating.",
+      "accentIndex": 3,
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "He came back once with blankets, and asked about two missing men."
+        },
+        {
+          "chapter": 26,
+          "summary": "Yuumi and Yuusha have gone to him."
+        }
+      ]
+    },
+    {
+      "id": "toki",
+      "name": "Hafuri Toki",
+      "role": "The mother",
+      "faction": "The stove table",
+      "x": 56,
+      "y": 14,
+      "locationId": "room-u2",
+      "levelId": "upper",
+      "unlockChapter": 13,
+      "summary": "She died in February 2010. She used to hum when she washed people.",
+      "accentIndex": 4,
+      "updates": [
+        {
+          "chapter": 20,
+          "summary": "She would not eat what Yuuka had done, and starved."
+        },
+        {
+          "chapter": 22,
+          "summary": "In 1994 she killed the parents of Yuusei and Yuuko, and brought the girls home."
+        }
+      ]
+    },
+    {
+      "id": "mizuki",
+      "name": "Mizuki",
+      "role": "Yuura's classmate",
+      "faction": "The city",
+      "x": 94,
+      "y": 60,
+      "locationId": "place-12",
+      "levelId": "city",
+      "unlockChapter": 14,
+      "summary": "A serious girl with a fringe and a sewing kit. She knows, and she is keeping it to herself.",
+      "accentIndex": 5,
+      "updates": [
+        {
+          "chapter": 26,
+          "summary": "She visits on Thursdays and reads her homework aloud."
+        }
+      ]
+    },
+    {
+      "id": "asahina",
+      "name": "Asahina",
+      "role": "From the pension office",
+      "faction": "The city",
+      "x": 58,
+      "y": 30,
+      "locationId": "room-b3",
+      "levelId": "basement",
+      "unlockChapter": 21,
+      "summary": "A polite man with a hat and a cool box. He buys what Yuurei sells, and he knows where all the girls go to school.",
+      "accentIndex": 6
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-hotaru-riku",
+      "from": "hotaru",
+      "to": "riku",
+      "label": "Mother and son",
+      "unlockChapter": 2
+    },
+    {
+      "id": "rel-yuume-riku",
+      "from": "yuume",
+      "to": "riku",
+      "label": "Night watch and assistant",
+      "unlockChapter": 2
+    },
+    {
+      "id": "rel-yuusei-kurata",
+      "from": "yuusei",
+      "to": "kurata",
+      "label": "Partners",
+      "unlockChapter": 3,
+      "updates": [
+        {
+          "chapter": 18,
+          "label": "Partners, and each knows something"
+        },
+        {
+          "chapter": 26,
+          "label": "He has kept her secret"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuumi-yuume",
+      "from": "yuumi",
+      "to": "yuume",
+      "label": "They share a room",
+      "unlockChapter": 5,
+      "updates": [
+        {
+          "chapter": 14,
+          "label": "They were hungry together once"
+        },
+        {
+          "chapter": 23,
+          "label": "She painted the inside of the mask"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuri-fusa",
+      "from": "yuuri",
+      "to": "fusa",
+      "label": "Cards on Thursdays",
+      "unlockChapter": 6,
+      "updates": [
+        {
+          "chapter": 16,
+          "label": "A handshake on ten years"
+        },
+        {
+          "chapter": 17,
+          "label": "A promise kept"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuunagi-yoshimura",
+      "from": "yuunagi",
+      "to": "yoshimura",
+      "label": "They disagree politely",
+      "unlockChapter": 7
+    },
+    {
+      "id": "rel-yuuko-langley",
+      "from": "yuuko",
+      "to": "langley",
+      "label": "Soup at the night desk",
+      "unlockChapter": 8
+    },
+    {
+      "id": "rel-yuusei-yuuko",
+      "from": "yuusei",
+      "to": "yuuko",
+      "label": "Sisters before they came to the hall",
+      "unlockChapter": 9
+    },
+    {
+      "id": "rel-yuura-mizuki",
+      "from": "yuura",
+      "to": "mizuki",
+      "label": "Best friends",
+      "unlockChapter": 14,
+      "updates": [
+        {
+          "chapter": 26,
+          "label": "She reads to her on Thursdays"
+        }
+      ]
+    },
+    {
+      "id": "rel-yuuko-yuuki",
+      "from": "yuuko",
+      "to": "yuuki",
+      "label": "She carried the bag",
+      "unlockChapter": 15
+    },
+    {
+      "id": "rel-kurata-fusa",
+      "from": "kurata",
+      "to": "fusa",
+      "label": "Son and mother",
+      "unlockChapter": 18
+    },
+    {
+      "id": "rel-yuurei-asahina",
+      "from": "yuurei",
+      "to": "asahina",
+      "label": "Seller and buyer",
+      "unlockChapter": 21
+    },
+    {
+      "id": "rel-yuumi-kagiya",
+      "from": "yuumi",
+      "to": "kagiya",
+      "label": "She has gone to him",
+      "unlockChapter": 26
+    }
+  ],
+  "codex": [
+    {
+      "id": "cx-rules",
+      "title": "The painted board",
+      "category": "house",
+      "unlockChapter": 1,
+      "summary": "Four rules in Seijirou's brushwork. The first: nobody in this house kills to eat. The second: say the name first. The fourth: coffee is for everyone.",
+      "updates": [
+        {
+          "chapter": 2,
+          "summary": "1. Nobody in this house kills to eat. 2. Say the name first. 3. What you hear at one table, do not carry to the other. 4. Coffee is for everyone."
+        },
+        {
+          "chapter": 21,
+          "summary": "Genda took the board down, cleaned it, and hung it up again."
+        }
+      ]
+    },
+    {
+      "id": "cx-hem",
+      "title": "Names in the hem",
+      "category": "house",
+      "unlockChapter": 1,
+      "summary": "Yuuri sews each person's name inside the robe, where nobody will look.",
+      "updates": [
+        {
+          "chapter": 18,
+          "summary": "Kurata looked."
+        }
+      ]
+    },
+    {
+      "id": "cx-ghoul",
+      "title": "Ghouls",
+      "category": "term",
+      "unlockChapter": 1,
+      "summary": "They look like anyone. They can live only on human flesh, water and coffee. When they are hungry their eyes turn black and red."
+    },
+    {
+      "id": "cx-society",
+      "title": "The Society",
+      "category": "house",
+      "unlockChapter": 2,
+      "summary": "Ghouls who eat only what the hall can give them. They come to the loading door at night, take a parcel and say the name on it. In October 2012 there are forty-one households.",
+      "updates": [
+        {
+          "chapter": 11,
+          "summary": "More than two hundred people are in the lane. Rations are down to a quarter."
+        },
+        {
+          "chapter": 15,
+          "summary": "A hundred and sixty-one people, on about a third."
+        },
+        {
+          "chapter": 23,
+          "summary": "About ninety people, on a fifth, on Saturdays only."
+        },
+        {
+          "chapter": 26,
+          "summary": "The families are underground with Yuunagi."
+        }
+      ]
+    },
+    {
+      "id": "cx-kagune",
+      "title": "Kagune",
+      "category": "term",
+      "unlockChapter": 2,
+      "summary": "The part of a ghoul that is a weapon. It comes out of the back, and it is different in each of them. Yuume's is a tail."
+    },
+    {
+      "id": "cx-quinque",
+      "title": "Quinque",
+      "category": "term",
+      "unlockChapter": 3,
+      "summary": "An investigator's weapon, carried in a briefcase. It is grown from an organ cut out of a ghoul, and it stays warm at one end.",
+      "updates": [
+        {
+          "chapter": 21,
+          "summary": "Thirty-four of those organs came from the hall."
+        }
+      ]
+    },
+    {
+      "id": "cx-signal",
+      "title": "Two rings",
+      "category": "house",
+      "unlockChapter": 3,
+      "summary": "Ring twice, hang up, ring again. It means get everyone out. Yuusei made it up when she was fourteen.",
+      "updates": [
+        {
+          "chapter": 24,
+          "summary": "Used once, at 20:20 on 20 July 2013."
+        }
+      ]
+    },
+    {
+      "id": "cx-green",
+      "title": "The green books",
+      "category": "paper",
+      "unlockChapter": 4,
+      "summary": "Eleven ledgers of every parcel since 1995. A small circle beside a name means that the person had nobody."
+    },
+    {
+      "id": "cx-step",
+      "title": "A step in the figures",
+      "category": "paper",
+      "unlockChapter": 4,
+      "summary": "By Yuuko's model the hall should have run short in autumn 2009. It did not.",
+      "updates": [
+        {
+          "chapter": 13,
+          "summary": "There is a second step, early in 2010."
+        },
+        {
+          "chapter": 20,
+          "summary": "It was Yuuka."
+        }
+      ]
+    },
+    {
+      "id": "cx-plates",
+      "title": "Empty camellias",
+      "category": "house",
+      "unlockChapter": 5,
+      "summary": "Yuumi's plates have flowers painted only in outline. The meal fills them in."
+    },
+    {
+      "id": "cx-mask",
+      "title": "The paper cat",
+      "category": "house",
+      "unlockChapter": 7,
+      "summary": "Yuume's mask. Yuumi made it at twelve out of supermarket flyers.",
+      "updates": [
+        {
+          "chapter": 23,
+          "summary": "The inside has been painted with the roof at dawn. One word of the old flyer still shows."
+        },
+        {
+          "chapter": 25,
+          "summary": "Left on the passage floor."
+        }
+      ]
+    },
+    {
+      "id": "cx-cards",
+      "title": "Portion cards",
+      "category": "paper",
+      "unlockChapter": 8,
+      "summary": "One for each parcel, with a name and a date. Five of them from October and November 2012 are dated before the person died.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "So is Fusa's."
+        },
+        {
+          "chapter": 19,
+          "summary": "The writing is Yuuka's."
+        }
+      ]
+    },
+    {
+      "id": "cx-log",
+      "title": "The night log",
+      "category": "paper",
+      "unlockChapter": 8,
+      "summary": "Langley writes down who comes in and who goes out. She counts the shoes in the hall every night.",
+      "updates": [
+        {
+          "chapter": 26,
+          "summary": "She still keeps it. She has no desk."
+        }
+      ]
+    },
+    {
+      "id": "cx-case",
+      "title": "Case 94-1207",
+      "category": "paper",
+      "unlockChapter": 9,
+      "summary": "Haruo and Sachi Tateno, killed in Adachi on 14 December 1994. Two children were found safe. The office called it Kettle. Sheet nine is missing.",
+      "updates": [
+        {
+          "chapter": 22,
+          "summary": "Seijirou has told Yuuko what was on it."
+        },
+        {
+          "chapter": 24,
+          "summary": "Yuusei knows."
+        }
+      ]
+    },
+    {
+      "id": "cx-tree",
+      "title": "The red tree",
+      "category": "term",
+      "unlockChapter": 11,
+      "summary": "The badge on Kagiya's coats. His people have heating, do not queue, and fight."
+    },
+    {
+      "id": "cx-coupon",
+      "title": "Riku's coupon",
+      "category": "house",
+      "unlockChapter": 11,
+      "summary": "Forty percent off any one pair at Minato-ya Shoes. It ran out in November. Yuume keeps it in the back of her purse."
+    },
+    {
+      "id": "cx-half",
+      "title": "Half human",
+      "category": "term",
+      "unlockChapter": 15,
+      "summary": "A child of a human and a ghoul is hardly ever born alive. Yuuki was, and her body is wearing out much too early."
+    },
+    {
+      "id": "cx-bones",
+      "title": "Picking up the bones",
+      "category": "term",
+      "unlockChapter": 18,
+      "summary": "After a cremation the family lifts the bones into the urn, two people to each bone, feet first. The little bone from the throat goes in last."
+    },
+    {
+      "id": "cx-black",
+      "title": "The black book",
+      "category": "paper",
+      "unlockChapter": 19,
+      "summary": "Yuurei's ledger. Boxes, dates and sums, and the letter A.",
+      "updates": [
+        {
+          "chapter": 21,
+          "summary": "The boxes held organs from the hall's ghoul dead. A is Asahina."
+        }
+      ]
+    },
+    {
+      "id": "cx-kettle",
+      "title": "The white kettle",
+      "category": "house",
+      "unlockChapter": 22,
+      "summary": "Enamel, with a blue rim and a dent. The two little girls from Adachi were holding it when they came.",
+      "updates": [
+        {
+          "chapter": 25,
+          "summary": "Seijirou put it on for when everyone came in. It whistled through the fire."
+        },
+        {
+          "chapter": 26,
+          "summary": "Yuusei has bought a new one."
+        }
+      ]
+    },
+    {
+      "id": "cx-wishes",
+      "title": "Four paper wishes",
+      "category": "paper",
+      "unlockChapter": 22,
+      "summary": "Seijirou wrote the same one four times. Let them all eat at one table."
+    },
+    {
+      "id": "cx-obon",
+      "title": "The welcoming fire",
+      "category": "term",
+      "unlockChapter": 26,
+      "summary": "A small fire at the door on the first night of Obon, so that the dead can see where to come."
+    },
+    {
+      "id": "cx-49",
+      "title": "The forty-ninth day",
+      "category": "term",
+      "unlockChapter": 26,
+      "summary": "The dead are said to stay in the house for forty-nine days. After that they have to go."
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl-a",
+      "dateLabel": "Wed 14 Dec 1994",
+      "title": "A flat in Adachi",
+      "summary": "A young couple is killed. Their two small daughters are found safe.",
+      "locationId": "place-05",
+      "characterIds": [
+        "yuusei",
+        "yuuko"
+      ],
+      "unlockChapter": 9,
+      "updates": [
+        {
+          "chapter": 22,
+          "summary": "Toki killed them, and carried their daughters home through the snow."
+        }
+      ]
+    },
+    {
+      "id": "tl-b",
+      "dateLabel": "Autumn 2009",
+      "title": "The hall in trouble",
+      "summary": "The temples have gone and there is not enough to eat.",
+      "locationId": "room-u1",
+      "characterIds": [
+        "yuuka"
+      ],
+      "unlockChapter": 20
+    },
+    {
+      "id": "tl-c",
+      "dateLabel": "Thu 11 Feb 2010",
+      "title": "The mother dies",
+      "summary": "Hafuri Toki dies at home.",
+      "locationId": "room-u2",
+      "characterIds": [
+        "toki"
+      ],
+      "unlockChapter": 13,
+      "updates": [
+        {
+          "chapter": 20,
+          "summary": "She had eaten nothing for three months."
+        }
+      ]
+    },
+    {
+      "id": "tl-01",
+      "dateLabel": "Fri 19 Oct 2012",
+      "title": "The tram driver",
+      "summary": "Mr. Ogino is washed, dressed and mourned.",
+      "locationId": "room-b1",
+      "characterIds": [
+        "yuuri",
+        "yuumi",
+        "yuuna"
+      ],
+      "unlockChapter": 1
+    },
+    {
+      "id": "tl-02",
+      "dateLabel": "Sat 20 Oct 2012",
+      "title": "A stranger at the door",
+      "summary": "A starving man comes from the 11th Ward.",
+      "locationId": "room-g4",
+      "characterIds": [
+        "yuume",
+        "hotaru",
+        "riku"
+      ],
+      "unlockChapter": 2
+    },
+    {
+      "id": "tl-03",
+      "dateLabel": "Mon 22 Oct 2012",
+      "title": "First day",
+      "summary": "Yuusei begins at the 18th Ward office.",
+      "locationId": "place-02",
+      "characterIds": [
+        "yuusei",
+        "kurata"
+      ],
+      "unlockChapter": 3
+    },
+    {
+      "id": "tl-04",
+      "dateLabel": "Sat 27 Oct 2012",
+      "title": "The books change hands",
+      "summary": "Yuuko takes over the Society's accounts.",
+      "locationId": "room-g3",
+      "characterIds": [
+        "yuuko",
+        "yuuka"
+      ],
+      "unlockChapter": 4
+    },
+    {
+      "id": "tl-05",
+      "dateLabel": "Sat 10 Nov 2012",
+      "title": "Good china",
+      "summary": "Yuumi's plates are used at a dinner.",
+      "locationId": "place-03",
+      "characterIds": [
+        "yuume",
+        "yuumi"
+      ],
+      "unlockChapter": 5
+    },
+    {
+      "id": "tl-06",
+      "dateLabel": "Thu 15 Nov 2012",
+      "title": "Cards in the sunroom",
+      "summary": "Yuuri meets Fusa.",
+      "locationId": "place-04",
+      "characterIds": [
+        "yuuri",
+        "fusa"
+      ],
+      "unlockChapter": 6
+    },
+    {
+      "id": "tl-07",
+      "dateLabel": "Fri 23 Nov 2012",
+      "title": "A day out",
+      "summary": "Yuura gets her mask.",
+      "locationId": "place-07",
+      "characterIds": [
+        "yuura",
+        "yuume",
+        "yuunagi"
+      ],
+      "unlockChapter": 7
+    },
+    {
+      "id": "tl-08",
+      "dateLabel": "Fri 30 Nov 2012",
+      "title": "Five cards",
+      "summary": "Yuuko checks one set of papers against another.",
+      "locationId": "room-g3",
+      "characterIds": [
+        "yuuko",
+        "langley"
+      ],
+      "unlockChapter": 8
+    },
+    {
+      "id": "tl-09",
+      "dateLabel": "Wed 5 Dec 2012",
+      "title": "The archive",
+      "summary": "Yuusei opens an old case.",
+      "locationId": "place-05",
+      "characterIds": [
+        "yuusei"
+      ],
+      "unlockChapter": 9
+    },
+    {
+      "id": "tl-10",
+      "dateLabel": "Wed 19 Dec 2012",
+      "title": "The 11th Ward",
+      "summary": "The line at sector nine breaks.",
+      "locationId": "place-10",
+      "characterIds": [
+        "yuusei",
+        "kurata",
+        "senzaki"
+      ],
+      "unlockChapter": 10
+    },
+    {
+      "id": "tl-11",
+      "dateLabel": "23 to 25 Dec 2012",
+      "title": "The queue",
+      "summary": "Refugees fill the lane.",
+      "locationId": "room-g5",
+      "characterIds": [
+        "yuume",
+        "kagiya",
+        "riku"
+      ],
+      "unlockChapter": 11
+    },
+    {
+      "id": "tl-12",
+      "dateLabel": "Mon 31 Dec 2012",
+      "title": "Winter roses",
+      "summary": "Two men come over the roof.",
+      "locationId": "room-r2",
+      "characterIds": [
+        "yuuri",
+        "yuunagi"
+      ],
+      "unlockChapter": 12
+    },
+    {
+      "id": "tl-13",
+      "dateLabel": "Tue 1 Jan 2013",
+      "title": "The shrine",
+      "summary": "The whole family goes out together.",
+      "locationId": "place-11",
+      "characterIds": [
+        "yuuko",
+        "seijirou",
+        "yuusha"
+      ],
+      "unlockChapter": 13
+    },
+    {
+      "id": "tl-14",
+      "dateLabel": "Thu 14 Feb 2013",
+      "title": "Valentine's Day",
+      "summary": "Mizuki cuts her hand on the school roof.",
+      "locationId": "place-12",
+      "characterIds": [
+        "yuume",
+        "yuura",
+        "mizuki",
+        "yuuki"
+      ],
+      "unlockChapter": 14
+    },
+    {
+      "id": "tl-15",
+      "dateLabel": "Sat 9 Mar 2013",
+      "title": "Yuuki is eighteen",
+      "summary": "Yuuko carries her bag.",
+      "locationId": "place-13",
+      "characterIds": [
+        "yuuko",
+        "yuuki",
+        "onizuka"
+      ],
+      "unlockChapter": 15
+    },
+    {
+      "id": "tl-16",
+      "dateLabel": "Sat 6 Apr 2013",
+      "title": "The last blossom",
+      "summary": "Fusa and Yuuri shake hands.",
+      "locationId": "place-04",
+      "characterIds": [
+        "yuuri",
+        "fusa"
+      ],
+      "unlockChapter": 16
+    },
+    {
+      "id": "tl-17",
+      "dateLabel": "Tue 21 May 2013",
+      "title": "A collection sheet",
+      "summary": "Yuuri dresses her friend.",
+      "locationId": "room-b1",
+      "characterIds": [
+        "yuuri",
+        "fusa"
+      ],
+      "unlockChapter": 17
+    },
+    {
+      "id": "tl-18",
+      "dateLabel": "Thu 23 May 2013",
+      "title": "The Minegishi wake",
+      "summary": "Fusa's son comes to the hall.",
+      "locationId": "room-g2",
+      "characterIds": [
+        "kurata",
+        "yuusei",
+        "yuuri"
+      ],
+      "unlockChapter": 18
+    },
+    {
+      "id": "tl-19",
+      "dateLabel": "Sun 2 June 2013",
+      "title": "The locked book",
+      "summary": "Yuuko opens it.",
+      "locationId": "room-u4",
+      "characterIds": [
+        "yuuko",
+        "langley",
+        "yuurei",
+        "yuuri",
+        "yuuna"
+      ],
+      "unlockChapter": 19
+    },
+    {
+      "id": "tl-20",
+      "dateLabel": "Sun 2 June 2013, night",
+      "title": "Tea",
+      "summary": "Yuuka answers her sisters.",
+      "locationId": "room-u1",
+      "characterIds": [
+        "yuuka",
+        "yuuri",
+        "yuuna",
+        "yuuko"
+      ],
+      "unlockChapter": 20
+    },
+    {
+      "id": "tl-21",
+      "dateLabel": "Sat 15 June 2013",
+      "title": "Mr. Hoshi's funeral",
+      "summary": "The family learns what was sold.",
+      "locationId": "room-b3",
+      "characterIds": [
+        "yuume",
+        "yuuna",
+        "yuurei",
+        "genda",
+        "asahina"
+      ],
+      "unlockChapter": 21
+    },
+    {
+      "id": "tl-22",
+      "dateLabel": "Sun 7 July 2013",
+      "title": "Paper wishes",
+      "summary": "Seijirou tells an old story.",
+      "locationId": "room-u3",
+      "characterIds": [
+        "yuuko",
+        "seijirou",
+        "yuuki"
+      ],
+      "unlockChapter": 22
+    },
+    {
+      "id": "tl-23",
+      "dateLabel": "Wed 17 July 2013",
+      "title": "Yuume is eighteen",
+      "summary": "One table.",
+      "locationId": "room-u1",
+      "characterIds": [
+        "yuume",
+        "riku",
+        "yuumi"
+      ],
+      "unlockChapter": 23
+    },
+    {
+      "id": "tl-24",
+      "dateLabel": "Sat 20 July 2013, 19:40",
+      "title": "The laundromat",
+      "summary": "Forty minutes.",
+      "locationId": "place-18",
+      "characterIds": [
+        "yuusei"
+      ],
+      "unlockChapter": 24
+    },
+    {
+      "id": "tl-25",
+      "dateLabel": "Sat 20 July 2013, 20:20",
+      "title": "The hall falls",
+      "summary": "Forty people get out. Hotaru, Genda, Yuume and Seijirou do not.",
+      "locationId": "room-b4",
+      "characterIds": [
+        "yuume",
+        "yuusei",
+        "seijirou",
+        "hotaru",
+        "genda"
+      ],
+      "unlockChapter": 25
+    },
+    {
+      "id": "tl-26",
+      "dateLabel": "Tue 13 Aug 2013",
+      "title": "The first night of Obon",
+      "summary": "Three sisters gather their father's bones.",
+      "locationId": "place-19",
+      "characterIds": [
+        "yuusei",
+        "yuuna",
+        "yuuki"
+      ],
+      "unlockChapter": 26
+    },
+    {
+      "id": "tl-27",
+      "dateLabel": "Fri 6 Sept 2013",
+      "title": "The forty-ninth day",
+      "summary": "Yuusei signs for a case.",
+      "locationId": "place-20",
+      "characterIds": [
+        "yuusei",
+        "kurata"
+      ],
+      "unlockChapter": 26
+    }
+  ]
+}

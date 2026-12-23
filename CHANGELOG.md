@@ -2,6 +2,11 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [0.5.2] - 2026-12-23
+
+### Added
+- **Story manuscript, *Tokyo Ghoul: The Ghoul Society, Book One: The Cold Room*** (`story-workspace/universes/tokyo-ghoul-the-ghoul-society-book-1/`): 26 chapters, about 94,900 words, with chapter summaries, a chapter-gated Story Guide and a unit test. Published to Supabase.
+
 ## [0.5.0] - 2026-12-21
 
 ### Changed
