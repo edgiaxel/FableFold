@@ -15,6 +15,8 @@ Use this template across **all genres**—not only mysteries. In horror, thrille
 - **Story Title / Slug:** `<title>` / `<story-slug>`
 - **Primary Genre / Secondary Genres:** `<primary>` / `<secondary...>`
 - **Continuity Classification:** `SACRED-TIMELINE` | `existing-au` | `new-au` | `standalone-no-continuation`
+- **Story Expansion Plan (1–6):** `standalone` | `standalone-with-potential` | `first-installment` | `series-installment` | `shared-universe` | `multi-season-campaign`
+- **Series / Shared Universe ID (if applicable):** `<none | universe-or-series-slug>`
 - **Last Updated After Chapter:** `Ch. <N>`
 
 ---
@@ -31,7 +33,7 @@ Keep these two layers strictly separate during drafting and QA:
 | `CLU-001` | `<example item>` | `object` | `Ch. 1, Sc. 2` | `<contrast / deliberate description>` | `<surface observation>` | `<who noticed vs. who missed it>` | `<hidden truth>` | `genuine` | `Ch. 9, Ch. 14` | `open` |
 
 ### Rules for Updating
-1. Add entries during Stage 1/2 planning and whenever drafting introduces an emphasized detail.
+1. Add entries during Stage 2/3 planning and whenever drafting introduces an emphasized detail.
 2. Update `What the Reader Knows`, `What Each Key Character Knows`, and `Resolution Status` after every chapter batch.
 3. Before finishing the manuscript, audit every `genuine`, `misleading`, and `incomplete` entry:
    - Genuine clues must pay off or be clearly accounted for.
@@ -51,26 +53,40 @@ Track every scene's chronological placement so elapsed time, travel, daylight, d
 
 ---
 
-## 4. Continuity Record & Optional Future Expansion Notes
+## 4. Long-Term Continuity & Story Expansion Record (Strictly Private)
 
-Use this section **only** when the story supports future continuity (leave as `None — standalone story` when no continuation is intended).
+Use this section for **every** story so future installments can retrieve verified continuity facts without confusing speculative ideas with canon. For pure standalone stories with no planned continuation, keep Sections B and C marked `None — standalone story`.
 
-> **Standalone Closure Rule:** Never plant forced cliffhangers or withhold the central conflict's payoff just to reserve a sequel. A standalone story must remain satisfying even if no follow-up is ever written.
+> **Standalone Closure Rule:** Never plant forced cliffhangers or withhold essential answers simply to force a sequel. Even planned continuations must satisfy on their own terms.
+> **Canon Status Discipline:** Label every entry explicitly as **`CONFIRMED CANON`**, **`PLANNED DEVELOPMENT`**, or **`SPECULATIVE OPPORTUNITY`**. Speculative ideas never automatically become canon commitments.
 
-### A. Established Continuity Snapshot (End of Story)
-- **Established major events:**
-- **Character state & development changes:**
-- **Important locations (new or altered):**
-- **Significant relationship shifts:**
-- **Important objects & discoveries:**
-- **Unresolved questions (deliberate vs. open):**
+### A. Established Continuity Snapshot (`CONFIRMED CANON` — End of Story)
+- **Story Title & Continuity / Expansion Classification:** `<title>` · `<SACRED-TIMELINE | AU>` · `<1–6 Story Expansion Plan>`
+- **Established Chronology:** `<start/end dates, era anchor, link to TIMELINE.md>`
+- **Established Major Events:**
+- **Relevant Characters & Organizations (state/development changes):**
+- **Important Historical Events & Major Worldbuilding Facts:**
+- **Important Locations (new or altered):**
+- **Significant Relationship Shifts:**
+- **Important Objects & Discoveries:**
+- **Significant Unresolved Developments (deliberate vs. open):**
+- **Details Future Installments Must Preserve:**
 
-### B. Deliberately Planted Expansion Seeds (Optional)
+### B. Confirmed Continuation Plans (`PLANNED DEVELOPMENT`)
+*(Only explicitly intended future projects. Leave as `None — standalone story` if none are confirmed.)*
 
-| Seed ID | Category (`sequel` \| `prequel` \| `spin-off` \| `character-continuation` \| `worldbuilding-expansion` \| `historical-event` \| `secondary-character`) | Seed Description | First / Last Reference (`Ch.`) | Narrative Relevance | Potential Future Development | Required? (`optional` only) |
+| Plan ID | Type (`sequel` \| `prequel` \| `trilogy-installment` \| `season` \| `campaign` \| `arc` \| `spin-off`) | Planned Title / Working Concept | Status (`confirmed-plan`) | Dependencies on This Story / Other Installments | Details Future Installments Must Preserve |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `PLAN-001` | `sequel` | `<none — example>` | `confirmed-plan` | `<prereq events/states>` | `<rules/chronology/arcs>` |
+
+### C. Deliberately Planted Future-Story Seeds & Potential Opportunities (`SPECULATIVE OPPORTUNITY` — Not Canon Commitments)
+*(Optional narrative possibilities only. Do **not** turn every unresolved detail into a sequel hook.)*
+
+| Seed / Opp ID | Category (`sequel` \| `prequel` \| `spin-off` \| `character-continuation` \| `organization` \| `historical-event` \| `location` \| `unresolved-event` \| `worldbuilding-expansion`) | Description | First / Last Reference (`Ch.`) | Narrative Relevance | Potential Future Direction | Status (`speculative-optional`) |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `SEED-001` | `spin-off` | `<brief description>` | `Ch. 6` | `<why it feels natural in-world>` | `<how a later story could explore it>` | `optional` |
+| `OPP-001` | `spin-off` | `<brief description>` | `Ch. 6` | `<why it feels natural in-world>` | `<how a later story could explore it>` | `speculative-optional` |
 
-### C. Natural Endpoint Confirmation
+### D. Natural Closure & Franchise Check
 - **Does this story's central conflict resolve cleanly on its own?** `Yes / No — explain`
-- **Natural closure point for the broader arc/franchise (if any):**
+- **Natural closure point for the broader arc/series/universe (if any):**
+- **Connected universe-level record updated (`UNIVERSE_CONTINUITY.md`)?** `Yes (path) / N/A — standalone`

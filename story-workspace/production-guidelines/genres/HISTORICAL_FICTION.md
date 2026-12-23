@@ -36,7 +36,7 @@ Transport readers into a believable past shaped by **period authenticity, cultur
 - Track real transit durations and historical dates tightly in the Timeline Ledger.
 
 ## 9. Worldbuilding Requirements
-- Confirm everyday infrastructure: currency/wages, food, lighting/heating, communications, law enforcement, medicine, transport, and social institutions. Use external research during Stage 1 planning when helpful for accuracy.
+- Confirm everyday infrastructure: currency/wages, food, lighting/heating, communications, law enforcement, medicine, transport, and social institutions. Use external research during Stage 2 blueprint planning when helpful for accuracy.
 
 ## 10. Common Mistakes to Avoid
 - Overloading scenes with dense period vocabulary or museum-catalog clothing descriptions.

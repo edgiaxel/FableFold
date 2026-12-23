@@ -100,7 +100,7 @@ Before approving any chapter for publication, verify all six dimensions (with **
 
 1. **Readable, Genre-Appropriate Prose:** Can the reader follow every scene effortlessly on the first read while preserving the intended atmosphere, nuance, and genre tone? Are unfamiliar terms introduced cleanly in context without jargon dumps?
 2. **Dialogue & Voice Distinctiveness:** Do characters sound distinct, natural, and grounded in the setting—with zero exposition lectures or catchphrase flattening?
-3. **Narrative Space & Mobile Comfort:** Are paragraphs comfortable on narrow screens? Does the chapter give key scenes, reactions, and transitions sufficient space without rushing or padding?
+3. **Narrative Space, Reading Experience & Mobile Comfort:** Are paragraphs comfortable on narrow screens? Does the chapter give key scenes, reactions, and transitions the narrative space called for by the agreed reading experience—without silent compression, rushing, or artificial padding?
 4. **Reader Attention Details & Consistency:** Are important details emphasized organically without fourth-wall leaks, and recorded in the private Clue Ledger?
 5. **Chapter Summary Accuracy:** Does `chapters.summary` accurately recap that chapter in neutral narrator voice with zero future spoilers?
 6. **Continuity, Parser & Security Compliance:** Do chronology, names, locations, pronouns, Markdown syntax (`src/lib/reader/blocks.ts`, period-free speaker labels, zero raw HTML), and `fablefold-*` directives match `TIMELINE.md`, `CONTINUITY.md`, and `IMMERSIVE_COMPONENTS.md`?

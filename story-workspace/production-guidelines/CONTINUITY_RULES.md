@@ -65,11 +65,36 @@ Track elapsed time, day-of-week/dates, character whereabouts, injuries, physical
 
 ---
 
-## 6. Optional Future Expansion Policy
+## 6. Story Expansion Plan, Franchise & Long-Term Continuity Policy
 
-Fablefold supports standalone stories as well as connected sequels, prequels, spin-offs, parallel stories, character-focused continuations, and worldbuilding expansions:
-- When appropriate, record deliberately planted **Future Expansion Notes** privately in [`CLUE_AND_CONTINUITY_LEDGER_TEMPLATE.md`](./CLUE_AND_CONTINUITY_LEDGER_TEMPLATE.md) (category, seed, relevance, potential direction).
-- **Future expansion is strictly optional, never an obligation.**
-- Do **not** force cliffhangers, unresolved central conflicts, or sequel hooks into a story that has earned a complete ending.
-- A standalone story must remain satisfying even if no sequel is ever written.
-- Keep potential franchise opportunities inside private production notes; do not spoil them or pitch them unasked to a spoiler-blind reader.
+Every new story must declare a **Story Expansion Plan** during Stage 1/2 (orthogonally alongside its `SACRED-TIMELINE` or `AU` continuity category—for example, an `AU` can be standalone, a trilogy's first installment, or part of a multi-campaign shared universe):
+
+1. **Standalone** — One complete story with no planned continuation.
+2. **Standalone with optional expansion potential** — Complete on its own, with natural room if future stories are ever commissioned.
+3. **First installment of a planned continuation** — Opens a confirmed sequel, duology, trilogy, or longer arc while delivering satisfying closure for installment one.
+4. **One installment within a planned series** — Belongs to a defined multi-story series or sequence.
+5. **Part of a larger shared universe** — One independent or intersecting story inside an established shared fictional setting.
+6. **Multi-season or multi-campaign narrative** — Structured across multiple seasons, campaigns, or major eras.
+
+### Separate Confirmed Continuation Plans from Potential Future Opportunities
+Every continuity record must keep these three statuses **strictly distinct**:
+- **`CONFIRMED CANON`:** Facts and events established inside completed/approved stories (or authoritative `SACRED-TIMELINE` records).
+- **`PLANNED DEVELOPMENT` (Confirmed Continuation Plans):** Explicitly intended future projects (e.g., a confirmed sequel, planned second season, trilogy structure, planned prequel, confirmed character spin-off) plus dependencies between installments.
+- **`SPECULATIVE OPPORTUNITY` (Potential Future Opportunities):** Narrative possibilities that *may* be explored later (an organization, a secondary character's independent background, a historical conflict, an interesting location, or an unresolved thread).
+
+Rules:
+- Potential opportunities **never** automatically become canon commitments.
+- Do **not** turn every unresolved detail into a sequel hook.
+- Do **not** force franchise expansion where it would damage the original story.
+- Keep potential franchise opportunities inside private production notes; never spoil or pitch them unasked to a spoiler-blind reader.
+
+### Standalone Closure & Future Expansion
+Future-story potential must **never** undermine the current story's conclusion:
+- A story can resolve its central conflict cleanly while leaving a wider world naturally alive (for example: a completed military campaign while a larger organization remains active; a resolved supernatural incident in a world where others may exist; a completed personal journey in a larger universe; a concluded political conflict with unrelated developments elsewhere; a completed mystery with unrelated historical questions remaining).
+- Do **not** artificially withhold essential answers simply to force a sequel.
+- Every installment must feel satisfying on its own terms.
+
+### Long-Term Continuity Records & Retrieval
+- **Per-story record:** Maintain established chronology, confirmed plans, and speculative opportunities in `story-workspace/universes/<story-slug>/CLUE_LEDGER.md` (§4) and `CONTINUITY.md` using [`CLUE_AND_CONTINUITY_LEDGER_TEMPLATE.md`](./CLUE_AND_CONTINUITY_LEDGER_TEMPLATE.md).
+- **Multi-story universe/series record (optional, create only when needed):** When a series, multi-season/campaign project, or shared AU spans (or is confirmed to span) multiple installments, maintain a private universe-level continuity index (e.g., `story-workspace/universes/<universe-slug>/UNIVERSE_CONTINUITY.md` or in the parent series folder) linking established canon, confirmed installment dependencies, and speculative opportunities across stories.
+- **Mandatory retrieval for future installments:** Whenever a sequel, prequel, spin-off, next season/campaign, or same-universe story is commissioned, **both** ChatGPT (Creative Director) and Greg must consult the relevant `SACRED-TIMELINE` and/or AU continuity records **before** finalizing the new blueprint.

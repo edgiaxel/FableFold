@@ -7,6 +7,17 @@ All notable changes to Fablefold are documented in this file.
 ### Added
 - **Story manuscript, *Tokyo Ghoul: The Ghoul Society, Book One: The Cold Room*** (`story-workspace/universes/tokyo-ghoul-the-ghoul-society-book-1/`): 26 chapters, about 94,900 words, with chapter summaries, a chapter-gated Story Guide and a unit test. Published to Supabase.
 
+## [0.5.1] - 2026-12-22
+
+### Changed
+- **Story Scope, Reading Experience & Franchise Planning Revision (`story-workspace/production-guidelines/` & `story-workspace/universes/README.md`)**:
+  - Updated [`CREATIVE_DIRECTOR_PROMPT_TEMPLATE.md`](./story-workspace/production-guidelines/CREATIVE_DIRECTOR_PROMPT_TEMPLATE.md) to add a mandatory **Stage 1 pre-blueprint, spoiler-free scope consultation** evaluating descriptive narrative scale, expected reading experience (~200–250 wpm reading-time reference table), long-term story potential, and narrative closure—with concise recommendation-first rules and skip/delegation conditions so users are never over-questioned.
+  - Updated [`STORY_CREATION_WORKFLOW.md`](./story-workspace/production-guidelines/STORY_CREATION_WORKFLOW.md) to formalize Stages 1–5 (Stage 1 Premise & Scope Consultation -> Stage 2 Creative Blueprint & Pass 1 Prompt -> Stage 3 Greg Production Planning [Pass 1 STOP] -> Stage 4 Creative Director Review & Approval [Pass 2] -> Stage 5 Greg Execution) while preserving the Two-Pass Greg workflow and spoiler-blind protection.
+  - Updated [`STORY_PRODUCTION_PROMPT_TEMPLATE.md`](./story-workspace/production-guidelines/STORY_PRODUCTION_PROMPT_TEMPLATE.md) to include agreed narrative scale, reading time, chapter-length distribution, Story Expansion Plan, confirmed vs. speculative continuity plans, Greg's Pass 1 scope-vs-outline alignment check, updated 13-section `STORY-PRODUCTION-PLAN.md` schema, and Pass 2 non-compression / reading-experience QA instructions.
+  - Expanded [`UNIVERSAL_STORYTELLING_STANDARDS.md`](./story-workspace/production-guidelines/UNIVERSAL_STORYTELLING_STANDARDS.md) §7–8 with descriptive narrative-scale classifications, approximate reading-time reference table (`15,000`–`150,000` words), and chapter-level planning rules without reintroducing arbitrary hard caps.
+  - Expanded [`CONTINUITY_RULES.md`](./story-workspace/production-guidelines/CONTINUITY_RULES.md) §6 and [`CLUE_AND_CONTINUITY_LEDGER_TEMPLATE.md`](./story-workspace/production-guidelines/CLUE_AND_CONTINUITY_LEDGER_TEMPLATE.md) §4 with the 6-level Story Expansion Plan, strict separation of `CONFIRMED CANON`, `PLANNED DEVELOPMENT` (confirmed continuations), and `SPECULATIVE OPPORTUNITY` (optional future ideas), standalone closure rules, and optional universe-level `UNIVERSE_CONTINUITY.md` retrieval for connected series/universes.
+  - Synced [`universes/README.md`](./story-workspace/universes/README.md) (added optional scope/expansion metadata fields), [`PUBLISHING_GUIDELINES.md`](./story-workspace/production-guidelines/PUBLISHING_GUIDELINES.md), [`production-guidelines/README.md`](./story-workspace/production-guidelines/README.md), [`story-workspace/README.md`](./story-workspace/README.md), [`WRITING_STANDARDS.md`](./story-workspace/production-guidelines/WRITING_STANDARDS.md), [`CHARACTER_DESIGN_GUIDELINES.md`](./story-workspace/production-guidelines/CHARACTER_DESIGN_GUIDELINES.md), and [`genres/HISTORICAL_FICTION.md`](./story-workspace/production-guidelines/genres/HISTORICAL_FICTION.md).
+
 ## [0.5.0] - 2026-12-21
 
 ### Changed

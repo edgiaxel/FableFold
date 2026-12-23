@@ -131,7 +131,7 @@ Not every story requires multiple arcs, twists, or a large-scale climax.
 
 ---
 
-## 7. No Arbitrary Length or Count Restrictions
+## 7. Narrative Scope, Reading-Time Estimates & No Arbitrary Limits
 
 Fablefold enforces **no universal hard caps or minimums** on:
 - Chapter word count (any former universal ~2,000-word / 1,500–2,500-word rule is **retired**)
@@ -140,18 +140,43 @@ Fablefold enforces **no universal hard caps or minimums** on:
 - Number of scenes
 - Number of story arcs
 
-Instead, **length follows narrative need**:
-- During planning (Stage 1 & Stage 2 of [`STORY_CREATION_WORKFLOW.md`](./STORY_CREATION_WORKFLOW.md)), the Creative Director determines the appropriate story scope, chapter count, arc structure, pacing, and **relative** chapter lengths.
-- Estimated word counts or reading times may be recorded strictly as **planning guidance**, never as hard pass/fail walls.
-- A focused short event may take 4 to 8 chapters; a complex saga may take 30 or more.
-- Individual chapters inside the same story may naturally vary in length depending on what each chapter needs to accomplish.
-- **Never rush** meaningful developments or emotional fallout to shrink a chapter.
-- **Never pad** scenes with filler banter or repeated atmospheric beats to inflate a chapter.
+Instead, **length and structure serve the premise and the agreed reading experience**:
+
+### Descriptive Narrative-Scale Classifications
+During **Stage 1** ([`STORY_CREATION_WORKFLOW.md`](./STORY_CREATION_WORKFLOW.md)), the Creative Director evaluates what project scale the premise naturally supports using descriptive classifications (**not** rigid word-count brackets):
+- Short story · Extended short story · Novella · Standard novel · Long-form novel · Multi-part novel · Multi-season narrative · Multi-campaign narrative · Ongoing fictional universe
+
+Do not automatically recommend a short manuscript just because a premise initially appears simple, and do not automatically recommend an enormous manuscript just because a premise contains an expansive world.
+
+### Reading-Time Planning Reference (Approximate — Never Hard Caps)
+Estimate both manuscript length and approximate total reading time using a reasonable reading-speed assumption (default: **~200–250 words per minute**, unless a different assumption fits the material better):
+
+| Approximate Manuscript Length | Approximate Total Reading Time (200–250 wpm) |
+|---|---|
+| `15,000 words` | `~60–75 minutes` |
+| `30,000 words` | `~2–2.5 hours` |
+| `50,000 words` | `~3.3–4.2 hours` |
+| `75,000 words` | `~5–6.25 hours` |
+| `100,000 words` | `~6.7–8.3 hours` |
+| `150,000 words` | `~10–12.5 hours` |
+
+These figures are **planning references only**—never production restrictions or pass/fail walls.
+
+### Chapter-Level Scope Planning
+Once overall scope is agreed (Stages 1–3), determine:
+- Expected chapter count and arc/act allocation (**never** treat chapter count as a substitute for manuscript length).
+- Approximate chapter-length distribution and expected reading time per chapter.
+- Which chapters need greater narrative space (major developments, multi-scene or multi-thread chapters) vs. which chapters may run shorter for pacing or transition purposes.
+- **Natural variation:** do not force every chapter to share an identical word count.
+- **No silent compression:** an extensive military campaign should not be reduced to brief mission summaries when the agreed experience calls for developed operations, characters, consequences, and wider context.
+- **No artificial inflation:** a small slice-of-life event should not be inflated into a large novel merely to satisfy a numerical target.
+- **Never rush** meaningful developments or emotional fallout to shrink a chapter; **never pad** scenes with filler banter or repeated atmosphere to inflate one.
+- During execution, Greg must use the agreed scope as a production planning reference and flag/recommend solutions if constraints require a significant scope change rather than silently shrinking chapters.
 
 ---
 
-## 8. Continuity, Details & Optional Future Expansion
+## 8. Continuity, Details & Story Expansion Architecture
 
 - **Worldbuilding & continuity consistency:** Rules, geography, relationships, objects, injuries, knowledge asymmetry (what the reader knows vs. what each character knows), and established history must remain coherent across chapters. See [`CONTINUITY_RULES.md`](./CONTINUITY_RULES.md).
 - **Reader Attention Details:** Emphasize narratively important details naturally in prose while tracking them privately in a production-only clue ledger. See [`WRITING_STANDARDS.md`](./WRITING_STANDARDS.md) for prose technique and [`CLUE_AND_CONTINUITY_LEDGER_TEMPLATE.md`](./CLUE_AND_CONTINUITY_LEDGER_TEMPLATE.md) for the private ledger template.
-- **Optional future-continuity planning:** When appropriate, document deliberately planted seeds for sequels, prequels, spin-offs, or worldbuilding expansion inside the private ledger. Never force continuation hooks into a story whose premise calls for complete closure.
+- **Story Expansion Plan & Long-Term Continuity:** Classify every story's expansion intent and strictly separate **Confirmed Continuation Plans** from **Potential Future Opportunities** inside private continuity records (see [`CONTINUITY_RULES.md`](./CONTINUITY_RULES.md) §6). Never force continuation hooks or withhold essential answers from a story whose premise calls for standalone closure.

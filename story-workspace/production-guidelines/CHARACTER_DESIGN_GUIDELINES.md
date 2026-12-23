@@ -78,4 +78,4 @@ Document profiles cleanly (marking unknown `SACRED-TIMELINE` fields as `UNRESOLV
 5. **Strengths & Weaknesses:** Practical skills, emotional strengths, blind spots, breaking points.
 6. **Personal Details:** Likes, dislikes, hobbies, habits, tastes.
 7. **Relationships:** Specific dynamics with key counterparts (defined per story for AUs).
-8. **Growth & Boundaries:** Possible evolution across the story plus any non-negotiable canon/AU constraints.
+8. **Growth & Boundaries:** Possible evolution across the story plus any non-negotiable canon/AU constraints. *(If a secondary character naturally supports an independent future spin-off, note it privately as a `SPECULATIVE OPPORTUNITY` in `CLUE_LEDGER.md`—never force spin-off hooks into the current story.)*
