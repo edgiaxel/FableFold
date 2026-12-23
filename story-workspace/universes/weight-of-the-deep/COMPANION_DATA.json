@@ -1,0 +1,479 @@
+{
+  "guideConfig": {
+    "tabs": {
+      "map": "Bay Atlas",
+      "characters": "People",
+      "codex": "Field Guide",
+      "timeline": "Chronology"
+    },
+    "codexCategories": [
+      { "id": "jaeger", "label": "Jaegers" },
+      { "id": "kaiju", "label": "Kaiju Log" },
+      { "id": "system", "label": "Systems & Law" },
+      { "id": "record", "label": "Bulletins" }
+    ]
+  },
+  "map": {
+    "title": "Kuroshima Bay Theater",
+    "subtitle": "Coastal infrastructure, defense facilities, and offshore monitoring lines",
+    "mode": "sea",
+    "terrainPaths": [
+      {
+        "kind": "land",
+        "d": "M 0 0 L 100 0 L 100 44 L 83 44 L 78 36 L 68 25 L 54 21 L 39 21 L 24 27 L 18 39 L 20 55 L 17 70 L 8 82 L 0 88 Z"
+      },
+      {
+        "kind": "water",
+        "d": "M 18 39 L 24 27 L 39 21 L 54 21 L 68 25 L 78 36 L 83 44 L 100 44 L 100 100 L 0 100 L 0 88 L 8 82 L 17 70 L 20 55 Z"
+      },
+      {
+        "kind": "current",
+        "d": "M 48 56 Q 60 69 78 86"
+      }
+    ],
+    "locations": [
+      {
+        "id": "loc-relay-nine",
+        "name": "Relay Nine (Takadake Hill)",
+        "x": 36,
+        "y": 14,
+        "unlockChapter": 1,
+        "kind": "bunker",
+        "faction": "Civil Comms",
+        "summary": "Regional emergency communications bunker at 310 m elevation linking municipal sirens, FM break-in, and coastal relays.",
+        "updates": [
+          { "chapter": 6, "summary": "Corroded backup cells and single-path west ravine fiber trunk flagged; stopgap discretionary funds authorized." },
+          { "chapter": 13, "summary": "Manual sirens hold through cellular saturation during 2044-K10." },
+          { "chapter": 18, "summary": "East spur short-hop microwave dish anchored; laminated VHF cards prepared for winter standby." }
+        ]
+      },
+      {
+        "id": "loc-matsunami",
+        "name": "Matsunami District",
+        "x": 47,
+        "y": 24,
+        "unlockChapter": 1,
+        "kind": "house",
+        "faction": "Civilian",
+        "summary": "Mid-rise residential coastal district home to Hasegawa Parcel and Print and Route Two pedestrian stairs."
+      },
+      {
+        "id": "loc-gate",
+        "name": "Kuroshima Gate (38 m Sill)",
+        "x": 52,
+        "y": 54,
+        "unlockChapter": 1,
+        "kind": "reef",
+        "faction": "Maritime Channel",
+        "summary": "7.4 km bay mouth crossing a 38 m basalt sill between Cape Kuroshima and Takanami Rocks.",
+        "updates": [
+          { "chapter": 13, "summary": "East dolphins damaged during Pelagic Lance's tether crash; 2044-K10 felled off western reef." }
+        ]
+      },
+      {
+        "id": "loc-buoy-alpha",
+        "name": "Buoy Net Alpha",
+        "x": 76,
+        "y": 82,
+        "unlockChapter": 1,
+        "kind": "sea",
+        "faction": "Monitoring",
+        "summary": "Sixteen moored hydrophone and thermal buoys arching offshore toward the deep trench.",
+        "updates": [
+          { "chapter": 9, "summary": "Shifted to continuous raw recording after fourteen low-frequency acoustic bursts logged." },
+          { "chapter": 16, "summary": "Buoy Four shorted relay caused a false automated alert; repaired by cutter tender." },
+          { "chapter": 18, "summary": "Deep nodes log a fourteen-kilometer thermal front offshore after 2044-K10B retreats." }
+        ]
+      },
+      {
+        "id": "loc-shelter-s2",
+        "name": "Shelter S-2",
+        "x": 28,
+        "y": 17,
+        "unlockChapter": 2,
+        "kind": "camp",
+        "faction": "Medical / Civil",
+        "summary": "Elevated highland gymnasium shelter serving lower Matsunami along Route Two.",
+        "updates": [
+          { "chapter": 16, "summary": "Withstood a doorway crowd surge during an unverified closure rumor; open throughout." },
+          { "chapter": 18, "summary": "Transitioned to continuous winter supply and generator readiness." }
+        ]
+      },
+      {
+        "id": "loc-east-quay",
+        "name": "East Quay & Shin-Hamada",
+        "x": 58,
+        "y": 31,
+        "unlockChapter": 2,
+        "kind": "port",
+        "faction": "Industrial",
+        "summary": "Industrial wharf, storage piers, and heavy recovery zone scarred by October and November impacts.",
+        "updates": [
+          { "chapter": 14, "summary": "Flooded basements and oily acidic runoff require pumping and hazmat neutralization post-K10." }
+        ]
+      },
+      {
+        "id": "loc-complex",
+        "name": "PMDD Operations Complex",
+        "x": 24,
+        "y": 48,
+        "unlockChapter": 3,
+        "kind": "bunker",
+        "faction": "PMDD",
+        "summary": "Coastal defense facility on Cape Kuroshima housing three drydock bays, railhead logistics, and sync decks.",
+        "updates": [
+          { "chapter": 10, "summary": "Iron Breakwater and Pelagic Lance share active drydock turnaround slots." },
+          { "chapter": 17, "summary": "Bay Three grounded indefinitely under QA Hold Order QA-2044-1124." }
+        ]
+      },
+      {
+        "id": "loc-okihama",
+        "name": "Oki-Hama Salvage Flats",
+        "x": 79,
+        "y": 28,
+        "unlockChapter": 4,
+        "kind": "port",
+        "faction": "Salvage",
+        "summary": "Fenced acid-neutralization pads, quarantine slabs, and licensed bio-recovery sheds including Tanabe Coastal Recovery.",
+        "updates": [
+          { "chapter": 14, "summary": "Shed Three placed under temporary Customs containment freeze after Red Wharf chemical exposure." }
+        ]
+      },
+      {
+        "id": "loc-city-hall",
+        "name": "City Hall Annex",
+        "x": 40,
+        "y": 22,
+        "unlockChapter": 6,
+        "kind": "capital",
+        "faction": "Prefecture",
+        "summary": "Regional civil-military administration hub overseeing transit, shelters, budgets, and emergency directives."
+      },
+      {
+        "id": "loc-kmri",
+        "name": "KMRI Tidehouse",
+        "x": 83,
+        "y": 42,
+        "unlockChapter": 7,
+        "kind": "landmark",
+        "faction": "Research",
+        "summary": "Cliffside marine biology institute housing wet labs, acoustic benches, and tissue-testing tanks."
+      },
+      {
+        "id": "loc-harbor",
+        "name": "Commercial Harbor (Mooring 4)",
+        "x": 31,
+        "y": 33,
+        "unlockChapter": 8,
+        "kind": "ship",
+        "faction": "Maritime",
+        "summary": "Working port basin, ferry slips, and home berth of tugboat M/V Kuro-Maru."
+      },
+      {
+        "id": "loc-nagasato",
+        "name": "Nagasato Cove",
+        "x": 11,
+        "y": 73,
+        "unlockChapter": 8,
+        "kind": "house",
+        "faction": "Civilian",
+        "summary": "Small southern fishing village inside the coastal advisory fringe whose residents largely decline inland relocation."
+      },
+      {
+        "id": "loc-kamo",
+        "name": "Kamo Prefab Flats",
+        "x": 19,
+        "y": 11,
+        "unlockChapter": 8,
+        "kind": "house",
+        "faction": "Civilian",
+        "summary": "Inland temporary emergency housing complex built in 2040 for displaced coastal households."
+      },
+      {
+        "id": "loc-red-wharf",
+        "name": "Red Wharf Exclusion Zone",
+        "x": 88,
+        "y": 36,
+        "unlockChapter": 12,
+        "kind": "landmark",
+        "lockedLabel": "Restricted Coast",
+        "faction": "Restricted",
+        "summary": "Abandoned 2036 Cape Takanami impact pier fenced off for contamination risk and unauthorized salvage entry."
+      }
+    ],
+    "routes": [
+      { "id": "rt-route2", "from": "loc-matsunami", "to": "loc-shelter-s2", "label": "Route 2", "unlockChapter": 2 },
+      { "id": "rt-barge", "from": "loc-complex", "to": "loc-gate", "label": "Crawler Approach", "dashed": true, "unlockChapter": 3 },
+      { "id": "rt-nagasato", "from": "loc-harbor", "to": "loc-nagasato", "label": "Coastal Tow", "dashed": true, "unlockChapter": 8 },
+      { "id": "rt-buoy", "from": "loc-gate", "to": "loc-buoy-alpha", "label": "Outer Channel", "dashed": true, "unlockChapter": 9 }
+    ]
+  },
+  "characters": [
+    {
+      "id": "langley",
+      "name": "Langley Verica",
+      "role": "Lead Coordinator, Relay Nine",
+      "faction": "Civil Comms",
+      "x": 36, "y": 14, "locationId": "loc-relay-nine", "unlockChapter": 1,
+      "summary": "Human former JMSDF signals specialist running Kuroshima's warning sirens, analog VHF backups, and emergency relays."
+    },
+    {
+      "id": "kenji",
+      "name": "Kenji Takahashi",
+      "role": "Pilot, KB-02 Iron Breakwater",
+      "faction": "PMDD",
+      "x": 24, "y": 48, "locationId": "loc-complex", "unlockChapter": 1,
+      "summary": "Veteran Japanese former submarine ballast engineer favoring grounded footing and cautious leverage."
+    },
+    {
+      "id": "elena",
+      "name": "Elena Navarro",
+      "role": "Pilot, KB-02 Iron Breakwater",
+      "faction": "PMDD",
+      "x": 26, "y": 48, "locationId": "loc-complex", "unlockChapter": 1,
+      "summary": "Filipino-Spanish former commercial salvage diver partnered with Kenji aboard Iron Breakwater.",
+      "updates": [
+        { "chapter": 10, "summary": "Quietly manages recurring bilateral migraine episodes between readiness tests." }
+      ]
+    },
+    {
+      "id": "yuuki",
+      "name": "Hasegawa Yuuki",
+      "role": "Owner, Hasegawa Parcel and Print",
+      "faction": "Civilian",
+      "x": 47, "y": 24, "locationId": "loc-matsunami", "unlockChapter": 1,
+      "summary": "Dry, independent Matsunami shopkeeper maintaining neighborhood battery lamps and laminated evacuation maps."
+    },
+    {
+      "id": "yuuri",
+      "name": "Hayashi Yuuri",
+      "role": "Triage Lead, Shelter S-2",
+      "faction": "Medical",
+      "x": 28, "y": 17, "locationId": "loc-shelter-s2", "unlockChapter": 2,
+      "summary": "Quiet, attentive emergency nurse handling coastal shelter triage and mobile district clinics.",
+      "updates": [
+        { "chapter": 14, "summary": "Directs overnight annex triage and oxygen rationing solo while East Bridge stays restricted." }
+      ]
+    },
+    {
+      "id": "yuuna",
+      "name": "Morita Yuuna",
+      "role": "Lead Foreman, Morita Heavy Rigging",
+      "faction": "Industrial",
+      "x": 58, "y": 31, "locationId": "loc-east-quay", "unlockChapter": 2,
+      "summary": "Blunt, fiercely protective heavy-recovery contractor clearing wreckage alongside PMDD."
+    },
+    {
+      "id": "yuusei",
+      "name": "Ohno Yuusei",
+      "role": "Logistics Coordinator, PMDD Complex",
+      "faction": "PMDD",
+      "x": 22, "y": 46, "locationId": "loc-complex", "unlockChapter": 3,
+      "summary": "Tireless, coffee-dependent coordinator overseeing railheads, coolant tankers, and repair scheduling.",
+      "updates": [
+        { "chapter": 17, "summary": "Acknowledges a fatigue-driven sleeve sign-off error and begins delegating midnight shifts." }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "name": "Kojima Yuumi",
+      "role": "Senior QA & Procurement Officer",
+      "faction": "PMDD",
+      "x": 25, "y": 46, "locationId": "loc-complex", "unlockChapter": 3,
+      "summary": "Meticulous technical auditor defending alloy standards against political schedule shortcuts.",
+      "updates": [
+        { "chapter": 17, "summary": "Issues formal indefinite hold order QA-2044-1124 grounding Gray Cormorant." }
+      ]
+    },
+    {
+      "id": "hana",
+      "name": "Hana Park",
+      "role": "Pilot, KB-05 Gray Cormorant",
+      "faction": "PMDD",
+      "x": 27, "y": 49, "locationId": "loc-complex", "unlockChapter": 3,
+      "summary": "South Korean former armored-artillery fire-direction officer assigned to Gray Cormorant."
+    },
+    {
+      "id": "tomas",
+      "name": "Tomás Reyes",
+      "role": "Pilot, KB-05 Gray Cormorant",
+      "faction": "PMDD",
+      "x": 28, "y": 49, "locationId": "loc-complex", "unlockChapter": 3,
+      "summary": "Mexican-American veteran test pilot carrying an old knee brace from 2039 prototype trials."
+    },
+    {
+      "id": "yuume",
+      "name": "Tanabe Yuume",
+      "role": "Owner, Tanabe Coastal Recovery",
+      "faction": "Salvage",
+      "x": 79, "y": 28, "locationId": "loc-okihama", "unlockChapter": 4,
+      "summary": "Tough, debt-squeezed operator of a licensed Kaiju salvage shed employing displaced fishers.",
+      "updates": [
+        { "chapter": 14, "summary": "Faces temporary Customs containment freeze after disclosing caustic vapor exposure to doctors." }
+      ]
+    },
+    {
+      "id": "yuura",
+      "name": "Nishimura Yuura",
+      "role": "Reporter, Bayline Dispatch",
+      "faction": "Media",
+      "x": 45, "y": 26, "locationId": "loc-matsunami", "unlockChapter": 5,
+      "summary": "Energetic independent coastal journalist covering disaster economics, alerts, and local communities.",
+      "updates": [
+        { "chapter": 16, "summary": "Retracts an unverified shelter-closure flash report and commits to strict dual confirmation." }
+      ]
+    },
+    {
+      "id": "yuuka",
+      "name": "Asano Yuuka",
+      "role": "Senior Regional Defense Administrator",
+      "faction": "Prefecture",
+      "x": 40, "y": 22, "locationId": "loc-city-hall", "unlockChapter": 6,
+      "summary": "Calm regional civil-military administrator managing evacuations, harbor priorities, and budgets."
+    },
+    {
+      "id": "yuurei",
+      "name": "Sakamoto Yuurei",
+      "role": "Senior Diplomatic Liaison, PMDD",
+      "faction": "PMDD",
+      "x": 42, "y": 22, "locationId": "loc-city-hall", "unlockChapter": 6,
+      "summary": "Polished treaty strategist balancing eight-bloc coalition commitments between Tokyo and Kuroshima."
+    },
+    {
+      "id": "yuunagi",
+      "name": "Watanabe Yuunagi",
+      "role": "Senior Marine Biologist, KMRI",
+      "faction": "Research",
+      "x": 83, "y": 42, "locationId": "loc-kmri", "unlockChapter": 7,
+      "summary": "Patient marine ecologist tracking ocean sulfide shifts, tissue chemistry, and coastal contamination."
+    },
+    {
+      "id": "yuuko",
+      "name": "Matsuda Yuuko",
+      "role": "Senior Kaiju Intelligence Analyst",
+      "faction": "PMDD",
+      "x": 23, "y": 49, "locationId": "loc-complex", "unlockChapter": 7,
+      "summary": "Analytical Threat Cell lead tracking acoustic profiles, historical emergence curves, and anomalies.",
+      "updates": [
+        { "chapter": 15, "summary": "Formally retracts her 2041 Poisson forecast after 2044-K10 arrives forty-five days early." }
+      ]
+    },
+    {
+      "id": "yuusha",
+      "name": "Ueda Yuusha",
+      "role": "Captain, M/V Kuro-Maru",
+      "faction": "Maritime",
+      "x": 31, "y": 33, "locationId": "loc-harbor", "unlockChapter": 8,
+      "summary": "Commercial harbor tugboat skipper hauling coastal cargo, research cores, and heavy tow rigs."
+    },
+    {
+      "id": "soraia",
+      "name": "Soraia Mendes",
+      "role": "Pilot, KB-04 Pelagic Lance",
+      "faction": "PMDD",
+      "x": 21, "y": 48, "locationId": "loc-complex", "unlockChapter": 10,
+      "summary": "Competitive Brazilian former civil-aviation test pilot operating Pelagic Lance."
+    },
+    {
+      "id": "david",
+      "name": "David Okafor",
+      "role": "Pilot, KB-04 Pelagic Lance",
+      "faction": "PMDD",
+      "x": 20, "y": 48, "locationId": "loc-complex", "unlockChapter": 10,
+      "summary": "British-Nigerian former Royal Navy sonar specialist partnered with Soraia."
+    }
+  ],
+  "codex": [
+    {
+      "id": "cdx-kb02",
+      "title": "KB-02 Iron Breakwater",
+      "category": "jaeger",
+      "unlockChapter": 1,
+      "summary": "Mark-III heavy brawler built 2036 (74 m, ~7,900 t fictional cellular-composite hull). Shielded thermal core and twin pneumatic captive-bolt rams.",
+      "updates": [
+        { "chapter": 3, "summary": "Entered 14-day drydock repair; hairline stress mark logged on right hip mounting collar." },
+        { "chapter": 13, "summary": "Sustained heavy flank denting and hip strain stopping 2044-K10 off Shin-Hamada." }
+      ]
+    },
+    {
+      "id": "cdx-kb05",
+      "title": "KB-05 Gray Cormorant",
+      "category": "jaeger",
+      "unlockChapter": 3,
+      "summary": "Non-nuclear Mark-IV diesel-turbine hybrid support rig built 2042 (71 m, ~8,400 t) carrying twin 180 mm smoothbore mortars and silt heel spades.",
+      "updates": [
+        { "chapter": 17, "summary": "Grounded indefinitely after Batch V-4 actuator valve shear and bypass sleeve mismatch." }
+      ]
+    },
+    {
+      "id": "cdx-kb04",
+      "title": "KB-04 Pelagic Lance",
+      "category": "jaeger",
+      "unlockChapter": 10,
+      "summary": "Mark-IV coastal interceptor built 2040 (78 m, ~6,800 t) equipped with gas-driven harpoon-anchor tether and hydro-stabilized ankle fins.",
+      "updates": [
+        { "chapter": 13, "summary": "Cracked left knee actuator during tether crash into east breakwater dolphins." }
+      ]
+    },
+    {
+      "id": "cdx-k09",
+      "title": "2044-K09 (Grade II)",
+      "category": "kaiju",
+      "unlockChapter": 1,
+      "summary": "Estimated 3,400 t forager neutralized off Cape Kuroshima on October 12, 2044. Avoided Buoy Seven active sonar before approach."
+    },
+    {
+      "id": "cdx-k10",
+      "title": "2044-K10 (Grade III)",
+      "category": "kaiju",
+      "unlockChapter": 13,
+      "summary": "Estimated 6,200 t pelagic crusher neutralized off western reef on November 11, 2044 after slipping past active sonar via thermal shadow."
+    },
+    {
+      "id": "cdx-k10b",
+      "title": "2044-K10B (Grade II Probe)",
+      "category": "kaiju",
+      "unlockChapter": 18,
+      "summary": "Estimated 2,800 t scout that swept Kuroshima's 38 m shelf edge on November 28, 2044 before diving back toward deep water."
+    },
+    {
+      "id": "cdx-salvage-act",
+      "title": "Kaiju Tissue Recovery Act (2040)",
+      "category": "system",
+      "unlockChapter": 4,
+      "summary": "Restricts intact internal organs to PMDD custody while licensing commercial firms to process carapace plate, bone, and mineralized tissue under acid-neutralization controls."
+    },
+    {
+      "id": "cdx-pmdd",
+      "title": "PMDD Charter & Non-Nuclear Protocol",
+      "category": "system",
+      "unlockChapter": 6,
+      "summary": "Eight Pacific Rim and Maritime Partner Blocs formed in 2031 following the failed 2030 nuclear attempt. Signatories retain national sovereignty vetoes and budget review."
+    },
+    {
+      "id": "cdx-qa-hold",
+      "title": "QA Hold Order QA-2044-1124",
+      "category": "record",
+      "unlockChapter": 17,
+      "summary": "Formal suspension grounding Gray Cormorant until certified forged alloy valves replace Batch V-4 spools under dual verification."
+    },
+    {
+      "id": "cdx-dir-1128",
+      "title": "Winter Readiness Directive 44-1128",
+      "category": "record",
+      "unlockChapter": 18,
+      "summary": "Places Kuroshima coastal shelters, acoustic watch lines, and verified analog broadcasts on continuous winter standby."
+    }
+  ],
+  "timeline": [
+    { "id": "tl-ch1", "dateLabel": "October 12, 2044", "title": "2044-K09 Contained at Gate", "summary": "Iron Breakwater stops a Grade II Kaiju after an unexpected approach inside Buoy Seven.", "locationId": "loc-gate", "characterIds": ["langley", "kenji", "yuuki"], "unlockChapter": 1 },
+    { "id": "tl-ch4", "dateLabel": "October 15, 2044", "title": "K09 Offload & Drum 14 Discrepancy", "summary": "Licensed plate salvage begins at Oki-Hama; an altered weight note marks Drum 14 lost at sea.", "locationId": "loc-okihama", "characterIds": ["yuume", "yuuna"], "unlockChapter": 4 },
+    { "id": "tl-ch6", "dateLabel": "October 17, 2044", "title": "Q4 Funding Review & Relay Nine Check", "summary": "PMDD standby funding holds through Q4; discretionary funds target Relay Nine backup batteries.", "locationId": "loc-city-hall", "characterIds": ["yuuka", "yuurei", "langley"], "unlockChapter": 6 },
+    { "id": "tl-ch9", "dateLabel": "October 22, 2044", "title": "Acoustic Bursts Flagged", "summary": "Fourteen narrow-band bursts logged offshore while raw continuous buoy recording begins.", "locationId": "loc-buoy-alpha", "characterIds": ["yuuko", "yuunagi", "yuuka"], "unlockChapter": 9 },
+    { "id": "tl-ch12", "dateLabel": "November 6, 2044", "title": "Red Wharf Chemical Exposure", "summary": "A ruptured off-book drum injures diver Tetsuo Nomura during an illegal transfer.", "locationId": "loc-red-wharf", "characterIds": ["yuume", "yuuna", "yuura"], "unlockChapter": 12 },
+    { "id": "tl-ch13", "dateLabel": "November 11, 2044", "title": "2044-K10 Strike", "summary": "A Grade III Kaiju arrives 30 days after K09, damaging Pelagic Lance and Iron Breakwater before falling off the western reef.", "locationId": "loc-gate", "characterIds": ["yuuko", "langley", "soraia", "kenji"], "unlockChapter": 13 },
+    { "id": "tl-ch16", "dateLabel": "November 20, 2044", "title": "False Alert Evacuation Crunch", "summary": "Buoy Four fault and an unverified flash rumor test Route Two and Shelter S-2.", "locationId": "loc-shelter-s2", "characterIds": ["langley", "yuuri", "yuuki", "yuura"], "unlockChapter": 16 },
+    { "id": "tl-ch17", "dateLabel": "November 24, 2044", "title": "Gray Cormorant Bench Failure", "summary": "Batch V-4 valve shears during live cycle, triggering indefinite QA hold.", "locationId": "loc-complex", "characterIds": ["yuumi", "yuusei", "tomas", "hana"], "unlockChapter": 17 },
+    { "id": "tl-ch18", "dateLabel": "November 28, 2044", "title": "K10B Probe & Thermal Front", "summary": "Grade II scout retreats after testing the shelf edge above a large offshore thermal anomaly.", "locationId": "loc-buoy-alpha", "characterIds": ["yuuka", "yuuko", "langley"], "unlockChapter": 18 }
+  ]
+}
