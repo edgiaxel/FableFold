@@ -1,0 +1,1319 @@
+{
+  "guideConfig": {
+    "tabs": {
+      "map": "Strait Chart",
+      "characters": "Personnel",
+      "codex": "Briefing Notes",
+      "timeline": "Timeline"
+    },
+    "codexCategories": [
+      {
+        "id": "treaty",
+        "label": "Law & Treaties"
+      },
+      {
+        "id": "faction",
+        "label": "Organizations"
+      },
+      {
+        "id": "record",
+        "label": "Records"
+      },
+      {
+        "id": "term",
+        "label": "Terms"
+      }
+    ]
+  },
+  "map": {
+    "title": "Tavrin Strait & Lantern Isles",
+    "subtitle": "Orthell Theatre Map, Campaign II",
+    "mode": "sea",
+    "terrainPaths": [
+      {
+        "d": "M 0 0 L 100 0 L 100 8 L 78 12 L 60 10 L 50 13 L 38 9 L 20 12 L 0 8 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 0 100 L 100 100 L 100 82 L 78 84 L 62 82 L 50 80 L 44 72 L 28 78 L 0 74 Z",
+        "kind": "land"
+      },
+      {
+        "d": "M 6 30 L 30 28 L 50 34 L 72 34 L 96 28",
+        "kind": "current"
+      },
+      {
+        "d": "M 10 58 L 34 60 L 56 57 L 78 60 L 96 56",
+        "kind": "border"
+      }
+    ],
+    "locations": [
+      {
+        "id": "tavrin-strait",
+        "name": "Tavrin Strait",
+        "x": 42,
+        "y": 52,
+        "unlockChapter": 1,
+        "kind": "sea",
+        "faction": "International strait",
+        "summary": "A narrow, busy sea lane between two coasts, crossed by strong tides and steep standing waves near its reefs."
+      },
+      {
+        "id": "wickhaven",
+        "name": "Wickhaven",
+        "x": 52,
+        "y": 42,
+        "unlockChapter": 1,
+        "kind": "port",
+        "faction": "Lantern Isles (Toren)",
+        "summary": "Main town of the Lantern Isles, climbing in white steps from a working harbor.",
+        "updates": [
+          {
+            "chapter": 10,
+            "summary": "With shipping stopped, the town rations fuel, flour and medicine."
+          },
+          {
+            "chapter": 21,
+            "summary": "Two lamps burn in every window on the front as the evacuation begins."
+          }
+        ]
+      },
+      {
+        "id": "pilot-house",
+        "name": "The Pilot House",
+        "x": 54,
+        "y": 40,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "Tavrin Strait Pilotage Authority",
+        "summary": "A round watch house at the end of the mole. Two lamps are lit here every night, one for each coast."
+      },
+      {
+        "id": "vesper-head",
+        "name": "Vesper Head",
+        "x": 48,
+        "y": 46,
+        "unlockChapter": 2,
+        "kind": "bunker",
+        "faction": "Toren battery and Accord cell",
+        "summary": "A bare headland holding an air-defense battery and the barn that houses the shared picture.",
+        "updates": [
+          {
+            "chapter": 24,
+            "summary": "The launchers are gone. The barn becomes a joint center staffed by both coasts."
+          }
+        ]
+      },
+      {
+        "id": "nerris-directorate",
+        "name": "Nerris Directorate",
+        "x": 4,
+        "y": 18,
+        "unlockChapter": 3,
+        "kind": "capital",
+        "faction": "Republic of Nerris",
+        "summary": "Rain-soaked headquarters of an allied listening service, far to the northwest of the strait."
+      },
+      {
+        "id": "osmar",
+        "name": "Osmar",
+        "x": 60,
+        "y": 80,
+        "unlockChapter": 4,
+        "kind": "capital",
+        "faction": "Republic of Ilmar",
+        "summary": "Coastal city of 1.3 million living on a few hours of piped water a day."
+      },
+      {
+        "id": "port-rezal",
+        "name": "Port Rezal",
+        "x": 50,
+        "y": 78,
+        "unlockChapter": 4,
+        "kind": "port",
+        "faction": "Republic of Ilmar",
+        "summary": "Naval base of the Northern Flotilla and home of the coast guard's ambulance aircraft."
+      },
+      {
+        "id": "irs-meridian",
+        "name": "IRS Meridian",
+        "x": 40,
+        "y": 62,
+        "unlockChapter": 4,
+        "kind": "ship",
+        "faction": "Ilmari Navy",
+        "summary": "An elderly corvette commanded by Leyra Osmane."
+      },
+      {
+        "id": "western-strait",
+        "name": "Western Strait",
+        "x": 38,
+        "y": 45,
+        "unlockChapter": 7,
+        "kind": "sea",
+        "faction": "International strait",
+        "summary": "Open water between Sefra Islet and Great Lantern."
+      },
+      {
+        "id": "little-ember",
+        "name": "Little Ember",
+        "x": 60,
+        "y": 48,
+        "unlockChapter": 10,
+        "kind": "landmark",
+        "faction": "Lantern Isles (Toren)",
+        "summary": "Second island of the group, home to nine thousand people and the only desalination plant.",
+        "updates": [
+          {
+            "chapter": 17,
+            "summary": "The plant's main pump has failed."
+          }
+        ]
+      },
+      {
+        "id": "avenne-city",
+        "name": "Avenne City",
+        "x": 6,
+        "y": 5,
+        "unlockChapter": 11,
+        "kind": "capital",
+        "faction": "Avenne Security Accord",
+        "summary": "Seat of the Accord Secretariat and its six-chair Council."
+      },
+      {
+        "id": "port-sabrin",
+        "name": "Port Sabrin",
+        "x": 50,
+        "y": 15,
+        "unlockChapter": 13,
+        "kind": "port",
+        "faction": "Federation of Toren",
+        "summary": "Toren's southern naval port, where relief convoys assemble."
+      },
+      {
+        "id": "northern-strait",
+        "name": "Northern Strait",
+        "x": 50,
+        "y": 33,
+        "unlockChapter": 13,
+        "kind": "sea",
+        "faction": "International strait",
+        "summary": "The approach from Port Sabrin to the Isles."
+      },
+      {
+        "id": "southern-strait",
+        "name": "Southern Strait",
+        "x": 56,
+        "y": 64,
+        "unlockChapter": 15,
+        "kind": "sea",
+        "faction": "International strait",
+        "summary": "The long open crossing between the Isles and the Ilmari coast."
+      },
+      {
+        "id": "casmere",
+        "name": "Casmere",
+        "x": 56,
+        "y": 3,
+        "unlockChapter": 18,
+        "kind": "capital",
+        "faction": "Federation of Toren",
+        "summary": "Toren's federal capital, ninety minutes by air from the coast."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "edda",
+      "name": "Edda Marsh",
+      "role": "Master pilot",
+      "faction": "Lantern Isles",
+      "x": 42,
+      "y": 52,
+      "locationId": "tavrin-strait",
+      "unlockChapter": 1,
+      "summary": "A third-generation strait pilot, licensed by both coasts and impressed by neither.",
+      "updates": [
+        {
+          "chapter": 10,
+          "summary": "Tells the relief planners which ships can really lie in the harbor.",
+          "locationId": "wickhaven"
+        },
+        {
+          "chapter": 17,
+          "summary": "Resumes her old night-watch talks with a pilot on the far shore.",
+          "locationId": "pilot-house"
+        },
+        {
+          "chapter": 21,
+          "summary": "Takes the first ferry through the overfalls.",
+          "locationId": "tavrin-strait"
+        },
+        {
+          "chapter": 24,
+          "summary": "Brings the first grain ship through the reopened strait."
+        }
+      ]
+    },
+    {
+      "id": "tam",
+      "name": "Tam Wickett",
+      "role": "Apprentice pilot",
+      "faction": "Lantern Isles",
+      "x": 42,
+      "y": 52,
+      "locationId": "tavrin-strait",
+      "unlockChapter": 1,
+      "summary": "Twenty-six, quick, a new father, and in a hurry for his license.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "Brings a water tanker in by night on his own."
+        },
+        {
+          "chapter": 21,
+          "summary": "Is given the last ferry of the evacuation.",
+          "locationId": "wickhaven"
+        },
+        {
+          "chapter": 22,
+          "summary": "Lost at Cinder Rock while securing the line that saved his passengers.",
+          "locationId": "tavrin-strait"
+        }
+      ]
+    },
+    {
+      "id": "bashir",
+      "name": "Bashir Oun",
+      "role": "Senior strait pilot",
+      "faction": "Republic of Ilmar",
+      "x": 42,
+      "y": 52,
+      "locationId": "tavrin-strait",
+      "unlockChapter": 1,
+      "summary": "A courtly southern pilot who has shared the radio with Edda for thirty years.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Refuses to abandon ships already inside the closed zone."
+        },
+        {
+          "chapter": 17,
+          "summary": "Helps pass water across the strait under two lamps."
+        },
+        {
+          "chapter": 21,
+          "summary": "Calls the seas for the ferries from a small boat south of the Rock."
+        }
+      ]
+    },
+    {
+      "id": "tully",
+      "name": "Ros Tully",
+      "role": "Chair, Lantern Council",
+      "faction": "Lantern Isles",
+      "x": 52,
+      "y": 42,
+      "locationId": "wickhaven",
+      "unlockChapter": 1,
+      "summary": "A retired schoolteacher who runs the island council and prefers to be told things."
+    },
+    {
+      "id": "yuuko",
+      "name": "Yuuko Tachibana",
+      "role": "Senior analyst, fusion lead",
+      "faction": "Free Republic of Calder",
+      "x": 48,
+      "y": 46,
+      "locationId": "vesper-head",
+      "unlockChapter": 2,
+      "summary": "Warm, digressive designer of the shared picture. She hopes one clear view can prevent the next mistake.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Finds what the display did not show and signs her name to the cause."
+        },
+        {
+          "chapter": 20,
+          "summary": "Proposes giving the whole picture away."
+        },
+        {
+          "chapter": 24,
+          "summary": "Becomes technical director of the joint center."
+        }
+      ]
+    },
+    {
+      "id": "teague",
+      "name": "Corin Teague",
+      "role": "Major, battery commander",
+      "faction": "Federation of Toren",
+      "x": 48,
+      "y": 46,
+      "locationId": "vesper-head",
+      "unlockChapter": 2,
+      "summary": "A patient farmer's son responsible for eighty-four people and very little time.",
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "Gives the order to engage an unidentified aircraft."
+        },
+        {
+          "chapter": 18,
+          "summary": "Refuses the word error before the inquiry.",
+          "locationId": "wickhaven"
+        },
+        {
+          "chapter": 22,
+          "summary": "Shuts down his own radars in front of the other side.",
+          "locationId": "vesper-head"
+        },
+        {
+          "chapter": 24,
+          "summary": "Agrees to teach at the joint center."
+        }
+      ]
+    },
+    {
+      "id": "darrow",
+      "name": "Ash Darrow",
+      "role": "Sergeant, console operator",
+      "faction": "Federation of Toren",
+      "x": 48,
+      "y": 46,
+      "locationId": "vesper-head",
+      "unlockChapter": 2,
+      "summary": "The best console operator in the battery, earnest and quick to ask questions.",
+      "updates": [
+        {
+          "chapter": 18,
+          "summary": "Tells the inquiry what they noticed and did not say."
+        },
+        {
+          "chapter": 22,
+          "summary": "Calls every ship in the strait by name at sunrise."
+        }
+      ]
+    },
+    {
+      "id": "montal",
+      "name": "Claire Montal",
+      "role": "General, mission commander",
+      "faction": "Avenne Security Accord",
+      "x": 48,
+      "y": 46,
+      "locationId": "vesper-head",
+      "unlockChapter": 2,
+      "summary": "Courteous, tired and unafraid of silence. She commands the Accord mission.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Seals the records before anyone can tidy them."
+        },
+        {
+          "chapter": 20,
+          "summary": "Signs a single order alone."
+        },
+        {
+          "chapter": 23,
+          "summary": "Accepts responsibility and offers her retirement."
+        }
+      ]
+    },
+    {
+      "id": "yuuki",
+      "name": "Yuuki Fujimoto",
+      "role": "Senior signals analyst",
+      "faction": "Republic of Nerris",
+      "x": 4,
+      "y": 18,
+      "locationId": "nerris-directorate",
+      "unlockChapter": 3,
+      "summary": "A deadpan listener in a grey fleece who prefers accuracy to argument.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Testifies in closed session and is suspended.",
+          "locationId": "wickhaven"
+        },
+        {
+          "chapter": 20,
+          "summary": "Reinstated. Builds a broadcast that any fishing boat can read.",
+          "locationId": "vesper-head"
+        },
+        {
+          "chapter": 24,
+          "summary": "Goes home with a reprimand and leaves her kettle behind."
+        }
+      ]
+    },
+    {
+      "id": "morrow",
+      "name": "Hale Morrow",
+      "role": "Deputy director",
+      "faction": "Republic of Nerris",
+      "x": 4,
+      "y": 18,
+      "locationId": "nerris-directorate",
+      "unlockChapter": 3,
+      "summary": "A considerate superior with good reasons for most things."
+    },
+    {
+      "id": "leyra",
+      "name": "Leyra Osmane",
+      "role": "Commander, IRS Meridian",
+      "faction": "Republic of Ilmar",
+      "x": 60,
+      "y": 80,
+      "locationId": "osmar",
+      "unlockChapter": 4,
+      "summary": "A formal, observant naval officer who grew up queuing for water.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Enforces the closure with exact courtesy.",
+          "locationId": "irs-meridian"
+        },
+        {
+          "chapter": 14,
+          "summary": "Lays her ship alongside a burning frigate.",
+          "locationId": "northern-strait"
+        },
+        {
+          "chapter": 20,
+          "summary": "Gives her own patrol positions to the open picture.",
+          "locationId": "irs-meridian"
+        },
+        {
+          "chapter": 22,
+          "summary": "Tells her admiral what she can see."
+        },
+        {
+          "chapter": 24,
+          "summary": "Commands the Ilmari side of the strait patrol."
+        }
+      ]
+    },
+    {
+      "id": "idra",
+      "name": "Idra Nasile",
+      "role": "Captain, coast guard pilot",
+      "faction": "Republic of Ilmar",
+      "x": 50,
+      "y": 78,
+      "locationId": "port-rezal",
+      "unlockChapter": 4,
+      "summary": "A cheerful ambulance pilot with an unreliable transponder and a good voice.",
+      "updates": [
+        {
+          "chapter": 6,
+          "summary": "Killed when her aircraft was shot down on 7 October."
+        }
+      ]
+    },
+    {
+      "id": "nadim",
+      "name": "Nadim Rezal",
+      "role": "Flight nurse",
+      "faction": "Republic of Ilmar",
+      "x": 50,
+      "y": 78,
+      "locationId": "port-rezal",
+      "unlockChapter": 4,
+      "summary": "A big, gentle man who flies patients in from the outer islets.",
+      "updates": [
+        {
+          "chapter": 7,
+          "summary": "The only survivor of the aircraft. Rescued by Kite-7.",
+          "locationId": "western-strait"
+        },
+        {
+          "chapter": 15,
+          "summary": "Recovering in Osmar. Asks to hear a recording.",
+          "locationId": "osmar"
+        },
+        {
+          "chapter": 24,
+          "summary": "Walking with two sticks. Makes a request of Corin Teague.",
+          "locationId": "wickhaven"
+        }
+      ]
+    },
+    {
+      "id": "ithar",
+      "name": "Tarek Ithar",
+      "role": "Admiral, chief of staff",
+      "faction": "Republic of Ilmar",
+      "x": 50,
+      "y": 78,
+      "locationId": "port-rezal",
+      "unlockChapter": 4,
+      "summary": "A dignified, hard officer who does not sit down when he gives orders.",
+      "updates": [
+        {
+          "chapter": 22,
+          "summary": "Holds every battery until sunrise."
+        }
+      ]
+    },
+    {
+      "id": "sayid",
+      "name": "Lieutenant Sayid",
+      "role": "Watch officer, IRS Meridian",
+      "faction": "Republic of Ilmar",
+      "x": 40,
+      "y": 62,
+      "locationId": "irs-meridian",
+      "unlockChapter": 4,
+      "summary": "Twenty-five, short of sleep and anxious to be brave."
+    },
+    {
+      "id": "yuumi",
+      "name": "Yuumi Tachibana",
+      "role": "Major, legal adviser",
+      "faction": "Avenne Security Accord",
+      "x": 52,
+      "y": 42,
+      "locationId": "wickhaven",
+      "unlockChapter": 5,
+      "summary": "The Accord's most exact drafter, trying to fit forty pages of law into a pocket.",
+      "updates": [
+        {
+          "chapter": 8,
+          "summary": "Learns that an answer she passed on was untested.",
+          "locationId": "vesper-head"
+        },
+        {
+          "chapter": 11,
+          "summary": "Writes an opinion that begins with her own involvement.",
+          "locationId": "avenne-city"
+        },
+        {
+          "chapter": 23,
+          "summary": "Drafts a one-page rule for the five remaining members."
+        }
+      ]
+    },
+    {
+      "id": "harren",
+      "name": "Peter Harren",
+      "role": "Captain, Avenne Navy",
+      "faction": "Avenne Security Accord",
+      "x": 48,
+      "y": 46,
+      "locationId": "vesper-head",
+      "unlockChapter": 5,
+      "summary": "Bookish, kind and very patient. Fond of seabirds.",
+      "updates": [
+        {
+          "chapter": 13,
+          "summary": "Leads the relief convoy from ANS Constance.",
+          "locationId": "port-sabrin"
+        },
+        {
+          "chapter": 14,
+          "summary": "Killed on 1 November shielding a tanker.",
+          "locationId": "northern-strait"
+        }
+      ]
+    },
+    {
+      "id": "yuura",
+      "name": "Yuura Minase",
+      "role": "Flight lieutenant, rescue pilot",
+      "faction": "Brey Air Corps",
+      "x": 42,
+      "y": 52,
+      "locationId": "tavrin-strait",
+      "unlockChapter": 7,
+      "summary": "Pilot of Kite-7. Talks without stopping until something goes wrong.",
+      "updates": [
+        {
+          "chapter": 15,
+          "summary": "Flies nine burned sailors across a closed sea."
+        },
+        {
+          "chapter": 21,
+          "summary": "Lifts dialysis patients through the gale."
+        }
+      ]
+    },
+    {
+      "id": "adair",
+      "name": "Joss Adair",
+      "role": "Winchman, Kite-7",
+      "faction": "Brey Air Corps",
+      "x": 42,
+      "y": 52,
+      "locationId": "tavrin-strait",
+      "unlockChapter": 7,
+      "summary": "Quiet, gentle and seldom amused."
+    },
+    {
+      "id": "taro",
+      "name": "Benji Taro",
+      "role": "Warrant officer, ground crew",
+      "faction": "Brey Air Corps",
+      "x": 52,
+      "y": 42,
+      "locationId": "wickhaven",
+      "unlockChapter": 7,
+      "summary": "Yuura's old crew chief, now reached by telephone. Still recovering the use of his right hand.",
+      "updates": [
+        {
+          "chapter": 15,
+          "summary": "Accepts a post at the training school."
+        }
+      ]
+    },
+    {
+      "id": "maroun",
+      "name": "Hadrel Maroun",
+      "role": "President",
+      "faction": "Republic of Ilmar",
+      "x": 60,
+      "y": 80,
+      "locationId": "osmar",
+      "unlockChapter": 9,
+      "summary": "A hydrologist before she was a politician. Plain-spoken and careful with loss.",
+      "updates": [
+        {
+          "chapter": 23,
+          "summary": "Bargains in person at the pilot house.",
+          "locationId": "wickhaven"
+        }
+      ]
+    },
+    {
+      "id": "yuume",
+      "name": "Yuume Minase",
+      "role": "Major, financial controller",
+      "faction": "Orrin, Accord mission",
+      "x": 52,
+      "y": 42,
+      "locationId": "wickhaven",
+      "unlockChapter": 10,
+      "summary": "Counts things properly and distrusts round numbers.",
+      "updates": [
+        {
+          "chapter": 18,
+          "summary": "Puts a page in red ink before the inquiry."
+        },
+        {
+          "chapter": 20,
+          "summary": "Finds transmitters, batteries and an honest account code.",
+          "locationId": "vesper-head"
+        },
+        {
+          "chapter": 24,
+          "summary": "Closes the ration books."
+        }
+      ]
+    },
+    {
+      "id": "savic",
+      "name": "Goran Savic",
+      "role": "Director of logistics",
+      "faction": "Orrin Transport Ministry",
+      "x": 52,
+      "y": 42,
+      "locationId": "wickhaven",
+      "unlockChapter": 10,
+      "summary": "Yuume's superior, conducted entirely by telephone."
+    },
+    {
+      "id": "arden",
+      "name": "Celeste Arden",
+      "role": "Envoy to the Accord Council",
+      "faction": "Federation of Toren",
+      "x": 6,
+      "y": 5,
+      "locationId": "avenne-city",
+      "unlockChapter": 11,
+      "summary": "A polished trade lawyer with an ear for people reading from cards.",
+      "updates": [
+        {
+          "chapter": 19,
+          "summary": "Learns of a plan she cannot accept.",
+          "locationId": "casmere"
+        },
+        {
+          "chapter": 22,
+          "summary": "Reads the picture to her Chancellor by telephone.",
+          "locationId": "vesper-head"
+        },
+        {
+          "chapter": 24,
+          "summary": "Signs for Toren, then resigns.",
+          "locationId": "pilot-house"
+        }
+      ]
+    },
+    {
+      "id": "oren",
+      "name": "Philippa Oren",
+      "role": "Secretary-General",
+      "faction": "Avenne Security Accord",
+      "x": 6,
+      "y": 5,
+      "locationId": "avenne-city",
+      "unlockChapter": 11,
+      "summary": "Has spent six years keeping six people in one room."
+    },
+    {
+      "id": "whitcombe",
+      "name": "Aurel Whitcombe",
+      "role": "Chancellor",
+      "faction": "Federation of Toren",
+      "x": 6,
+      "y": 5,
+      "locationId": "avenne-city",
+      "unlockChapter": 12,
+      "summary": "Fluent, proud and frightened head of Toren's government.",
+      "updates": [
+        {
+          "chapter": 18,
+          "summary": "Asks Corin Teague to have been right.",
+          "locationId": "casmere"
+        },
+        {
+          "chapter": 23,
+          "summary": "Loses the leadership of his party."
+        }
+      ]
+    },
+    {
+      "id": "yuuka",
+      "name": "Yuuka Kanzaki",
+      "role": "National security adviser",
+      "faction": "Republic of Selnor",
+      "x": 6,
+      "y": 5,
+      "locationId": "avenne-city",
+      "unlockChapter": 12,
+      "summary": "An observer without a vote, spending her fortieth birthday in a corridor."
+    },
+    {
+      "id": "roake",
+      "name": "Anwen Roake",
+      "role": "First lieutenant, ANS Constance",
+      "faction": "Avenne Security Accord",
+      "x": 50,
+      "y": 15,
+      "locationId": "port-sabrin",
+      "unlockChapter": 13,
+      "summary": "Quick, capable and waiting for something to happen.",
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "Takes command of the burning frigate and keeps her afloat.",
+          "locationId": "northern-strait"
+        }
+      ]
+    },
+    {
+      "id": "tace",
+      "name": "Rowan Tace",
+      "role": "General, planning staff",
+      "faction": "Federation of Toren",
+      "x": 56,
+      "y": 3,
+      "locationId": "casmere",
+      "unlockChapter": 19,
+      "summary": "A pleasant, direct officer who has not been told everything."
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-edda-tam",
+      "from": "edda",
+      "to": "tam",
+      "label": "Pilot and apprentice",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-edda-bashir",
+      "from": "edda",
+      "to": "bashir",
+      "label": "Radio friends of thirty years",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuuko-yuuki",
+      "from": "yuuko",
+      "to": "yuuki",
+      "label": "Old colleagues",
+      "unlockChapter": 3
+    },
+    {
+      "id": "rel-yuuko-teague",
+      "from": "yuuko",
+      "to": "teague",
+      "label": "Designer and user",
+      "unlockChapter": 2
+    },
+    {
+      "id": "rel-teague-darrow",
+      "from": "teague",
+      "to": "darrow",
+      "label": "Commander and sergeant",
+      "unlockChapter": 2
+    },
+    {
+      "id": "rel-leyra-idra",
+      "from": "leyra",
+      "to": "idra",
+      "label": "Former shipmates",
+      "unlockChapter": 4
+    },
+    {
+      "id": "rel-leyra-sayid",
+      "from": "leyra",
+      "to": "sayid",
+      "label": "Captain and watch officer",
+      "unlockChapter": 4
+    },
+    {
+      "id": "rel-leyra-ithar",
+      "from": "leyra",
+      "to": "ithar",
+      "label": "Officer and superior",
+      "unlockChapter": 4
+    },
+    {
+      "id": "rel-yuumi-montal",
+      "from": "yuumi",
+      "to": "montal",
+      "label": "Legal adviser and commander",
+      "unlockChapter": 5
+    },
+    {
+      "id": "rel-yuura-taro",
+      "from": "yuura",
+      "to": "taro",
+      "label": "Pilot and crew chief",
+      "unlockChapter": 7
+    },
+    {
+      "id": "rel-yuura-adair",
+      "from": "yuura",
+      "to": "adair",
+      "label": "Pilot and winchman",
+      "unlockChapter": 7
+    },
+    {
+      "id": "rel-harren-roake",
+      "from": "harren",
+      "to": "roake",
+      "label": "Captain and first lieutenant",
+      "unlockChapter": 13
+    },
+    {
+      "id": "rel-harren-leyra",
+      "from": "harren",
+      "to": "leyra",
+      "label": "Courteous adversaries",
+      "unlockChapter": 13
+    },
+    {
+      "id": "rel-arden-whitcombe",
+      "from": "arden",
+      "to": "whitcombe",
+      "label": "Envoy and patron",
+      "unlockChapter": 12
+    },
+    {
+      "id": "rel-yuumi-arden",
+      "from": "yuumi",
+      "to": "arden",
+      "label": "Opposing advocates",
+      "unlockChapter": 11
+    },
+    {
+      "id": "rel-yuume-tully",
+      "from": "yuume",
+      "to": "tully",
+      "label": "Keepers of the ration book",
+      "unlockChapter": 10
+    },
+    {
+      "id": "rel-nadim-teague",
+      "from": "nadim",
+      "to": "teague",
+      "label": "Witness and officer",
+      "unlockChapter": 18
+    }
+  ],
+  "codex": [
+    {
+      "id": "term-two-lamps",
+      "title": "The Two Lamps",
+      "category": "term",
+      "unlockChapter": 1,
+      "summary": "Seaward windows in the Lantern Isles carry two lamps, one for each coast. Pilots end a radio exchange with the words light to you."
+    },
+    {
+      "id": "org-pilotage",
+      "title": "Tavrin Strait Pilotage Authority",
+      "category": "faction",
+      "unlockChapter": 1,
+      "summary": "A technical body founded in 1962 with pilots from both shores."
+    },
+    {
+      "id": "org-accord",
+      "title": "Avenne Security Accord",
+      "category": "faction",
+      "unlockChapter": 1,
+      "summary": "Six-nation defensive alliance: Avenne, Brey, Calder, Nerris, Orrin and Toren."
+    },
+    {
+      "id": "term-cinder",
+      "title": "Cinder Rock & the Overfalls",
+      "category": "term",
+      "unlockChapter": 1,
+      "summary": "A reef where tide falls over an underwater cliff and raises standing waves."
+    },
+    {
+      "id": "term-harbour-glass",
+      "title": "HARBOUR GLASS",
+      "category": "term",
+      "unlockChapter": 2,
+      "summary": "The Accord's shared air and sea picture. It shows what contributors allow, four to nine seconds late."
+    },
+    {
+      "id": "record-display",
+      "title": "Display Standard 1.3",
+      "category": "record",
+      "unlockChapter": 2,
+      "summary": "A change that moves the held-data mark from the main screen to a second page."
+    },
+    {
+      "id": "term-held",
+      "title": "Held Fields",
+      "category": "term",
+      "unlockChapter": 3,
+      "summary": "Information that a contributor has but is not releasing."
+    },
+    {
+      "id": "term-ration-year",
+      "title": "The Empty Jug",
+      "category": "term",
+      "unlockChapter": 4,
+      "summary": "In a dry year, households in Ilmar hang an empty jug by the door."
+    },
+    {
+      "id": "record-card",
+      "title": "The Six-Line Card",
+      "category": "record",
+      "unlockChapter": 5,
+      "summary": "A pocket aid for crews facing an unidentified aircraft: identify, warn, check, doubt, time, decide."
+    },
+    {
+      "id": "record-heron",
+      "title": "Heron Two-One",
+      "category": "record",
+      "unlockChapter": 7,
+      "summary": "Ilmari coast guard ambulance aircraft shot down on 7 October 2028 with twelve aboard. One person survived."
+    },
+    {
+      "id": "treaty-closure",
+      "title": "The Closed Zone",
+      "category": "treaty",
+      "unlockChapter": 9,
+      "summary": "Ilmar's thirty-day closure of the waters around the Isles. Paragraph three exempts medical and distress traffic."
+    },
+    {
+      "id": "treaty-article-four",
+      "title": "Article Four",
+      "category": "treaty",
+      "unlockChapter": 11,
+      "summary": "The Accord's mutual-defense clause. It requires an armed attack on a member."
+    },
+    {
+      "id": "treaty-mandate7",
+      "title": "Escort Mandate 7",
+      "category": "treaty",
+      "unlockChapter": 12,
+      "summary": "Allows members to escort relief ships, each under its own flag, command and rules."
+    },
+    {
+      "id": "record-safe-conduct",
+      "title": "Chart 14 Safe Conduct",
+      "category": "record",
+      "unlockChapter": 15,
+      "summary": "A pass for Kite-7, written on the back of a chart by a commander with bandaged hands."
+    },
+    {
+      "id": "record-inquiry",
+      "title": "The Harbor Commissioners' Inquiry",
+      "category": "record",
+      "unlockChapter": 18,
+      "summary": "The Accord's public inquiry sets five documents and one log in date order."
+    },
+    {
+      "id": "term-open-picture",
+      "title": "The Open Picture",
+      "category": "term",
+      "unlockChapter": 20,
+      "summary": "The shared picture broadcast in clear to every ship, with each held field and each blind area marked in plain words."
+    },
+    {
+      "id": "treaty-caveats",
+      "title": "Rule of Declared Caveats",
+      "category": "treaty",
+      "unlockChapter": 23,
+      "summary": "Members may withhold information. They may not withhold the fact that they have done so."
+    },
+    {
+      "id": "treaty-tavrin",
+      "title": "The Tavrin Arrangement",
+      "category": "treaty",
+      "unlockChapter": 24,
+      "summary": "Signed 17 December 2028. Opens the strait, removes missiles from both shores, creates a joint center and sets sovereignty aside for twenty years."
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl-ch1",
+      "dateLabel": "Mon, Aug 21, 2028",
+      "title": "Missiles at Wickhaven",
+      "summary": "A Toren battery lands on the same day the island council learns that an Accord cell will follow.",
+      "locationId": "wickhaven",
+      "characterIds": [
+        "edda",
+        "tully"
+      ],
+      "unlockChapter": 1
+    },
+    {
+      "id": "tl-ch2",
+      "dateLabel": "Fri, Sep 1, 2028",
+      "title": "A Cleaner Screen",
+      "summary": "The held-data mark is moved off the main display.",
+      "locationId": "vesper-head",
+      "characterIds": [
+        "yuuko",
+        "teague",
+        "darrow"
+      ],
+      "unlockChapter": 2
+    },
+    {
+      "id": "tl-ch3",
+      "dateLabel": "Fri, Sep 8, 2028",
+      "title": "One Page on File",
+      "summary": "Yuuki objects in writing, then certifies her country's feed.",
+      "locationId": "nerris-directorate",
+      "characterIds": [
+        "yuuki",
+        "morrow"
+      ],
+      "unlockChapter": 3
+    },
+    {
+      "id": "tl-ch4",
+      "dateLabel": "Thu, Sep 21, 2028",
+      "title": "A Low Pass",
+      "summary": "An ambulance aircraft salutes the Meridian south of Sefra.",
+      "locationId": "irs-meridian",
+      "characterIds": [
+        "leyra",
+        "idra"
+      ],
+      "unlockChapter": 4
+    },
+    {
+      "id": "tl-ch5",
+      "dateLabel": "Thu, Oct 5, 2028",
+      "title": "The Fast One",
+      "summary": "An unmanned aircraft runs at Vesper Head and turns away. The battery holds fire.",
+      "locationId": "vesper-head",
+      "characterIds": [
+        "teague",
+        "yuumi",
+        "harren"
+      ],
+      "unlockChapter": 5
+    },
+    {
+      "id": "tl-ch6",
+      "dateLabel": "Sat, Oct 7, 2028",
+      "title": "17:41",
+      "summary": "Vesper Head destroys an unidentified aircraft. It was a medical flight.",
+      "locationId": "vesper-head",
+      "characterIds": [
+        "teague",
+        "darrow"
+      ],
+      "unlockChapter": 6
+    },
+    {
+      "id": "tl-ch7",
+      "dateLabel": "Sat, Oct 7, 2028",
+      "title": "The Search",
+      "summary": "A Brey helicopter and an Ilmari gunboat divide the water between them.",
+      "locationId": "western-strait",
+      "characterIds": [
+        "yuura",
+        "adair",
+        "nadim"
+      ],
+      "unlockChapter": 7
+    },
+    {
+      "id": "tl-ch8",
+      "dateLabel": "Tue, Oct 10, 2028",
+      "title": "Three Lines in Pen",
+      "summary": "Three colleagues each mark their own part of the timeline.",
+      "locationId": "vesper-head",
+      "characterIds": [
+        "yuuko",
+        "yuuki",
+        "yuumi"
+      ],
+      "unlockChapter": 8
+    },
+    {
+      "id": "tl-ch9",
+      "dateLabel": "Thu, Oct 12, 2028",
+      "title": "The Closure",
+      "summary": "Ilmar buries its dead and closes the sea around the Isles.",
+      "locationId": "osmar",
+      "characterIds": [
+        "leyra",
+        "maroun",
+        "ithar"
+      ],
+      "unlockChapter": 9
+    },
+    {
+      "id": "tl-ch10",
+      "dateLabel": "Mon, Oct 16, 2028",
+      "title": "Nineteen Days",
+      "summary": "The islands learn how long their fuel will last.",
+      "locationId": "wickhaven",
+      "characterIds": [
+        "yuume",
+        "tully"
+      ],
+      "unlockChapter": 10
+    },
+    {
+      "id": "tl-ch12",
+      "dateLabel": "Wed, Oct 25, 2028",
+      "title": "Six Chairs",
+      "summary": "The Council declines to invoke Article Four and approves an escort instead.",
+      "locationId": "avenne-city",
+      "characterIds": [
+        "arden",
+        "yuuka",
+        "yuumi"
+      ],
+      "unlockChapter": 12
+    },
+    {
+      "id": "tl-ch14",
+      "dateLabel": "Wed, Nov 1, 2028",
+      "title": "Constance",
+      "summary": "An escort frigate is hit while shielding a tanker. An Ilmari corvette comes to her aid.",
+      "locationId": "northern-strait",
+      "characterIds": [
+        "leyra",
+        "harren",
+        "roake"
+      ],
+      "unlockChapter": 14
+    },
+    {
+      "id": "tl-ch16",
+      "dateLabel": "Wed, Nov 8, 2028",
+      "title": "The Feed Goes Dark",
+      "summary": "Allies recall their contributions and a third of the picture disappears.",
+      "locationId": "vesper-head",
+      "characterIds": [
+        "yuuki",
+        "yuuko"
+      ],
+      "unlockChapter": 16
+    },
+    {
+      "id": "tl-ch17",
+      "dateLabel": "Wed, Nov 15, 2028",
+      "title": "The Sweet Return",
+      "summary": "A water tanker crosses by night with two lamps at its mast.",
+      "locationId": "tavrin-strait",
+      "characterIds": [
+        "edda",
+        "tam",
+        "bashir"
+      ],
+      "unlockChapter": 17
+    },
+    {
+      "id": "tl-ch18",
+      "dateLabel": "Mon, Nov 20, 2028",
+      "title": "The Inquiry Sits in Public",
+      "summary": "Every link in the chain is laid on one table.",
+      "locationId": "wickhaven",
+      "characterIds": [
+        "teague",
+        "darrow",
+        "yuumi"
+      ],
+      "unlockChapter": 18
+    },
+    {
+      "id": "tl-ch20",
+      "dateLabel": "Tue, Nov 28, 2028",
+      "title": "An Open Channel",
+      "summary": "Yuuko answers a question over the radio, and the picture gains eight ships.",
+      "locationId": "pilot-house",
+      "characterIds": [
+        "yuuko",
+        "leyra",
+        "montal"
+      ],
+      "unlockChapter": 20
+    },
+    {
+      "id": "tl-ch22",
+      "dateLabel": "Thu, Nov 30 to Fri, Dec 1, 2028",
+      "title": "The Night of the Ferries",
+      "summary": "The evacuation crosses in a gale while a raid lands on the far shore.",
+      "locationId": "vesper-head",
+      "characterIds": [
+        "teague",
+        "leyra",
+        "ithar",
+        "tam"
+      ],
+      "unlockChapter": 22
+    },
+    {
+      "id": "tl-ch23",
+      "dateLabel": "Mon, Dec 4, 2028",
+      "title": "Published Whole",
+      "summary": "The inquiry reports. The alliance becomes smaller.",
+      "locationId": "avenne-city",
+      "characterIds": [
+        "yuumi",
+        "arden",
+        "montal"
+      ],
+      "unlockChapter": 23
+    },
+    {
+      "id": "tl-ch24",
+      "dateLabel": "Sun, Dec 17, 2028",
+      "title": "The Strait Reopens",
+      "summary": "The Tavrin Arrangement is signed at the pilot house.",
+      "locationId": "pilot-house",
+      "characterIds": [
+        "edda",
+        "arden",
+        "maroun"
+      ],
+      "unlockChapter": 24
+    }
+  ]
+}

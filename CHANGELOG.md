@@ -2,6 +2,12 @@
 
 All notable changes to Fablefold are documented in this file.
 
+## [Unreleased]
+
+### Added
+- **Story manuscript, *ONE WARFARE: The Broken Shield*, Campaign II** (`story-workspace/universes/one-warfare-the-broken-shield/`): 24 chapters, about 54,200 words, with chapter summaries, a chapter-gated Story Guide and a unit test. Published to Supabase.
+- **Story manuscript, *ONE WARFARE: No Safe Horizon*, Campaign III** (`story-workspace/universes/one-warfare-no-safe-horizon/`): 25 chapters, about 57,500 words, with chapter summaries, a chapter-gated Story Guide and a unit test. Published to Supabase.
+
 ## [0.5.2] - 2026-12-23
 
 ### Added

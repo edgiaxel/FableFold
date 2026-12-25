@@ -1,0 +1,1720 @@
+{
+  "guideConfig": {
+    "tabs": {
+      "map": "Corridor Atlas",
+      "characters": "Personnel",
+      "codex": "Briefing Notes",
+      "timeline": "Timeline"
+    },
+    "codexCategories": [
+      {
+        "id": "treaty",
+        "label": "Law & Treaties"
+      },
+      {
+        "id": "faction",
+        "label": "Organizations"
+      },
+      {
+        "id": "record",
+        "label": "Records"
+      },
+      {
+        "id": "term",
+        "label": "Terms"
+      }
+    ]
+  },
+  "map": {
+    "title": "Naros Corridor",
+    "subtitle": "Orthell Theatre Map, Campaign III",
+    "mode": "world",
+    "terrainPaths": [
+      {
+        "d": "M 0 0 L 24 0 L 22 22 L 26 42 L 28 54 L 24 66 L 34 78 L 28 96 L 0 96 Z",
+        "kind": "water"
+      },
+      {
+        "d": "M 92 48 L 80 52 L 68 48 L 56 47 L 40 50 L 28 54",
+        "kind": "current"
+      },
+      {
+        "d": "M 32 28 L 48 29 L 58 28 L 68 30 L 79 34 L 94 38",
+        "kind": "border"
+      }
+    ],
+    "locations": [
+      {
+        "id": "alderstone-viaduct",
+        "name": "Alderstone Viaduct",
+        "x": 55,
+        "y": 35,
+        "unlockChapter": 1,
+        "kind": "landmark",
+        "faction": "Republic of Selnor",
+        "summary": "A rebuilt 380-meter railway bridge on seven piers, and the only crossing for fifty kilometers that will carry a loaded ore train.",
+        "updates": [
+          {
+            "chapter": 11,
+            "summary": "The capped holes in its piers have been filled."
+          },
+          {
+            "chapter": 16,
+            "summary": "Still standing, with its bearings gone. No train can cross it."
+          },
+          {
+            "chapter": 23,
+            "summary": "Emptied, chamber by chamber, in front of both armies."
+          },
+          {
+            "chapter": 25,
+            "summary": "Open again. Its chambers now hold sandwiches."
+          }
+        ]
+      },
+      {
+        "id": "halveth",
+        "name": "Halveth",
+        "x": 40,
+        "y": 50,
+        "unlockChapter": 2,
+        "kind": "capital",
+        "faction": "Republic of Selnor",
+        "summary": "Selnor's capital, seat of the cabinet and of the office that wrote its plan for May."
+      },
+      {
+        "id": "kaldor",
+        "name": "Kaldor",
+        "x": 84,
+        "y": 4,
+        "unlockChapter": 3,
+        "kind": "capital",
+        "faction": "Draeven Union",
+        "summary": "Federal capital of the Draeven Union, far to the northeast of the map."
+      },
+      {
+        "id": "meren",
+        "name": "Meren Free City",
+        "x": 4,
+        "y": 34,
+        "unlockChapter": 4,
+        "kind": "port",
+        "faction": "Meren Free City",
+        "summary": "A neutral port that grew rich by not taking sides. It hosts the tribunal and the talks."
+      },
+      {
+        "id": "mirek",
+        "name": "Mirek",
+        "x": 63,
+        "y": 30,
+        "unlockChapter": 5,
+        "kind": "landmark",
+        "faction": "District of Veycross",
+        "summary": "A border village of 1,800 people who have been moved before.",
+        "updates": [
+          {
+            "chapter": 13,
+            "summary": "About six hundred people remain in its cellars."
+          },
+          {
+            "chapter": 22,
+            "summary": "Its old station becomes the meeting place of two trains."
+          }
+        ]
+      },
+      {
+        "id": "redwater",
+        "name": "Redwater",
+        "x": 58,
+        "y": 28,
+        "unlockChapter": 5,
+        "kind": "train",
+        "faction": "Joint inspection post",
+        "summary": "Eleven tracks and a wooden dispatch hut called Booth Four, on the frontier between two railways.",
+        "updates": [
+          {
+            "chapter": 18,
+            "summary": "Captured intact. Very little moves."
+          },
+          {
+            "chapter": 23,
+            "summary": "Five chairs are found for the last talks."
+          },
+          {
+            "chapter": 25,
+            "summary": "The first joint train leaves by a hand-thrown switch."
+          }
+        ]
+      },
+      {
+        "id": "lomsk",
+        "name": "Lomsk",
+        "x": 68,
+        "y": 18,
+        "unlockChapter": 6,
+        "kind": "train",
+        "faction": "Draeven Union",
+        "summary": "An old railway town whose freight yard has become an assembly area for exercise Long Meridian.",
+        "updates": [
+          {
+            "chapter": 25,
+            "summary": "Its carriage works now houses a regional archive."
+          }
+        ]
+      },
+      {
+        "id": "radar-site-3",
+        "name": "Radar Site 3",
+        "x": 64,
+        "y": 41,
+        "unlockChapter": 7,
+        "kind": "bunker",
+        "faction": "Selnor Air Defense",
+        "summary": "A radar station in a hillside with twenty-two staff and eleven minutes of warning.",
+        "updates": [
+          {
+            "chapter": 14,
+            "summary": "Destroyed on 24 April."
+          }
+        ]
+      },
+      {
+        "id": "the-gulf",
+        "name": "Gulf of Oris",
+        "x": 14,
+        "y": 46,
+        "unlockChapter": 8,
+        "kind": "sea",
+        "faction": "International water",
+        "summary": "The sea approach to Port Talis, crossed by an exercise area and one narrow lane."
+      },
+      {
+        "id": "harrowfield",
+        "name": "Harrowfield",
+        "x": 61,
+        "y": 39,
+        "unlockChapter": 13,
+        "kind": "camp",
+        "faction": "Republic of Selnor",
+        "summary": "Evacuation hospital in the hills south of the corridor."
+      },
+      {
+        "id": "caelen",
+        "name": "Caelen",
+        "x": 52,
+        "y": 31,
+        "unlockChapter": 14,
+        "kind": "landmark",
+        "faction": "Republic of Selnor",
+        "summary": "A border town of 11,000 on the road to Alderstone.",
+        "updates": [
+          {
+            "chapter": 18,
+            "summary": "Under Draeven control."
+          },
+          {
+            "chapter": 24,
+            "summary": "People are sweeping up glass."
+          }
+        ]
+      },
+      {
+        "id": "orchard-street-clinic",
+        "name": "Orchard Street Clinic",
+        "x": 50,
+        "y": 33,
+        "unlockChapter": 15,
+        "kind": "hospital",
+        "faction": "Joint medical log",
+        "summary": "A small clinic in Caelen that keeps one list for everybody."
+      },
+      {
+        "id": "korsk",
+        "name": "Korsk",
+        "x": 74,
+        "y": 8,
+        "unlockChapter": 19,
+        "kind": "landmark",
+        "faction": "Draeven Union",
+        "summary": "A steel town in the north, and Ivar Doren's birthplace."
+      },
+      {
+        "id": "bramwell",
+        "name": "Bramwell",
+        "x": 56,
+        "y": 47,
+        "unlockChapter": 25,
+        "kind": "train",
+        "faction": "Naros Corridor Company",
+        "summary": "The town where the old treaty was signed, now home to the new Company's accounts."
+      },
+      {
+        "id": "low-ferring",
+        "name": "Low Ferring",
+        "x": 34,
+        "y": 52,
+        "unlockChapter": 25,
+        "kind": "train",
+        "faction": "Republic of Selnor",
+        "summary": "A country halt where hardly anything stops."
+      }
+    ]
+  },
+  "characters": [
+    {
+      "id": "yuuna",
+      "name": "Yuuna Kanzaki",
+      "role": "Major, Army engineer",
+      "faction": "Republic of Selnor",
+      "x": 55,
+      "y": 35,
+      "locationId": "alderstone-viaduct",
+      "unlockChapter": 1,
+      "summary": "The engineer who once destroyed Alderstone and has spent fourteen months putting it back.",
+      "updates": [
+        {
+          "chapter": 11,
+          "summary": "Fits a lock that needs two people standing on the bridge."
+        },
+        {
+          "chapter": 16,
+          "summary": "Finds another way to close the line."
+        },
+        {
+          "chapter": 23,
+          "summary": "Leads the crews removing what she placed."
+        },
+        {
+          "chapter": 25,
+          "summary": "Head of the corridor's bridge office. Still checks the gauge herself."
+        }
+      ]
+    },
+    {
+      "id": "moric",
+      "name": "Dana Moric",
+      "role": "Civilian yard superintendent",
+      "faction": "Republic of Selnor",
+      "x": 55,
+      "y": 35,
+      "locationId": "alderstone-viaduct",
+      "unlockChapter": 1,
+      "summary": "A former sergeant with a brace, a stick and a dry sense of humor.",
+      "updates": [
+        {
+          "chapter": 16,
+          "summary": "Keeps the inventory of every part removed."
+        },
+        {
+          "chapter": 25,
+          "summary": "Runs the corridor's apprentice school."
+        }
+      ]
+    },
+    {
+      "id": "reik",
+      "name": "Stefan Reik",
+      "role": "Lieutenant colonel, commander at Caelen",
+      "faction": "Republic of Selnor",
+      "x": 55,
+      "y": 35,
+      "locationId": "alderstone-viaduct",
+      "unlockChapter": 1,
+      "summary": "A square, stubborn officer who has been easier to like since he was wrong.",
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "Killed on 25 April, holding a road open for the evacuation.",
+          "locationId": "caelen"
+        }
+      ]
+    },
+    {
+      "id": "brels-sister",
+      "name": "Brel's Sister",
+      "role": "Visitor from Dalen",
+      "faction": "Republic of Selnor",
+      "x": 55,
+      "y": 35,
+      "locationId": "alderstone-viaduct",
+      "unlockChapter": 1,
+      "summary": "The older sister of an engineer who died at the bridge in 2027.",
+      "updates": [
+        {
+          "chapter": 25,
+          "summary": "Rides across the viaduct in the cab."
+        }
+      ]
+    },
+    {
+      "id": "valen",
+      "name": "Henrik Valen",
+      "role": "General, chief of staff",
+      "faction": "Republic of Selnor",
+      "x": 55,
+      "y": 35,
+      "locationId": "alderstone-viaduct",
+      "unlockChapter": 1,
+      "summary": "A grey, sensible soldier who does not like wasting people.",
+      "updates": [
+        {
+          "chapter": 23,
+          "summary": "Holds his guns and says so on an open line."
+        }
+      ]
+    },
+    {
+      "id": "yuuka",
+      "name": "Yuuka Kanzaki",
+      "role": "National security adviser",
+      "faction": "Republic of Selnor",
+      "x": 40,
+      "y": 50,
+      "locationId": "halveth",
+      "unlockChapter": 2,
+      "summary": "Composed, warm and very good at deciding what other people can bear.",
+      "updates": [
+        {
+          "chapter": 10,
+          "summary": "Admits across a negotiating table that a rumor is true.",
+          "locationId": "meren"
+        },
+        {
+          "chapter": 21,
+          "summary": "Reads her own office's failure aloud."
+        },
+        {
+          "chapter": 24,
+          "summary": "Leaves government."
+        },
+        {
+          "chapter": 25,
+          "summary": "Teaches at a provincial college.",
+          "locationId": "low-ferring"
+        }
+      ]
+    },
+    {
+      "id": "brandt",
+      "name": "Ottilie Brandt",
+      "role": "Defense minister",
+      "faction": "Republic of Selnor",
+      "x": 40,
+      "y": 50,
+      "locationId": "halveth",
+      "unlockChapter": 2,
+      "summary": "A former mayor with no patience for adjectives."
+    },
+    {
+      "id": "halden",
+      "name": "Martin Halden",
+      "role": "Prime Minister",
+      "faction": "Republic of Selnor",
+      "x": 40,
+      "y": 50,
+      "locationId": "halveth",
+      "unlockChapter": 2,
+      "summary": "Tired, decent and slow. His coalition has one seat to spare.",
+      "updates": [
+        {
+          "chapter": 24,
+          "summary": "Signs the settlement and decides not to stand again.",
+          "locationId": "redwater"
+        }
+      ]
+    },
+    {
+      "id": "yuurei",
+      "name": "Yuurei Shiraishi",
+      "role": "Diplomatic-intelligence liaison",
+      "faction": "Draeven Union",
+      "x": 84,
+      "y": 4,
+      "locationId": "kaldor",
+      "unlockChapter": 3,
+      "summary": "An exact and solitary official who has kept a page marked pending for sixteen months.",
+      "updates": [
+        {
+          "chapter": 9,
+          "summary": "Takes the page home."
+        },
+        {
+          "chapter": 19,
+          "summary": "Signs her full name to a disclosure."
+        },
+        {
+          "chapter": 20,
+          "summary": "Waits in a Meren corridor to be asked questions.",
+          "locationId": "meren"
+        },
+        {
+          "chapter": 23,
+          "summary": "Drafts through the night under a temporary safe conduct.",
+          "locationId": "redwater"
+        },
+        {
+          "chapter": 24,
+          "summary": "Goes home to be tried."
+        },
+        {
+          "chapter": 25,
+          "summary": "Convicted, sentence suspended. Works in an archive.",
+          "locationId": "lomsk"
+        }
+      ]
+    },
+    {
+      "id": "revik",
+      "name": "Casimir Revik",
+      "role": "Colonel, military aide",
+      "faction": "Draeven Union",
+      "x": 84,
+      "y": 4,
+      "locationId": "kaldor",
+      "unlockChapter": 3,
+      "summary": "A devoted, helpful officer who always knows what his superior would like."
+    },
+    {
+      "id": "doren",
+      "name": "Ivar Doren",
+      "role": "Secretary of the Security Council",
+      "faction": "Draeven Union",
+      "x": 84,
+      "y": 4,
+      "locationId": "kaldor",
+      "unlockChapter": 3,
+      "summary": "A sincere and frightened man whose figures are always correct.",
+      "updates": [
+        {
+          "chapter": 19,
+          "summary": "Argues for going on to the sea.",
+          "locationId": "korsk"
+        },
+        {
+          "chapter": 24,
+          "summary": "Dismissed. Agrees to testify."
+        }
+      ]
+    },
+    {
+      "id": "krelin",
+      "name": "Tomasz Krelin",
+      "role": "Foreign minister",
+      "faction": "Draeven Union",
+      "x": 84,
+      "y": 4,
+      "locationId": "kaldor",
+      "unlockChapter": 3,
+      "summary": "A weary pragmatist trying to avoid another winter of funerals.",
+      "updates": [
+        {
+          "chapter": 10,
+          "summary": "Puts his career on the table at Meren.",
+          "locationId": "meren"
+        },
+        {
+          "chapter": 24,
+          "summary": "Signs the settlement.",
+          "locationId": "redwater"
+        }
+      ]
+    },
+    {
+      "id": "vasark",
+      "name": "Helene Vasark",
+      "role": "Federal President",
+      "faction": "Draeven Union",
+      "x": 84,
+      "y": 4,
+      "locationId": "kaldor",
+      "unlockChapter": 3,
+      "summary": "A reserved constitutional caretaker who has never yet said what she thinks.",
+      "updates": [
+        {
+          "chapter": 21,
+          "summary": "Agrees to talks at Redwater."
+        },
+        {
+          "chapter": 23,
+          "summary": "Uses a power that nobody has used before."
+        }
+      ]
+    },
+    {
+      "id": "langley",
+      "name": "Langley Verica",
+      "role": "Forensic specialist, tribunal expert",
+      "faction": "Teraline Forensics",
+      "x": 4,
+      "y": 34,
+      "locationId": "meren",
+      "unlockChapter": 4,
+      "summary": "Blunt, funny and unwilling to claim more than the record shows.",
+      "updates": [
+        {
+          "chapter": 20,
+          "summary": "Finds two copies of one letter and leaves a gap for the third."
+        },
+        {
+          "chapter": 25,
+          "summary": "Turns her phone off."
+        }
+      ]
+    },
+    {
+      "id": "yuumi",
+      "name": "Yuumi Tachibana",
+      "role": "Lieutenant colonel, tribunal secretary",
+      "faction": "Joint Tribunal",
+      "x": 4,
+      "y": 34,
+      "locationId": "meren",
+      "unlockChapter": 4,
+      "summary": "Exact, dry and determined that the report shall have no holes.",
+      "updates": [
+        {
+          "chapter": 20,
+          "summary": "Publishes a finding with one line blank."
+        },
+        {
+          "chapter": 24,
+          "summary": "Defends three words.",
+          "locationId": "redwater"
+        }
+      ]
+    },
+    {
+      "id": "voss",
+      "name": "Julian Voss",
+      "role": "Contractor",
+      "faction": "Private",
+      "x": 4,
+      "y": 34,
+      "locationId": "meren",
+      "unlockChapter": 4,
+      "summary": "A tanned and grateful witness who blames somebody else.",
+      "updates": [
+        {
+          "chapter": 25,
+          "summary": "Convicted in July."
+        }
+      ]
+    },
+    {
+      "id": "strand",
+      "name": "Adela Strand",
+      "role": "Former chief operating officer",
+      "faction": "Ravelin-Oris Infrastructure Consortium",
+      "x": 4,
+      "y": 34,
+      "locationId": "meren",
+      "unlockChapter": 4,
+      "summary": "An intelligent, tired witness who cannot finish a sentence.",
+      "updates": [
+        {
+          "chapter": 20,
+          "summary": "Finishes one."
+        },
+        {
+          "chapter": 25,
+          "summary": "Found negligent, and accepts it."
+        }
+      ]
+    },
+    {
+      "id": "yuunagi",
+      "name": "Yuunagi Shiraishi",
+      "role": "Major, Civil Affairs",
+      "faction": "Republic of Selnor",
+      "x": 63,
+      "y": 30,
+      "locationId": "mirek",
+      "unlockChapter": 5,
+      "summary": "Courteous, stubborn head of the Veycross evacuation office.",
+      "updates": [
+        {
+          "chapter": 22,
+          "summary": "Sixteen days in an occupied village with a broken wrist. Stands behind the people she used to stand in front of."
+        },
+        {
+          "chapter": 25,
+          "summary": "Clerk of the Veycross district council."
+        }
+      ]
+    },
+    {
+      "id": "marta",
+      "name": "Marta Lind",
+      "role": "Retired stationmaster",
+      "faction": "District of Veycross",
+      "x": 63,
+      "y": 30,
+      "locationId": "mirek",
+      "unlockChapter": 5,
+      "summary": "Dignified and funny, with a menu card from 2014 that she has never thrown away.",
+      "updates": [
+        {
+          "chapter": 22,
+          "summary": "Puts on her old coat and stops a train."
+        },
+        {
+          "chapter": 24,
+          "summary": "Signs for Veycross.",
+          "locationId": "redwater"
+        },
+        {
+          "chapter": 25,
+          "summary": "Sits on the board of the Corridor Company."
+        }
+      ]
+    },
+    {
+      "id": "holt",
+      "name": "Sabine Holt",
+      "role": "Head of the monitors",
+      "faction": "Meren Free City",
+      "x": 63,
+      "y": 30,
+      "locationId": "mirek",
+      "unlockChapter": 5,
+      "summary": "A doctor with a permanent cold who runs a peace mission made largely of cheese."
+    },
+    {
+      "id": "halv",
+      "name": "Tomas Halv",
+      "role": "Senior dispatcher",
+      "faction": "Joint railway staff",
+      "x": 58,
+      "y": 28,
+      "locationId": "redwater",
+      "unlockChapter": 5,
+      "summary": "A gentle railwayman who keeps a hand crank polished.",
+      "updates": [
+        {
+          "chapter": 18,
+          "summary": "Explains, politely, what is missing."
+        },
+        {
+          "chapter": 25,
+          "summary": "Throws the first switch by hand."
+        }
+      ]
+    },
+    {
+      "id": "stahlin",
+      "name": "Vera Stahlin",
+      "role": "Colonel, 14th Mechanized Brigade",
+      "faction": "Draeven Union",
+      "x": 68,
+      "y": 18,
+      "locationId": "lomsk",
+      "unlockChapter": 6,
+      "summary": "A railwayman's daughter who inspects the bakery before the tanks.",
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "Takes Caelen, thirteen hours late.",
+          "locationId": "caelen"
+        },
+        {
+          "chapter": 16,
+          "summary": "Meets Yuuna in the middle of a bridge.",
+          "locationId": "alderstone-viaduct"
+        },
+        {
+          "chapter": 18,
+          "summary": "Discovers that she has captured everything except a railway.",
+          "locationId": "redwater"
+        },
+        {
+          "chapter": 23,
+          "summary": "Receives two orders and stays where she is.",
+          "locationId": "alderstone-viaduct"
+        }
+      ]
+    },
+    {
+      "id": "dask",
+      "name": "Ruvim Dask",
+      "role": "Captain, brigade engineer",
+      "faction": "Draeven Union",
+      "x": 68,
+      "y": 18,
+      "locationId": "lomsk",
+      "unlockChapter": 6,
+      "summary": "A long, untidy officer who builds models in order to think.",
+      "updates": [
+        {
+          "chapter": 23,
+          "summary": "Helps to verify that the bridge is empty.",
+          "locationId": "alderstone-viaduct"
+        },
+        {
+          "chapter": 25,
+          "summary": "Came back to help refit the bearings."
+        }
+      ]
+    },
+    {
+      "id": "yuusei",
+      "name": "Yuusei Kurose",
+      "role": "Major, commander of Radar Site 3",
+      "faction": "Republic of Selnor",
+      "x": 64,
+      "y": 41,
+      "locationId": "radar-site-3",
+      "unlockChapter": 7,
+      "summary": "Small, neat and calm, with a private rule about harmless explanations.",
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "Found alive beneath the operations room, badly hurt.",
+          "locationId": "harrowfield"
+        },
+        {
+          "chapter": 25,
+          "summary": "Retired. Helping to design a shared warning center.",
+          "locationId": "halveth"
+        }
+      ]
+    },
+    {
+      "id": "fane",
+      "name": "Cass Fane",
+      "role": "Lieutenant, watch officer",
+      "faction": "Republic of Selnor",
+      "x": 64,
+      "y": 41,
+      "locationId": "radar-site-3",
+      "unlockChapter": 7,
+      "summary": "A nervous and gifted young officer who charts how long tea stays warm.",
+      "updates": [
+        {
+          "chapter": 14,
+          "summary": "Killed at his post on 24 April."
+        }
+      ]
+    },
+    {
+      "id": "sorin",
+      "name": "Radek Sorin",
+      "role": "Captain, air liaison",
+      "faction": "Draeven Union",
+      "x": 64,
+      "y": 41,
+      "locationId": "radar-site-3",
+      "unlockChapter": 7,
+      "summary": "A loud and thorough voice at the other end of an inspection telephone."
+    },
+    {
+      "id": "yuusha",
+      "name": "Yuusha Kurose",
+      "role": "Lieutenant commander, DVS Aldren",
+      "faction": "Draeven Navy",
+      "x": 14,
+      "y": 46,
+      "locationId": "the-gulf",
+      "unlockChapter": 8,
+      "summary": "A bass player with a kind voice and five hundred quiet days behind her.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "Becomes second in command and makes a telephone call."
+        },
+        {
+          "chapter": 25,
+          "summary": "Chosen for command training."
+        }
+      ]
+    },
+    {
+      "id": "korr",
+      "name": "Ilse Korr",
+      "role": "Commander, executive officer of DVS Aldren",
+      "faction": "Draeven Navy",
+      "x": 14,
+      "y": 46,
+      "locationId": "the-gulf",
+      "unlockChapter": 8,
+      "summary": "A strict officer who believes that rules are there to protect people.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "Takes command and returns an order for correction."
+        },
+        {
+          "chapter": 25,
+          "summary": "Confirmed as captain."
+        }
+      ]
+    },
+    {
+      "id": "olin",
+      "name": "Marek Olin",
+      "role": "Captain, DVS Aldren",
+      "faction": "Draeven Navy",
+      "x": 14,
+      "y": 46,
+      "locationId": "the-gulf",
+      "unlockChapter": 8,
+      "summary": "A broad, slow mariner who reads the Charter as if it meant something.",
+      "updates": [
+        {
+          "chapter": 17,
+          "summary": "Declines an order and is relieved."
+        },
+        {
+          "chapter": 25,
+          "summary": "Reinstated, retired and fishing."
+        }
+      ]
+    },
+    {
+      "id": "halen",
+      "name": "Viktor Halen",
+      "role": "Rear admiral, Western Fleet",
+      "faction": "Draeven Navy",
+      "x": 14,
+      "y": 46,
+      "locationId": "the-gulf",
+      "unlockChapter": 8,
+      "summary": "A dry commander who likes orders to arrive in writing."
+    },
+    {
+      "id": "yuura",
+      "name": "Yuura Minase",
+      "role": "Squadron leader, medical flight",
+      "faction": "Brey Air Corps",
+      "x": 61,
+      "y": 39,
+      "locationId": "harrowfield",
+      "unlockChapter": 13,
+      "summary": "Leads six helicopters under a protected emblem and talks to fill quiet places.",
+      "updates": [
+        {
+          "chapter": 25,
+          "summary": "Delivers a missing number in person.",
+          "locationId": "halveth"
+        }
+      ]
+    },
+    {
+      "id": "darek",
+      "name": "Owen Darek",
+      "role": "Captain, company commander",
+      "faction": "Republic of Selnor",
+      "x": 52,
+      "y": 31,
+      "locationId": "caelen",
+      "unlockChapter": 14,
+      "summary": "Blunt, and careful with other people's lives.",
+      "updates": [
+        {
+          "chapter": 22,
+          "summary": "Returns with 212 prisoners.",
+          "locationId": "mirek"
+        }
+      ]
+    },
+    {
+      "id": "veld",
+      "name": "Ilyan Veld",
+      "role": "Major, brigade surgeon",
+      "faction": "Draeven Union",
+      "x": 52,
+      "y": 31,
+      "locationId": "caelen",
+      "unlockChapter": 14,
+      "summary": "A courteous surgeon who asks where he should scrub.",
+      "updates": [
+        {
+          "chapter": 15,
+          "summary": "Opens a joint medical log.",
+          "locationId": "orchard-street-clinic"
+        },
+        {
+          "chapter": 25,
+          "summary": "Teaches triage beside Yuuri.",
+          "locationId": "halveth"
+        }
+      ]
+    },
+    {
+      "id": "yuuri",
+      "name": "Yuuri Fujimoto",
+      "role": "Major, surgeon",
+      "faction": "Republic of Selnor",
+      "x": 50,
+      "y": 33,
+      "locationId": "orchard-street-clinic",
+      "unlockChapter": 15,
+      "summary": "Gentle and apologetic, and entirely immovable at a table.",
+      "updates": [
+        {
+          "chapter": 22,
+          "summary": "Brings the wounded of both armies to one platform.",
+          "locationId": "mirek"
+        },
+        {
+          "chapter": 25,
+          "summary": "Heads trauma training for two armies.",
+          "locationId": "halveth"
+        }
+      ]
+    },
+    {
+      "id": "kest",
+      "name": "Nadia Kest",
+      "role": "Colonel, hospital chief",
+      "faction": "Republic of Selnor",
+      "x": 40,
+      "y": 50,
+      "locationId": "halveth",
+      "unlockChapter": 15,
+      "summary": "The surgeon who taught Yuuri everything, including when to be rude."
+    },
+    {
+      "id": "mina",
+      "name": "Mina Pel",
+      "role": "Dispatcher, Booth Four",
+      "faction": "Joint railway staff",
+      "x": 58,
+      "y": 28,
+      "locationId": "redwater",
+      "unlockChapter": 18,
+      "summary": "Halv's colleague, quick with a teapot and a plugboard.",
+      "updates": [
+        {
+          "chapter": 24,
+          "summary": "Lends the pen on a string."
+        },
+        {
+          "chapter": 25,
+          "summary": "Turns the second key."
+        }
+      ]
+    },
+    {
+      "id": "maren",
+      "name": "Piotr Maren",
+      "role": "Convicted militant",
+      "faction": "Prisoner",
+      "x": 4,
+      "y": 34,
+      "locationId": "meren",
+      "unlockChapter": 20,
+      "summary": "A former fighter, now studying bookkeeping in prison."
+    },
+    {
+      "id": "yuuki",
+      "name": "Yuuki Fujimoto",
+      "role": "Signals analyst",
+      "faction": "Republic of Nerris",
+      "x": 4,
+      "y": 34,
+      "locationId": "meren",
+      "unlockChapter": 20,
+      "summary": "A deadpan listener who had hoped for a cleverer villain.",
+      "updates": [
+        {
+          "chapter": 23,
+          "summary": "Reads the count aloud to two armies."
+        },
+        {
+          "chapter": 25,
+          "summary": "Leaves signals work for physics."
+        }
+      ]
+    },
+    {
+      "id": "sorel",
+      "name": "Victor Sorel",
+      "role": "Former defense minister",
+      "faction": "Republic of Selnor",
+      "x": 40,
+      "y": 50,
+      "locationId": "halveth",
+      "unlockChapter": 21,
+      "summary": "A resigned minister who has learned what a delay costs."
+    },
+    {
+      "id": "teren",
+      "name": "Lina Teren",
+      "role": "Journalist",
+      "faction": "Free Corridor Dispatch",
+      "x": 40,
+      "y": 50,
+      "locationId": "halveth",
+      "unlockChapter": 21,
+      "summary": "A sharp reporter with mud in her bag and no conditions to accept."
+    },
+    {
+      "id": "yuume",
+      "name": "Yuume Minase",
+      "role": "Major, relief fund controller",
+      "faction": "Avenne Security Accord",
+      "x": 58,
+      "y": 28,
+      "locationId": "redwater",
+      "unlockChapter": 22,
+      "summary": "Counts things properly, and hires a train out of the contingency line.",
+      "updates": [
+        {
+          "chapter": 25,
+          "summary": "First comptroller of the Corridor Company.",
+          "locationId": "bramwell"
+        }
+      ]
+    },
+    {
+      "id": "yuuko",
+      "name": "Yuuko Tachibana",
+      "role": "Director, Joint Picture Center",
+      "faction": "Free Republic of Calder",
+      "x": 55,
+      "y": 35,
+      "locationId": "alderstone-viaduct",
+      "unlockChapter": 23,
+      "summary": "Lends one map to two armies for a night.",
+      "updates": [
+        {
+          "chapter": 25,
+          "summary": "On holiday, sending photographs of ferries."
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-yuuna-moric",
+      "from": "yuuna",
+      "to": "moric",
+      "label": "Old comrades",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuuna-reik",
+      "from": "yuuna",
+      "to": "reik",
+      "label": "Engineer and commander",
+      "unlockChapter": 1
+    },
+    {
+      "id": "rel-yuuka-halden",
+      "from": "yuuka",
+      "to": "halden",
+      "label": "Adviser and Prime Minister",
+      "unlockChapter": 2
+    },
+    {
+      "id": "rel-yuuka-brandt",
+      "from": "yuuka",
+      "to": "brandt",
+      "label": "Allies in cabinet",
+      "unlockChapter": 2
+    },
+    {
+      "id": "rel-yuurei-krelin",
+      "from": "yuurei",
+      "to": "krelin",
+      "label": "Liaison and patron",
+      "unlockChapter": 3
+    },
+    {
+      "id": "rel-doren-revik",
+      "from": "doren",
+      "to": "revik",
+      "label": "Secretary and aide",
+      "unlockChapter": 3
+    },
+    {
+      "id": "rel-yuurei-doren",
+      "from": "yuurei",
+      "to": "doren",
+      "label": "Wary respect",
+      "unlockChapter": 3
+    },
+    {
+      "id": "rel-langley-yuumi",
+      "from": "langley",
+      "to": "yuumi",
+      "label": "Tribunal colleagues",
+      "unlockChapter": 4
+    },
+    {
+      "id": "rel-yuunagi-marta",
+      "from": "yuunagi",
+      "to": "marta",
+      "label": "Evacuation officer and villager",
+      "unlockChapter": 5
+    },
+    {
+      "id": "rel-marta-halv",
+      "from": "marta",
+      "to": "halv",
+      "label": "Railway friends",
+      "unlockChapter": 5
+    },
+    {
+      "id": "rel-stahlin-dask",
+      "from": "stahlin",
+      "to": "dask",
+      "label": "Commander and engineer",
+      "unlockChapter": 6
+    },
+    {
+      "id": "rel-yuusei-fane",
+      "from": "yuusei",
+      "to": "fane",
+      "label": "Commander and pupil",
+      "unlockChapter": 7
+    },
+    {
+      "id": "rel-yuusei-sorin",
+      "from": "yuusei",
+      "to": "sorin",
+      "label": "Colleagues across the line",
+      "unlockChapter": 7
+    },
+    {
+      "id": "rel-yuusha-korr",
+      "from": "yuusha",
+      "to": "korr",
+      "label": "Hard-won friends",
+      "unlockChapter": 8
+    },
+    {
+      "id": "rel-yuusha-olin",
+      "from": "yuusha",
+      "to": "olin",
+      "label": "Officer and captain",
+      "unlockChapter": 8
+    },
+    {
+      "id": "rel-yuuka-yuurei",
+      "from": "yuuka",
+      "to": "yuurei",
+      "label": "Opposite numbers",
+      "unlockChapter": 10
+    },
+    {
+      "id": "rel-yuuna-yuuka",
+      "from": "yuuna",
+      "to": "yuuka",
+      "label": "Builder and planner",
+      "unlockChapter": 11
+    },
+    {
+      "id": "rel-yuusei-yuura",
+      "from": "yuusei",
+      "to": "yuura",
+      "label": "Friends by radio",
+      "unlockChapter": 13
+    },
+    {
+      "id": "rel-stahlin-reik",
+      "from": "stahlin",
+      "to": "reik",
+      "label": "Opponents",
+      "unlockChapter": 14
+    },
+    {
+      "id": "rel-yuuri-veld",
+      "from": "yuuri",
+      "to": "veld",
+      "label": "Surgeons at one table",
+      "unlockChapter": 15
+    },
+    {
+      "id": "rel-yuuri-kest",
+      "from": "yuuri",
+      "to": "kest",
+      "label": "Pupil and teacher",
+      "unlockChapter": 15
+    },
+    {
+      "id": "rel-yuuna-stahlin",
+      "from": "yuuna",
+      "to": "stahlin",
+      "label": "Opponents and equals",
+      "unlockChapter": 16
+    },
+    {
+      "id": "rel-stahlin-halv",
+      "from": "stahlin",
+      "to": "halv",
+      "label": "Victor and dispatcher",
+      "unlockChapter": 18
+    },
+    {
+      "id": "rel-yuunagi-yuuri",
+      "from": "yuunagi",
+      "to": "yuuri",
+      "label": "Friends by telephone",
+      "unlockChapter": 22
+    },
+    {
+      "id": "rel-halv-mina",
+      "from": "halv",
+      "to": "mina",
+      "label": "Booth Four",
+      "unlockChapter": 18
+    }
+  ],
+  "codex": [
+    {
+      "id": "treaty-bramwell",
+      "title": "The Treaty of Bramwell",
+      "category": "treaty",
+      "unlockChapter": 1,
+      "summary": "The 2014 agreement that lets Draeven freight cross Selnor to the sea. It expires at midnight on 14 May 2029."
+    },
+    {
+      "id": "term-wintering",
+      "title": "WINTERING",
+      "category": "term",
+      "unlockChapter": 1,
+      "summary": "Selnor's plan to make the corridor not worth taking by preparing to close it for ten years."
+    },
+    {
+      "id": "record-lapsing",
+      "title": "Matters Lapsing",
+      "category": "record",
+      "unlockChapter": 2,
+      "summary": "A one-page list of what stops at midnight, from tariffs to the agreed definition of a train."
+    },
+    {
+      "id": "org-accord",
+      "title": "Avenne Security Accord",
+      "category": "faction",
+      "unlockChapter": 2,
+      "summary": "A smaller, poorer alliance of five integrated members. It can send observers, doctors and regrets."
+    },
+    {
+      "id": "term-long-meridian",
+      "title": "Long Meridian",
+      "category": "term",
+      "unlockChapter": 3,
+      "summary": "A notified and lawful Draeven exercise with 92,000 people, booked until 30 April."
+    },
+    {
+      "id": "org-tribunal",
+      "title": "The Joint Tribunal",
+      "category": "faction",
+      "unlockChapter": 4,
+      "summary": "Three judges in Meren tracing how one unlocked box at Dalen came to be left where anyone could use it."
+    },
+    {
+      "id": "record-menu",
+      "title": "The Menu Card",
+      "category": "record",
+      "unlockChapter": 5,
+      "summary": "A dinner menu from February 2014 with one promised sentence on the back."
+    },
+    {
+      "id": "org-monitors",
+      "title": "The Monitors",
+      "category": "faction",
+      "unlockChapter": 5,
+      "summary": "Sixty-four people in blue waistcoats who watch a four-kilometer strip and umpire its market."
+    },
+    {
+      "id": "term-lodestar",
+      "title": "Case Lodestar",
+      "category": "term",
+      "unlockChapter": 6,
+      "summary": "The Draeven staff plan to take the corridor in seventy-two hours. Its fourth day is blank."
+    },
+    {
+      "id": "term-three-harmless",
+      "title": "Three Harmless Things",
+      "category": "term",
+      "unlockChapter": 7,
+      "summary": "Yuusei's rule: no bad explanation is allowed until three harmless ones have been imagined."
+    },
+    {
+      "id": "term-lane",
+      "title": "The Lane",
+      "category": "term",
+      "unlockChapter": 8,
+      "summary": "A two-mile channel drawn through an exercise area, kept open by being used."
+    },
+    {
+      "id": "term-distress-line",
+      "title": "The Distress Line",
+      "category": "term",
+      "unlockChapter": 8,
+      "summary": "A telephone between two naval operations rooms, set up after a submarine accident and meant for distress only."
+    },
+    {
+      "id": "record-pending",
+      "title": "The Pending Page",
+      "category": "record",
+      "unlockChapter": 9,
+      "summary": "A record of one telephone call on 10 November 2027, filed for review and never reviewed."
+    },
+    {
+      "id": "term-two-keys",
+      "title": "Two Keys",
+      "category": "term",
+      "unlockChapter": 11,
+      "summary": "A brass bar with two locks four meters apart. Nothing at the bridge works without two people standing there."
+    },
+    {
+      "id": "record-joint-log",
+      "title": "The Joint Medical Log",
+      "category": "record",
+      "unlockChapter": 15,
+      "summary": "One list of patients in order of need, signed by surgeons of both armies. Nobody can decide who may cancel it."
+    },
+    {
+      "id": "record-four-sentences",
+      "title": "Four Sentences",
+      "category": "record",
+      "unlockChapter": 19,
+      "summary": "An engineer's warning about the unlocked box, sent by courier to three offices in January 2027."
+    },
+    {
+      "id": "record-blank",
+      "title": "The Third Line",
+      "category": "record",
+      "unlockChapter": 20,
+      "summary": "A line left empty in the tribunal's report, printed by every newspaper."
+    },
+    {
+      "id": "treaty-redwater",
+      "title": "The Redwater Settlement",
+      "category": "treaty",
+      "unlockChapter": 24,
+      "summary": "Signed 14 May 2029. A jointly owned company runs the line, the right of passage belongs to the cargo, and Veycross must be asked."
+    },
+    {
+      "id": "org-company",
+      "title": "Naros Corridor Company",
+      "category": "faction",
+      "unlockChapter": 25,
+      "summary": "Owned in equal halves by Selnor and Draeven under a Meren chair, with elected seats for Veycross."
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl-ch1",
+      "dateLabel": "Mon, Mar 12, 2029",
+      "title": "The Second Track",
+      "summary": "Alderstone opens to traffic in both directions, sixty-three days before the treaty ends.",
+      "locationId": "alderstone-viaduct",
+      "characterIds": [
+        "yuuna",
+        "moric",
+        "valen"
+      ],
+      "unlockChapter": 1
+    },
+    {
+      "id": "tl-ch2",
+      "dateLabel": "Thu, Mar 15, 2029",
+      "title": "One Page, No Flag",
+      "summary": "Yuuka drafts a commercial offer to replace the treaty.",
+      "locationId": "halveth",
+      "characterIds": [
+        "yuuka",
+        "halden"
+      ],
+      "unlockChapter": 2
+    },
+    {
+      "id": "tl-ch3",
+      "dateLabel": "Tue, Mar 20, 2029",
+      "title": "Complete as Supplied",
+      "summary": "Yuurei signs a chronology that leaves something out.",
+      "locationId": "kaldor",
+      "characterIds": [
+        "yuurei",
+        "doren",
+        "revik"
+      ],
+      "unlockChapter": 3
+    },
+    {
+      "id": "tl-ch4",
+      "dateLabel": "Sat, Mar 24, 2029",
+      "title": "Three Receipts",
+      "summary": "Langley learns that somebody was warned, and that three governments would rather not say who.",
+      "locationId": "meren",
+      "characterIds": [
+        "langley",
+        "yuumi"
+      ],
+      "unlockChapter": 4
+    },
+    {
+      "id": "tl-ch5",
+      "dateLabel": "Thu, Mar 29, 2029",
+      "title": "Six Hundred and Four",
+      "summary": "Villagers in Mirek sign a letter saying that they will stay.",
+      "locationId": "mirek",
+      "characterIds": [
+        "yuunagi",
+        "marta"
+      ],
+      "unlockChapter": 5
+    },
+    {
+      "id": "tl-ch6",
+      "dateLabel": "Tue, Apr 10, 2029",
+      "title": "A Blank Page",
+      "summary": "Colonel Stahlin writes her own Day Four on the back of the plan.",
+      "locationId": "lomsk",
+      "characterIds": [
+        "stahlin"
+      ],
+      "unlockChapter": 6
+    },
+    {
+      "id": "tl-ch7",
+      "dateLabel": "Thu, Apr 12, 2029",
+      "title": "The Wrong Lake",
+      "summary": "Four transports turn south by mistake. One telephone call prevents a war.",
+      "locationId": "radar-site-3",
+      "characterIds": [
+        "yuusei",
+        "fane",
+        "sorin"
+      ],
+      "unlockChapter": 7
+    },
+    {
+      "id": "tl-ch8",
+      "dateLabel": "Mon, Apr 16, 2029",
+      "title": "It Is a Port",
+      "summary": "The Aldren keeps a lane open through an exercise area.",
+      "locationId": "the-gulf",
+      "characterIds": [
+        "yuusha",
+        "olin",
+        "korr"
+      ],
+      "unlockChapter": 8
+    },
+    {
+      "id": "tl-ch9",
+      "dateLabel": "Tue, Apr 17, 2029",
+      "title": "Extension 4-4170",
+      "summary": "Yuurei finds out who made a telephone call in 2027.",
+      "locationId": "kaldor",
+      "characterIds": [
+        "yuurei",
+        "revik",
+        "doren"
+      ],
+      "unlockChapter": 9
+    },
+    {
+      "id": "tl-ch10",
+      "dateLabel": "Wed, Apr 18 to Fri, Apr 20, 2029",
+      "title": "Two Sentences Short",
+      "summary": "The Meren talks come within two sentences of a treaty.",
+      "locationId": "meren",
+      "characterIds": [
+        "yuuka",
+        "yuurei",
+        "krelin"
+      ],
+      "unlockChapter": 10
+    },
+    {
+      "id": "tl-ch11",
+      "dateLabel": "Mon, Apr 23, 2029, 04:22",
+      "title": "Loaded",
+      "summary": "The chambers at Alderstone are filled while a drone watches.",
+      "locationId": "alderstone-viaduct",
+      "characterIds": [
+        "yuuna",
+        "yuuka",
+        "moric"
+      ],
+      "unlockChapter": 11
+    },
+    {
+      "id": "tl-ch12",
+      "dateLabel": "Mon, Apr 23, 2029",
+      "title": "Five to Three",
+      "summary": "The Security Council in Kaldor votes for war.",
+      "locationId": "kaldor",
+      "characterIds": [
+        "doren",
+        "krelin",
+        "vasark",
+        "yuurei"
+      ],
+      "unlockChapter": 12
+    },
+    {
+      "id": "tl-ch13",
+      "dateLabel": "Tue, Apr 24, 2029, 04:10",
+      "title": "Radar Site 3",
+      "summary": "The warning station is struck while it is still warning people.",
+      "locationId": "radar-site-3",
+      "characterIds": [
+        "yuusei",
+        "fane"
+      ],
+      "unlockChapter": 13
+    },
+    {
+      "id": "tl-ch14",
+      "dateLabel": "Wed, Apr 25, 2029",
+      "title": "Caelen",
+      "summary": "The town falls after thirty-seven hours, and 212 people are taken prisoner.",
+      "locationId": "caelen",
+      "characterIds": [
+        "stahlin",
+        "reik",
+        "darek"
+      ],
+      "unlockChapter": 14
+    },
+    {
+      "id": "tl-ch15",
+      "dateLabel": "Wed, Apr 25, 2029",
+      "title": "One List",
+      "summary": "Surgeons from both armies open a joint medical log.",
+      "locationId": "orchard-street-clinic",
+      "characterIds": [
+        "yuuri",
+        "veld"
+      ],
+      "unlockChapter": 15
+    },
+    {
+      "id": "tl-ch16",
+      "dateLabel": "Thu, Apr 26, 2029",
+      "title": "Neither Can Use It",
+      "summary": "Two commanders meet on a bridge that is standing and useless.",
+      "locationId": "alderstone-viaduct",
+      "characterIds": [
+        "yuuna",
+        "stahlin",
+        "moric"
+      ],
+      "unlockChapter": 16
+    },
+    {
+      "id": "tl-ch17",
+      "dateLabel": "Thu, Apr 26, 2029, 19:00 DST",
+      "title": "The Guns Stop",
+      "summary": "Draeven declares its objectives met. At sea, the fleet has already declined to go on.",
+      "locationId": "the-gulf",
+      "characterIds": [
+        "yuusha",
+        "korr",
+        "olin"
+      ],
+      "unlockChapter": 17
+    },
+    {
+      "id": "tl-ch18",
+      "dateLabel": "Mon, Apr 30, 2029",
+      "title": "Empty and Swept",
+      "summary": "Two thousand hired wagons go home on schedule.",
+      "locationId": "redwater",
+      "characterIds": [
+        "stahlin",
+        "halv",
+        "dask"
+      ],
+      "unlockChapter": 18
+    },
+    {
+      "id": "tl-ch19",
+      "dateLabel": "Wed, May 2, 2029",
+      "title": "Her Full Name",
+      "summary": "Yuurei sends two documents to the tribunal by ordinary bag.",
+      "locationId": "kaldor",
+      "characterIds": [
+        "yuurei"
+      ],
+      "unlockChapter": 19
+    },
+    {
+      "id": "tl-ch20",
+      "dateLabel": "Mon, May 7, 2029",
+      "title": "The Blank",
+      "summary": "The tribunal publishes its finding with one line empty.",
+      "locationId": "meren",
+      "characterIds": [
+        "langley",
+        "yuumi"
+      ],
+      "unlockChapter": 20
+    },
+    {
+      "id": "tl-ch21",
+      "dateLabel": "Wed, May 9, 2029",
+      "title": "Read Slowly",
+      "summary": "Yuuka fills in the empty line before parliament.",
+      "locationId": "halveth",
+      "characterIds": [
+        "yuuka",
+        "halden",
+        "brandt"
+      ],
+      "unlockChapter": 21
+    },
+    {
+      "id": "tl-ch22",
+      "dateLabel": "Fri, May 11, 2029",
+      "title": "Two Trains at Mirek",
+      "summary": "Prisoners and wounded are exchanged on a platform whose owner has a condition.",
+      "locationId": "mirek",
+      "characterIds": [
+        "marta",
+        "yuunagi",
+        "stahlin",
+        "holt"
+      ],
+      "unlockChapter": 22
+    },
+    {
+      "id": "tl-ch23",
+      "dateLabel": "Sun, May 13, 2029, 23:52",
+      "title": "Sixteen",
+      "summary": "Two contradictory orders are in the field, and both armies unload by hand.",
+      "locationId": "alderstone-viaduct",
+      "characterIds": [
+        "yuuna",
+        "moric",
+        "dask",
+        "yuuki"
+      ],
+      "unlockChapter": 23
+    },
+    {
+      "id": "tl-ch24",
+      "dateLabel": "Mon, May 14, 2029",
+      "title": "The Redwater Settlement",
+      "summary": "Three signatures replace the Treaty of Bramwell on its last day.",
+      "locationId": "redwater",
+      "characterIds": [
+        "marta",
+        "halden",
+        "krelin",
+        "yuurei",
+        "yuuka"
+      ],
+      "unlockChapter": 24
+    },
+    {
+      "id": "tl-ch25",
+      "dateLabel": "Thu, Oct 4, 2029",
+      "title": "Train 601",
+      "summary": "An ordinary goods train runs from Redwater to the sea.",
+      "locationId": "redwater",
+      "characterIds": [
+        "halv",
+        "mina"
+      ],
+      "unlockChapter": 25
+    }
+  ]
+}
